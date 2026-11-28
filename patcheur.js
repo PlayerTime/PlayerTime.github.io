@@ -1,4 +1,5 @@
-/* Patcheur dans le navigateur : BPS (cartouches) et SFCDFR01 (Shining Force CD).
+/* Patcheur dans le navigateur : BPS (cartouches) et SFCDFR01 (Shining Force CD), avec les pistes audio
+   des voix françaises lues dans une archive .zip publiée à côté du patch.
    Tout se passe sur l'ordinateur du visiteur : la ROM n'est jamais envoyée. */
 'use strict';
 
@@ -159,9 +160,40 @@ const Patcheur = (() => {
     return new Uint8Array(await new Response(s).arrayBuffer());
   }
   const sha1 = async u8 => new Uint8Array(await crypto.subtle.digest('SHA-1', u8));
+
+  // lecture d'une archive .zip (méthodes « stockée » et « deflate ») : [{nom, donnees}]
+  async function lireZip(u8) {
+    const dv = new DataView(u8.buffer, u8.byteOffset, u8.byteLength);
+    let fin = -1;
+    for (let i = u8.length - 22; i >= Math.max(0, u8.length - 65557); i--) if (dv.getUint32(i, true) === 0x06054b50) { fin = i; break; }
+    if (fin < 0) throw new ErreurPatch('Archive des voix illisible.');
+    const nb = dv.getUint16(fin + 10, true);
+    let o = dv.getUint32(fin + 16, true);
+    const res = [];
+    for (let k = 0; k < nb; k++) {
+      if (dv.getUint32(o, true) !== 0x02014b50) throw new ErreurPatch('Archive des voix illisible.');
+      const methode = dv.getUint16(o + 10, true), tc = dv.getUint32(o + 20, true), tu = dv.getUint32(o + 24, true);
+      const ln = dv.getUint16(o + 28, true), le = dv.getUint16(o + 30, true), lc = dv.getUint16(o + 32, true);
+      const loc = dv.getUint32(o + 42, true);
+      const nom = new TextDecoder().decode(u8.subarray(o + 46, o + 46 + ln));
+      o += 46 + ln + le + lc;
+      const debut = loc + 30 + dv.getUint16(loc + 26, true) + dv.getUint16(loc + 28, true);
+      const brut = u8.subarray(debut, debut + tc);
+      let donnees;
+      if (methode === 0) donnees = brut;
+      else if (methode === 8) {
+        const s = new Blob([brut]).stream().pipeThrough(new DecompressionStream('deflate-raw'));
+        donnees = new Uint8Array(await new Response(s).arrayBuffer());
+      } else throw new ErreurPatch('Archive des voix : compression non gérée.');
+      if (donnees.length !== tu) throw new ErreurPatch('Archive des voix abîmée.');
+      res.push({ nom, donnees });
+    }
+    return res;
+  }
+  const msf = s => [Math.floor(s / 4500), Math.floor(s / 75) % 60, s % 75].map(x => String(x).padStart(2, '0')).join(':');
   const egal = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
 
-  async function patcherSFCD(fichiers, patchBrut, nomSortie, log, progres) {
+  async function patcherSFCD(fichiers, patchBrut, nomSortie, log, progres, voix) {
     const bin = fichiers.find(f => /\.(bin|iso|img)$/i.test(f.name));
     const cue = fichiers.find(f => /\.cue$/i.test(f.name));
     if (!bin) throw new ErreurPatch("Choisis l'image .bin (ou .iso) de Shining Force CD (USA).");
@@ -256,6 +288,17 @@ const Patcheur = (() => {
     }
     if (prev < bin.size) parts.push(bin.slice(prev));
     const sortie = new Blob(parts, { type: 'application/octet-stream' });
+    // pistes audio des voix françaises (archive .zip publiée à côté du patch)
+    let pistes = [];
+    if (voix && voix.url) {
+      log('Téléchargement des voix françaises…');
+      const r = await fetch(voix.url, { cache: 'no-store' });
+      if (!r.ok) throw new ErreurPatch('Les voix françaises sont introuvables sur le site. Réessaie plus tard.');
+      pistes = (await lireZip(new Uint8Array(await r.arrayBuffer())))
+        .filter(f => /Piste (\d+)\)\.bin$/i.test(f.nom))
+        .map(f => ({ num: +f.nom.match(/Piste (\d+)\)\.bin$/i)[1], donnees: f.donnees }));
+      log(`Voix françaises : ${pistes.length} piste${pistes.length > 1 ? 's' : ''} audio.`);
+    }
     progres(85);
     log('Vérification du résultat…');
     for (const v of verifs) {
@@ -263,15 +306,45 @@ const Patcheur = (() => {
         throw new ErreurPatch(`La vérification après le patch a échoué (secteur ${v.lba}).`);
     }
     const nomBin = brut ? nomSortie : nomSortie.replace(/\.bin$/i, '.iso');
-    const res = [{ blob: sortie, nom: nomBin }];
+    const baseNom = nomBin.replace(/\.(bin|iso)$/i, '');
+    // image complète (.bin unique, toutes les pistes) : les voix vont à la fin du .bin ; sinon, en fichiers à part
+    const complete = brut && bin.size > 29194 * 2352;
+    const ajoutCue = [], fichiersPistes = [];
+    let imageFinale = sortie;
+    if (pistes.length) {
+      if (complete) {
+        const morceaux = [sortie];
+        let taille = sortie.size;
+        for (const pi of pistes) {
+          const debut = taille / 2352;
+          ajoutCue.push(`    TRACK ${String(pi.num).padStart(2, '0')} AUDIO`, `      INDEX 00 ${msf(debut)}`, `      INDEX 01 ${msf(debut + 150)}`);
+          morceaux.push(pi.donnees); taille += pi.donnees.length;
+        }
+        imageFinale = new Blob(morceaux, { type: 'application/octet-stream' });
+        log('Voix françaises ajoutées à la fin du .bin.');
+      } else {
+        for (const pi of pistes) {
+          const nom = `${baseNom} (Piste ${String(pi.num).padStart(2, '0')}).bin`;
+          fichiersPistes.push({ blob: new Blob([pi.donnees], { type: 'application/octet-stream' }), nom });
+          ajoutCue.push(`FILE "${nom}" BINARY`, `  TRACK ${String(pi.num).padStart(2, '0')} AUDIO`, '    INDEX 00 00:00:00', '    INDEX 01 00:02:00');
+        }
+        log('Voix françaises : télécharge aussi les fichiers « (Piste NN).bin » et mets-les à côté du jeu.');
+      }
+    }
+    const res = [{ blob: imageFinale, nom: nomBin }];
     if (cue && brut) {
       const txt = await cue.text();
       const lignes = txt.split(/\r?\n/).map(l => (/^\s*FILE\s/i.test(l) && l.includes(bin.name)) ? l.replace(bin.name, nomBin) : l);
-      res.push({ blob: new Blob([lignes.join('\r\n')], { type: 'text/plain' }), nom: nomBin.replace(/\.bin$/i, '.cue') });
-      log('Fichier .cue créé.');
+      while (lignes.length && !lignes[lignes.length - 1].trim()) lignes.pop();
+      res.push({ blob: new Blob([lignes.concat(ajoutCue).join('\r\n') + '\r\n'], { type: 'text/plain' }), nom: baseNom + '.cue' });
+      log('Fichier .cue créé' + (ajoutCue.length ? ' (avec les pistes des voix françaises) : ouvre ce .cue pour jouer.' : '.'));
     } else if (brut) {
       log(`Pense à copier ton .cue et à remplacer le nom du .bin par « ${nomBin} ».`);
+      if (ajoutCue.length) log('Puis ajoute à la fin du .cue : ' + ajoutCue.map(l => l.trim()).join(' / '));
+    } else if (ajoutCue.length) {
+      log('Ajoute à la fin de ton .cue : ' + ajoutCue.map(l => l.trim()).join(' / '));
     }
+    res.push(...fichiersPistes);
     progres(100);
     log('Patch appliqué et vérifié.');
     return res;

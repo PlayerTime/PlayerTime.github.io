@@ -79,6 +79,7 @@ async function charger() {
       (p.images || []).forEach(im => { im.src = BASE + im.src; });
       if (p.patch && p.patch.fichier && !/^https?:/.test(p.patch.fichier)) p.patch.fichier = BASE + p.patch.fichier;
       if (p.patch && Array.isArray(p.patch.variantes)) p.patch.variantes.forEach(v => { v.fichier = BASE + v.fichier; });
+      if (p.patch && p.patch.voix && p.patch.voix.fichier) p.patch.voix.fichier = BASE + p.patch.voix.fichier;
     }
   } catch (e) {
     $('#liste-vide').hidden = false;
@@ -411,7 +412,8 @@ function panneau(p) {
       const patch = new Uint8Array(await r.arrayBuffer());
       let res;
       if (cd) {
-        res = await Patcheur.patcherSFCD([...fichiers], patch, p.nom_sortie, log, progres);
+        res = await Patcheur.patcherSFCD([...fichiers], patch, p.nom_sortie, log, progres,
+          info.voix ? { url: info.voix.fichier + '?r=' + p.revision } : null);
       } else {
         res = await Patcheur.patcherCartouche(fichiers[0], patch, info, log);
         res[0].nom = p.nom_sortie;
@@ -488,7 +490,13 @@ function blocBpsCD(p, info) {
       + 'de ton image Shining Force CD (USA) redump. Le format BPS vérifie que ton image est la bonne.' }),
     zone,
     el('p', { class: 'meta-patch', text: 'Garde ensuite ton .cue : renomme le .bin patché comme dans le .cue, '
-      + 'ou change le nom du fichier dans la ligne FILE du .cue. Les pistes audio ne changent pas.' }));
+      + 'ou change le nom du fichier dans la ligne FILE du .cue. Les pistes audio d’origine ne changent pas.' }),
+    info.voix ? el('div', { class: 'ligne-bps' },
+      el('p', { text: 'Voix françaises (intro et fins des livres 1 à 3) : des pistes audio en plus, les mêmes pour les 3 consoles. '
+        + 'Mets-les à côté de ton jeu et ajoute les lignes du LISEZMOI à la fin de ton .cue (sinon ces scènes sont muettes).' }),
+      el('a', { class: 'bouton bouton-secondaire', href: info.voix.fichier + '?r=' + p.revision,
+        download: base + ' - voix francaises.zip', text: `Voix françaises (.zip, ${ko(info.voix.taille)})`,
+        onclick: () => Stats.evenement(cheminCompteur(p) + '-voix', 'Voix FR : ' + p.titre) })) : null);
   const lien = (fichier, nom, taille) => el('a', { class: 'bouton bouton-secondaire', href: BASE + fichier + '?r=' + p.revision, download: nom,
     text: `${nom} (${ko(taille)})`,
     onclick: () => {

@@ -3542,24 +3542,70 @@
    "patch": {
     "fichier": "patchs/shining-force-cd.patch",
     "format": "sfcd",
-    "taille_patch": 23554586,
+    "taille_patch": 1196526,
+    "voix": {
+     "fichier": "patchs/shining-force-cd-voix.zip",
+     "taille": 29674679,
+     "pistes": [
+      {
+       "num": 36,
+       "nom": "Shining Force CD (FR) (Piste 36).bin"
+      },
+      {
+       "num": 37,
+       "nom": "Shining Force CD (FR) (Piste 37).bin"
+      },
+      {
+       "num": 38,
+       "nom": "Shining Force CD (FR) (Piste 38).bin"
+      },
+      {
+       "num": 39,
+       "nom": "Shining Force CD (FR) (Piste 39).bin"
+      }
+     ]
+    },
     "variantes": [
      {
       "console": "Sega CD américain",
       "fichier": "patchs/shining-force-cd.patch",
-      "taille_patch": 23554586
+      "taille_patch": 1196526
      },
      {
       "console": "Mega-CD européen",
       "fichier": "patchs/shining-force-cd-2.patch",
-      "taille_patch": 23556268
+      "taille_patch": 1198208
      },
      {
       "console": "Mega-CD japonais",
       "fichier": "patchs/shining-force-cd-3.patch",
-      "taille_patch": 23555159
+      "taille_patch": 1197099
      }
-    ]
+    ],
+    "bps_megacd": [
+     {
+      "console": "Sega CD américain",
+      "bps_image": "patchs/shining-force-cd-image.bps",
+      "taille_image": 1987578,
+      "bps_piste": "patchs/shining-force-cd-piste01.bps",
+      "taille_piste": 1987574
+     },
+     {
+      "console": "Mega-CD européen",
+      "bps_image": "patchs/shining-force-cd-2-image.bps",
+      "taille_image": 1988738,
+      "bps_piste": "patchs/shining-force-cd-2-piste01.bps",
+      "taille_piste": 1988734
+     },
+     {
+      "console": "Mega-CD japonais",
+      "bps_image": "patchs/shining-force-cd-3-image.bps",
+      "taille_image": 1990006,
+      "bps_piste": "patchs/shining-force-cd-3-piste01.bps",
+      "taille_piste": 1990002
+     }
+    ],
+    "crc_piste01": "5339BDB1"
    },
    "revision": 9,
    "date_maj": "28/11/2026"
