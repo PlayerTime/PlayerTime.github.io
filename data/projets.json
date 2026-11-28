@@ -92,9 +92,9 @@
    "sous_titre": "Mega Drive, Master System et Mega CD, avec un atelier graphique",
    "plateforme": "Windows",
    "statut": "En cours",
-   "version": "0.40",
-   "resume": "Mon émulateur en français pour Windows (cœur BlastEm) : Mega Drive, Master System et Mega CD, atelier graphique pour modifier les graphismes et les textes d'un jeu, débogage et deux consoles par câble.",
-   "nom_sortie": "Emulateur_Player_Time_0.40_Windows.zip",
+   "version": "0.42",
+   "resume": "Mon émulateur en français pour Windows (cœur BlastEm) : Mega Drive, Master System et Mega CD, patchs de traduction .bps et .ips ouverts directement, atelier graphique pour modifier les graphismes et les textes d'un jeu, débogage et deux consoles par câble.",
+   "nom_sortie": "Emulateur_Player_Time_0.42_Windows.zip",
    "format": "jeu",
    "couleur": "#3a7bd5",
    "titre_panneau": "Télécharger l'émulateur",
@@ -129,6 +129,20 @@
       },
       {
        "puce": "Enregistrement vidéo MP4 avec le son (Ctrl+F12), pixels nets. Demande ffmpeg, gratuit, à installer à part."
+      }
+     ]
+    },
+    {
+     "titre": "Nouveau dans la 0.42 : les patchs de traduction",
+     "blocs": [
+      {
+       "puce": "Ouvre directement un patch .bps ou .ips (Ctrl+O, ou glisse-le sur le .exe) : l'émulateur retrouve tout seul la ROM d'origine dans le même dossier."
+      },
+      {
+       "puce": "Si le dossier d'une ROM contient des patchs, il demande quelle version lancer (ROM d'origine ou un des patchs)."
+      },
+      {
+       "puce": "Rien n'est écrit sur ta ROM : le patch est appliqué en mémoire. « Exporter la ROM patchée » en fait une copie si tu veux la garder."
       }
      ]
     },
@@ -208,13 +222,13 @@
     }
    ],
    "patch": {
-    "fichier": "https://github.com/PlayerTime/PlayerTime.github.io/releases/download/telechargement-emulateur-mega-drive/Emulateur_Player_Time_0.40_Windows.zip",
+    "fichier": "https://github.com/PlayerTime/PlayerTime.github.io/releases/download/telechargement-emulateur-mega-drive/Emulateur_Player_Time_0.42_Windows.zip",
     "format": "jeu",
-    "taille_patch": 58365799,
+    "taille_patch": 58546629,
     "externe": true
    },
-   "revision": 1,
-   "date_maj": "25/11/2026"
+   "revision": 2,
+   "date_maj": "28/11/2026"
   },
   {
    "ordre": 1,
@@ -4038,10 +4052,10 @@
    "rom_attendue": "Shining in the Darkness (USA, Europe)",
    "nom_sortie": "Shining in the Darkness (FR).bin",
    "format": "bps",
-   "version": "SITDv99",
+   "version": "SITDv106",
    "date_version": "28/11/2026",
    "nouveautes": [
-    "Carte : les trous et les trappes cachées ne comptent plus dans le pourcentage, plus besoin d'y tomber pour avoir 100 %."
+    "Éditeur : on peut changer le contenu de n'importe quel coffre, et y cacher des monstres au choix."
    ],
    "id": "shining-in-the-darkness",
    "notes": [
@@ -4110,6 +4124,27 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SITDv106 (28/11/2026) : Éditeur : on peut changer le contenu de n'importe quel coffre, et y cacher des monstres au choix"
+      },
+      {
+       "puce": "SITDv105 (28/11/2026) : Éditeur : on peut poser n'importe quel monstre sur une case du labyrinthe (combat unique)"
+      },
+      {
+       "puce": "SITDv104 (28/11/2026) : Éditeur : nouvel onglet Textes pour réécrire les phrases du Chevalier noir et de Méphisto dans l'aventure bonus"
+      },
+      {
+       "puce": "SITDv103 (28/11/2026) : Merli est une femme : les messages de combat et de l'église s'accordent au féminin pour elle"
+      },
+      {
+       "puce": "SITDv102 (28/11/2026) : Éditeur : les couleurs des boss et des gardiens se règlent aussi (en combat)"
+      },
+      {
+       "puce": "SITDv101 (28/11/2026) : Carte : les fontaines sont en bleu et les escaliers en blanc"
+      },
+      {
+       "puce": "SITDv100 (28/11/2026) : Fin du jeu : après « LA FIN », un bouton passe tout de suite à l'écran du bilan (plus besoin d'attendre une minute)"
+      },
       {
        "puce": "SITDv99 (28/11/2026) : Carte : les trous et les trappes cachées ne comptent plus dans le pourcentage, plus besoin d'y tomber pour avoir 100 %"
       },
@@ -4611,6 +4646,10 @@
     {
      "src": "images/shining-in-the-darkness/50_sitd_v97_fontaine.png",
      "legende": "Fontaine multicolore sur la mini-carte"
+    },
+    {
+     "src": "images/shining-in-the-darkness/51_sitd_v101_couleurs.png",
+     "legende": "Mini-carte : fontaine en bleu (SITDv101)"
     }
    ],
    "patch": {
@@ -4618,11 +4657,11 @@
     "format": "bps",
     "crc_source": "4D2785BC",
     "taille_source": 1048576,
-    "crc_sortie": "B1C82177",
+    "crc_sortie": "209DC1A6",
     "taille_sortie": 2097152,
-    "taille_patch": 371161
+    "taille_patch": 372034
    },
-   "revision": 6,
+   "revision": 7,
    "date_maj": "28/11/2026"
   },
   {
