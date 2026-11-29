@@ -345,15 +345,17 @@ body { padding-bottom: 120px; }
 .ami-texte { display: flex; flex-direction: column; text-align: left; gap: 2px; }
 .ami-texte small { opacity: .8; }
 
-/* site ami mis en avant en haut de l'accueil */
-.amis-vedette { margin: 0 auto 22px; padding: 16px 18px; }
-.ami-vedette { display: flex; align-items: center; gap: 20px; }
-.ami-vedette + .ami-vedette { margin-top: 16px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.12); }
-.ami-vedette img { width: 220px; height: auto; border-radius: 8px; flex: none; box-shadow: 0 4px 18px rgba(255, 60, 140, .35); }
-.ami-vedette-texte h2 { font-family: 'Pixelify Sans', sans-serif; font-size: 1.6rem; margin: 2px 0 6px; }
-.ami-vedette-texte p { margin: 0 0 12px; }
-.ami-sur-titre { text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; opacity: .75; margin: 0 !important; }
+/* site ami mis en avant en haut de l'accueil : compact, même police que le titre du site */
+.amis-vedette { margin: 0 auto 22px; padding: 12px 16px; }
+.ami-vedette { display: flex; align-items: center; gap: 18px; }
+.ami-vedette + .ami-vedette { margin-top: 12px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.12); }
+.ami-vedette img { width: 130px; height: auto; border-radius: 6px; flex: none; box-shadow: 0 3px 12px rgba(255, 60, 140, .3); }
+.ami-vedette-texte { min-width: 0; flex: 1; }
+.ami-ligne { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 16px; margin: 2px 0 6px; }
+.ami-ligne h2 { font: 700 clamp(1.3rem, 2.8vw, 1.9rem)/1.1 var(--pixel); letter-spacing: .01em; text-shadow: 2px 2px 0 #0a1050; margin: 0; }
+.ami-ligne .bouton { padding: 6px 12px; font-size: .9rem; }
+.ami-sur-titre { text-transform: uppercase; letter-spacing: .12em; font-size: .72rem; color: var(--texte-doux); margin: 0; }
 @media (max-width: 600px) {
-  .ami-vedette { flex-direction: column; align-items: flex-start; gap: 12px; }
-  .ami-vedette img { width: 100%; max-width: 300px; }
+  .ami-vedette { align-items: flex-start; gap: 12px; }
+  .ami-vedette img { width: 96px; }
 }
