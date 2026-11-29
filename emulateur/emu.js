@@ -8,12 +8,12 @@ import BlastemSDK, { BLASTEM_CONTROLS } from './blastem/blastem.sdk.js';
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '1.2';
+export const VERSION_APPLI = '1.4';
 const DATE_APPLI = '29/11/2026';
 const OWNER = 'menu';
 
 // ------------------------------------------------------------------ réglages
-const DEFAUTS = { v: 2, region: 'auto', shader: 'standard', lisse: false, scan: false, six: false, vibre: false, diag: false, taille: 100, opacite: 75, disp: {} };
+const DEFAUTS = { v: 2, region: 'auto', shader: 'standard', lisse: false, scan: false, six: false, vibre: false, diag: false, taille: 100, opacite: 75, disp: {}, clavier: {} };
 function lireReglages() {
   try {
     const lu = JSON.parse(localStorage.getItem('pt-emu-reglages') || '{}');
@@ -551,6 +551,7 @@ async function lancer(octets, nom, titre, trad, estDisque = false) {
       .on('error', ({ detail }) => bulle('Erreur : ' + (detail?.message || detail)))
       .mount($('#ecran'))
       .start();
+    appliquerClavier();
     garderEcranAllume();
     bulle(titre || nomPropre(nom));
   } catch (e) {
@@ -665,6 +666,76 @@ async function depuisAdresse(url, titre) {
   } catch (e) {
     message('Impossible de charger le jeu : ' + e.message, 'erreur');
   }
+}
+
+// ------------------------------------------------------------------ touches du clavier (ordinateur)
+// Chaque commande de la manette peut être mise sur la touche de son choix. Le kit BlastEm se
+// charge de traduire : la touche choisie arrive à BlastEm comme sa touche d'origine.
+const ORDRE_CLAVIER = ['up', 'down', 'left', 'right', 'a', 'b', 'c', 'start', 'x', 'y', 'z', 'mode'];
+const NOMS_COMMANDES = { up: 'Haut', down: 'Bas', left: 'Gauche', right: 'Droite', a: 'A', b: 'B', c: 'C', start: 'Start', x: 'X', y: 'Y', z: 'Z', mode: 'Mode' };
+const NOMS_TOUCHES = {
+  ArrowUp: '↑', ArrowDown: '↓', ArrowLeft: '←', ArrowRight: '→', Enter: 'Entrée', NumpadEnter: 'Entrée (pavé)',
+  Space: 'Espace', ShiftLeft: 'Maj gauche', ShiftRight: 'Maj droite', ControlLeft: 'Ctrl gauche', ControlRight: 'Ctrl droite',
+  AltLeft: 'Alt', AltRight: 'Alt Gr', Backspace: 'Retour arrière', Tab: 'Tab',
+};
+// Le navigateur repère une touche par sa position (codes d'un clavier anglais QWERTY) : on
+// demande la lettre vraiment imprimée dessus quand c'est possible (Chrome, Edge), pour l'AZERTY.
+let lettresClavier = null;
+async function chargerLettresClavier() {
+  try { lettresClavier = await navigator.keyboard?.getLayoutMap?.(); } catch { /* */ }
+}
+function nomTouche(code) {
+  if (NOMS_TOUCHES[code]) return NOMS_TOUCHES[code];
+  const lettre = lettresClavier?.get(code);
+  if (lettre && lettre.trim()) return lettre.length === 1 ? lettre.toUpperCase() : lettre;
+  if (/^Key[A-Z]$/.test(code)) return code.slice(3);
+  if (/^Digit\d$/.test(code)) return code.slice(5);
+  if (/^Numpad\d$/.test(code)) return code.slice(6) + ' (pavé)';
+  return code;
+}
+// Touches par défaut, pensées pour un clavier français AZERTY : A B C sur A Z E, X Y Z sur Q S D
+// (positions KeyQ KeyW KeyE et KeyA KeyS KeyD), flèches, Entrée pour Start, F pour Mode.
+const CLAVIER_DEFAUT = { a: 'KeyQ', b: 'KeyW', c: 'KeyE', x: 'KeyA', y: 'KeyS', z: 'KeyD' };
+const toucheParDefaut = (id) => CLAVIER_DEFAUT[id] || TOUCHES[id].code;
+const toucheDe = (id) => R.clavier?.[id] || toucheParDefaut(id);
+function appliquerClavier() {
+  try { partie?.setControls?.({ keys: Object.fromEntries(ORDRE_CLAVIER.map((id) => [id, toucheDe(id)])) }); } catch { /* */ }
+}
+let commandeEnAttente = null;
+function afficherClavier() {
+  const zone = $('#liste-clavier');
+  zone.replaceChildren(...ORDRE_CLAVIER.map((id) => {
+    const l = document.createElement('label');
+    const nom = document.createElement('span'); nom.textContent = NOMS_COMMANDES[id];
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'touche-clavier'; b.dataset.commande = id;
+    b.textContent = commandeEnAttente === id ? 'Appuie sur une touche…' : nomTouche(toucheDe(id));
+    b.classList.toggle('attente', commandeEnAttente === id);
+    b.addEventListener('click', () => { commandeEnAttente = id; afficherClavier(); b.focus(); });
+    l.append(nom, b);
+    return l;
+  }));
+}
+function brancherClavier() {
+  afficherClavier();
+  chargerLettresClavier().then(afficherClavier);
+  // on écoute avant tout le monde pour capter la touche choisie
+  addEventListener('keydown', (e) => {
+    if (!commandeEnAttente || !e.isTrusted) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    if (e.code === 'Escape') { commandeEnAttente = null; afficherClavier(); return; }
+    const id = commandeEnAttente;
+    R.clavier = { ...(R.clavier || {}) };
+    // une touche ne sert qu'à une commande : si elle était prise, l'autre commande reprend sa touche d'origine
+    for (const autre of ORDRE_CLAVIER) if (autre !== id && toucheDe(autre) === e.code) delete R.clavier[autre];
+    if (e.code === toucheParDefaut(id)) delete R.clavier[id]; else R.clavier[id] = e.code;
+    commandeEnAttente = null;
+    ecrireReglages(); afficherClavier(); appliquerClavier();
+  }, true);
+  $('#clavier-defaut').addEventListener('click', () => {
+    R.clavier = {}; commandeEnAttente = null;
+    ecrireReglages(); afficherClavier(); appliquerClavier();
+  });
 }
 
 // ------------------------------------------------------------------ jeux gratuits
@@ -1122,6 +1193,7 @@ async function demarrer() {
   brancherReglages();
   brancherManette();
   brancherPlacement();
+  brancherClavier();
   appliquerDisposition();
   brancherInstallation();
 

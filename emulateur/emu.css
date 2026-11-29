@@ -283,3 +283,15 @@ body.placement #barre-jeu, body.placement #diag { display: none; }
   .emplacement { margin-top: 6px; font-size: .85rem; }
   #menu-info, dialog#menu .version-appli { margin-top: 2px; font-size: .72rem; }
 }
+
+/* ---------- Touches du clavier ---------- */
+.bloc-clavier { border-top: 1px solid #e8c46a55; margin-top: 10px; padding-top: 8px; text-align: center; }
+.liste-clavier { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; margin: 6px 0 8px; text-align: left; }
+.reglages .liste-clavier label { margin: 0; font-size: .9rem; }
+.touche-clavier {
+  font: inherit; font-size: .85rem; min-width: 74px; padding: 2px 8px; cursor: pointer;
+  background: var(--nuit); color: var(--texte); border: 1px solid var(--cadre); border-radius: 4px;
+}
+.touche-clavier.attente { background: var(--cadre); color: #1a1430; }
+/* sur un téléphone (doigt, sans souris), pas de réglage du clavier */
+@media (hover: none) and (pointer: coarse) { .bloc-clavier { display: none; } }

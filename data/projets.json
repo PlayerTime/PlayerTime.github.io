@@ -3007,10 +3007,10 @@
    "rom_attendue": "Phantasy Star II (USA, Europe) (Rev A)",
    "nom_sortie": "Phantasy Star II (FR).bin",
    "format": "bps",
-   "version": "PS2v28",
-   "date_version": "26/11/2026",
+   "version": "PS2v29",
+   "date_version": "29/11/2026",
    "nouveautes": [
-    "Ennemi inédit réactivé : le « Chef des Vans », présent dans la ROM mais jamais rencontré, apparaît désormais avec un Van (et entre au bestiaire)."
+    "Magasins : B au choix du personnage revient à la liste sans relancer la phrase d'accueil (le jeu semblait figé)."
    ],
    "id": "phantasy-star-2",
    "notes": [
@@ -3075,6 +3075,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "PS2v29 (29/11/2026) : Magasins : B au choix du personnage revient à la liste sans relancer la phrase d'accueil (le jeu semblait figé)"
+      },
       {
        "puce": "PS2v28 (26/11/2026) : Ennemi inédit réactivé : le « Chef des Vans », présent dans la ROM mais jamais rencontré, apparaît désormais avec un Van (et entre au bestiaire)"
       },
@@ -3250,12 +3253,12 @@
     "format": "bps",
     "crc_source": "904FA047",
     "taille_source": 786432,
-    "crc_sortie": "168C4885",
+    "crc_sortie": "41799A2F",
     "taille_sortie": 2097152,
-    "taille_patch": 295660
+    "taille_patch": 295671
    },
-   "revision": 6,
-   "date_maj": "26/11/2026"
+   "revision": 7,
+   "date_maj": "29/11/2026"
   },
   {
    "ordre": 20,
@@ -3431,11 +3434,10 @@
    "rom_attendue": "Shining Force CD (USA) - image redump .bin/.cue",
    "nom_sortie": "Shining Force CD (FR).bin",
    "format": "sfcd",
-   "version": "SFCDv39",
-   "date_version": "28/11/2026",
+   "version": "SFCDv40",
+   "date_version": "29/11/2026",
    "nouveautes": [
-    "Fin du livre 3 : la petite bibliothécaire parle maintenant en français. Toutes les scènes doublées du jeu sont en VF, en qualité CD.",
-    "Comme pour la v38, utiliser le nouveau patcher fourni et charger le .cue qu'il crée (4 pistes audio ajoutées)."
+    "Correction d'une réplique restée en anglais (« Of course ! ») dans le livre 1 : l'elfe dit maintenant « Bien sûr ! »."
    ],
    "id": "shining-force-cd",
    "notes": [
@@ -3504,6 +3506,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SFCDv40 (29/11/2026) : Correction d'une réplique restée en anglais (« Of course ! ») dans le livre 1 : l'elfe dit maintenant « Bien sûr ! »"
+      },
       {
        "puce": "SFCDv39 (28/11/2026) : Fin du livre 3 : la petite bibliothécaire parle maintenant en français. Toutes les scènes doublées du jeu sont en VF, en qualité CD ; Comme pour la v38, utiliser le nouveau patcher fourni et charger le .cue qu'il crée (4 pistes audio ajoutées)"
       },
@@ -3706,12 +3711,12 @@
      {
       "console": "Mega-CD européen",
       "fichier": "patchs/shining-force-cd-2.patch",
-      "taille_patch": 1198208
+      "taille_patch": 1198211
      },
      {
       "console": "Mega-CD japonais",
       "fichier": "patchs/shining-force-cd-3.patch",
-      "taille_patch": 1197099
+      "taille_patch": 1197096
      }
     ],
     "bps_megacd": [
@@ -3739,8 +3744,8 @@
     ],
     "crc_piste01": "5339BDB1"
    },
-   "revision": 9,
-   "date_maj": "28/11/2026"
+   "revision": 10,
+   "date_maj": "29/11/2026"
   },
   {
    "ordre": 20,
@@ -4170,10 +4175,10 @@
    "rom_attendue": "Shining in the Darkness (USA, Europe)",
    "nom_sortie": "Shining in the Darkness (FR).bin",
    "format": "bps",
-   "version": "SITDv106",
+   "version": "SITDv107",
    "date_version": "28/11/2026",
    "nouveautes": [
-    "Éditeur : on peut changer le contenu de n'importe quel coffre, et y cacher des monstres au choix."
+    "Labyrinthe ultime : portes à sens unique au choix, et éditeur plus pratique pour passer d'un niveau à l'autre."
    ],
    "id": "shining-in-the-darkness",
    "notes": [
@@ -4242,6 +4247,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SITDv107 (28/11/2026) : Labyrinthe ultime : portes à sens unique au choix, et éditeur plus pratique pour passer d'un niveau à l'autre"
+      },
       {
        "puce": "SITDv106 (28/11/2026) : Éditeur : on peut changer le contenu de n'importe quel coffre, et y cacher des monstres au choix"
       },
@@ -4775,12 +4783,12 @@
     "format": "bps",
     "crc_source": "4D2785BC",
     "taille_source": 1048576,
-    "crc_sortie": "209DC1A6",
+    "crc_sortie": "C81653E3",
     "taille_sortie": 2097152,
-    "taille_patch": 372034
+    "taille_patch": 372162
    },
-   "revision": 7,
-   "date_maj": "28/11/2026"
+   "revision": 8,
+   "date_maj": "29/11/2026"
   },
   {
    "ordre": 20,
@@ -6905,10 +6913,10 @@
    "rom_attendue": "Nei Adventure (Japan) (Sega Meganet)",
    "nom_sortie": "Phantasy Star II Aventures (FR).bin",
    "format": "bps",
-   "version": "PSTAv20",
+   "version": "PSTAv21",
    "date_version": "29/11/2026",
    "nouveautes": [
-    "Le « Mode d'emploi » est allégé : le point 5 (en double avec les commandes) est retiré.",
+    "Corrigé : la carte (bouton C) ne s'ouvrait plus après avoir utilisé une liste de choix.",
     "Les sauvegardes des versions précédentes restent bonnes."
    ],
    "id": "phantasy-star-2-aventures-textuelles",
@@ -6953,6 +6961,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "PSTAv21 (29/11/2026) : Corrigé : la carte (bouton C) ne s'ouvrait plus après avoir utilisé une liste de choix ; Les sauvegardes des versions précédentes restent bonnes"
+      },
       {
        "puce": "PSTAv20 (29/11/2026) : Le « Mode d'emploi » est allégé : le point 5 (en double avec les commandes) est retiré ; Les sauvegardes des versions précédentes restent bonnes"
       },
@@ -7060,11 +7071,11 @@
     "format": "bps",
     "crc_source": "3D9AD465",
     "taille_source": 262144,
-    "crc_sortie": "3B1F6112",
+    "crc_sortie": "AFD775F8",
     "taille_sortie": 2097152,
-    "taille_patch": 1546363
+    "taille_patch": 1546493
    },
-   "revision": 6,
+   "revision": 7,
    "date_maj": "29/11/2026"
   },
   {

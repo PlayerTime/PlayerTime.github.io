@@ -113,6 +113,13 @@
       <label>Transparence de la manette
         <input type="range" id="r-opacite" min="20" max="100" step="5" value="75">
       </label>
+      <div class="bloc-clavier">
+        <p class="titre-encart">Touches du clavier (ordinateur)</p>
+        <p class="aide">Touche une commande, puis appuie sur la touche du clavier voulue. Échap annule. Échap pendant le jeu ouvre le menu ☰.</p>
+        <div id="liste-clavier" class="liste-clavier"></div>
+        <button type="button" class="bouton petit" id="clavier-defaut">Touches par défaut</button>
+      </div>
+
       <div id="bloc-bios" class="bios">
         <p class="titre-encart">BIOS Mega CD</p>
         <p class="aide">Le Mega CD a besoin du BIOS de la console (le programme de démarrage de Sega). Ajoute le tien une fois : il reste sur ce téléphone et n'est jamais envoyé. Europe, USA, Japon : un seul suffit, mais chaque disque préfère le BIOS de sa région.</p>
@@ -212,6 +219,6 @@
   </div>
 </section>
 
-<script type="module" src="emu.js?v=1.2"></script>
+<script type="module" src="emu.js?v=1.4"></script>
 </body>
 </html>

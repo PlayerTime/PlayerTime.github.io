@@ -106,7 +106,19 @@ export default async function createBlastem(options) {
   // Mega CD : la page prépare globalThis.ptDisque = { fichiers: [{ nom, octets }], principal, bios: { us, eu, jp } }
   // On range le disque et les BIOS dans le système de fichiers de BlastEm, on lui indique où
   // sont les BIOS (default.cfg, section system), puis on lui donne le disque au lieu de la ROM.
+  // Seules les commandes de la manette restent : BlastEm garde sinon une trentaine de touches de
+  // développeur (C = palette, V = mémoire vidéo, U = débogueur, P = capture, Tab = reset,
+  // chiffres = vitesse…) et des boutons de manette pour son menu ou la sauvegarde d'état.
+  function nettoyerTouches() {
+    try {
+      const cfg = new TextDecoder().decode(FS.readFile('/default.cfg'));
+      const propre = cfg.replace(/^[ \t]*\S+[ \t]+(ui|cassette)\.[^\n]*\n/gm, '');
+      FS.writeFile('/default.cfg', new TextEncoder().encode(propre));
+    } catch { /* config introuvable : on laisse */ }
+  }
+
   function preparerDisque(args) {
+    nettoyerTouches();
     const d = globalThis.ptDisque;
     if (!d) return args;
     for (const dossier of ['/cd', '/bios']) { try { FS.mkdir(dossier); } catch { /* existe */ } }
