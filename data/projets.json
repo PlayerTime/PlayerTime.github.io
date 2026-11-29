@@ -6905,12 +6905,10 @@
    "rom_attendue": "Nei Adventure (Japan) (Sega Meganet)",
    "nom_sortie": "Phantasy Star II Aventures (FR).bin",
    "format": "bps",
-   "version": "PSTAv19",
+   "version": "PSTAv20",
    "date_version": "29/11/2026",
    "nouveautes": [
-    "Nouveau menu en jeu sur START : Sauvegarder, Mode d'emploi, Recommencer et Quitter, avec bruitages.",
-    "Le bouton C sert uniquement à ouvrir la carte (il ne valide plus les choix).",
-    "Une sauvegarde reprise ramène directement dans le jeu.",
+    "Le « Mode d'emploi » est allégé : le point 5 (en double avec les commandes) est retiré.",
     "Les sauvegardes des versions précédentes restent bonnes."
    ],
    "id": "phantasy-star-2-aventures-textuelles",
@@ -6955,6 +6953,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "PSTAv20 (29/11/2026) : Le « Mode d'emploi » est allégé : le point 5 (en double avec les commandes) est retiré ; Les sauvegardes des versions précédentes restent bonnes"
+      },
       {
        "puce": "PSTAv19 (29/11/2026) : Nouveau menu en jeu sur START : Sauvegarder, Mode d'emploi, Recommencer et Quitter, avec bruitages ; Le bouton C sert uniquement à ouvrir la carte (il ne valide plus les choix) ; Une sauvegarde reprise ramène directement dans le jeu ; Les sauvegardes des versions précédentes restent bonnes"
       },
@@ -7059,11 +7060,11 @@
     "format": "bps",
     "crc_source": "3D9AD465",
     "taille_source": 262144,
-    "crc_sortie": "CC1B2F68",
+    "crc_sortie": "3B1F6112",
     "taille_sortie": 2097152,
-    "taille_patch": 1546397
+    "taille_patch": 1546363
    },
-   "revision": 5,
+   "revision": 6,
    "date_maj": "29/11/2026"
   },
   {

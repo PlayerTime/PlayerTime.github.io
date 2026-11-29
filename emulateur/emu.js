@@ -8,8 +8,8 @@ import BlastemSDK, { BLASTEM_CONTROLS } from './blastem/blastem.sdk.js';
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '1.1';
-const DATE_APPLI = '28/11/2026';
+export const VERSION_APPLI = '1.2';
+const DATE_APPLI = '29/11/2026';
 const OWNER = 'menu';
 
 // ------------------------------------------------------------------ réglages
@@ -416,6 +416,16 @@ function decrireRom(e, titre) {
   return nom + (morceaux.length ? ' (' + morceaux.join(', ') + ')' : '');
 }
 
+// Version d'une traduction du site d'après l'empreinte de la ROM traduite (crc_sortie = derniere_version.crc32)
+async function versionParEmpreinte(octets) {
+  try {
+    const cat = await chargerCatalogue();
+    const v = versionPropre(octets);
+    const p = cat.find((x) => x.patch.crc_sortie === v.crc || (v.sans && x.patch.crc_sortie === v.crcSans));
+    return p?.version || '';
+  } catch { return ''; }
+}
+
 async function patcher(p, source) {
   const r = await fetch('../' + p.patch.fichier + (p.revision ? '?r=' + p.revision : ''), { cache: 'no-cache' });
   if (!r.ok) throw new Error('patch introuvable sur le site (connexion internet ?)');
@@ -427,7 +437,7 @@ async function jouerTraduction(p, source) {
   try {
     message('Téléchargement de la traduction « ' + p.titre + ' »…');
     const fr = await patcher(p, source);
-    await lancer(fr, p.nom_sortie || p.id + '.bin', p.titre + ' (FR)', { pid: p.id, rev: p.revision || 0, origine: source });
+    await lancer(fr, p.nom_sortie || p.id + '.bin', p.titre + ' (FR)', { pid: p.id, rev: p.revision || 0, origine: source, version: p.version || '' });
   } catch (e) {
     message('Impossible d\'appliquer la traduction : ' + e.message, 'erreur');
   }
@@ -461,7 +471,7 @@ async function memoriserRom(octets, nom, titre, trad) {
     // sur le site, l'émulateur refait le patch tout seul au prochain lancement
     if (trad?.origine) await ecrireFichier(d, 'origine.rom', trad.origine);
     localStorage.setItem('pt-emu-derniere', nom);
-    localStorage.setItem('pt-emu-derniere-info', JSON.stringify({ titre: titre || '', pid: trad?.pid || '', rev: trad?.rev || 0 }));
+    localStorage.setItem('pt-emu-derniere-info', JSON.stringify({ titre: titre || '', pid: trad?.pid || '', rev: trad?.rev || 0, version: trad?.version || '' }));
   } catch { /* stockage indisponible : tant pis, on joue quand même */ }
 }
 async function relireRom() {
@@ -486,13 +496,13 @@ async function reprendre(derniere) {
         const origine = new Uint8Array(await f.arrayBuffer());
         message('Nouvelle version de la traduction : mise à jour…');
         const fr = await patcher(p, origine);
-        await lancer(fr, p.nom_sortie || derniere.nom, p.titre + ' (FR)', { pid: p.id, rev: p.revision || 0, origine });
+        await lancer(fr, p.nom_sortie || derniere.nom, p.titre + ' (FR)', { pid: p.id, rev: p.revision || 0, origine, version: p.version || '' });
         bulle('Traduction mise à jour ✔');
         return;
       } catch { /* pas possible maintenant : on joue l'ancienne version */ }
     }
   }
-  lancer(derniere.octets, derniere.nom, info.titre || '');
+  lancer(derniere.octets, derniere.nom, info.titre || '', info.version ? { version: info.version } : null);
 }
 
 // ------------------------------------------------------------------ lancement
@@ -512,7 +522,12 @@ async function lancer(octets, nom, titre, trad, estDisque = false) {
     location.reload();
     return;
   }
-  romCourante = { octets, nom, titre };
+  romCourante = { octets, nom, titre, version: trad?.version || '' };
+  if (!estDisque && !romCourante.version) {
+    // ROM chargée directement (déjà traduite) : on la reconnaît par son CRC32
+    const v = await versionParEmpreinte(octets);
+    if (v) { romCourante.version = v; trad = { ...(trad || {}), version: v }; }
+  }
   if (!estDisque) memoriserRom(octets, nom, titre, trad); // un disque est trop gros pour être gardé
   $('#accueil').hidden = true;
   $('#jeu').hidden = false;
@@ -993,6 +1008,9 @@ function ouvrirMenu() {
   relacherTout();
   partie.pause(OWNER);
   $('#menu-titre').textContent = romCourante ? (romCourante.titre || nomPropre(romCourante.nom)) : 'Pause';
+  const version = romCourante?.version || '';
+  $('#menu-version').textContent = version ? 'Version ' + version : '';
+  $('#menu-version').hidden = !version;
   majInfoSlot();
   $('#menu').showModal();
 }
@@ -1185,7 +1203,7 @@ async function demarrer() {
     $('#toucher').hidden = false;
     $('#toucher').addEventListener('click', () => {
       $('#toucher').hidden = true;
-      lancer(derniere.octets, derniere.nom, derniere.info.titre || '');
+      lancer(derniere.octets, derniere.nom, derniere.info.titre || '', derniere.info.version ? { version: derniere.info.version } : null);
     }, { once: true });
     return;
   }

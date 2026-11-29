@@ -201,6 +201,8 @@ dialog#menu {
 }
 dialog#menu::backdrop { background: #000a; }
 dialog#menu h2 { margin: 0 0 10px; text-align: center; color: var(--cadre); font-size: 1.3rem; }
+dialog#menu h2:has(+ .menu-version:not([hidden])) { margin-bottom: 2px; }
+.menu-version { margin: 0 0 10px; text-align: center; color: var(--cadre); font-size: .85rem; }
 .grille { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .grille .bouton { font-size: .95rem; padding: 10px 6px; }
 .emplacement { display: flex; justify-content: center; gap: 10px; align-items: center; margin-top: 10px; }
@@ -268,3 +270,16 @@ body.placement #barre-jeu, body.placement #diag { display: none; }
 .carte .actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
 .carte .bouton { display: inline-block; width: auto; padding: 6px 12px; font-size: .9rem; }
 .carte a.petit-lien { font-size: .8rem; }
+
+/* Menu ☰ sur un écran bas (téléphone en paysage) : mêmes boutons, rangés sur 4 colonnes,
+   pour que tout tienne sans faire défiler. */
+@media (max-height: 500px) {
+  dialog#menu { width: min(94vw, 760px); padding: 8px 12px; max-height: calc(100vh - 12px); }
+  dialog#menu h2 { font-size: 1.05rem; margin-bottom: 6px; line-height: 1.25; }
+  dialog#menu h2:has(+ .menu-version:not([hidden])) { margin-bottom: 0; }
+  .menu-version { font-size: .75rem; margin-bottom: 6px; }
+  .grille { grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .grille .bouton { font-size: .8rem; padding: 7px 4px; }
+  .emplacement { margin-top: 6px; font-size: .85rem; }
+  #menu-info, dialog#menu .version-appli { margin-top: 2px; font-size: .72rem; }
+}
