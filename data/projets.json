@@ -788,11 +788,10 @@
    "rom_attendue": "Dynamite Headdy (Japan)",
    "nom_sortie": "Dynamite Headdy (FR).bin",
    "format": "bps",
-   "version": "DHv09",
-   "date_version": "27/11/2026",
+   "version": "DHv19",
+   "date_version": "29/11/2026",
    "nouveautes": [
-    "Bilan de fin de scène en français : POINTS SCÈNE, POINTS TEMPS, POINTS SECRETS",
-    "Affiches SCÈNE 1-1 du bilan accentuées"
+    "Panneau BUT de la scène dans l'espace : il n'affiche plus GOAL quand il clignote"
    ],
    "id": "dynamite-headdy",
    "notes": [
@@ -816,6 +815,12 @@
       },
       {
        "puce": "Les noms du défilé final des personnages (les noms propres restent)"
+      },
+      {
+       "puce": "Le générique de fin (blagues de l'équipe, métiers, surnoms) et le récapitulatif des points"
+      },
+      {
+       "puce": "Ajout : sauvegarde automatique (CONTINUER / REPARTIR)"
       }
      ]
     },
@@ -850,6 +855,36 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "DHv19 (29/11/2026) : Panneau BUT de la scène dans l'espace : il n'affiche plus GOAL quand il clignote"
+      },
+      {
+       "puce": "DHv18 (29/11/2026) : Menu de l'écran titre : cadre d'origine, CONTINUER / REPARTIR, bords du cadre intacts"
+      },
+      {
+       "puce": "DHv17 (29/11/2026) : Menu de l'écran titre : les bords du cadre ne disparaissent plus"
+      },
+      {
+       "puce": "DHv16 (29/11/2026) : Menu de l'écran titre : cadre élargi pour CONTINUER / RECOMMENCER, sans bords cassés"
+      },
+      {
+       "puce": "DHv15 (29/11/2026) : Course de la scène 2 : READY / GO! traduits en PRÊT / FEU!"
+      },
+      {
+       "puce": "DHv14 (29/11/2026) : Panneau GOAL de la scène dans l'espace traduit : BUT"
+      },
+      {
+       "puce": "DHv13 (29/11/2026) : Générique de fin traduit : les blagues de l'équipe, les métiers et les surnoms ; Nouveau carton TRADUCTION FRANÇAISE / PLAYER TIME à la fin du générique ; Récapitulatif des points après le générique traduit (SCÈNE, POINTS SECRETS, TOTAL DES POINTS, APPUYEZ SUR START...)"
+      },
+      {
+       "puce": "DHv12 (29/11/2026) : Panneaux LEVEL traduits : NIVEAU"
+      },
+      {
+       "puce": "DHv11 (29/11/2026) : Panneau HURRY UP!! traduit : DÉPÊCHE!!"
+      },
+      {
+       "puce": "DHv10 (29/11/2026) : Nouveau : sauvegarde automatique au début de chaque scène, avec CONTINUER / RECOMMENCER sur l'écran titre ; Score, vies, continues, points secrets et chiffres du code secret sont gardés ; CONGRATULATIONS! traduit en FÉLICITATIONS! ; Lettrage de nombreux panneaux retouché à la main"
+      },
       {
        "puce": "DHv09 (27/11/2026) : Bilan de fin de scène en français : POINTS SCÈNE, POINTS TEMPS, POINTS SECRETS ; Affiches SCÈNE 1-1 du bilan accentuées"
       },
@@ -919,8 +954,20 @@
      "legende": "Le défilé final des personnages, en français"
     },
     {
-     "src": "images/dynamite-headdy/10_bilan.png",
+     "src": "images/dynamite-headdy/10_generique.png",
+     "legende": "Le générique de fin, blagues de l'équipe comprises"
+    },
+    {
+     "src": "images/dynamite-headdy/11_generique_player_time.png",
+     "legende": "Le carton ajouté à la fin du générique"
+    },
+    {
+     "src": "images/dynamite-headdy/12_bilan.png",
      "legende": "Le bilan de fin de scène"
+    },
+    {
+     "src": "images/dynamite-headdy/13_continuer.png",
+     "legende": "Nouveau : reprendre la partie sauvegardée"
     }
    ],
    "patch": {
@@ -928,12 +975,208 @@
     "format": "bps",
     "crc_source": "D03CDB53",
     "taille_source": 2097152,
-    "crc_sortie": "32E260B7",
+    "crc_sortie": "CF4AE14C",
     "taille_sortie": 3145728,
-    "taille_patch": 293652
+    "taille_patch": 316272
    },
-   "revision": 4,
-   "date_maj": "27/11/2026"
+   "revision": 5,
+   "date_maj": "29/11/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Kid Chameleon",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française du jeu de plates-formes de Sega Technical Institute : introduction, menus, pause, écran des bonus, noms des 74 niveaux et fin du jeu, avec les accents. Le mode debug caché des développeurs est en prime accessible.",
+   "couleur": "#d83020",
+   "rom_attendue": "Kid Chameleon (USA, Europe)",
+   "nom_sortie": "Kid Chameleon (FR).bin",
+   "format": "bps",
+   "version": "KCv20",
+   "date_version": "29/11/2026",
+   "nouveautes": [
+    "Menu de pause : A valide comme START, B referme le menu et reprend la partie."
+   ],
+   "id": "kid-chameleon",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "L'introduction, les options, le texte de fin et le générique."
+      },
+      {
+       "puce": "Le menu de l'écran titre et le menu de pause, redessinés."
+      },
+      {
+       "puce": "Les 74 noms des niveaux, en lettres gothiques comme à l'origine."
+      },
+      {
+       "puce": "Les enseignes et panneaux lumineux des niveaux de ville."
+      },
+      {
+       "puce": "L'écran des bonus, les reprises, la vie en plus et la fin de partie."
+      },
+      {
+       "puce": "Accents ajoutés sans rétrécir les lettres."
+      }
+     ]
+    },
+    {
+     "titre": "Ajouts",
+     "blocs": [
+      {
+       "puce": "Sauvegarde automatique au début de chaque niveau (une pour 1 joueur, une pour 2 joueurs) : après le choix du nombre de joueurs, REPRENDRE ou RECOMMENCER."
+      },
+      {
+       "puce": "Menu de pause : nouvelle option CARTE, le schéma du monde en cours (4 mondes) avec le nom complet du niveau. Elle se construit au fil de la partie : seuls les niveaux visités et les chemins réellement pris (drapeau ou téléporteur) apparaissent, et c'est gardé dans la sauvegarde."
+      },
+      {
+       "puce": "Mode FACILE (choisi en début de partie) : le menu de pause propose MASQUES, pour reprendre contre 20 diamants un masque déjà porté dans la partie."
+      },
+      {
+       "puce": "Manette 6 boutons : X lance le petit pouvoir des diamants (20) et Y le gros (50), sans avoir à faire A + START ; avec Eyeclops, X ou Y tire le rayon qui fait mal (2 diamants), avec Juggernaut le tir à 5 directions (5 diamants)."
+      },
+      {
+       "puce": "Menu de pause : POUVOIRS, le mode d'emploi en 2 pages : les pouvoirs des diamants de chaque masque (noms français : CERCLE FATAL, SERPENT FATAL...) et les coups spéciaux de chaque masque."
+      },
+      {
+       "puce": "Le petit carré du curseur des menus de l'écran titre est de retour."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "A + START sur l'écran titre active le mode debug des développeurs : choix du niveau avec la croix sur l'écran de présentation du niveau, diamants toujours à 99, et A + C + START en jeu pour passer au niveau suivant."
+      },
+      {
+       "puce": "Deux niveaux en plus, PLAYER TIME SECRET I et II, accessibles par le choix du niveau."
+      }
+     ]
+    },
+    {
+     "titre": "Laissé tel quel",
+     "blocs": [
+      {
+       "puce": "Le logo Kid Chameleon et l'enseigne Wild Side."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "KCv20 (29/11/2026) : Menu de pause : A valide comme START, B referme le menu et reprend la partie"
+      },
+      {
+       "puce": "KCv19 (29/11/2026) : Menu de pause réordonné : REPRENDRE / CARTE / (MASQUES en mode facile) / POUVOIRS, puis RECOMMENCER (ou ABANDONNER avec une seule vie) tout en bas"
+      },
+      {
+       "puce": "KCv18 (29/11/2026) : COUPS SPECIAUX corrigés : le Kid sans masque s'accroche à un bord avec la direction vers le bord + B ; l'Iron Knight grimpe en appuyant plusieurs fois sur C et casse les blocs sur lesquels il retombe"
+      },
+      {
+       "puce": "KCv17 (29/11/2026) : POUVOIRS : 2e page COUPS SPECIAUX (droite / gauche pour changer de page) avec les coups de chaque masque"
+      },
+      {
+       "puce": "KCv16 (29/11/2026) : Menu de pause : nouvelle ligne POUVOIRS, le mode d'emploi des pouvoirs des diamants de chaque masque (noms en français, masque porté en surbrillance)"
+      },
+      {
+       "puce": "KCv15 (29/11/2026) : Manette 6 boutons : avec Eyeclops, X ou Y tire le rayon qui fait mal (2 diamants) ; avec Juggernaut, X ou Y lance le tir à 5 directions (5 diamants), comme A + START"
+      },
+      {
+       "puce": "KCv14 (29/11/2026) : Manette 6 boutons : X = petit pouvoir des diamants (20 diamants), Y = gros pouvoir (50 diamants). A + START marche toujours"
+      },
+      {
+       "puce": "KCv13 (29/11/2026) : Nouveau mode FACILE, à choisir en début de partie (NORMAL / FACILE) ; En mode FACILE, le menu de pause propose MASQUES : on échange 20 diamants contre un masque déjà porté dans la partie"
+      },
+      {
+       "puce": "KCv12 (29/11/2026) : Après RECOMMENCER, nouveau choix : GARDER CARTE (la nouvelle partie garde la carte déjà découverte) ou CARTE NEUVE"
+      },
+      {
+       "puce": "KCv11 (29/11/2026) : Carte : noms abrégés plus parlants (MONT, MAR, PLAG, LABY, BOI, PIC, TOUR...)"
+      },
+      {
+       "puce": "KCv10 (29/11/2026) : Carte : The Caged Beasts, Crab Cove et leurs niveaux Ailleurs passent sur la carte du monde 2, comme dans le jeu officiel ; Carte : le passage secret de Bois du lac bleu II mène bien à Profusion (la fin du jeu)"
+      },
+      {
+       "puce": "KCv09 (29/11/2026) : Carte : les téléporteurs sont tracés en bleu clair (traits pleins) au lieu de pointillés, c'est beaucoup plus lisible"
+      },
+      {
+       "puce": "KCv08 (29/11/2026) : Carte : elle ne montre plus que les chemins réellement pris, gardés dans la sauvegarde au fil des embranchements (plus de « ?? » ni de sorties dévoilées) ; Carte : nom complet du niveau en cours à côté du numéro du monde ; Carte : les flèches qui montent pointaient vers le bas, corrigé"
+      },
+      {
+       "puce": "KCv07 (29/11/2026) : Carte : les sorties du niveau en cours (niveau suivant, raccourcis) ne sont plus montrées, pour ne rien dévoiler"
+      },
+      {
+       "puce": "KCv06 (29/11/2026) : Menu de pause : nouvelle option CARTE. Elle montre le schéma du monde en cours, qui se dévoile au fil des niveaux visités (flèches pleines = drapeau, pointillés = téléporteur, ?? = pas encore visité) ; La sauvegarde garde aussi les vies et reprises bonus déjà ramassées"
+      },
+      {
+       "puce": "KCv05 (29/11/2026) : Sauvegarde ajoutée : la partie est enregistrée au début de chaque niveau ; après 1 JOUEUR ou 2 JOUEURS, choisir REPRENDRE ou RECOMMENCER ; Le curseur des menus de l'écran titre réapparaît (il avait disparu depuis la 1re version) ; Mode debug : diamants illimités (toujours 99)"
+      },
+      {
+       "puce": "KCv04 (29/11/2026) : Écran des bonus : BONUS SANS PRIX (le P des blocs se lit « Prix »)"
+      },
+      {
+       "puce": "KCv03 (29/11/2026) : Deux niveaux en plus : PLAYER TIME SECRET I et II, à choisir avec le mode debug (A + START sur l'écran titre)"
+      },
+      {
+       "puce": "KCv02 (29/11/2026) : Les enseignes et panneaux lumineux des niveaux de ville sont en français (OUVERT, FONCE, BIENVENUE...) ; Mode debug : choix du niveau avec la croix sur l'écran de présentation du niveau"
+      },
+      {
+       "puce": "KCv01 (29/11/2026) : Première version : tout le jeu en français, avec les accents ; Menus de l'écran titre et de pause, écran des bonus et noms des niveaux redessinés en français ; Mode debug caché accessible par A + START sur l'écran titre"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/kid-chameleon/01_titre.png",
+     "legende": "Écran titre : 1 JOUEUR / 2 JOUEURS / OPTIONS"
+    },
+    {
+     "src": "images/kid-chameleon/02_reprendre.png",
+     "legende": "La sauvegarde : REPRENDRE ou RECOMMENCER la partie"
+    },
+    {
+     "src": "images/kid-chameleon/03_carte.png",
+     "legende": "La carte du monde en cours, dans le menu de pause"
+    },
+    {
+     "src": "images/kid-chameleon/04_intro.png",
+     "legende": "L'introduction en français"
+    },
+    {
+     "src": "images/kid-chameleon/05_niveau.png",
+     "legende": "Les noms des niveaux en lettres gothiques"
+    },
+    {
+     "src": "images/kid-chameleon/06_player_time.png",
+     "legende": "Les deux niveaux secrets PLAYER TIME"
+    },
+    {
+     "src": "images/kid-chameleon/07_bonus.png",
+     "legende": "L'écran des bonus remis dans l'ordre français"
+    },
+    {
+     "src": "images/kid-chameleon/08_fin.png",
+     "legende": "Le générique de fin, avec le crédit Player Time"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/kid-chameleon.bps",
+    "format": "bps",
+    "crc_source": "CE36E6CC",
+    "taille_source": 1048576,
+    "crc_sortie": "ECB1EFD8",
+    "taille_sortie": 2097152,
+    "taille_patch": 42693
+   },
+   "revision": 1,
+   "date_maj": "29/11/2026"
   },
   {
    "ordre": 10,
@@ -4175,10 +4418,10 @@
    "rom_attendue": "Shining in the Darkness (USA, Europe)",
    "nom_sortie": "Shining in the Darkness (FR).bin",
    "format": "bps",
-   "version": "SITDv107",
-   "date_version": "28/11/2026",
+   "version": "SITDv108",
+   "date_version": "29/11/2026",
    "nouveautes": [
-    "Labyrinthe ultime : portes à sens unique au choix, et éditeur plus pratique pour passer d'un niveau à l'autre."
+    "Labyrinthe ultime : les derniers monstres ont leurs stats renforcées, et Méphisto peut maintenant attendre au bout du labyrinthe, avec un écran de fin à lui."
    ],
    "id": "shining-in-the-darkness",
    "notes": [
@@ -4247,6 +4490,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SITDv108 (29/11/2026) : Labyrinthe ultime : les derniers monstres ont leurs stats renforcées, et Méphisto peut maintenant attendre au bout du labyrinthe, avec un écran de fin à lui"
+      },
       {
        "puce": "SITDv107 (28/11/2026) : Labyrinthe ultime : portes à sens unique au choix, et éditeur plus pratique pour passer d'un niveau à l'autre"
       },
@@ -4776,6 +5022,10 @@
     {
      "src": "images/shining-in-the-darkness/51_sitd_v101_couleurs.png",
      "legende": "Mini-carte : fontaine en bleu (SITDv101)"
+    },
+    {
+     "src": "images/shining-in-the-darkness/52_sitd_v108_fin_ultime.png",
+     "legende": "Le bilan après avoir vaincu Méphisto dans le labyrinthe ultime"
     }
    ],
    "patch": {
@@ -4783,11 +5033,11 @@
     "format": "bps",
     "crc_source": "4D2785BC",
     "taille_source": 1048576,
-    "crc_sortie": "C81653E3",
+    "crc_sortie": "5D72D3FD",
     "taille_sortie": 2097152,
-    "taille_patch": 372162
+    "taille_patch": 374573
    },
-   "revision": 8,
+   "revision": 9,
    "date_maj": "29/11/2026"
   },
   {

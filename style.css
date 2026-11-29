@@ -333,3 +333,27 @@ body { padding-bottom: 120px; }
 .bouton-ouvrir { display: block; width: 100%; text-align: center; font-size: 1.25rem; padding: 16px 18px 17px; }
 .points-lien { list-style: none; margin: 14px 0 4px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 14px; color: var(--texte-doux); }
 .points-lien li::before { content: "✔ "; color: #5fd38a; }
+
+/* sites amis (bas de page) : une carte par site, logo + nom */
+.sites-amis { margin: 18px 0 8px; }
+.sites-amis h2 { font-family: 'Pixelify Sans', sans-serif; font-size: 1.15rem; margin: 0 0 10px; }
+.liste-amis { display: flex; flex-wrap: wrap; gap: 12px; }
+.ami { display: flex; align-items: center; gap: 12px; padding: 8px 14px 8px 8px; border-radius: 10px; text-decoration: none;
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); color: inherit; max-width: 100%; }
+.ami:hover, .ami:focus-visible { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.3); }
+.ami img { width: 120px; height: auto; border-radius: 6px; flex: none; }
+.ami-texte { display: flex; flex-direction: column; text-align: left; gap: 2px; }
+.ami-texte small { opacity: .8; }
+
+/* site ami mis en avant en haut de l'accueil */
+.amis-vedette { margin: 0 auto 22px; padding: 16px 18px; }
+.ami-vedette { display: flex; align-items: center; gap: 20px; }
+.ami-vedette + .ami-vedette { margin-top: 16px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.12); }
+.ami-vedette img { width: 220px; height: auto; border-radius: 8px; flex: none; box-shadow: 0 4px 18px rgba(255, 60, 140, .35); }
+.ami-vedette-texte h2 { font-family: 'Pixelify Sans', sans-serif; font-size: 1.6rem; margin: 2px 0 6px; }
+.ami-vedette-texte p { margin: 0 0 12px; }
+.ami-sur-titre { text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; opacity: .75; margin: 0 !important; }
+@media (max-width: 600px) {
+  .ami-vedette { flex-direction: column; align-items: flex-start; gap: 12px; }
+  .ami-vedette img { width: 100%; max-width: 300px; }
+}

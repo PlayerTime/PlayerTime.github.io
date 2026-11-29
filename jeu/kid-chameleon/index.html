@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr" data-base="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kid Chameleon : patch de traduction française (Mega Drive) | Player Time</title>
+<meta name="description" content="Traduction française du jeu de plates-formes de Sega Technical Institute : introduction, menus, pause, écran des bonus, noms des 74 niveaux et fin du jeu, avec les accents. Le mode debug caché des développeurs est en prime accessible. Patch à appliquer en ligne sur sa propre copie du jeu original.">
+<link rel="canonical" href="https://playertime.github.io/jeu/kid-chameleon/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Player Time">
+<meta property="og:title" content="Kid Chameleon : patch de traduction française (Mega Drive) | Player Time">
+<meta property="og:description" content="Traduction française du jeu de plates-formes de Sega Technical Institute : introduction, menus, pause, écran des bonus, noms des 74 niveaux et fin du jeu, avec les accents. Le mode debug caché des développeurs est en prime accessible. Patch à appliquer en ligne sur sa propre copie du jeu original.">
+<meta property="og:url" content="https://playertime.github.io/jeu/kid-chameleon/">
+<meta property="og:image" content="https://playertime.github.io/images/kid-chameleon/01_titre.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="google-site-verification" content="sOaYVvZvhIIuoN53tWAfZ6Xcx6H8WKQ3CR-PxcK0NxI">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Patch de traduction française de Kid Chameleon", "url": "https://playertime.github.io/jeu/kid-chameleon/", "image": "https://playertime.github.io/images/kid-chameleon/01_titre.png", "description": "Traduction française du jeu de plates-formes de Sega Technical Institute : introduction, menus, pause, écran des bonus, noms des 74 niveaux et fin du jeu, avec les accents. Le mode debug caché des développeurs est en prime accessible. Patch à appliquer en ligne sur sa propre copie du jeu original.", "inLanguage": "fr", "applicationCategory": "GameApplication", "operatingSystem": "Mega Drive", "author": {"@type": "Person", "name": "Player Time"}, "publisher": {"@type": "Person", "name": "Player Time"}, "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "isBasedOn": {"@type": "VideoGame", "name": "Kid Chameleon", "gamePlatform": "Mega Drive"}, "softwareVersion": "KCv20", "dateModified": "2026-11-29"}</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Cpath fill='%23e8c46a' d='M5 3h6v1h1v5h3v2H1V9h3V4h1z'/%3E%3Cpath fill='%231d2f8f' d='M4 7h8v1H4z'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <a class="entete-lien" href="../../" aria-label="Accueil">
+    <div class="fenetre fenetre-titre">
+      <div class="portrait">
+        <img src="../../portrait.png" alt="Player Time" width="122" height="168">
+      </div>
+      <div class="titre-texte">
+        <h1 id="titre-site">Traduction et amélioration de Player Time</h1>
+        <p class="accroche">Mes jeux homebrew Mega Drive, des patchs de traduction française de jeux Mega Drive, Master System et Mega CD, et des traductions d'amis. Choisis un jeu, regarde ce qui change, puis applique le patch directement en ligne.</p>
+      </div>
+      <img class="logo" src="../../logo.png" alt="" width="630" height="192">
+      <span class="curseur" aria-hidden="true">▼</span>
+    </div>
+  </a>
+</header>
+
+<main id="contenu" tabindex="-1">
+  
+  <section id="vue-liste" aria-label="Les projets" hidden>
+    <div id="listes"></div>
+    <p class="vide" id="liste-vide" hidden>Chargement des projets…</p>
+  </section>
+
+  <section id="vue-jeu"><a class="retour" href="../../">◂ Tous les projets</a><div class="jeu-tete"><h2 class="jeu-titre">Kid Chameleon</h2><p class="jeu-sous">Traduction française</p><div class="etiquettes"><span class="etiquette">Mega Drive</span><span class="etiquette statut-version-de-test">Version de test</span><span class="etiquette etiquette-version">Version KCv20</span><span class="etiquette">Mis à jour le 29/11/2026</span></div></div><div class="jeu-grille"><div class="galerie"><button type="button" class="grande"><img src="../../images/kid-chameleon/01_titre.png" alt="Écran titre : 1 JOUEUR / 2 JOUEURS / OPTIONS" width="512" height="448"></button><p class="legende">Écran titre : 1 JOUEUR / 2 JOUEURS / OPTIONS</p><ul class="miniatures"><li><button type="button"><img src="../../images/kid-chameleon/01_titre.png" alt="Écran titre : 1 JOUEUR / 2 JOUEURS / OPTIONS" loading="lazy"></button></li><li><button type="button"><img src="../../images/kid-chameleon/02_reprendre.png" alt="La sauvegarde : REPRENDRE ou RECOMMENCER la partie" loading="lazy"></button></li><li><button type="button"><img src="../../images/kid-chameleon/03_carte.png" alt="La carte du monde en cours, dans le menu de pause" loading="lazy"></button></li><li><button type="button"><img src="../../images/kid-chameleon/04_intro.png" alt="L&#x27;introduction en français" loading="lazy"></button></li><li><button type="button"><img src="../../images/kid-chameleon/05_niveau.png" alt="Les noms des niveaux en lettres gothiques" loading="lazy"></button></li><li><button type="button"><img src="../../images/kid-chameleon/06_player_time.png" alt="Les deux niveaux secrets PLAYER TIME" loading="lazy"></button></li><li><button type="button"><img src="../../images/kid-chameleon/07_bonus.png" alt="L&#x27;écran des bonus remis dans l&#x27;ordre français" loading="lazy"></button></li><li><button type="button"><img src="../../images/kid-chameleon/08_fin.png" alt="Le générique de fin, avec le crédit Player Time" loading="lazy"></button></li></ul></div><section class="fenetre panneau"><h2>Patcher la ROM</h2><p>Applique le patch de traduction française directement en ligne, sur ta propre copie du jeu original.</p><p class="attendue">Jeu original attendu : Kid Chameleon (USA, Europe).</p></section></div><section class="fenetre notes"><h2>Modifications apportées</h2><h3>Ce qui est traduit</h3><ul><li>L&#x27;introduction, les options, le texte de fin et le générique.</li><li>Le menu de l&#x27;écran titre et le menu de pause, redessinés.</li><li>Les 74 noms des niveaux, en lettres gothiques comme à l&#x27;origine.</li><li>Les enseignes et panneaux lumineux des niveaux de ville.</li><li>L&#x27;écran des bonus, les reprises, la vie en plus et la fin de partie.</li><li>Accents ajoutés sans rétrécir les lettres.</li></ul><h3>Ajouts</h3><ul><li>Sauvegarde automatique au début de chaque niveau (une pour 1 joueur, une pour 2 joueurs) : après le choix du nombre de joueurs, REPRENDRE ou RECOMMENCER.</li><li>Menu de pause : nouvelle option CARTE, le schéma du monde en cours (4 mondes) avec le nom complet du niveau. Elle se construit au fil de la partie : seuls les niveaux visités et les chemins réellement pris (drapeau ou téléporteur) apparaissent, et c&#x27;est gardé dans la sauvegarde.</li><li>Mode FACILE (choisi en début de partie) : le menu de pause propose MASQUES, pour reprendre contre 20 diamants un masque déjà porté dans la partie.</li><li>Manette 6 boutons : X lance le petit pouvoir des diamants (20) et Y le gros (50), sans avoir à faire A + START ; avec Eyeclops, X ou Y tire le rayon qui fait mal (2 diamants), avec Juggernaut le tir à 5 directions (5 diamants).</li><li>Menu de pause : POUVOIRS, le mode d&#x27;emploi en 2 pages : les pouvoirs des diamants de chaque masque (noms français : CERCLE FATAL, SERPENT FATAL...) et les coups spéciaux de chaque masque.</li><li>Le petit carré du curseur des menus de l&#x27;écran titre est de retour.</li></ul><h3>Bonus</h3><ul><li>A + START sur l&#x27;écran titre active le mode debug des développeurs : choix du niveau avec la croix sur l&#x27;écran de présentation du niveau, diamants toujours à 99, et A + C + START en jeu pour passer au niveau suivant.</li><li>Deux niveaux en plus, PLAYER TIME SECRET I et II, accessibles par le choix du niveau.</li></ul><h3>Laissé tel quel</h3><ul><li>Le logo Kid Chameleon et l&#x27;enseigne Wild Side.</li></ul><h3>Historique des versions</h3><ul><li>KCv20 (29/11/2026) : Menu de pause : A valide comme START, B referme le menu et reprend la partie</li><li>KCv19 (29/11/2026) : Menu de pause réordonné : REPRENDRE / CARTE / (MASQUES en mode facile) / POUVOIRS, puis RECOMMENCER (ou ABANDONNER avec une seule vie) tout en bas</li><li>KCv18 (29/11/2026) : COUPS SPECIAUX corrigés : le Kid sans masque s&#x27;accroche à un bord avec la direction vers le bord + B ; l&#x27;Iron Knight grimpe en appuyant plusieurs fois sur C et casse les blocs sur lesquels il retombe</li><li>KCv17 (29/11/2026) : POUVOIRS : 2e page COUPS SPECIAUX (droite / gauche pour changer de page) avec les coups de chaque masque</li><li>KCv16 (29/11/2026) : Menu de pause : nouvelle ligne POUVOIRS, le mode d&#x27;emploi des pouvoirs des diamants de chaque masque (noms en français, masque porté en surbrillance)</li><li>KCv15 (29/11/2026) : Manette 6 boutons : avec Eyeclops, X ou Y tire le rayon qui fait mal (2 diamants) ; avec Juggernaut, X ou Y lance le tir à 5 directions (5 diamants), comme A + START</li><li>KCv14 (29/11/2026) : Manette 6 boutons : X = petit pouvoir des diamants (20 diamants), Y = gros pouvoir (50 diamants). A + START marche toujours</li><li>KCv13 (29/11/2026) : Nouveau mode FACILE, à choisir en début de partie (NORMAL / FACILE) ; En mode FACILE, le menu de pause propose MASQUES : on échange 20 diamants contre un masque déjà porté dans la partie</li><li>KCv12 (29/11/2026) : Après RECOMMENCER, nouveau choix : GARDER CARTE (la nouvelle partie garde la carte déjà découverte) ou CARTE NEUVE</li><li>KCv11 (29/11/2026) : Carte : noms abrégés plus parlants (MONT, MAR, PLAG, LABY, BOI, PIC, TOUR...)</li><li>KCv10 (29/11/2026) : Carte : The Caged Beasts, Crab Cove et leurs niveaux Ailleurs passent sur la carte du monde 2, comme dans le jeu officiel ; Carte : le passage secret de Bois du lac bleu II mène bien à Profusion (la fin du jeu)</li><li>KCv09 (29/11/2026) : Carte : les téléporteurs sont tracés en bleu clair (traits pleins) au lieu de pointillés, c&#x27;est beaucoup plus lisible</li><li>KCv08 (29/11/2026) : Carte : elle ne montre plus que les chemins réellement pris, gardés dans la sauvegarde au fil des embranchements (plus de « ?? » ni de sorties dévoilées) ; Carte : nom complet du niveau en cours à côté du numéro du monde ; Carte : les flèches qui montent pointaient vers le bas, corrigé</li><li>KCv07 (29/11/2026) : Carte : les sorties du niveau en cours (niveau suivant, raccourcis) ne sont plus montrées, pour ne rien dévoiler</li><li>KCv06 (29/11/2026) : Menu de pause : nouvelle option CARTE. Elle montre le schéma du monde en cours, qui se dévoile au fil des niveaux visités (flèches pleines = drapeau, pointillés = téléporteur, ?? = pas encore visité) ; La sauvegarde garde aussi les vies et reprises bonus déjà ramassées</li><li>KCv05 (29/11/2026) : Sauvegarde ajoutée : la partie est enregistrée au début de chaque niveau ; après 1 JOUEUR ou 2 JOUEURS, choisir REPRENDRE ou RECOMMENCER ; Le curseur des menus de l&#x27;écran titre réapparaît (il avait disparu depuis la 1re version) ; Mode debug : diamants illimités (toujours 99)</li><li>KCv04 (29/11/2026) : Écran des bonus : BONUS SANS PRIX (le P des blocs se lit « Prix »)</li><li>KCv03 (29/11/2026) : Deux niveaux en plus : PLAYER TIME SECRET I et II, à choisir avec le mode debug (A + START sur l&#x27;écran titre)</li><li>KCv02 (29/11/2026) : Les enseignes et panneaux lumineux des niveaux de ville sont en français (OUVERT, FONCE, BIENVENUE...) ; Mode debug : choix du niveau avec la croix sur l&#x27;écran de présentation du niveau</li><li>KCv01 (29/11/2026) : Première version : tout le jeu en français, avec les accents ; Menus de l&#x27;écran titre et de pause, écran des bonus et noms des niveaux redessinés en français ; Mode debug caché accessible par A + START sur l&#x27;écran titre</li></ul></section></section>
+</main>
+
+<footer class="pied">
+  <div id="zone-don"></div>
+  <section class="sites-amis" aria-labelledby="titre-amis"><h2 id="titre-amis">Sites amis</h2><div class="liste-amis"><a class="ami" href="https://lg30-retrolab-sega.pages.dev/" target="_blank" rel="noopener"><img src="../../ami-lg30.jpg" alt="Logo de LG30 RetroLab SEGA" width="300" height="212" loading="lazy"><span class="ami-texte"><strong>LG30 RetroLab SEGA</strong><small>Le rétro SEGA en français : patchs de traduction, hacks et modifications ↗</small></span></a></div></section>
+  <p><a href="../../emulateur/">🎮 Émulateur Mega Drive en ligne (BlastEm) – jouable sur téléphone</a></p>
+  <p id="visites" hidden></p>
+  <p>Les patchs de traduction s'appliquent à ta propre copie du jeu original, directement dans ton navigateur : aucun jeu commercial n'est fourni et rien n'est envoyé sur Internet. Les jeux de Player Time sont offerts gratuitement.</p>
+  <p>Les jeux et leurs personnages appartiennent à leurs éditeurs respectifs (SEGA, Disney…). Traductions non officielles, réalisées par des fans.</p>
+</footer>
+
+<dialog id="visionneuse" aria-label="Capture en grand">
+  <img alt="">
+  <p class="legende-grande"></p>
+  <button type="button" class="bouton bouton-fermer" data-fermer>Fermer</button>
+</dialog>
+
+<script src="../../patcheur.js"></script>
+<script src="../../app.js"></script>
+</body>
+</html>
