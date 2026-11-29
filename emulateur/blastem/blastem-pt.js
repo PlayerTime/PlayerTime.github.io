@@ -92,9 +92,12 @@ export default async function createBlastem(options) {
     if (reperees.size) { recopier(); return; }
     repererTout(); // la sauvegarde chargée au départ n'a peut-être pas encore bougé : on réessaie
     if (reperees.size) { recopier(); return; }
-    // Pas encore repérée : BlastEm fait la recopie (avec son message), mais seulement quand
-    // personne ne regarde, ou quand on quitte le jeu.
-    if (document.hidden || globalThis.ptForcerSauvegarde) {
+    // Pas encore repérée : BlastEm fait la recopie (avec son message). Jamais pendant que le jeu
+    // tourne, mais toujours quand il est en pause (menu ☰, bouton carré, écran éteint…) ou caché :
+    // sur Android, l'appli peut être fermée depuis l'écran des applis récentes sans que la page
+    // soit déclarée cachée, il faut donc sauver dès la pause.
+    const enPause = !!globalThis.ptEmu?.partie?.pausedBy;
+    if (document.hidden || enPause || globalThis.ptForcerSauvegarde) {
       persistOriginal();
       repererTout();
     }

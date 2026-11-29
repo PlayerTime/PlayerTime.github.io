@@ -8,8 +8,8 @@ import BlastemSDK, { BLASTEM_CONTROLS } from './blastem/blastem.sdk.js';
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '1.0';
-const DATE_APPLI = '27/11/2026';
+export const VERSION_APPLI = '1.1';
+const DATE_APPLI = '28/11/2026';
 const OWNER = 'menu';
 
 // ------------------------------------------------------------------ réglages
@@ -1074,6 +1074,7 @@ document.addEventListener('visibilitychange', () => (document.hidden ? mettreEnF
 // pour le diagnostic (console du navigateur) : ptEmu.partie.pausedBy
 window.ptEmu = { get partie() { return partie; } };
 addEventListener('pagehide', mettreEnFond);
+document.addEventListener('freeze', mettreEnFond); // Chrome Android gèle la page en arrière-plan
 addEventListener('blur', mettreEnFond);   // volet des notifications, appel entrant…
 addEventListener('focus', revenir);
 

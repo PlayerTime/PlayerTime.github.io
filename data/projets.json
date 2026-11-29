@@ -224,11 +224,11 @@
    "patch": {
     "fichier": "https://github.com/PlayerTime/PlayerTime.github.io/releases/download/telechargement-emulateur-mega-drive/Emulateur_Player_Time_0.42_Windows.zip",
     "format": "jeu",
-    "taille_patch": 58546629,
+    "taille_patch": 58547278,
     "externe": true
    },
-   "revision": 2,
-   "date_maj": "28/11/2026"
+   "revision": 3,
+   "date_maj": "29/11/2026"
   },
   {
    "ordre": 1,
@@ -1348,6 +1348,124 @@
    },
    "revision": 2,
    "date_maj": "25/11/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Populous II : Two Tribes",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française complète du jeu de dieu de Bullfrog : menus, aides des 29 effets divins, fiches et biographies des 32 dieux grecs, fin du jeu. ROM « world » qui démarre sur toutes les Mega Drive, y compris en 60 Hz.",
+   "couleur": "#c8a040",
+   "rom_attendue": "Populous II - Two Tribes (Europe)",
+   "nom_sortie": "Populous II (FR).bin",
+   "format": "bps",
+   "version": "POP2v01",
+   "date_version": "28/11/2026",
+   "nouveautes": [
+    "Première version : tout le jeu en français, avec les accents.",
+    "Écran titre et écran Bullfrog / Virgin redessinés en français.",
+    "Version world : le jeu démarre aussi sur les consoles 60 Hz (Mega Drive américaine et japonaise, Mega Drive Mini, Mega SG)."
+   ],
+   "id": "populous-ii",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Populous II n'est sorti sur Mega Drive qu'en Europe, et uniquement en anglais. Cette traduction part de cette version et la rend jouable partout : le verrou de région est retiré."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Écran Bullfrog / Virgin et menu de l'écran titre, redessinés en français."
+      },
+      {
+       "puce": "Création du dieu, mot de passe, écran de bataille et ses effets."
+      },
+      {
+       "puce": "Les 29 fenêtres d'aide des effets divins et des héros."
+      },
+      {
+       "puce": "Les 32 dieux : noms français (Épiméthée, Héphaïstos, Gaïa...), titres, caractère et biographies."
+      },
+      {
+       "puce": "Menu du jeu, options, éditeur de carte, bilan de fin de terre, rangs, liaison 2 consoles et texte de fin."
+      },
+      {
+       "puce": "Lettres accentuées ajoutées à la police du jeu, sans rétrécir les lettres."
+      }
+     ]
+    },
+    {
+     "titre": "Bon à savoir",
+     "blocs": [
+      {
+       "puce": "Le jeu a été conçu pour le 50 Hz européen : sur une console 60 Hz, il tourne environ 20 % plus vite."
+      },
+      {
+       "puce": "Les mots de passe restent compatibles avec la version anglaise."
+      }
+     ]
+    },
+    {
+     "titre": "Laissé tel quel",
+     "blocs": [
+      {
+       "puce": "Le logo TWO TRIBES / POPULOUS II, les noms des mondes et la ligne de copyright."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "POP2v01 (28/11/2026) : Première version : tout le jeu en français, avec les accents ; Écran titre et écran Bullfrog / Virgin redessinés en français ; Version world : le jeu démarre aussi sur les consoles 60 Hz (Mega Drive américaine et japonaise, Mega Drive Mini, Mega SG)"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/populous-ii/01_titre.png",
+     "legende": "Écran titre : le menu est redessiné en français"
+    },
+    {
+     "src": "images/populous-ii/02_bullfrog.png",
+     "legende": "L'écran Bullfrog / Virgin traduit"
+    },
+    {
+     "src": "images/populous-ii/03_bataille.png",
+     "legende": "Choix de la bataille et effets du monde"
+    },
+    {
+     "src": "images/populous-ii/04_aide.png",
+     "legende": "Une des 29 fenêtres d'aide des effets divins"
+    },
+    {
+     "src": "images/populous-ii/05_adversaire.png",
+     "legende": "Présentation du dieu adverse, avec sa biographie"
+    },
+    {
+     "src": "images/populous-ii/06_dieu.png",
+     "legende": "Création de votre dieu et mot de passe"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/populous-ii.bps",
+    "format": "bps",
+    "crc_source": "EE988BD9",
+    "taille_source": 1048576,
+    "crc_sortie": "CE7A1BF4",
+    "taille_sortie": 1048576,
+    "taille_patch": 16368
+   },
+   "revision": 1,
+   "date_maj": "29/11/2026"
   },
   {
    "ordre": 10,
@@ -6787,11 +6905,12 @@
    "rom_attendue": "Nei Adventure (Japan) (Sega Meganet)",
    "nom_sortie": "Phantasy Star II Aventures (FR).bin",
    "format": "bps",
-   "version": "PSTAv18",
-   "date_version": "27/11/2026",
+   "version": "PSTAv19",
+   "date_version": "29/11/2026",
    "nouveautes": [
-    "Les cases des listes de choix sont plus larges : les noms d'objets et de lieux s'affichent en entier.",
-    "Les noms raccourcis dans la version précédente retrouvent leur forme complète (Tableau de bord, Canot gonflable...).",
+    "Nouveau menu en jeu sur START : Sauvegarder, Mode d'emploi, Recommencer et Quitter, avec bruitages.",
+    "Le bouton C sert uniquement à ouvrir la carte (il ne valide plus les choix).",
+    "Une sauvegarde reprise ramène directement dans le jeu.",
     "Les sauvegardes des versions précédentes restent bonnes."
    ],
    "id": "phantasy-star-2-aventures-textuelles",
@@ -6836,6 +6955,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "PSTAv19 (29/11/2026) : Nouveau menu en jeu sur START : Sauvegarder, Mode d'emploi, Recommencer et Quitter, avec bruitages ; Le bouton C sert uniquement à ouvrir la carte (il ne valide plus les choix) ; Une sauvegarde reprise ramène directement dans le jeu ; Les sauvegardes des versions précédentes restent bonnes"
+      },
       {
        "puce": "PSTAv18 (27/11/2026) : Les cases des listes de choix sont plus larges : les noms d'objets et de lieux s'affichent en entier ; Les noms raccourcis dans la version précédente retrouvent leur forme complète (Tableau de bord, Canot gonflable...) ; Les sauvegardes des versions précédentes restent bonnes"
       },
@@ -6926,6 +7048,10 @@
     {
      "src": "images/phantasy-star-2-aventures-textuelles/08_reprise.png",
      "legende": "Reprendre une aventure sauvegardée (étoile = aventure terminée)"
+    },
+    {
+     "src": "images/phantasy-star-2-aventures-textuelles/09_menu_jeu.png",
+     "legende": "Le menu en jeu (START) : sauvegarde effectuée"
     }
    ],
    "patch": {
@@ -6933,12 +7059,12 @@
     "format": "bps",
     "crc_source": "3D9AD465",
     "taille_source": 262144,
-    "crc_sortie": "C901A594",
+    "crc_sortie": "CC1B2F68",
     "taille_sortie": 2097152,
-    "taille_patch": 1540024
+    "taille_patch": 1546397
    },
-   "revision": 4,
-   "date_maj": "27/11/2026"
+   "revision": 5,
+   "date_maj": "29/11/2026"
   },
   {
    "ordre": 40,
