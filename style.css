@@ -349,7 +349,7 @@ body { padding-bottom: 120px; }
 .amis-vedette { margin: 0 auto 22px; padding: 12px 16px; }
 .ami-vedette { display: flex; align-items: center; gap: 18px; }
 .ami-vedette + .ami-vedette { margin-top: 12px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.12); }
-.ami-vedette img { width: 130px; height: auto; border-radius: 6px; flex: none; box-shadow: 0 3px 12px rgba(255, 60, 140, .3); }
+.ami-vedette img { width: 96px; height: auto; border-radius: 6px; flex: none; box-shadow: 0 3px 10px rgba(255, 60, 140, .3); }
 .ami-vedette-texte { min-width: 0; flex: 1; }
 .ami-ligne { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 16px; margin: 2px 0 6px; }
 .ami-ligne h2 { font: 700 clamp(1.3rem, 2.8vw, 1.9rem)/1.1 var(--pixel); letter-spacing: .01em; text-shadow: 2px 2px 0 #0a1050; margin: 0; }
@@ -357,5 +357,5 @@ body { padding-bottom: 120px; }
 .ami-sur-titre { text-transform: uppercase; letter-spacing: .12em; font-size: .72rem; color: var(--texte-doux); margin: 0; }
 @media (max-width: 600px) {
   .ami-vedette { align-items: flex-start; gap: 12px; }
-  .ami-vedette img { width: 96px; }
+  .ami-vedette img { width: 72px; }
 }
