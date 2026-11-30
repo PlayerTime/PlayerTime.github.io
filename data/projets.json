@@ -994,10 +994,10 @@
    "rom_attendue": "Kid Chameleon (USA, Europe)",
    "nom_sortie": "Kid Chameleon (FR).bin",
    "format": "bps",
-   "version": "KCv20",
-   "date_version": "29/11/2026",
+   "version": "KCv47",
+   "date_version": "30/11/2026",
    "nouveautes": [
-    "Menu de pause : A valide comme START, B referme le menu et reprend la partie."
+    "Page POUVOIRS : seuls les masques déjà portés montrent leurs pouvoirs et leurs coups spéciaux."
    ],
    "id": "kid-chameleon",
    "notes": [
@@ -1044,6 +1044,12 @@
       },
       {
        "puce": "Le petit carré du curseur des menus de l'écran titre est de retour."
+      },
+      {
+       "puce": "PIN'S PLAYER TIME : 31 succès à décrocher (écran titre ou menu de pause), avec 2 niveaux secrets à la clé."
+      },
+      {
+       "puce": "BESTIAIRE : une fiche par ennemi et par couleur (73), avec le nombre de coups pour le battre, les mondes où on le croise et ses couleurs, et l'ennemi lui-même à sa vraie taille."
       }
      ]
     },
@@ -1069,6 +1075,87 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "KCv47 (30/11/2026) : Page POUVOIRS : seuls les masques déjà portés montrent leurs pouvoirs et leurs coups spéciaux"
+      },
+      {
+       "puce": "KCv46 (30/11/2026) : Effacer les pin's efface aussi le bestiaire, pour tout refaire depuis le début"
+      },
+      {
+       "puce": "KCv45 (30/11/2026) : Le drapeau du Canyon secret mène de nouveau aux Fauves en cage, comme dans le jeu d'origine : le détour devient un raccourci vers le monde 2"
+      },
+      {
+       "puce": "KCv44 (30/11/2026) : Bestiaire : les lignes des ennemis pas encore vus ont la même largeur que les autres"
+      },
+      {
+       "puce": "KCv43 (30/11/2026) : Fondus en entrant et en sortant de tous les menus ajoutés : plus d'éclair de couleurs"
+      },
+      {
+       "puce": "KCv42 (30/11/2026) : Mode facile : l'échange de masques passe en tableau et montre le Kid avec le masque choisi"
+      },
+      {
+       "puce": "KCv41 (30/11/2026) : Page POUVOIRS : Eyeclops et Juggernaut ont leur propre tableau, avec le diamant et leur prix"
+      },
+      {
+       "puce": "KCv40 (30/11/2026) : La page POUVOIRS devient un vrai tableau, avec le diamant du jeu qui scintille en tête de colonne"
+      },
+      {
+       "puce": "KCv39 (30/11/2026) : La page POUVOIRS n'indique que les boutons de la manette branchée (X / Y ou A + START)"
+      },
+      {
+       "puce": "KCv38 (30/11/2026) : Avec une manette 6 boutons, les pouvoirs se lancent seulement avec X et Y (plus de A + START par erreur)"
+      },
+      {
+       "puce": "KCv37 (30/11/2026) : Mode facile : les pouvoirs des diamants coûtent 2 fois moins (10 et 25 au lieu de 20 et 50)"
+      },
+      {
+       "puce": "KCv36 (30/11/2026) : Mode facile : choisir un niveau sur la carte garde le masque porté ; Mode facile : l'échange de masques propose aussi de redevenir le Kid sans masque, gratuitement"
+      },
+      {
+       "puce": "KCv35 (30/11/2026) : Le bestiaire s'ouvre depuis une case BESTIAIRE en bas de la page PIN'S (A), et toujours directement depuis le menu de pause"
+      },
+      {
+       "puce": "KCv34 (30/11/2026) : Effacer les pin's se fait maintenant en gardant C appuyé 2 secondes dans la page PIN'S, puis A pour confirmer"
+      },
+      {
+       "puce": "KCv33 (30/11/2026) : Les pin's peuvent être effacés pour refaire la collection : A maintenu 2 secondes dans la page PIN'S, puis START"
+      },
+      {
+       "puce": "KCv32 (30/11/2026) : Le bestiaire montre maintenant chaque ennemi, à sa vraie taille et dans sa couleur"
+      },
+      {
+       "puce": "KCv31 (30/11/2026) : Bestiaire refait : 73 fiches, une par ennemi et par couleur (dragon vert, dragon bleu...) ; Chaque fiche donne le nombre de coups pour battre l'ennemi, les mondes où on le croise et les couleurs de sa palette ; Le bestiaire repart de zéro une fois avec cette version"
+      },
+      {
+       "puce": "KCv30 (30/11/2026) : Le bestiaire s'ouvre aussi directement depuis le menu de pause"
+      },
+      {
+       "puce": "KCv29 (30/11/2026) : Nouveau : un bestiaire de 30 ennemis, boss compris, qui se remplit au fil des rencontres (bouton C dans la page PIN'S)"
+      },
+      {
+       "puce": "KCv28 (30/11/2026) : Mode facile : depuis la carte du menu de pause, on peut choisir un niveau déjà visité et y aller directement"
+      },
+      {
+       "puce": "KCv27 (30/11/2026) : PIN'S : le nom des pin's pas encore obtenus est caché, leur objectif reste visible"
+      },
+      {
+       "puce": "KCv26 (30/11/2026) : Nouveau : les PIN'S Player Time, 31 succès à collectionner (secrets, masques, défis, boss, carte, fin du jeu), avec leur objectif, dans le menu de l'écran titre et dans le menu de pause ; Tous les pin's obtenus ouvrent les deux niveaux secrets PLAYER TIME, qui donnent 2 pin's de plus et un message de fin ; Vos sauvegardes et vos cartes sont conservées"
+      },
+      {
+       "puce": "KCv25 (30/11/2026) : Carte du monde 1 : tracé du voyage des 100 000 points rendu plus lisible"
+      },
+      {
+       "puce": "KCv24 (30/11/2026) : Carte : le voyage secret des 100 000 points (Sous le mont squelette I vers le monde 3) apparaît sur la carte quand on le fait ; Les cartes déjà découvertes dans vos sauvegardes sont conservées"
+      },
+      {
+       "puce": "KCv23 (30/11/2026) : Bonus : le drapeau oublié du Canyon secret est restauré ! Il était placé sous le bas du niveau dans le jeu d'origine ; il est remis au sol, dans la salle du bas à droite, et mène directement à Shishkaboss, comme sur la carte du manuel japonais ; Carte : Destination, Sang et Ailleurs 15 passent sur la carte du monde 3, où ils mènent ; Les cartes déjà découvertes dans vos sauvegardes sont conservées"
+      },
+      {
+       "puce": "KCv22 (30/11/2026) : Carte : le petit niveau Ailleurs 8 apparaît maintenant sur la carte du monde 2 (raccourci caché de l'Île du Seigneur Lion vers les Pyramides) ; Carte : le téléporteur piège des Pyramides (qui ramène au début du niveau) est tracé en aller-retour avec Ailleurs 8 ; Les cartes déjà découvertes dans vos sauvegardes sont conservées"
+      },
+      {
+       "puce": "KCv21 (29/11/2026) : Carte : Canyon secret n'a pas de drapeau (seulement des téléporteurs), la fausse sortie vers Les fauves en cage est retirée"
+      },
       {
        "puce": "KCv20 (29/11/2026) : Menu de pause : A valide comme START, B referme le menu et reprend la partie"
       },
@@ -1136,31 +1223,31 @@
    "images": [
     {
      "src": "images/kid-chameleon/01_titre.png",
-     "legende": "Écran titre : 1 JOUEUR / 2 JOUEURS / OPTIONS"
+     "legende": "Écran titre : 1 JOUEUR / 2 JOUEURS / OPTIONS / PIN'S"
     },
     {
-     "src": "images/kid-chameleon/02_reprendre.png",
-     "legende": "La sauvegarde : REPRENDRE ou RECOMMENCER la partie"
-    },
-    {
-     "src": "images/kid-chameleon/03_carte.png",
+     "src": "images/kid-chameleon/02_carte.png",
      "legende": "La carte du monde en cours, dans le menu de pause"
     },
     {
-     "src": "images/kid-chameleon/04_intro.png",
+     "src": "images/kid-chameleon/03_pins.png",
+     "legende": "Les PIN'S Player Time : 31 succès à collectionner"
+    },
+    {
+     "src": "images/kid-chameleon/04_bestiaire.png",
+     "legende": "Le bestiaire : une fiche par ennemi et par couleur"
+    },
+    {
+     "src": "images/kid-chameleon/05_intro.png",
      "legende": "L'introduction en français"
     },
     {
-     "src": "images/kid-chameleon/05_niveau.png",
+     "src": "images/kid-chameleon/06_niveau.png",
      "legende": "Les noms des niveaux en lettres gothiques"
     },
     {
-     "src": "images/kid-chameleon/06_player_time.png",
+     "src": "images/kid-chameleon/07_player_time.png",
      "legende": "Les deux niveaux secrets PLAYER TIME"
-    },
-    {
-     "src": "images/kid-chameleon/07_bonus.png",
-     "legende": "L'écran des bonus remis dans l'ordre français"
     },
     {
      "src": "images/kid-chameleon/08_fin.png",
@@ -1172,12 +1259,12 @@
     "format": "bps",
     "crc_source": "CE36E6CC",
     "taille_source": 1048576,
-    "crc_sortie": "ECB1EFD8",
+    "crc_sortie": "1705E012",
     "taille_sortie": 2097152,
-    "taille_patch": 42693
+    "taille_patch": 70163
    },
-   "revision": 1,
-   "date_maj": "29/11/2026"
+   "revision": 2,
+   "date_maj": "30/11/2026"
   },
   {
    "ordre": 10,
@@ -3252,10 +3339,10 @@
    "rom_attendue": "Phantasy Star II (USA, Europe) (Rev A)",
    "nom_sortie": "Phantasy Star II (FR).bin",
    "format": "bps",
-   "version": "PS2v29",
-   "date_version": "29/11/2026",
+   "version": "PS2v30",
+   "date_version": "30/11/2026",
    "nouveautes": [
-    "Magasins : B au choix du personnage revient à la liste sans relancer la phrase d'accueil (le jeu semblait figé)."
+    "Saisie des noms : les 5e et 6e lettres sont bien enregistrées (« Arion » donnait « ArioAr »)."
    ],
    "id": "phantasy-star-2",
    "notes": [
@@ -3320,6 +3407,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "PS2v30 (30/11/2026) : Saisie des noms : les 5e et 6e lettres sont bien enregistrées (« Arion » donnait « ArioAr »)"
+      },
       {
        "puce": "PS2v29 (29/11/2026) : Magasins : B au choix du personnage revient à la liste sans relancer la phrase d'accueil (le jeu semblait figé)"
       },
@@ -3498,12 +3588,12 @@
     "format": "bps",
     "crc_source": "904FA047",
     "taille_source": 786432,
-    "crc_sortie": "41799A2F",
+    "crc_sortie": "414CACEF",
     "taille_sortie": 2097152,
-    "taille_patch": 295671
+    "taille_patch": 295676
    },
-   "revision": 7,
-   "date_maj": "29/11/2026"
+   "revision": 8,
+   "date_maj": "30/11/2026"
   },
   {
    "ordre": 20,
