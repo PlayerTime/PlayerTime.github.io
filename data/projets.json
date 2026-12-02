@@ -994,10 +994,10 @@
    "rom_attendue": "Kid Chameleon (USA, Europe)",
    "nom_sortie": "Kid Chameleon (FR).bin",
    "format": "bps",
-   "version": "KCv47",
-   "date_version": "30/11/2026",
+   "version": "KCv64",
+   "date_version": "02/12/2026",
    "nouveautes": [
-    "Page POUVOIRS : seuls les masques déjà portés montrent leurs pouvoirs et leurs coups spéciaux."
+    "Bestiaire : un ennemi n'y entre que quand vous l'avez vaincu (le bestiaire repart de zéro une fois)."
    ],
    "id": "kid-chameleon",
    "notes": [
@@ -1075,6 +1075,57 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "KCv64 (02/12/2026) : Bestiaire : un ennemi n'y entre que quand vous l'avez vaincu (le bestiaire repart de zéro une fois)"
+      },
+      {
+       "puce": "KCv63 (02/12/2026) : Nouveau test des sons dans les OPTIONS : toutes les musiques et tous les bruitages du jeu"
+      },
+      {
+       "puce": "KCv62 (02/12/2026) : Pages POUVOIRS et ÉCHANGE DE MASQUES : le diamant est maintenant celui du compteur, qui tourne comme en jeu ; Carte du TIME ATTACK à deux allégée"
+      },
+      {
+       "puce": "KCv61 (02/12/2026) : TIME ATTACK à deux : la carte affiche les meilleurs temps et les médailles des niveaux, comme à 1 joueur"
+      },
+      {
+       "puce": "KCv60 (02/12/2026) : TIME ATTACK à deux : vos temps décrochent aussi les médailles, en commun avec le mode à 1 joueur ; BESTIAIRE dans le menu de pause du TIME ATTACK"
+      },
+      {
+       "puce": "KCv59 (02/12/2026) : À 2 joueurs, la carte montre où se trouve l'autre joueur : sa case affiche tour à tour le nom du niveau et J1 ou J2"
+      },
+      {
+       "puce": "KCv58 (02/12/2026) : Le mode debug est réservé aux parties à 1 joueur ; À 2 joueurs : modes NORMAL et FACILE, et carte de la pause au niveau du joueur en cours (en FACILE, voyage vers tout niveau déjà vu par l'un des deux)"
+      },
+      {
+       "puce": "KCv57 (02/12/2026) : À 2 joueurs avec DEUX MANETTES : le joueur 2 a les mêmes boutons que le joueur 1 sur sa propre manette, 6 boutons (X / Y, Z) ou 3 boutons (A + START)"
+      },
+      {
+       "puce": "KCv56 (02/12/2026) : TIME ATTACK À DEUX : un duel monde par monde ! Les deux joueurs font chaque niveau à tour de rôle, une mort fait perdre le niveau, 1 point par niveau gagné et le temps total départage ; Si les deux joueurs perdent sur un niveau, on peut le recommencer ; La carte est maintenant commune aux parties à 1 et à 2 joueurs, avec son pourcentage dans les deux ; Sans sauvegarde mais avec une carte déjà commencée : menu AVENTURE / TIME ATTACK ; TIME ATTACK : finir Profusion enregistre le temps au lieu de lancer la fin du jeu"
+      },
+      {
+       "puce": "KCv55 (02/12/2026) : Carte : pourcentage de découverte affiché en bas (niveaux vus et chemins pris)"
+      },
+      {
+       "puce": "KCv54 (02/12/2026) : La page des pin's passe sur 2 pages, avec 5 nouveaux pin's du Time Attack (médailles d'or par monde et partout) ; Time Attack : les pin's sont consultables depuis le menu de pause"
+      },
+      {
+       "puce": "KCv53 (02/12/2026) : Nouveau mode TIME ATTACK : refaites les niveaux à drapeau déjà découverts contre la montre, chronomètre au centième, records enregistrés ; Médailles d'or, d'argent et de bronze affichées sur la carte (l'or correspond au temps du bonus vitesse prévu par Sega)"
+      },
+      {
+       "puce": "KCv52 (01/12/2026) : Mode debug : en caméra libre, les blocs cachés du niveau deviennent visibles"
+      },
+      {
+       "puce": "KCv51 (01/12/2026) : Mode debug : caméra libre avec le bouton Z (manette 6 boutons) pour visiter le niveau, le Kid restant immobile et invincible"
+      },
+      {
+       "puce": "KCv50 (01/12/2026) : Carte des mondes redessinée : niveaux alignés et flèches plus lisibles"
+      },
+      {
+       "puce": "KCv49 (30/11/2026) : Carte : quand une flèche jaune croise une flèche bleue, la jaune passe par-dessus et la bleue reste visible dessous"
+      },
+      {
+       "puce": "KCv48 (30/11/2026) : Carte : une case violette avant le premier niveau d'un monde montre d'où l'on vient (téléporteur ou chemin normal), seulement si ce chemin a été pris ; Mode facile : A sur une case violette ouvre la carte de l'autre monde pour y voyager directement"
+      },
       {
        "puce": "KCv47 (30/11/2026) : Page POUVOIRS : seuls les masques déjà portés montrent leurs pouvoirs et leurs coups spéciaux"
       },
@@ -1259,12 +1310,12 @@
     "format": "bps",
     "crc_source": "CE36E6CC",
     "taille_source": 1048576,
-    "crc_sortie": "1705E012",
+    "crc_sortie": "94D8B6FA",
     "taille_sortie": 2097152,
-    "taille_patch": 70163
+    "taille_patch": 81712
    },
-   "revision": 2,
-   "date_maj": "30/11/2026"
+   "revision": 3,
+   "date_maj": "02/12/2026"
   },
   {
    "ordre": 10,
@@ -3339,10 +3390,10 @@
    "rom_attendue": "Phantasy Star II (USA, Europe) (Rev A)",
    "nom_sortie": "Phantasy Star II (FR).bin",
    "format": "bps",
-   "version": "PS2v30",
-   "date_version": "30/11/2026",
+   "version": "PS2v31",
+   "date_version": "02/12/2026",
    "nouveautes": [
-    "Saisie des noms : les 5e et 6e lettres sont bien enregistrées (« Arion » donnait « ArioAr »)."
+    "PIN'S PLAYER TIME : 37 succès, page depuis le menu et l'écran titre, gardés par la cartouche."
    ],
    "id": "phantasy-star-2",
    "notes": [
@@ -3360,6 +3411,9 @@
       },
       {
        "puce": "Des lettres accentuées dans les textes et les menus."
+      },
+      {
+       "puce": "PIN'S PLAYER TIME : 37 succès à débloquer (lieux, meilleurs équipements, bestiaire, mode Difficile...), visibles depuis le menu et l'écran titre."
       }
      ]
     },
@@ -3407,6 +3461,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "PS2v31 (02/12/2026) : PIN'S PLAYER TIME : 37 succès, page depuis le menu et l'écran titre, gardés par la cartouche"
+      },
       {
        "puce": "PS2v30 (30/11/2026) : Saisie des noms : les 5e et 6e lettres sont bien enregistrées (« Arion » donnait « ArioAr »)"
       },
@@ -3581,6 +3638,10 @@
     {
      "src": "images/phantasy-star-2/20_chef_des_vans.png",
      "legende": "Le Chef des Vans, ennemi inutilisé du jeu d'origine, enfin rencontrable."
+    },
+    {
+     "src": "images/phantasy-star-2/21_pins.png",
+     "legende": "Les PIN'S PLAYER TIME : 37 succès, gardés par la cartouche."
     }
    ],
    "patch": {
@@ -3588,12 +3649,12 @@
     "format": "bps",
     "crc_source": "904FA047",
     "taille_source": 786432,
-    "crc_sortie": "414CACEF",
+    "crc_sortie": "E01C31DB",
     "taille_sortie": 2097152,
-    "taille_patch": 295676
+    "taille_patch": 314943
    },
-   "revision": 8,
-   "date_maj": "30/11/2026"
+   "revision": 9,
+   "date_maj": "02/12/2026"
   },
   {
    "ordre": 20,
@@ -5763,15 +5824,13 @@
    "rom_attendue": "Phantasy Star III - Generations of Doom (USA, Europe)",
    "nom_sortie": "Phantasy Star III (FR).bin",
    "format": "bps",
-   "version": "PS3v07",
-   "date_version": "26/11/2026",
+   "version": "PS3v08",
+   "date_version": "02/12/2026",
    "nouveautes": [
-    "START sur la carte : petit choix « Carte / Bestiaire ».",
-    "Nouvelle carte du monde : une page par monde visité, villes et donjons déjà découverts, position de l'équipe et nom du lieu actuel.",
-    "Plans des donjons qui se dévoilent au fur et à mesure qu'on avance.",
-    "Magasins : un cadre donne le nom complet, l'attaque, la défense et qui peut porter chaque article.",
-    "Nouvelles options de début de partie : course x2 ou x4, et noms des personnages japonais ou américains.",
-    "Mode debug : A + START sur la carte donne de l'argent et soigne l'équipe."
+    "Le bestiaire et les cartes sont maintenant dessinés à partir de votre propre ROM : le patch ne contient plus aucun graphisme du jeu.",
+    "Nouvelle présentation des cartes des mondes.",
+    "Patch au format .bps, quatre fois plus petit.",
+    "Petits défauts d'affichage corrigés sur les pages de la carte et du bestiaire."
    ],
    "id": "phantasy-star-3",
    "notes": [
@@ -5839,6 +5898,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "PS3v08 (02/12/2026) : Le bestiaire et les cartes sont maintenant dessinés à partir de votre propre ROM : le patch ne contient plus aucun graphisme du jeu ; Nouvelle présentation des cartes des mondes ; Patch au format .bps, quatre fois plus petit ; Petits défauts d'affichage corrigés sur les pages de la carte et du bestiaire"
+      },
       {
        "puce": "PS3v07 (26/11/2026) : START sur la carte : petit choix « Carte / Bestiaire » ; Nouvelle carte du monde : une page par monde visité, villes et donjons déjà découverts, position de l'équipe et nom du lieu actuel ; Plans des donjons qui se dévoilent au fur et à mesure qu'on avance ; Magasins : un cadre donne le nom complet, l'attaque, la défense et qui peut porter chaque article ; Nouvelles options de début de partie : course x2 ou x4, et noms des personnages japonais ou américains ; Mode debug : A + START sur la carte donne de l'argent et soigne l'équipe"
       },
@@ -5923,12 +5985,12 @@
     "format": "bps",
     "crc_source": "C6B42B0F",
     "taille_source": 786432,
-    "crc_sortie": "32252DB0",
-    "taille_sortie": 2097152,
-    "taille_patch": 666553
+    "crc_sortie": "68E88F00",
+    "taille_sortie": 1048576,
+    "taille_patch": 285399
    },
-   "revision": 3,
-   "date_maj": "26/11/2026"
+   "revision": 4,
+   "date_maj": "02/12/2026"
   },
   {
    "ordre": 22,
