@@ -208,7 +208,7 @@ function iconeConsole(nom) {
 
 function ongletsConsoles(zone) {
   const consoles = [...new Set(DONNEES.projets.map(p => p.plateforme).filter(Boolean))];
-  let choix = { console: 'Toutes', lettre: 'Tout', tri: 'categorie', fini: false };
+  let choix = { console: 'Toutes', lettre: 'Tout', tri: 'recents', fini: false };   // par défaut : les nouveautés d'abord
   try { choix = Object.assign(choix, JSON.parse(sessionStorage.getItem('filtre') || '{}')); } catch (e) { /* rien */ }
   if (choix.console !== 'Toutes' && !consoles.includes(choix.console)) choix.console = 'Toutes';
 
@@ -217,8 +217,8 @@ function ongletsConsoles(zone) {
   const resultat = el('p', { class: 'resultat', 'aria-live': 'polite' });
   const tri = el('div', { class: 'tri', role: 'group', 'aria-label': 'Trier les jeux' },
     el('span', { class: 'tri-titre', text: 'Trier :' }),
-    el('button', { type: 'button', class: 'touche-tri', 'data-tri': 'categorie', onclick: () => { choix.tri = 'categorie'; appliquer(); } }, 'Par catégorie'),
-    el('button', { type: 'button', class: 'touche-tri', 'data-tri': 'recents', onclick: () => { choix.tri = 'recents'; appliquer(); } }, 'Ajouts et mises à jour récents'));
+    el('button', { type: 'button', class: 'touche-tri', 'data-tri': 'recents', onclick: () => { choix.tri = 'recents'; appliquer(); } }, 'Ajouts et mises à jour récents'),
+    el('button', { type: 'button', class: 'touche-tri', 'data-tri': 'categorie', onclick: () => { choix.tri = 'categorie'; appliquer(); } }, 'Par catégorie'));
   // filtre « terminés » : seulement les jeux dont la barre d'avancement est à 100 %
   const nbFinis = DONNEES.projets.filter(estFini).length;
   const toucheFini = nbFinis ? el('button', { type: 'button', class: 'touche-tri touche-fini',
@@ -364,6 +364,9 @@ function notes(p) {
       }
     }
   }
+  // traductions : ce qui est modifié, et à qui appartient le jeu (même texte que TEXTE_DROITS de publier.py)
+  if (p.patch && !estJeu(p) && p.patch.format !== 'lien')
+    bloc.append(el('p', { class: 'note-droits', text: `Cette traduction adapte vers le français les textes et les graphismes (tuiles) de « ${p.titre} ». Le jeu original, ses personnages, ses musiques et ses marques restent la propriété de leurs ayants droit légitimes. Le patch ne contient aucune partie du jeu : il s'applique à ta propre copie. Traduction non officielle et gratuite, réalisée par des fans.` }));
   return bloc;
 }
 

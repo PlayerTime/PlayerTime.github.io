@@ -994,10 +994,10 @@
    "rom_attendue": "Kid Chameleon (USA, Europe)",
    "nom_sortie": "Kid Chameleon (FR).bin",
    "format": "bps",
-   "version": "KCv70",
+   "version": "KCv71",
    "date_version": "03/12/2026",
    "nouveautes": [
-    "Pin's : FORTUNE s'appelle maintenant TRIP PSYCHÉDÉLIQUE, avec son indice."
+    "Pin's : chaque pin's a maintenant sa propre icône, un badge à collectionner (badge « ? » tant qu'il n'est pas obtenu)."
    ],
    "id": "kid-chameleon",
    "notes": [
@@ -1075,6 +1075,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "KCv71 (03/12/2026) : Pin's : chaque pin's a maintenant sa propre icône, un badge à collectionner (badge « ? » tant qu'il n'est pas obtenu)"
+      },
       {
        "puce": "KCv70 (03/12/2026) : Pin's : FORTUNE s'appelle maintenant TRIP PSYCHÉDÉLIQUE, avec son indice"
       },
@@ -1328,11 +1331,11 @@
     "format": "bps",
     "crc_source": "CE36E6CC",
     "taille_source": 1048576,
-    "crc_sortie": "2EE0BE5B",
+    "crc_sortie": "62645729",
     "taille_sortie": 2097152,
-    "taille_patch": 84688
+    "taille_patch": 103758
    },
-   "revision": 4,
+   "revision": 5,
    "date_maj": "03/12/2026"
   },
   {
@@ -3408,12 +3411,10 @@
    "rom_attendue": "Phantasy Star II (USA, Europe) (Rev A)",
    "nom_sortie": "Phantasy Star II (FR).bin",
    "format": "bps",
-   "version": "PS2v37",
+   "version": "PS2v40",
    "date_version": "03/12/2026",
    "nouveautes": [
-    "Caméra centrée sur le meneur.",
-    "Coût en PT des techniques dans la liste du combat.",
-    "PV regagnés affichés quand on soigne depuis le menu."
+    "Dialogues coupés pour la police choisie : lignes pleines aussi en Classique."
    ],
    "id": "phantasy-star-2",
    "notes": [
@@ -3484,6 +3485,15 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "PS2v40 (03/12/2026) : Dialogues coupés pour la police choisie : lignes pleines aussi en Classique"
+      },
+      {
+       "puce": "PS2v39 (03/12/2026) : Une icône pour chaque pin's (badges dessinés pour le projet)"
+      },
+      {
+       "puce": "PS2v38 (03/12/2026) : Page des pin's refaite : un pin's par ligne, plusieurs pages, noms avec accents ; Page d'indice pour les pin's secrets"
+      },
       {
        "puce": "PS2v37 (03/12/2026) : Caméra centrée sur le meneur ; Coût en PT des techniques dans la liste du combat ; PV regagnés affichés quand on soigne depuis le menu"
       },
@@ -3682,7 +3692,7 @@
     },
     {
      "src": "images/phantasy-star-2/21_pins.png",
-     "legende": "Les PIN'S PLAYER TIME : 37 succès, gardés par la cartouche."
+     "legende": "Les PIN'S PLAYER TIME : 37 succès sur 3 pages, chacun avec son badge."
     },
     {
      "src": "images/phantasy-star-2/22_polices.png",
@@ -3707,6 +3717,14 @@
     {
      "src": "images/phantasy-star-2/27_pt_et_soins.png",
      "legende": "Le coût en PT des techniques en combat, et les PV regagnés quand on soigne depuis le menu."
+    },
+    {
+     "src": "images/phantasy-star-2/28_pins_indice.png",
+     "legende": "A sur un pin's secret : un indice pour mettre sur la piste."
+    },
+    {
+     "src": "images/phantasy-star-2/29_classique_lignes_pleines.png",
+     "legende": "Police Classique : les lignes des dialogues vont jusqu'au bord de la fenêtre."
     }
    ],
    "patch": {
@@ -3714,11 +3732,11 @@
     "format": "bps",
     "crc_source": "904FA047",
     "taille_source": 786432,
-    "crc_sortie": "D11A6261",
+    "crc_sortie": "C72F3874",
     "taille_sortie": 2097152,
-    "taille_patch": 324164
+    "taille_patch": 397230
    },
-   "revision": 10,
+   "revision": 11,
    "date_maj": "03/12/2026"
   },
   {
@@ -7410,10 +7428,10 @@
    "rom_attendue": "Nei Adventure (Japan) (Sega Meganet)",
    "nom_sortie": "Phantasy Star II Aventures (FR).bin",
    "format": "bps",
-   "version": "PSTAv23",
+   "version": "PSTAv27",
    "date_version": "03/12/2026",
    "nouveautes": [
-    "Le pin's CHAPEAU ! s'obtient en finissant les 8 aventures."
+    "Menu des aventures : quitter la page des pin's avec B ne change plus l'option Carte par erreur."
    ],
    "id": "phantasy-star-2-aventures-textuelles",
    "notes": [
@@ -7457,6 +7475,18 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "PSTAv27 (03/12/2026) : Menu des aventures : quitter la page des pin's avec B ne change plus l'option Carte par erreur"
+      },
+      {
+       "puce": "PSTAv26 (03/12/2026) : Corrigé : sur certaines consoles et certains émulateurs, START ouvrait le « Mode d'emploi » au lieu du menu, et la carte, la sauvegarde et les pin's ne marchaient pas"
+      },
+      {
+       "puce": "PSTAv25 (03/12/2026) : Chaque pin's a maintenant son icône, un badge à collectionner, affichée dans la page des PIN'S"
+      },
+      {
+       "puce": "PSTAv24 (03/12/2026) : Page des PIN'S plus lisible : un pin's par ligne, noms avec accents, deux pages (gauche / droite)"
+      },
       {
        "puce": "PSTAv23 (03/12/2026) : Le pin's CHAPEAU ! s'obtient en finissant les 8 aventures"
       },
@@ -7577,11 +7607,11 @@
     "format": "bps",
     "crc_source": "3D9AD465",
     "taille_source": 262144,
-    "crc_sortie": "6C1EE220",
+    "crc_sortie": "F15747E8",
     "taille_sortie": 2097152,
-    "taille_patch": 1555124
+    "taille_patch": 1564627
    },
-   "revision": 8,
+   "revision": 9,
    "date_maj": "03/12/2026"
   },
   {
