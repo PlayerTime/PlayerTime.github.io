@@ -994,10 +994,10 @@
    "rom_attendue": "Kid Chameleon (USA, Europe)",
    "nom_sortie": "Kid Chameleon (FR).bin",
    "format": "bps",
-   "version": "KCv64",
-   "date_version": "02/12/2026",
+   "version": "KCv70",
+   "date_version": "03/12/2026",
    "nouveautes": [
-    "Bestiaire : un ennemi n'y entre que quand vous l'avez vaincu (le bestiaire repart de zéro une fois)."
+    "Pin's : FORTUNE s'appelle maintenant TRIP PSYCHÉDÉLIQUE, avec son indice."
    ],
    "id": "kid-chameleon",
    "notes": [
@@ -1075,6 +1075,24 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "KCv70 (03/12/2026) : Pin's : FORTUNE s'appelle maintenant TRIP PSYCHÉDÉLIQUE, avec son indice"
+      },
+      {
+       "puce": "KCv69 (03/12/2026) : Pin's secrets : un indice pour chercher soi-même (seul le raccourci vers Profusion garde la solution complète)"
+      },
+      {
+       "puce": "KCv68 (03/12/2026) : Pin's : DRAPEAU OUBLIÉ peut de nouveau être obtenu (il était devenu impossible) ; Pin's : nouvelles pages d'astuce pour GRIFFE DU LION, DRAPEAU OUBLIÉ et PIÈGE À SABLE"
+      },
+      {
+       "puce": "KCv67 (03/12/2026) : Pin's : textes écrits proprement, avec minuscules, accents et ponctuation (noms, objectifs, astuces et aides)"
+      },
+      {
+       "puce": "KCv66 (03/12/2026) : Pin's : une page d'astuce explique la manipulation exacte pour les secrets (en commençant par le raccourci vers Profusion)"
+      },
+      {
+       "puce": "KCv65 (03/12/2026) : Page PIN'S plus lisible : un pin's par ligne, sur 3 pages"
+      },
       {
        "puce": "KCv64 (02/12/2026) : Bestiaire : un ennemi n'y entre que quand vous l'avez vaincu (le bestiaire repart de zéro une fois)"
       },
@@ -1310,12 +1328,12 @@
     "format": "bps",
     "crc_source": "CE36E6CC",
     "taille_source": 1048576,
-    "crc_sortie": "94D8B6FA",
+    "crc_sortie": "2EE0BE5B",
     "taille_sortie": 2097152,
-    "taille_patch": 81712
+    "taille_patch": 84688
    },
-   "revision": 3,
-   "date_maj": "02/12/2026"
+   "revision": 4,
+   "date_maj": "03/12/2026"
   },
   {
    "ordre": 10,
@@ -3385,15 +3403,17 @@
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
    "statut": "Version de test",
-   "resume": "Nouvelle traduction française complète de Phantasy Star II, faite depuis le texte japonais, avec les noms d'origine (Yushis, Rudger, Shilka...). Menus en français, icônes, bestiaire, carte du monde, course, options de difficulté, de couleurs et de musique et bugs d'origine corrigés.",
+   "resume": "Nouvelle traduction française complète de Phantasy Star II, faite depuis le texte japonais, avec les noms d'origine (Yushis, Rudger, Shilka...). Dialogues à chasse variable, menus en français, icônes, bestiaire, carte du monde, course, options de difficulté, de couleurs, de musique et de police, combats rapides et bugs d'origine corrigés.",
    "couleur": "#3060c0",
    "rom_attendue": "Phantasy Star II (USA, Europe) (Rev A)",
    "nom_sortie": "Phantasy Star II (FR).bin",
    "format": "bps",
-   "version": "PS2v31",
-   "date_version": "02/12/2026",
+   "version": "PS2v37",
+   "date_version": "03/12/2026",
    "nouveautes": [
-    "PIN'S PLAYER TIME : 37 succès, page depuis le menu et l'écran titre, gardés par la cartouche."
+    "Caméra centrée sur le meneur.",
+    "Coût en PT des techniques dans la liste du combat.",
+    "PV regagnés affichés quand on soigne depuis le menu."
    ],
    "id": "phantasy-star-2",
    "notes": [
@@ -3414,6 +3434,9 @@
       },
       {
        "puce": "PIN'S PLAYER TIME : 37 succès à débloquer (lieux, meilleurs équipements, bestiaire, mode Difficile...), visibles depuis le menu et l'écran titre."
+      },
+      {
+       "puce": "Deux polices au choix : Classique (d'origine) ou Moderne (grasse, plus lisible sur télé)."
       }
      ]
     },
@@ -3461,6 +3484,24 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "PS2v37 (03/12/2026) : Caméra centrée sur le meneur ; Coût en PT des techniques dans la liste du combat ; PV regagnés affichés quand on soigne depuis le menu"
+      },
+      {
+       "puce": "PS2v36 (03/12/2026) : Chiffres des dégâts et des soins en combat"
+      },
+      {
+       "puce": "PS2v35 (03/12/2026) : Boîte de messages du combat sur deux lignes : plus de message effacé avant d'être lu"
+      },
+      {
+       "puce": "PS2v34 (03/12/2026) : Dialogues à chasse variable dans les deux polices ; Plus de limite de longueur des messages : discours de Lutz et récit des Terriens complets ; Messages de combat reformulés pour tenir sur une ligne"
+      },
+      {
+       "puce": "PS2v33 (03/12/2026) : Combats rapides en option : animations et enchaînements deux fois plus vite, menus inchangés ; Écran titre : « Réglages » pour changer la police et la vitesse des combats sans recommencer ; Textes revus contre le japonais : discours de Lutz et récit des Terriens complétés"
+      },
+      {
+       "puce": "PS2v32 (03/12/2026) : Police au choix : Classique (d'origine) ou Moderne (grasse, plus lisible), avec aperçu en direct"
+      },
       {
        "puce": "PS2v31 (02/12/2026) : PIN'S PLAYER TIME : 37 succès, page depuis le menu et l'écran titre, gardés par la cartouche"
       },
@@ -3642,6 +3683,30 @@
     {
      "src": "images/phantasy-star-2/21_pins.png",
      "legende": "Les PIN'S PLAYER TIME : 37 succès, gardés par la cartouche."
+    },
+    {
+     "src": "images/phantasy-star-2/22_polices.png",
+     "legende": "Les deux polices : Classique (en haut) et Moderne (en bas)."
+    },
+    {
+     "src": "images/phantasy-star-2/23_combats_rapides.png",
+     "legende": "« Réglages » sur l'écran titre : police et combats rapides, à changer à tout moment."
+    },
+    {
+     "src": "images/phantasy-star-2/24_chasse_variable.png",
+     "legende": "Les dialogues à chasse variable, en police Classique et en police Moderne."
+    },
+    {
+     "src": "images/phantasy-star-2/25_combat_deux_lignes.png",
+     "legende": "En combat, les messages s'affichent sur deux lignes."
+    },
+    {
+     "src": "images/phantasy-star-2/26_chiffres_degats.png",
+     "legende": "Les dégâts et les soins s'affichent en chiffres pendant le combat."
+    },
+    {
+     "src": "images/phantasy-star-2/27_pt_et_soins.png",
+     "legende": "Le coût en PT des techniques en combat, et les PV regagnés quand on soigne depuis le menu."
     }
    ],
    "patch": {
@@ -3649,12 +3714,12 @@
     "format": "bps",
     "crc_source": "904FA047",
     "taille_source": 786432,
-    "crc_sortie": "E01C31DB",
+    "crc_sortie": "D11A6261",
     "taille_sortie": 2097152,
-    "taille_patch": 314943
+    "taille_patch": 324164
    },
-   "revision": 9,
-   "date_maj": "02/12/2026"
+   "revision": 10,
+   "date_maj": "03/12/2026"
   },
   {
    "ordre": 20,
@@ -4571,10 +4636,10 @@
    "rom_attendue": "Shining in the Darkness (USA, Europe)",
    "nom_sortie": "Shining in the Darkness (FR).bin",
    "format": "bps",
-   "version": "SITDv108",
-   "date_version": "29/11/2026",
+   "version": "SITDv109",
+   "date_version": "02/12/2026",
    "nouveautes": [
-    "Labyrinthe ultime : les derniers monstres ont leurs stats renforcées, et Méphisto peut maintenant attendre au bout du labyrinthe, avec un écran de fin à lui."
+    "Bestiaire : les images des monstres sont maintenant lues dans votre propre cartouche, le patch n'en contient plus aucune. Le Dragon-tortue, l'Archelon et la Bête-mur n'ont pas encore d'image."
    ],
    "id": "shining-in-the-darkness",
    "notes": [
@@ -4643,6 +4708,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SITDv109 (02/12/2026) : Bestiaire : les images des monstres sont maintenant lues dans votre propre cartouche, le patch n'en contient plus aucune. Le Dragon-tortue, l'Archelon et la Bête-mur n'ont pas encore d'image"
+      },
       {
        "puce": "SITDv108 (29/11/2026) : Labyrinthe ultime : les derniers monstres ont leurs stats renforcées, et Méphisto peut maintenant attendre au bout du labyrinthe, avec un écran de fin à lui"
       },
@@ -5186,12 +5254,12 @@
     "format": "bps",
     "crc_source": "4D2785BC",
     "taille_source": 1048576,
-    "crc_sortie": "5D72D3FD",
+    "crc_sortie": "E0586445",
     "taille_sortie": 2097152,
-    "taille_patch": 374573
+    "taille_patch": 264683
    },
-   "revision": 9,
-   "date_maj": "29/11/2026"
+   "revision": 10,
+   "date_maj": "03/12/2026"
   },
   {
    "ordre": 20,
@@ -5471,10 +5539,12 @@
    "rom_attendue": "Wonder Boy V - Monster World III (Japan)",
    "nom_sortie": "Wonder Boy V - Monster World III (FR).bin",
    "format": "bps",
-   "version": "MW3v27",
-   "date_version": "23/11/2026",
+   "version": "MW3v28",
+   "date_version": "02/12/2026",
    "nouveautes": [
-    "Bestiaire : titre « Résistance aux magies » en jaune."
+    "Bestiaire refait : liste des monstres par pages, image de chaque monstre à sa taille réelle avec ses couleurs, fiche complète en dessous.",
+    "Les images des monstres sont lues dans votre ROM : le patch ne contient aucun graphisme du jeu.",
+    "Noms officiels repris quand ils existent (Crabe rampant, Fantôme, Super squelette)."
    ],
    "id": "wonder-boy-v-monster-world-iii",
    "notes": [
@@ -5513,6 +5583,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "MW3v28 (02/12/2026) : Bestiaire refait : liste des monstres par pages, image de chaque monstre à sa taille réelle avec ses couleurs, fiche complète en dessous ; Les images des monstres sont lues dans votre ROM : le patch ne contient aucun graphisme du jeu ; Noms officiels repris quand ils existent (Crabe rampant, Fantôme, Super squelette)"
+      },
       {
        "puce": "MW3v27 (23/11/2026) : Bestiaire : titre « Résistance aux magies » en jaune"
       },
@@ -5669,12 +5742,12 @@
     "format": "bps",
     "crc_source": "45A50F96",
     "taille_source": 655360,
-    "crc_sortie": "604B6F24",
+    "crc_sortie": "B34AA368",
     "taille_sortie": 1048576,
-    "taille_patch": 110304
+    "taille_patch": 87279
    },
-   "revision": 5,
-   "date_maj": "23/11/2026"
+   "revision": 6,
+   "date_maj": "03/12/2026"
   },
   {
    "ordre": 21,
@@ -5824,13 +5897,16 @@
    "rom_attendue": "Phantasy Star III - Generations of Doom (USA, Europe)",
    "nom_sortie": "Phantasy Star III (FR).bin",
    "format": "bps",
-   "version": "PS3v08",
-   "date_version": "02/12/2026",
+   "version": "PS3v09",
+   "date_version": "03/12/2026",
    "nouveautes": [
-    "Le bestiaire et les cartes sont maintenant dessinés à partir de votre propre ROM : le patch ne contient plus aucun graphisme du jeu.",
-    "Nouvelle présentation des cartes des mondes.",
-    "Patch au format .bps, quatre fois plus petit.",
-    "Petits défauts d'affichage corrigés sur les pages de la carte et du bestiaire."
+    "Quatre emplacements de sauvegarde au lieu de deux.",
+    "Au moment de choisir une épouse, le jeu enregistre les deux choix : chaque branche de l'histoire a sa partie, et les 4 parties finissent par contenir les 4 fins.",
+    "En combat, le sol défile comme dans la version japonaise, et GAUCHE choisit la cible précédente.",
+    "La musique du lieu revient bien après un combat.",
+    "Le répartiteur de techniques reste lisible aux hauts niveaux.",
+    "Le message de transmission des fins ne peut plus être sauté.",
+    "Plusieurs de ces correctifs viennent de la retraduction anglaise d'Excalibur_Z (licence MIT)."
    ],
    "id": "phantasy-star-3",
    "notes": [
@@ -5892,12 +5968,21 @@
       },
       {
        "puce": "Magasins : cadre d'informations sur chaque article."
+      },
+      {
+       "puce": "Quatre emplacements de sauvegarde ; au mariage, les deux choix d'épouse sont enregistrés automatiquement, chacun dans sa partie."
+      },
+      {
+       "puce": "Combats : sol qui défile comme dans la version japonaise ; correctifs repris de la retraduction anglaise d'Excalibur_Z (licence MIT)."
       }
      ]
     },
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "PS3v09 (03/12/2026) : Quatre emplacements de sauvegarde au lieu de deux ; Au moment de choisir une épouse, le jeu enregistre les deux choix : chaque branche de l'histoire a sa partie, et les 4 parties finissent par contenir les 4 fins ; En combat, le sol défile comme dans la version japonaise, et GAUCHE choisit la cible précédente ; La musique du lieu revient bien après un combat ; Le répartiteur de techniques reste lisible aux hauts niveaux ; Le message de transmission des fins ne peut plus être sauté ; Plusieurs de ces correctifs viennent de la retraduction anglaise d'Excalibur_Z (licence MIT)"
+      },
       {
        "puce": "PS3v08 (02/12/2026) : Le bestiaire et les cartes sont maintenant dessinés à partir de votre propre ROM : le patch ne contient plus aucun graphisme du jeu ; Nouvelle présentation des cartes des mondes ; Patch au format .bps, quatre fois plus petit ; Petits défauts d'affichage corrigés sur les pages de la carte et du bestiaire"
       },
@@ -5978,6 +6063,14 @@
     {
      "src": "images/phantasy-star-3/13_boutique.png",
      "legende": "Le cadre d'informations des magasins."
+    },
+    {
+     "src": "images/phantasy-star-3/14_emplacements.png",
+     "legende": "Quatre emplacements de sauvegarde."
+    },
+    {
+     "src": "images/phantasy-star-3/15_mariage.png",
+     "legende": "Au mariage, les deux choix sont enregistrés, chacun dans sa partie."
     }
    ],
    "patch": {
@@ -5985,12 +6078,12 @@
     "format": "bps",
     "crc_source": "C6B42B0F",
     "taille_source": 786432,
-    "crc_sortie": "68E88F00",
+    "crc_sortie": "E50C148D",
     "taille_sortie": 1048576,
-    "taille_patch": 285399
+    "taille_patch": 288946
    },
-   "revision": 4,
-   "date_maj": "02/12/2026"
+   "revision": 5,
+   "date_maj": "03/12/2026"
   },
   {
    "ordre": 22,
@@ -7317,11 +7410,10 @@
    "rom_attendue": "Nei Adventure (Japan) (Sega Meganet)",
    "nom_sortie": "Phantasy Star II Aventures (FR).bin",
    "format": "bps",
-   "version": "PSTAv21",
-   "date_version": "29/11/2026",
+   "version": "PSTAv23",
+   "date_version": "03/12/2026",
    "nouveautes": [
-    "Corrigé : la carte (bouton C) ne s'ouvrait plus après avoir utilisé une liste de choix.",
-    "Les sauvegardes des versions précédentes restent bonnes."
+    "Le pin's CHAPEAU ! s'obtient en finissant les 8 aventures."
    ],
    "id": "phantasy-star-2-aventures-textuelles",
    "notes": [
@@ -7365,6 +7457,12 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "PSTAv23 (03/12/2026) : Le pin's CHAPEAU ! s'obtient en finissant les 8 aventures"
+      },
+      {
+       "puce": "PSTAv22 (03/12/2026) : Nouveau : les PIN'S PLAYER TIME, 18 succès à décrocher dans les 8 aventures (C sur le menu, ou « Pin's » dans le menu START) ; Fins, labyrinthes, cartographe, sans carte, bilingue... et CHAPEAU ! qui dévoile la carte entière ; Les sauvegardes des versions précédentes restent bonnes"
+      },
       {
        "puce": "PSTAv21 (29/11/2026) : Corrigé : la carte (bouton C) ne s'ouvrait plus après avoir utilisé une liste de choix ; Les sauvegardes des versions précédentes restent bonnes"
       },
@@ -7468,6 +7566,10 @@
     {
      "src": "images/phantasy-star-2-aventures-textuelles/09_menu_jeu.png",
      "legende": "Le menu en jeu (START) : sauvegarde effectuée"
+    },
+    {
+     "src": "images/phantasy-star-2-aventures-textuelles/10_pins.png",
+     "legende": "La page des PIN'S PLAYER TIME"
     }
    ],
    "patch": {
@@ -7475,12 +7577,12 @@
     "format": "bps",
     "crc_source": "3D9AD465",
     "taille_source": 262144,
-    "crc_sortie": "AFD775F8",
+    "crc_sortie": "6C1EE220",
     "taille_sortie": 2097152,
-    "taille_patch": 1546493
+    "taille_patch": 1555124
    },
-   "revision": 7,
-   "date_maj": "29/11/2026"
+   "revision": 8,
+   "date_maj": "03/12/2026"
   },
   {
    "ordre": 40,
