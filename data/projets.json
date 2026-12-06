@@ -994,10 +994,10 @@
    "rom_attendue": "Kid Chameleon (USA, Europe)",
    "nom_sortie": "Kid Chameleon (FR).bin",
    "format": "bps",
-   "version": "KCv71",
-   "date_version": "03/12/2026",
+   "version": "KCv75",
+   "date_version": "06/12/2026",
    "nouveautes": [
-    "Pin's : chaque pin's a maintenant sa propre icône, un badge à collectionner (badge « ? » tant qu'il n'est pas obtenu)."
+    "Mode debug : on ne reste plus bloqué en sortant de la caméra libre."
    ],
    "id": "kid-chameleon",
    "notes": [
@@ -1075,6 +1075,18 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "KCv75 (06/12/2026) : Mode debug : on ne reste plus bloqué en sortant de la caméra libre"
+      },
+      {
+       "puce": "KCv74 (06/12/2026) : Correction d'un plantage du jeu d'origine : le passage secret vers Profusion plantait si la caméra était descendue ; L'astuce du pin's TRICHEUR donne la vraie manipulation"
+      },
+      {
+       "puce": "KCv73 (06/12/2026) : Time Attack : on choisit le niveau sur la carte avant son écran de titre ; Le code A + START de l'écran titre a maintenant sa voix (un son inédit du jeu)"
+      },
+      {
+       "puce": "KCv72 (06/12/2026) : Le niveau PLAYER TIME SECRET I a sa propre musique : un remix jamais utilisé dans le jeu d'origine ; Nouveau son quand on obtient un pin's (un bruitage inédit du jeu)"
+      },
       {
        "puce": "KCv71 (03/12/2026) : Pin's : chaque pin's a maintenant sa propre icône, un badge à collectionner (badge « ? » tant qu'il n'est pas obtenu)"
       },
@@ -1331,12 +1343,12 @@
     "format": "bps",
     "crc_source": "CE36E6CC",
     "taille_source": 1048576,
-    "crc_sortie": "62645729",
+    "crc_sortie": "AA034E21",
     "taille_sortie": 2097152,
-    "taille_patch": 103758
+    "taille_patch": 104164
    },
-   "revision": 5,
-   "date_maj": "03/12/2026"
+   "revision": 6,
+   "date_maj": "06/12/2026"
   },
   {
    "ordre": 10,
@@ -3411,10 +3423,10 @@
    "rom_attendue": "Phantasy Star II (USA, Europe) (Rev A)",
    "nom_sortie": "Phantasy Star II (FR).bin",
    "format": "bps",
-   "version": "PS2v40",
-   "date_version": "03/12/2026",
+   "version": "PS2v42",
+   "date_version": "06/12/2026",
    "nouveautes": [
-    "Dialogues coupés pour la police choisie : lignes pleines aussi en Classique."
+    "Bonus « Défi des boss » ouvert par « Chapeau ! » : les cinq boss d'affilée, renforcés, et un pin's bonus."
    ],
    "id": "phantasy-star-2",
    "notes": [
@@ -3434,7 +3446,7 @@
        "puce": "Des lettres accentuées dans les textes et les menus."
       },
       {
-       "puce": "PIN'S PLAYER TIME : 37 succès à débloquer (lieux, meilleurs équipements, bestiaire, mode Difficile...), visibles depuis le menu et l'écran titre."
+       "puce": "PIN'S PLAYER TIME : 36 succès à débloquer (lieux, meilleurs équipements, bestiaire, mode Difficile...), visibles depuis le menu et l'écran titre."
       },
       {
        "puce": "Deux polices au choix : Classique (d'origine) ou Moderne (grasse, plus lisible sur télé)."
@@ -3485,6 +3497,12 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "PS2v42 (06/12/2026) : Bonus « Défi des boss » ouvert par « Chapeau ! » : les cinq boss d'affilée, renforcés, et un pin's bonus"
+      },
+      {
+       "puce": "PS2v41 (06/12/2026) : Pin's : « Tricheur » retiré, 36 pin's"
+      },
       {
        "puce": "PS2v40 (03/12/2026) : Dialogues coupés pour la police choisie : lignes pleines aussi en Classique"
       },
@@ -3692,7 +3710,7 @@
     },
     {
      "src": "images/phantasy-star-2/21_pins.png",
-     "legende": "Les PIN'S PLAYER TIME : 37 succès sur 3 pages, chacun avec son badge."
+     "legende": "Les PIN'S PLAYER TIME : 36 succès sur 3 pages, chacun avec son badge."
     },
     {
      "src": "images/phantasy-star-2/22_polices.png",
@@ -3725,6 +3743,10 @@
     {
      "src": "images/phantasy-star-2/29_classique_lignes_pleines.png",
      "legende": "Police Classique : les lignes des dialogues vont jusqu'au bord de la fenêtre."
+    },
+    {
+     "src": "images/phantasy-star-2/30_defi_des_boss.png",
+     "legende": "Une fois tous les pin's obtenus : le défi des boss, cinq boss renforcés d'affilée."
     }
    ],
    "patch": {
@@ -3732,12 +3754,12 @@
     "format": "bps",
     "crc_source": "904FA047",
     "taille_source": 786432,
-    "crc_sortie": "C72F3874",
+    "crc_sortie": "E5261353",
     "taille_sortie": 2097152,
-    "taille_patch": 397230
+    "taille_patch": 398038
    },
-   "revision": 11,
-   "date_maj": "03/12/2026"
+   "revision": 12,
+   "date_maj": "06/12/2026"
   },
   {
    "ordre": 20,
@@ -7428,10 +7450,14 @@
    "rom_attendue": "Nei Adventure (Japan) (Sega Meganet)",
    "nom_sortie": "Phantasy Star II Aventures (FR).bin",
    "format": "bps",
-   "version": "PSTAv27",
-   "date_version": "03/12/2026",
+   "version": "PSTAv28",
+   "date_version": "05/12/2026",
    "nouveautes": [
-    "Menu des aventures : quitter la page des pin's avec B ne change plus l'option Carte par erreur."
+    "La compilation devient un « kit » : une ROM menu qui ne contient aucun jeu de Sega, et un petit outil (Assembler.bat) sur lequel tu glisses tes ROM japonaises.",
+    "Chaque aventure ajoutée devient jouable dans le menu, dans n'importe quel ordre ; il n'est plus nécessaire d'avoir les 8 jeux pour commencer.",
+    "Les aventures dont la ROM manque sont en gris dans le menu, avec un message qui explique comment les ajouter.",
+    "Les labyrinthes (la tour de Yushis, la grotte de Rudger, la forêt d'Anne) n'ont plus de carte : à toi de trouver le chemin ! Leurs pin's proposent un indice (A sur le pin's).",
+    "Les sauvegardes de la version précédente restent bonnes."
    ],
    "id": "phantasy-star-2-aventures-textuelles",
    "notes": [
@@ -7465,7 +7491,7 @@
      "titre": "À savoir",
      "blocs": [
       {
-       "texte": "Le patch s'applique sur la ROM japonaise « Nei Adventure » et donne la compilation complète des 8 aventures. Les ROM séparées de chaque aventure sont aussi disponibles dans le dossier du projet."
+       "texte": "La compilation se télécharge en kit : la ROM menu (aucun jeu de Sega dedans) et l'outil « Assembler.bat » (il faut Python). Glisse tes ROM japonaises des Text Adventures sur l'outil : chaque aventure reconnue est ajoutée au menu. Les patchs de chaque aventure seule restent disponibles."
       },
       {
        "texte": "Dans la compilation, la petite mémoire de sauvegarde de la cartouche est commune aux 8 aventures."
@@ -7475,6 +7501,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "PSTAv28 (05/12/2026) : La compilation devient un « kit » : une ROM menu qui ne contient aucun jeu de Sega, et un petit outil (Assembler.bat) sur lequel tu glisses tes ROM japonaises ; Chaque aventure ajoutée devient jouable dans le menu, dans n'importe quel ordre ; il n'est plus nécessaire d'avoir les 8 jeux pour commencer ; Les aventures dont la ROM manque sont en gris dans le menu, avec un message qui explique comment les ajouter ; Les labyrinthes (la tour de Yushis, la grotte de Rudger, la forêt d'Anne) n'ont plus de carte : à toi de trouver le chemin ! Leurs pin's proposent un indice (A sur le pin's) ; Les sauvegardes de la version précédente restent bonnes"
+      },
       {
        "puce": "PSTAv27 (03/12/2026) : Menu des aventures : quitter la page des pin's avec B ne change plus l'option Carte par erreur"
       },
@@ -7570,35 +7599,39 @@
      "legende": "Le menu : les 8 aventures, avec le portrait du héros choisi"
     },
     {
-     "src": "images/phantasy-star-2-aventures-textuelles/03_intro_rudger.png",
+     "src": "images/phantasy-star-2-aventures-textuelles/03_kit_rom_manquante.png",
+     "legende": "Kit : il manque une ROM japonaise, le menu explique comment l'ajouter."
+    },
+    {
+     "src": "images/phantasy-star-2-aventures-textuelles/04_intro_rudger.png",
      "legende": "Le début de l'aventure de Rudger"
     },
     {
-     "src": "images/phantasy-star-2-aventures-textuelles/04_chambre_yushis.png",
+     "src": "images/phantasy-star-2-aventures-textuelles/05_chambre_yushis.png",
      "legende": "Yushis dans sa chambre de l'orphelinat"
     },
     {
-     "src": "images/phantasy-star-2-aventures-textuelles/05_voir_quoi.png",
+     "src": "images/phantasy-star-2-aventures-textuelles/06_voir_quoi.png",
      "legende": "Les commandes : Aller, Voir, Prendre, Utiliser, Jeter"
     },
     {
-     "src": "images/phantasy-star-2-aventures-textuelles/06_mode_emploi.png",
+     "src": "images/phantasy-star-2-aventures-textuelles/07_mode_emploi.png",
      "legende": "Le mode d'emploi en français"
     },
     {
-     "src": "images/phantasy-star-2-aventures-textuelles/07_carte.png",
+     "src": "images/phantasy-star-2-aventures-textuelles/08_carte.png",
      "legende": "La carte (bouton C) : seuls les lieux déjà visités apparaissent"
     },
     {
-     "src": "images/phantasy-star-2-aventures-textuelles/08_reprise.png",
+     "src": "images/phantasy-star-2-aventures-textuelles/09_reprise.png",
      "legende": "Reprendre une aventure sauvegardée (étoile = aventure terminée)"
     },
     {
-     "src": "images/phantasy-star-2-aventures-textuelles/09_menu_jeu.png",
+     "src": "images/phantasy-star-2-aventures-textuelles/10_menu_jeu.png",
      "legende": "Le menu en jeu (START) : sauvegarde effectuée"
     },
     {
-     "src": "images/phantasy-star-2-aventures-textuelles/10_pins.png",
+     "src": "images/phantasy-star-2-aventures-textuelles/11_pins.png",
      "legende": "La page des PIN'S PLAYER TIME"
     }
    ],
@@ -7607,12 +7640,12 @@
     "format": "bps",
     "crc_source": "3D9AD465",
     "taille_source": 262144,
-    "crc_sortie": "F15747E8",
+    "crc_sortie": "E586D412",
     "taille_sortie": 2097152,
-    "taille_patch": 1564627
+    "taille_patch": 1131767
    },
-   "revision": 9,
-   "date_maj": "03/12/2026"
+   "revision": 10,
+   "date_maj": "06/12/2026"
   },
   {
    "ordre": 40,
