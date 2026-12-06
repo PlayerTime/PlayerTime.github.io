@@ -2,7 +2,11 @@
   "id": "phantasy-star-2-aventures-textuelles",
   "titre": "Phantasy Star II – Aventures textuelles",
   "version": "PSTAv28",
-  "menu": "Phantasy Star II Aventures (FR) PSTAv28.bin",
+  "date": "06/12/2026",
   "crc_menu": "E586D412",
-  "recette": "recette.json"
+  "taille_menu": 2097152,
+  "menu": "rom-menu.bin",
+  "recette": "recette.json",
+  "zip": "phantasy-star-2-aventures-textuelles-kit.zip",
+  "taille_zip": 385173
 }

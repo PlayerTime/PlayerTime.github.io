@@ -381,6 +381,7 @@ function panneau(p) {
   }
   if (info.format === 'jeu') return panneauJeu(p, box);
   if (info.format === 'lien') return panneauLien(p, box);
+  if (info.format === 'kit') return panneauKit(p, box);
   const cd = info.format === 'sfcd';
   // Mega CD : un patch par console (le jeu traduit est le même, seul le démarrage change)
   const variantes = cd && Array.isArray(info.variantes) && info.variantes.length > 1 ? info.variantes : null;
@@ -539,6 +540,32 @@ function boutonDon(texte) {
 function encartDon(phrase) {
   if (!lienDon()) return null;
   return el('div', { class: 'encart-don' }, el('p', { text: phrase }), boutonDon('Faire un don'));
+}
+
+// « kit » (ex. Phantasy Star II – Aventures textuelles) : une ROM menu sans jeu de Sega, à compléter avec
+// les ROM du joueur, soit dans l'émulateur du site, soit sur PC avec le kit téléchargé (Assembler.bat)
+function panneauKit(p, box) {
+  const info = p.patch;
+  $('h2', box).textContent = 'Jouer en français';
+  const jouer = el('a', { class: 'bouton bouton-ouvrir', href: BASE + (info.jouer || ('emulateur/?kit=' + p.id)),
+    text: '▶ Jouer dans l’émulateur du site',
+    onclick: () => Stats.evenement('ouverture-kit-' + p.id, 'Kit (émulateur) : ' + p.titre) });
+  const kit = el('a', { class: 'bouton bouton-secondaire', href: info.fichier + '?r=' + p.revision,
+    download: (p.nom_sortie || p.id).replace(/\.bin$/i, '') + ' ' + (p.version || '') + ' - kit.zip',
+    text: `⬇ Télécharger le kit (.zip, ${ko(info.taille_patch)})`,
+    onclick: () => Stats.evenement(cheminCompteur(p), 'Kit : ' + p.titre) });
+  box.append(
+    el('p', { text: 'Ici, pas de patch classique : un kit. La ROM menu, traduite en français, ne contient aucun jeu de Sega. '
+      + 'Tu y ajoutes toi-même tes ROM japonaises, une par une, dans n’importe quel ordre.' }),
+    el('div', { class: 'telechargements' }, jouer),
+    el('p', { class: 'meta-patch', text: 'Dans l’émulateur : choisis tes ROM japonaises, la compilation se fait toute seule sur ton appareil (téléphone ou PC).' }),
+    el('div', { class: 'ligne-bps' },
+      el('p', { text: 'Sur PC, avec ton émulateur ou ta cartouche : télécharge le kit, glisse tes ROM japonaises sur « Assembler.bat » (Python nécessaire), puis lance la ROM obtenue.' }),
+      kit),
+    p.rom_attendue ? el('p', { class: 'attendue', text: `ROM à prévoir : les ROM japonaises (ex. ${p.rom_attendue}).` }) : null,
+    encartDon('C\u2019est gratuit. Si tu veux m\u2019aider à continuer, tu peux faire un don.'),
+    el('p', { class: 'meta-patch', text: `Version ${p.version || ''}${p.date_maj ? ' du ' + p.date_maj : ''}.` }));
+  return box;
 }
 
 // outil en ligne (ex. l'émulateur) : pas de téléchargement, un gros bouton qui l'ouvre

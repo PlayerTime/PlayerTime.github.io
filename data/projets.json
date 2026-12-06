@@ -779,6 +779,223 @@
   {
    "ordre": 10,
    "categorie": "Traductions et améliorations",
+   "titre": "Dyna Brothers",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française du jeu de stratégie préhistorique de CSK et CRI, sorti seulement au Japon : histoire, options, carte, résultats, fins et générique, avec les accents et un nouveau logo.",
+   "couleur": "#5a9a3a",
+   "rom_attendue": "Dyna Brothers (Japan) (Rev 1)",
+   "nom_sortie": "Dyna Brothers (FR).bin",
+   "format": "bps",
+   "version": "DBv01",
+   "date_version": "06/12/2026",
+   "nouveautes": [
+    "Première version de la traduction française complète.",
+    "Nouveau logo DYNA BROTHERS sur l'écran titre.",
+    "Crédit TRADUCTION PLAYER TIME dans le générique de fin."
+   ],
+   "id": "dyna-brothers",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "L'histoire de l'introduction et de la fin du mode Difficile (19 pages)."
+      },
+      {
+       "puce": "Le menu du titre, les options, la carte, l'écran du mot de passe et les résultats de chaque phase."
+      },
+      {
+       "puce": "Les trois fins, les noms des créatures du générique et le message secret."
+      },
+      {
+       "puce": "Le logo du titre redessiné en lettres latines (DYNA BROTHERS), volcan d'origine conservé."
+      },
+      {
+       "puce": "Police française avec les accents (é, è, à, ç...)."
+      },
+      {
+       "puce": "Fonctionne sur toutes les Mega Drive (japonaise, américaine, européenne)."
+      },
+      {
+       "texte": "Les fonctions des membres de l'équipe dans le générique restent en anglais, comme dans le jeu d'origine."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "DBv01 (06/12/2026) : Première version de la traduction française complète ; Nouveau logo DYNA BROTHERS sur l'écran titre ; Crédit TRADUCTION PLAYER TIME dans le générique de fin"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/dyna-brothers/01_titre.png",
+     "legende": "Le nouveau logo et le menu du titre"
+    },
+    {
+     "src": "images/dyna-brothers/02_intro.png",
+     "legende": "L'histoire de la planète Jura en français"
+    },
+    {
+     "src": "images/dyna-brothers/03_options.png",
+     "legende": "L'écran des options"
+    },
+    {
+     "src": "images/dyna-brothers/04_carte.png",
+     "legende": "La carte des créatures (bouton START)"
+    },
+    {
+     "src": "images/dyna-brothers/05_resultats.png",
+     "legende": "Les résultats de fin de phase"
+    },
+    {
+     "src": "images/dyna-brothers/06_code.png",
+     "legende": "L'écran du mot de passe"
+    },
+    {
+     "src": "images/dyna-brothers/07_fin.png",
+     "legende": "Une des fins du jeu"
+    },
+    {
+     "src": "images/dyna-brothers/08_message_secret.png",
+     "legende": "Le message secret après le mode Difficile"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/dyna-brothers.bps",
+    "format": "bps",
+    "crc_source": "360C1B20",
+    "taille_source": 1048576,
+    "crc_sortie": "9E530765",
+    "taille_sortie": 2097152,
+    "taille_patch": 12335
+   },
+   "revision": 1,
+   "date_maj": "06/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Dyna Brothers 2",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française de Dyna Brothers 2 (CRI, 1993), le jeu de stratégie en temps réel avec des dinosaures, resté au Japon. Tout le mode Histoire du Professeur et de ses clones est en français. ROM « world » qui démarre sur toutes les Mega Drive.",
+   "couleur": "#3a9a2a",
+   "rom_attendue": "Dyna Brothers 2 (Japan)",
+   "nom_sortie": "Dyna Brothers 2 (FR).bin",
+   "format": "bps",
+   "version": "DB2v02",
+   "date_version": "06/12/2026",
+   "nouveautes": [
+    "Menu titre en français : EXERCICE, HISTOIRE, ORIGINAL, DUEL, CODE.",
+    "Ordres, conseils et panneau de commandes traduits pendant les parties.",
+    "Options, cartes, Duel personnalisé et écrans de résultats en français."
+   ],
+   "id": "dyna-brothers-2",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traduction faite à partir du japonais. Chaque personnage garde sa façon de parler : Allo et son accent du Sud, Ptéra et ses « gya ! », Namejiro qui zozote, Ninpo le ninja au langage de chevalier."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Tout le mode Histoire : environ 2 800 répliques des scènes entre les niveaux."
+      },
+      {
+       "puce": "L'introduction, la démo et le récit d'ouverture."
+      },
+      {
+       "puce": "Les panneaux d'objectifs des 53 niveaux, avec lettres accentuées."
+      },
+      {
+       "puce": "Le menu titre redessiné, les options, les ordres et les conseils en partie, les écrans de résultats."
+      },
+      {
+       "puce": "Les menus du Mode Duel, les noms des personnages et des cartes."
+      }
+     ]
+    },
+    {
+     "titre": "Pas encore traduit",
+     "blocs": [
+      {
+       "puce": "Le générique de fin et l'écran des codes (titre PASSWORD en anglais)."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "DB2v02 (06/12/2026) : Menu titre en français : EXERCICE, HISTOIRE, ORIGINAL, DUEL, CODE ; Ordres, conseils et panneau de commandes traduits pendant les parties ; Options, cartes, Duel personnalisé et écrans de résultats en français"
+      },
+      {
+       "puce": "DB2v01 (06/12/2026) : Première version : tout le mode Histoire en français (environ 2 800 répliques) ; Intro, récit d'ouverture et objectifs des 53 niveaux traduits, avec accents ; Démarre sur toutes les Mega Drive (japonaise, américaine, européenne)"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/dyna-brothers-2/01_titre.png",
+     "legende": "Le menu titre en français"
+    },
+    {
+     "src": "images/dyna-brothers-2/02_intro.png",
+     "legende": "L'introduction"
+    },
+    {
+     "src": "images/dyna-brothers-2/03_professeur.png",
+     "legende": "Gaugau, le premier clone du Professeur"
+    },
+    {
+     "src": "images/dyna-brothers-2/04_laboratoire.png",
+     "legende": "Au laboratoire du Professeur"
+    },
+    {
+     "src": "images/dyna-brothers-2/05_objectifs.png",
+     "legende": "Le panneau d'objectifs d'un niveau"
+    },
+    {
+     "src": "images/dyna-brothers-2/06_options.png",
+     "legende": "Les options"
+    },
+    {
+     "src": "images/dyna-brothers-2/07_ordres.png",
+     "legende": "En partie : faire pleuvoir sur la prairie"
+    },
+    {
+     "src": "images/dyna-brothers-2/08_carte.png",
+     "legende": "La carte du terrain"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/dyna-brothers-2.bps",
+    "format": "bps",
+    "crc_source": "47E0A64E",
+    "taille_source": 2097152,
+    "crc_sortie": "3F7C392F",
+    "taille_sortie": 4194304,
+    "taille_patch": 293737
+   },
+   "revision": 1,
+   "date_maj": "06/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
    "titre": "Dynamite Headdy",
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
@@ -2274,6 +2491,106 @@
   {
    "ordre": 10,
    "categorie": "Traductions et améliorations",
+   "titre": "Sorcerian",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française complète, depuis le japonais, du jeu de rôle-action de Falcom adapté par Sega : les 10 scénarios exclusifs à la Mega Drive, la ville de Pentawa, les menus et l'introduction, avec une police accentuée.",
+   "couleur": "#c89020",
+   "rom_attendue": "Sorcerian (Japan)",
+   "nom_sortie": "Sorcerian (FR).bin",
+   "format": "bps",
+   "version": "SORv01",
+   "date_version": "06/12/2026",
+   "nouveautes": [
+    "Première version : tout le jeu en français (10 scénarios, ville, menus, introduction).",
+    "Police avec accents et dialogues sur 4 lignes.",
+    "Fonctionne sur toutes les Mega Drive."
+   ],
+   "id": "sorcerian",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Les 10 scénarios de la version Mega Drive, traduits depuis le japonais."
+      },
+      {
+       "puce": "La ville de Pentawa : guilde, magicienne, herboriste, temple, ancien, dojo."
+      },
+      {
+       "puce": "Les menus, la création des personnages (lettres françaises), les métiers, les sorts, le bestiaire et les objets."
+      },
+      {
+       "puce": "L'introduction, et une police française avec accents ; les dialogues passent à 4 lignes."
+      }
+     ]
+    },
+    {
+     "titre": "À savoir",
+     "blocs": [
+      {
+       "texte": "Version de test : merci de signaler sur le Discord tout texte qui dépasse ou qui reste en japonais."
+      },
+      {
+       "texte": "La ROM traduite démarre sur toutes les Mega Drive (japonaise, américaine, européenne), la Mega Drive Mini et la Mega SG."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "SORv01 (06/12/2026) : Première version : tout le jeu en français (10 scénarios, ville, menus, introduction) ; Police avec accents et dialogues sur 4 lignes ; Fonctionne sur toutes les Mega Drive"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/sorcerian/01_titre.png",
+     "legende": "L'écran titre, avec le crédit de la traduction"
+    },
+    {
+     "src": "images/sorcerian/02_intro.png",
+     "legende": "L'introduction en français"
+    },
+    {
+     "src": "images/sorcerian/03_menu.png",
+     "legende": "Le menu de gestion des aventuriers"
+    },
+    {
+     "src": "images/sorcerian/04_scenarios.png",
+     "legende": "Le choix des 10 scénarios et leur présentation"
+    },
+    {
+     "src": "images/sorcerian/05_dialogue.png",
+     "legende": "Les dialogues, en police à chasse variable avec accents"
+    },
+    {
+     "src": "images/sorcerian/06_boutique.png",
+     "legende": "La guilde de Bob, à Pentawa"
+    },
+    {
+     "src": "images/sorcerian/07_fiche.png",
+     "legende": "La fiche d'un personnage"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/sorcerian.bps",
+    "format": "bps",
+    "crc_source": "A143A8C5",
+    "taille_source": 524288,
+    "crc_sortie": "B6437381",
+    "taille_sortie": 1048576,
+    "taille_patch": 153462
+   },
+   "revision": 1,
+   "date_maj": "06/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
    "titre": "Starflight",
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
@@ -2343,6 +2660,7 @@
      ]
     }
    ],
+   "avancement": 85,
    "images": [
     {
      "src": "images/starflight/01_nom_du_capitaine.png",
@@ -7582,7 +7900,7 @@
    "couleur": "#3a5fa8",
    "rom_attendue": "Nei Adventure (Japan) (Sega Meganet)",
    "nom_sortie": "Phantasy Star II Aventures (FR).bin",
-   "format": "bps",
+   "format": "kit",
    "version": "PSTAv28",
    "date_version": "05/12/2026",
    "nouveautes": [
@@ -7721,7 +8039,7 @@
      ]
     }
    ],
-   "avancement": 91,
+   "avancement": 93,
    "images": [
     {
      "src": "images/phantasy-star-2-aventures-textuelles/01_titre_nei.png",
@@ -7769,15 +8087,13 @@
     }
    ],
    "patch": {
-    "fichier": "patchs/phantasy-star-2-aventures-textuelles.bps",
-    "format": "bps",
-    "crc_source": "3D9AD465",
-    "taille_source": 262144,
-    "crc_sortie": "E586D412",
-    "taille_sortie": 2097152,
-    "taille_patch": 1131767
+    "format": "kit",
+    "fichier": "kits/phantasy-star-2-aventures-textuelles/phantasy-star-2-aventures-textuelles-kit.zip",
+    "taille_patch": 385173,
+    "kit": "kits/phantasy-star-2-aventures-textuelles/kit.json",
+    "jouer": "emulateur/?kit=phantasy-star-2-aventures-textuelles"
    },
-   "revision": 10,
+   "revision": 11,
    "date_maj": "06/12/2026"
   },
   {
