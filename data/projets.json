@@ -994,10 +994,10 @@
    "rom_attendue": "Kid Chameleon (USA, Europe)",
    "nom_sortie": "Kid Chameleon (FR).bin",
    "format": "bps",
-   "version": "KCv75",
+   "version": "KCv80",
    "date_version": "06/12/2026",
    "nouveautes": [
-    "Mode debug : on ne reste plus bloqué en sortant de la caméra libre."
+    "Pin's PHOTO-FINISH et ÉCLAIR : objectifs expliqués plus clairement."
    ],
    "id": "kid-chameleon",
    "notes": [
@@ -1075,6 +1075,21 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "KCv80 (06/12/2026) : Pin's PHOTO-FINISH et ÉCLAIR : objectifs expliqués plus clairement"
+      },
+      {
+       "puce": "KCv79 (06/12/2026) : Mode facile : les boss se battent en deux fois moins de coups"
+      },
+      {
+       "puce": "KCv78 (06/12/2026) : Bestiaire : les ennemis vaincus s'inscrivent de nouveau"
+      },
+      {
+       "puce": "KCv77 (06/12/2026) : Pin's MARATHONIEN : il ne se gagne plus par erreur avec le raccourci secret vers Profusion"
+      },
+      {
+       "puce": "KCv76 (06/12/2026) : Bestiaire : un ennemi n'apparaît plus que lorsqu'on l'a vraiment vaincu (plus les rochers qui se cachent tout seuls)"
+      },
       {
        "puce": "KCv75 (06/12/2026) : Mode debug : on ne reste plus bloqué en sortant de la caméra libre"
       },
@@ -1343,11 +1358,11 @@
     "format": "bps",
     "crc_source": "CE36E6CC",
     "taille_source": 1048576,
-    "crc_sortie": "AA034E21",
+    "crc_sortie": "549FC92E",
     "taille_sortie": 2097152,
-    "taille_patch": 104164
+    "taille_patch": 104412
    },
-   "revision": 6,
+   "revision": 7,
    "date_maj": "06/12/2026"
   },
   {
@@ -2255,6 +2270,124 @@
    },
    "revision": 1,
    "date_maj": "24/11/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Starflight",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française du grand space opera d'Electronic Arts : dialogues avec les peuples extraterrestres, messages d'Interstel, journaux de bord et menus de l'astroport. ROM « world » qui démarre sur toutes les Mega Drive.",
+   "couleur": "#c02020",
+   "rom_attendue": "Starflight (USA, Europe) (Rev 1)",
+   "nom_sortie": "Starflight (FR).bin",
+   "format": "bps",
+   "version": "STFv02",
+   "date_version": "06/12/2026",
+   "nouveautes": [
+    "Titres et boutons de l'astroport en français (Opérations, Personnel, Chantier naval, Comptoir).",
+    "Panneau du sas, tableau de bord en vol et menus de communication traduits.",
+    "Menus de l'équipage, des artefacts et de l'analyse des planètes en français."
+   ],
+   "id": "starflight",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traduction faite à partir de la version anglaise. Chaque peuple extraterrestre garde sa façon de parler : les Thrynn sifflent, les Velox massacrent la langue, les Elowan parlent comme dans un vieux grimoire."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Environ 900 textes : conversations avec les extraterrestres, messages d'Interstel, journaux et messages trouvés dans les ruines."
+      },
+      {
+       "puce": "Menus de l'astroport, du vol et de la communication : équipage, ordres, attitudes, artefacts, analyse des planètes."
+      },
+      {
+       "puce": "Images : titres des modules, boutons, panneau du sas et tableau de bord."
+      },
+      {
+       "puce": "Minéraux, créatures, messages de l'équipage, fin du jeu."
+      },
+      {
+       "puce": "Lettres accentuées ajoutées à la police (É È Ê À Ç Ù)."
+      },
+      {
+       "puce": "Crédit Player Time à la fin du générique."
+      }
+     ]
+    },
+    {
+     "titre": "À savoir",
+     "blocs": [
+      {
+       "puce": "Les petits menus du vol utilisent une police du jeu qui n'a pas d'accents : ils sont écrits sans accents."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "STFv02 (06/12/2026) : Titres et boutons de l'astroport en français (Opérations, Personnel, Chantier naval, Comptoir) ; Panneau du sas, tableau de bord en vol et menus de communication traduits ; Menus de l'équipage, des artefacts et de l'analyse des planètes en français"
+      },
+      {
+       "puce": "STFv01 (06/12/2026) : Première version : tous les textes du jeu en français ; Lettres accentuées ajoutées à la police ; Démarre sur toutes les Mega Drive (japonaise, américaine, européenne)"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/starflight/01_nom_du_capitaine.png",
+     "legende": "Écran titre : nom du capitaine et nouvelle partie"
+    },
+    {
+     "src": "images/starflight/02_communication.png",
+     "legende": "Rencontre avec un Mechan : la communication en français"
+    },
+    {
+     "src": "images/starflight/03_operations_message.png",
+     "legende": "Le premier message d'Interstel, aux Opérations"
+    },
+    {
+     "src": "images/starflight/04_chantier_naval.png",
+     "legende": "Le chantier naval, titre et boutons traduits"
+    },
+    {
+     "src": "images/starflight/05_equipage_en_vol.png",
+     "legende": "Les ordres à l'équipage en vol"
+    },
+    {
+     "src": "images/starflight/06_personnel.png",
+     "legende": "La fiche d'un membre d'équipage"
+    },
+    {
+     "src": "images/starflight/07_comptoir.png",
+     "legende": "Le comptoir et ses minéraux"
+    },
+    {
+     "src": "images/starflight/08_sas.png",
+     "legende": "Le panneau du sas de l'astroport"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/starflight.bps",
+    "format": "bps",
+    "crc_source": "1217DBEA",
+    "taille_source": 1048576,
+    "crc_sortie": "F473B6FD",
+    "taille_sortie": 2097152,
+    "taille_patch": 110737
+   },
+   "revision": 1,
+   "date_maj": "06/12/2026"
   },
   {
    "ordre": 10,

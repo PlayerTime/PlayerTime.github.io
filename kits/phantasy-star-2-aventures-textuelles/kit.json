@@ -1,0 +1,8 @@
+{
+  "id": "phantasy-star-2-aventures-textuelles",
+  "titre": "Phantasy Star II – Aventures textuelles",
+  "version": "PSTAv28",
+  "menu": "Phantasy Star II Aventures (FR) PSTAv28.bin",
+  "crc_menu": "E586D412",
+  "recette": "recette.json"
+}

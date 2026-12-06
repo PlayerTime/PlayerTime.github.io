@@ -4,12 +4,13 @@
 // dernière ROM gardée sur l'appareil, sauvegardes d'état, mode appli (PWA, hors ligne).
 
 import BlastemSDK, { BLASTEM_CONTROLS } from './blastem/blastem.sdk.js';
+import * as PSTA from './kit-psta.js';
 
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '1.4';
-const DATE_APPLI = '29/11/2026';
+export const VERSION_APPLI = '1.5';
+const DATE_APPLI = '06/12/2026';
 const OWNER = 'menu';
 
 // ------------------------------------------------------------------ réglages
@@ -275,6 +276,237 @@ async function preparerDisque(entrees) {
 function ressembleAPisteCD(o) {
   const t = (a) => String.fromCharCode(...o.subarray(a, a + 14));
   return t(0) === 'SEGADISCSYSTEM' || t(0x10) === 'SEGADISCSYSTEM';
+}
+
+// ------------------------------------------------------------------ kit Phantasy Star II – Aventures textuelles
+// La traduction n'est pas un patch mais un kit : une ROM menu (sans jeu de Sega) + une recette
+// pour y ajouter chaque aventure à partir des ROM japonaises du joueur (kit-psta.js, traduction
+// fidèle de outils/assembler.py). Le site décrit le kit dans kits/<id>/kit.json.
+const KIT = {
+  id: 'phantasy-star-2-aventures-textuelles',
+  titre: 'Phantasy Star II – Aventures textuelles',
+  // nom fixe : la sauvegarde de la cartouche (SRAM) reste la même quand on ajoute une aventure
+  nomJeu: 'Phantasy Star II Aventures (FR).bin',
+};
+const kitUrl = (f) => '../kits/' + KIT.id + '/' + f;
+let kitDossier = null, kitInfoSite = null, kitRecette = null;
+
+async function kitDossierOPFS() {
+  if (!kitDossier) kitDossier = await (await dossierAppli()).getDirectoryHandle('kit-psta', { create: true });
+  return kitDossier;
+}
+async function kitLire(nom) {
+  try { return new Uint8Array(await (await (await (await kitDossierOPFS()).getFileHandle(nom)).getFile()).arrayBuffer()); }
+  catch { return null; }
+}
+async function kitEcrire(nom, octets) { await ecrireFichier(await kitDossierOPFS(), nom, octets); }
+async function kitLireJSON(nom) {
+  const o = await kitLire(nom);
+  try { return o ? JSON.parse(new TextDecoder().decode(o)) : null; } catch { return null; }
+}
+async function kitEcrireJSON(nom, obj) { await kitEcrire(nom, new TextEncoder().encode(JSON.stringify(obj))); }
+
+// Ce que le site propose (kit.json), et la recette (gardée sur l'appareil pour le hors-ligne)
+async function kitChargerSite() {
+  if (!kitInfoSite) {
+    try {
+      const r = await fetch(kitUrl('kit.json'), { cache: 'no-cache' });
+      if (r.ok) kitInfoSite = await r.json();
+    } catch { /* hors ligne */ }
+  }
+  return kitInfoSite;
+}
+async function kitChargerRecette() {
+  if (kitRecette) return kitRecette;
+  const info = await kitChargerSite();
+  const locale = await kitLireJSON('recette.json');
+  const localeInfo = await kitLireJSON('info.json');
+  // on reprend la recette du site si elle a changé (nouvelle version du kit)
+  if (info && (!locale || localeInfo?.versionRecette !== info.version)) {
+    try {
+      const r = await fetch(kitUrl(info.recette || 'recette.json'), { cache: 'no-cache' });
+      if (r.ok) {
+        const texte = await r.text();
+        kitRecette = JSON.parse(texte);
+        await kitEcrire('recette.json', new TextEncoder().encode(texte));
+        await kitEcrireJSON('info.json', { ...(localeInfo || {}), versionRecette: info.version });
+        return kitRecette;
+      }
+    } catch { /* on garde la recette locale */ }
+  }
+  kitRecette = locale;
+  return kitRecette;
+}
+
+async function kitEtat() {
+  const rec = await kitChargerRecette();
+  const info = (await kitLireJSON('info.json')) || {};
+  const menu = await kitLire('menu.bin');
+  const rom = (await kitLire('assemblee.bin')) || menu;
+  const pres = rom && rec ? PSTA.presentes(rom, rec) : [];
+  return { rec, info, menu, rom, pres };
+}
+
+async function kitAfficher() {
+  const { rec, info, menu, rom, pres } = await kitEtat();
+  const site = await kitChargerSite();
+  const etat = $('#kit-menu-etat'), btn = $('#btn-kit-menu');
+  if (menu) {
+    etat.textContent = 'ROM menu ✔ ' + (info.versionMenu || '');
+    const maj = site && site.crc_menu && info.crcMenu && site.crc_menu !== info.crcMenu;
+    btn.hidden = !maj;
+    if (maj) btn.textContent = '⬇ Mettre à jour la ROM menu (' + site.version + ')';
+  } else {
+    etat.textContent = 'ROM menu : pas encore chargée';
+    btn.hidden = false;
+    btn.textContent = site ? '⬇ Télécharger la ROM menu (' + site.version + ', 2 Mo)' : '⬇ Télécharger la ROM menu';
+  }
+  const ordre = rec?.ordre || Object.keys(PSTA.HEROS);
+  $('#kit-aventures').replaceChildren(...ordre.map((g) => {
+    const li = document.createElement('li');
+    const ok = pres.includes(g);
+    li.className = ok ? 'ok' : '';
+    li.textContent = (ok ? '✔ ' : '') + PSTA.HEROS[g];
+    li.title = ok ? 'L\'aventure de ' + PSTA.HEROS[g] + ' est présente' : 'Manquante : il faut « ' + g + ' Adventure »';
+    return li;
+  }));
+  $('#kit-complet').hidden = !(rom && rec && pres.length === 8 && PSTA.crc32(rom) === rec.crc_complete);
+  $('#btn-kit-jouer').disabled = !rom;
+  if (menu && !pres.length) kitMessage('Ajoute au moins une ROM japonaise (manquantes : ' + ordre.map((g) => PSTA.HEROS[g]).join(', ') + ').');
+  else if (pres.length && pres.length < 8) kitMessage('Aventures présentes : ' + pres.map((g) => PSTA.HEROS[g]).join(', ') + ' (' + pres.length + ' sur 8). Manquantes : ' + ordre.filter((g) => !pres.includes(g)).map((g) => PSTA.HEROS[g]).join(', ') + '.');
+  else if (pres.length === 8) kitMessage('Les 8 aventures sont présentes.', 'ok');
+}
+function kitMessage(texte, type = '') {
+  const m = $('#kit-message');
+  m.textContent = texte;
+  m.className = 'message ' + type;
+}
+function kitProgres(texte, part) {
+  $('#kit-progres').hidden = texte === null;
+  if (texte === null) return;
+  $('#kit-texte').textContent = texte;
+  $('#kit-barre').style.width = Math.round((part || 0) * 100) + '%';
+}
+
+// ROM menu téléchargée depuis le site
+async function kitTelechargerMenu() {
+  const site = await kitChargerSite();
+  if (!site) throw new Error('Impossible de joindre le site pour télécharger la ROM menu (connexion internet ?).');
+  const rep = await fetch(kitUrl(site.menu), { cache: 'no-cache' });
+  if (!rep.ok) throw new Error('ROM menu introuvable sur le site (' + rep.status + ').');
+  const total = Number(rep.headers.get('content-length')) || 2097152;
+  const lecteur = rep.body.getReader();
+  const morceaux = [];
+  let recu = 0;
+  for (;;) {
+    const { done, value } = await lecteur.read();
+    if (done) break;
+    morceaux.push(value);
+    recu += value.length;
+    kitProgres('Téléchargement de la ROM menu… ' + (recu / 1048576).toFixed(1) + ' / ' + (total / 1048576).toFixed(1) + ' Mo', recu / total);
+  }
+  const menu = new Uint8Array(await new Blob(morceaux).arrayBuffer());
+  await kitRecevoirMenu(menu, site.version);
+}
+
+// Une ROM menu (téléchargée ou choisie) : on la garde et on refait la compilation avec les ROM japonaises déjà données
+async function kitRecevoirMenu(menu, version) {
+  const rec = await kitChargerRecette();
+  if (!rec) throw new Error('Recette du kit introuvable (connexion internet ?).');
+  if (PSTA.identifier(menu, rec)?.type !== 'fr') throw new Error('Ce fichier n\'est pas la ROM menu de Phantasy Star II – Aventures textuelles.');
+  const info = (await kitLireJSON('info.json')) || {};
+  const crc = PSTA.crc32(menu);
+  await kitEcrire('menu.bin', menu);
+  await kitEcrireJSON('info.json', { ...info, versionMenu: version || info.versionMenu || '', crcMenu: crc });
+  await kitAssembler(true);
+}
+
+// Fichiers donnés par le joueur : ROM japonaises (et éventuellement la ROM menu)
+async function kitAjouterFichiers(fichiers) {
+  const rec = await kitChargerRecette();
+  if (!rec) throw new Error('Recette du kit introuvable : ouvre l\'émulateur une fois avec une connexion internet.');
+  let entrees = [];
+  for (const f of fichiers) {
+    const o = new Uint8Array(await f.arrayBuffer());
+    if (estZip(o)) {
+      for (const e of await listerZip(o)) if (/\.(bin|md|gen|smd)$/i.test(e.nom)) entrees.push({ nom: e.nom, octets: await e.extraire() });
+    } else entrees.push({ nom: f.name, octets: o });
+  }
+  const refusees = [], ajoutees = [];
+  for (const { nom, octets } of entrees) {
+    const id = PSTA.identifier(octets, rec);
+    if (!id) { refusees.push(nom); continue; }
+    if (id.type === 'fr') { await kitRecevoirMenu(octets, (nom.match(/PSTAv\d+/i) || [])[0]); continue; }
+    await kitEcrire('jp-' + id.aventure + '.bin', id.octets.slice());
+    ajoutees.push(id.aventure);
+  }
+  if (ajoutees.length) await kitAssembler(false, ajoutees);
+  else await kitAfficher();
+  // le refus s'affiche en dernier, pour ne pas être effacé par le résumé
+  if (refusees.length) {
+    kitMessage('ROM inconnue, refusée : ' + refusees.join(', ') + '. Il faut une des 8 ROM japonaises attendues (Amia, Shilka, Kinds, Anne, Huey, Eusis, Rudger ou Nei Adventure).' +
+      (ajoutees.length ? ' Ajoutée(s) : ' + ajoutees.map((g) => PSTA.HEROS[g]).join(', ') + '.' : ''), 'erreur');
+  }
+}
+
+// Assemblage : à partir de la ROM déjà assemblée (ou de la ROM menu), on ajoute les aventures nouvelles.
+// toutRefaire : nouvelle ROM menu -> on repart d'elle avec toutes les ROM japonaises gardées.
+async function kitAssembler(toutRefaire, nouvelles = []) {
+  const rec = await kitChargerRecette();
+  const menu = await kitLire('menu.bin');
+  if (!menu) {
+    await kitAfficher();
+    if (nouvelles.length) kitMessage('ROM japonaise gardée (' + nouvelles.map((g) => PSTA.HEROS[g]).join(', ') + '). Il manque encore la ROM menu : touche « Télécharger la ROM menu ».', 'erreur');
+    return;
+  }
+  let rom = toutRefaire ? null : await kitLire('assemblee.bin');
+  let aFaire;
+  if (!rom) {
+    rom = menu.slice();
+    aFaire = [];
+    for (const g of rec.ordre) if (await kitLire('jp-' + g + '.bin')) aFaire.push(g);
+  } else {
+    const deja = PSTA.presentes(rom, rec);
+    aFaire = rec.ordre.filter((g) => nouvelles.includes(g) && !deja.includes(g));
+  }
+  for (let i = 0; i < aFaire.length; i++) {
+    const g = aFaire[i];
+    const src = await kitLire('jp-' + g + '.bin');
+    kitProgres('Ajout de L\'aventure de ' + PSTA.HEROS[g] + '… (' + (i + 1) + ' sur ' + aFaire.length + ', quelques secondes)', 0);
+    await PSTA.ajouter(rom, g, src, rec, (p) => kitProgres('Ajout de L\'aventure de ' + PSTA.HEROS[g] + '… (' + (i + 1) + ' sur ' + aFaire.length + ', quelques secondes)', p));
+  }
+  PSTA.somme(rom);
+  await kitEcrire('assemblee.bin', rom);
+  kitProgres(null);
+  await kitAfficher();
+}
+
+async function kitJouer() {
+  const { info, rom } = await kitEtat();
+  if (!rom) throw new Error('ROM menu manquante : touche « Télécharger la ROM menu ».');
+  await lancer(rom.slice(), KIT.nomJeu, KIT.titre + ' (FR)', { version: info.versionMenu || '' });
+}
+
+function brancherKit() {
+  const garde = (f) => async (...a) => { try { await f(...a); } catch (e) { kitProgres(null); kitMessage(e.message, 'erreur'); } };
+  $('#btn-kit-psta').addEventListener('click', garde(async () => {
+    const p = $('#kit-psta');
+    p.hidden = !p.hidden;
+    if (!p.hidden) { await kitAfficher(); p.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
+  }));
+  $('#btn-kit-menu').addEventListener('click', garde(kitTelechargerMenu));
+  $('#fichier-kit').addEventListener('change', garde(async (e) => {
+    const f = [...e.target.files];
+    e.target.value = '';
+    if (f.length) await kitAjouterFichiers(f);
+  }));
+  $('#btn-kit-jouer').addEventListener('click', garde(kitJouer));
+}
+// Depuis « Choisir une ROM… » : une ROM du kit (japonaise ou menu) est envoyée au kit
+async function estFichierDuKit(octets) {
+  if (octets.length > 0x300000) return false;
+  const rec = await kitChargerRecette();
+  return !!(rec && PSTA.identifier(octets, rec));
 }
 
 // ------------------------------------------------------------------ traductions du site
@@ -574,6 +806,18 @@ async function depuisFichiers(fichiers) {
       const contenu = await listerZip(await entrees[0].lire());
       if (contenu.some((e) => /\.(cue|iso|chd)$/i.test(e.nom))) {
         entrees = contenu.map((e) => ({ nom: e.nom, taille: e.taille, lire: e.extraire }));
+      }
+    }
+    // ROM du kit Phantasy Star II – Aventures textuelles (japonaises ou ROM menu) ?
+    if (!entrees.some((e) => /\.(cue|iso|chd)$/i.test(e.nom)) && entrees.every((e) => e.taille < 0x300000)) {
+      const lues = await Promise.all(entrees.map((e) => e.lire()));
+      const duKit = await Promise.all(lues.map(estFichierDuKit));
+      if (duKit.some(Boolean)) {
+        message('');
+        $('#kit-psta').hidden = false;
+        $('#kit-psta').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        await kitAjouterFichiers(entrees.map((e, i) => ({ name: e.nom, arrayBuffer: async () => lues[i].buffer.slice(lues[i].byteOffset, lues[i].byteOffset + lues[i].byteLength) })));
+        return;
       }
     }
     // Mega CD ?
@@ -1194,6 +1438,7 @@ async function demarrer() {
   brancherManette();
   brancherPlacement();
   brancherClavier();
+  brancherKit();
   appliquerDisposition();
   brancherInstallation();
 
@@ -1240,7 +1485,12 @@ async function demarrer() {
 
   // Venu de la page d'une traduction : emulateur/?patch=ristar
   const idPatch = new URLSearchParams(location.search).get('patch');
-  if (idPatch) {
+  // la page de Phantasy Star II – Aventures textuelles ouvre le kit (emulateur/?patch=… ou ?kit=…)
+  const idKit = new URLSearchParams(location.search).get('kit') || idPatch;
+  if (idKit === KIT.id) {
+    $('#kit-psta').hidden = false;
+    kitAfficher().catch(() => {});
+  } else if (idPatch) {
     const p = (await chargerCatalogue()).find((x) => x.id === idPatch);
     if (p) {
       patchDemande = p;

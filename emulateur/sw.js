@@ -1,11 +1,11 @@
 // Garde l'émulateur sur le téléphone : après la première visite, il marche hors ligne.
 // Changer VERSION à chaque mise à jour (et VERSION_APPLI dans emu.js) des fichiers pour que les téléphones la récupèrent.
-const VERSION = 'pt-emu-15';
+const VERSION = 'pt-emu-16';
 const FICHIERS = [
   './', 'index.html', 'emu.css', 'emu.js', 'manifest.webmanifest', 'licences.html',
   'icone-192.png', 'icone-512.png', 'icone-maskable.png', 'icone-apple.png',
   'blastem/blastem.sdk.js', 'blastem/blastem.controls.js', 'blastem/blastem.options.js',
-  'blastem/blastem.video.js', 'blastem/engine-specs.js', 'blastem/blastem.js', 'blastem/blastem-pt.js',
+  'blastem/blastem.video.js', 'blastem/engine-specs.js', 'blastem/blastem.js', 'blastem/blastem-pt.js', 'kit-psta.js',
   'blastem/blastem.wasm.gz',
 ];
 self.addEventListener('install', (e) => {
@@ -22,7 +22,7 @@ self.addEventListener('fetch', (e) => {
   const racineSite = new URL('../', self.registration.scope).pathname;
   // Liste des traductions, patchs, jeux gratuits et vignettes du site : on prend la version en ligne, et on garde une copie
   // pour pouvoir encore patcher et reconnaître les jeux sans connexion.
-  if (url.pathname === racineSite + 'data/projets.json' || url.pathname.startsWith(racineSite + 'patchs/')
+  if (url.pathname === racineSite + 'data/projets.json' || url.pathname.startsWith(racineSite + 'patchs/') || url.pathname.startsWith(racineSite + 'kits/')
       || url.pathname === racineSite + 'emulateur/jeux-gratuits.json' || url.pathname.startsWith(racineSite + 'images/')) {
     e.respondWith(
       fetch(e.request).then((r) => {

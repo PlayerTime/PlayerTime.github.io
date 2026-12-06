@@ -295,3 +295,13 @@ body.placement #barre-jeu, body.placement #diag { display: none; }
 .touche-clavier.attente { background: var(--cadre); color: #1a1430; }
 /* sur un téléphone (doigt, sans souris), pas de réglage du clavier */
 @media (hover: none) and (pointer: coarse) { .bloc-clavier { display: none; } }
+
+/* ---------- Kit Phantasy Star II – Aventures textuelles ---------- */
+#kit-psta { display: grid; gap: 8px; }
+#kit-psta .bouton.petit { width: 100%; }
+.kit-ligne { margin: 0; text-align: center; font-size: .9rem; }
+.kit-aventures { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.kit-aventures li { text-align: center; font-size: .8rem; padding: 4px 2px; border-radius: 4px; border: 1px solid #e8c46a44; color: var(--texte-doux); }
+.kit-aventures li.ok { border-color: var(--ok); color: var(--ok); }
+.kit-complet { margin: 0; text-align: center; color: var(--ok); font-size: .9rem; }
+#kit-psta .message { margin: 0; }

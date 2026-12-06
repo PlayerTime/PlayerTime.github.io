@@ -68,6 +68,25 @@
       <button type="button" class="bouton bouton-or" id="btn-url"></button>
     </div>
 
+    <div class="bloc">
+      <button type="button" class="bouton" id="btn-kit-psta">📦 Phantasy Star II – Aventures textuelles (FR)<small>Les 8 aventures en français, à assembler avec tes ROM japonaises</small></button>
+    </div>
+
+    <div id="kit-psta" class="bloc encart" hidden>
+      <p class="titre-encart">Phantasy Star II – Aventures textuelles (FR)</p>
+      <p class="aide">La traduction est livrée sans aucun jeu de Sega : ajoute tes ROM japonaises (Amia, Shilka, Kinds, Anne, Huey, Eusis, Rudger, Nei Adventure). Elles sont assemblées ici, sur ton appareil, et rien n'est envoyé. Tu peux en ajouter d'autres plus tard, ta sauvegarde est gardée.</p>
+      <p id="kit-menu-etat" class="kit-ligne"></p>
+      <button type="button" class="bouton petit" id="btn-kit-menu" hidden></button>
+      <ul id="kit-aventures" class="kit-aventures"></ul>
+      <p id="kit-complet" class="kit-complet" hidden>✔ Compilation complète vérifiée, identique à la version Player Time</p>
+      <div id="kit-progres" class="coeur" hidden><div class="barre"><div id="kit-barre"></div></div><p id="kit-texte"></p></div>
+      <label class="bouton petit">Ajouter mes ROM japonaises…
+        <input type="file" id="fichier-kit" multiple accept=".bin,.md,.gen,.smd,.zip,application/octet-stream,application/zip" hidden>
+      </label>
+      <button type="button" class="bouton bouton-or" id="btn-kit-jouer" disabled>▶ Jouer</button>
+      <p id="kit-message" class="message" role="status"></p>
+    </div>
+
     <div id="reprendre" class="bloc" hidden>
       <button type="button" class="bouton bouton-or" id="btn-reprendre"></button>
     </div>
@@ -219,6 +238,6 @@
   </div>
 </section>
 
-<script type="module" src="emu.js?v=1.4"></script>
+<script type="module" src="emu.js?v=1.5"></script>
 </body>
 </html>
