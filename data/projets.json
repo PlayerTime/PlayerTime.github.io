@@ -2854,11 +2854,12 @@
    "rom_attendue": "Starflight (USA, Europe) (Rev 1)",
    "nom_sortie": "Starflight (FR).bin",
    "format": "bps",
-   "version": "STFv03",
-   "date_version": "06/12/2026",
+   "version": "STFv04",
+   "date_version": "07/12/2026",
    "nouveautes": [
-    "Nouveau mode debug : sur le menu du titre, tenir START et appuyer sur A.",
-    "En mode debug : carburant illimité, 999 999 UM sur le compte, vaisseau sans dégâts."
+    "Les longues lignes de texte n'effacent plus la bordure des fenêtres.",
+    "« OÙ » s'affiche correctement (il apparaissait en « OI » rouge aux Opérations).",
+    "Fiche du personnel : la race et le type s'affichent correctement."
    ],
    "id": "starflight",
    "notes": [
@@ -2907,6 +2908,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "STFv04 (07/12/2026) : Les longues lignes de texte n'effacent plus la bordure des fenêtres ; « OÙ » s'affiche correctement (il apparaissait en « OI » rouge aux Opérations) ; Fiche du personnel : la race et le type s'affichent correctement"
+      },
       {
        "puce": "STFv03 (06/12/2026) : Nouveau mode debug : sur le menu du titre, tenir START et appuyer sur A ; En mode debug : carburant illimité, 999 999 UM sur le compte, vaisseau sans dégâts"
       },
@@ -2959,11 +2963,11 @@
     "format": "bps",
     "crc_source": "1217DBEA",
     "taille_source": 1048576,
-    "crc_sortie": "9B467C79",
+    "crc_sortie": "E8FDB1EB",
     "taille_sortie": 2097152,
-    "taille_patch": 110928
+    "taille_patch": 110924
    },
-   "revision": 2,
+   "revision": 3,
    "date_maj": "07/12/2026"
   },
   {
