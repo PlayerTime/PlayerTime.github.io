@@ -37,6 +37,16 @@
         <h2 class="titre-section">Jeux d'autres créateurs</h2>
         <div id="liste-autres" class="cartes"></div>
       </div>
+      <h2 class="titre-section">Traductions à compléter avec tes ROM</h2>
+      <div class="cartes">
+        <div class="carte carte-kit">
+          <div>
+            <h3>Phantasy Star II – Aventures textuelles (FR)</h3>
+            <p class="infos">par Player Time · les 8 aventures en français, assemblées avec tes ROM japonaises</p>
+            <div class="actions"><button type="button" class="bouton bouton-or" id="btn-kit-psta">Ouvrir</button></div>
+          </div>
+        </div>
+      </div>
       <p class="aide">Pour les jeux du commerce : utilise ta propre cartouche copiée avec un lecteur USB, ou les compilations officielles de Sega.</p>
     </div>
 
@@ -68,12 +78,8 @@
       <button type="button" class="bouton bouton-or" id="btn-url"></button>
     </div>
 
-    <div class="bloc">
-      <button type="button" class="bouton" id="btn-kit-psta">📦 Phantasy Star II – Aventures textuelles (FR)<small>Les 8 aventures en français, à assembler avec tes ROM japonaises</small></button>
-    </div>
-
     <div id="kit-psta" class="bloc encart" hidden>
-      <p class="titre-encart">Phantasy Star II – Aventures textuelles (FR)</p>
+      <p class="titre-encart">Phantasy Star II – Aventures textuelles (FR) <button type="button" class="fermer-kit" id="btn-kit-fermer" aria-label="Fermer">✕</button></p>
       <p class="aide">La traduction est livrée sans aucun jeu de Sega : ajoute tes ROM japonaises (Amia, Shilka, Kinds, Anne, Huey, Eusis, Rudger, Nei Adventure). Elles sont assemblées ici, sur ton appareil, et rien n'est envoyé. Tu peux en ajouter d'autres plus tard, ta sauvegarde est gardée.</p>
       <p id="kit-menu-etat" class="kit-ligne"></p>
       <button type="button" class="bouton petit" id="btn-kit-menu" hidden></button>
@@ -238,6 +244,6 @@
   </div>
 </section>
 
-<script type="module" src="emu.js?v=1.5"></script>
+<script type="module" src="emu.js?v=1.6"></script>
 </body>
 </html>

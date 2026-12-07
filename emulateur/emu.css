@@ -82,13 +82,17 @@ h1 { margin: 0; font-size: 1.6rem; color: var(--cadre); text-align: center; lett
   position: fixed; inset: 0;
   background: #000;
   display: grid;
-  grid-template-rows: auto 1fr;
+  /* minmax(0, …) : la zone suit l'écran, jamais la taille de l'image d'avant (sinon, en passant
+     du paysage au portrait, l'image restait en taille paysage et débordait sur le côté) */
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
   touch-action: none;
   user-select: none; -webkit-user-select: none;
 }
 #ecran {
   position: relative;
   width: 100%;
+  min-width: 0; min-height: 0;
   aspect-ratio: 4 / 3;
   max-height: 62vh;
   margin-top: env(safe-area-inset-top);
@@ -173,7 +177,7 @@ body:not(.six) .rang-xyz, body:not(.six) #b-mode { display: none; }
 /* Paysage : l'image au centre, la manette par-dessus sur les côtés */
 @media (orientation: landscape) {
   :root { --t: calc(var(--tr, 1) * .85); }
-  #jeu { grid-template-rows: 1fr; }
+  #jeu { grid-template-rows: minmax(0, 1fr); }
   #ecran { grid-area: 1 / 1; width: 100%; height: 100%; max-height: none; aspect-ratio: auto; margin: 0; }
   #manette { grid-area: 1 / 1; pointer-events: none; }
   #manette .croix, #manette .boutons, #manette .pilule { pointer-events: auto; }
@@ -305,3 +309,5 @@ body.placement #barre-jeu, body.placement #diag { display: none; }
 .kit-aventures li.ok { border-color: var(--ok); color: var(--ok); }
 .kit-complet { margin: 0; text-align: center; color: var(--ok); font-size: .9rem; }
 #kit-psta .message { margin: 0; }
+.carte-kit { grid-template-columns: 1fr; }
+.fermer-kit { float: right; font: inherit; background: none; border: 0; color: var(--cadre); cursor: pointer; padding: 0 4px; }

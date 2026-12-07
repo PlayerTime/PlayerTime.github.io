@@ -9,8 +9,8 @@ import * as PSTA from './kit-psta.js';
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '1.5';
-const DATE_APPLI = '06/12/2026';
+export const VERSION_APPLI = '1.6';
+const DATE_APPLI = '07/12/2026';
 const OWNER = 'menu';
 
 // ------------------------------------------------------------------ réglages
@@ -489,11 +489,16 @@ async function kitJouer() {
 
 function brancherKit() {
   const garde = (f) => async (...a) => { try { await f(...a); } catch (e) { kitProgres(null); kitMessage(e.message, 'erreur'); } };
+  // Le panneau n'est pas affiché en permanence : il s'ouvre depuis « Jeux gratuits », depuis la
+  // page du jeu sur le site, ou quand on choisit une ROM de Phantasy Star II – Aventures textuelles.
   $('#btn-kit-psta').addEventListener('click', garde(async () => {
+    choisirOnglet('jouer');
     const p = $('#kit-psta');
-    p.hidden = !p.hidden;
-    if (!p.hidden) { await kitAfficher(); p.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
+    p.hidden = false;
+    await kitAfficher();
+    p.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }));
+  $('#btn-kit-fermer').addEventListener('click', () => { $('#kit-psta').hidden = true; });
   $('#btn-kit-menu').addEventListener('click', garde(kitTelechargerMenu));
   $('#fichier-kit').addEventListener('change', garde(async (e) => {
     const f = [...e.target.files];
