@@ -709,6 +709,7 @@
      ]
     }
    ],
+   "avancement": 85,
    "images": [
     {
      "src": "images/battle-golfer-yui/01_titre.png",
@@ -965,6 +966,7 @@
      ]
     }
    ],
+   "avancement": 91,
    "images": [
     {
      "src": "images/dyna-brothers/01_titre.png",
@@ -1080,6 +1082,7 @@
      ]
     }
    ],
+   "avancement": 85,
    "images": [
     {
      "src": "images/dyna-brothers-2/01_titre.png",
@@ -1344,10 +1347,10 @@
    "rom_attendue": "Kid Chameleon (USA, Europe)",
    "nom_sortie": "Kid Chameleon (FR).bin",
    "format": "bps",
-   "version": "KCv80",
-   "date_version": "06/12/2026",
+   "version": "KCv90",
+   "date_version": "10/12/2026",
    "nouveautes": [
-    "Pin's PHOTO-FINISH et ÉCLAIR : objectifs expliqués plus clairement."
+    "Présentation : START arrive directement sur la silhouette de la transformation, sans flash blanc."
    ],
    "id": "kid-chameleon",
    "notes": [
@@ -1425,6 +1428,36 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "KCv90 (10/12/2026) : Présentation : START arrive directement sur la silhouette de la transformation, sans flash blanc"
+      },
+      {
+       "puce": "KCv89 (10/12/2026) : Présentation : START montre directement la transformation du héros avant l'écran titre ; Les 3 présentations du jeu changent à chaque allumage"
+      },
+      {
+       "puce": "KCv88 (10/12/2026) : Présentation : passer l'histoire avec START montre maintenant la transformation du héros avant l'écran titre"
+      },
+      {
+       "puce": "KCv87 (10/12/2026) : Correction : la démo de l'écran titre n'efface plus votre sauvegarde (elle pouvait vous remettre en mode normal sur un autre niveau)"
+      },
+      {
+       "puce": "KCv86 (10/12/2026) : Le compteur à côté de REPRENDRE compte maintenant les GAME OVER (99 au plus)"
+      },
+      {
+       "puce": "KCv85 (10/12/2026) : Après un GAME OVER, REPRENDRE redonne les vies et les reprises d'un début de partie ; Le nombre de morts de la partie s'affiche à côté de REPRENDRE (99 au plus)"
+      },
+      {
+       "puce": "KCv84 (10/12/2026) : Pin's CARTOGRAPHE : il faut maintenant 100 % au total de la carte (tous les niveaux et toutes les flèches) ; Carte : le pourcentage total peut vraiment atteindre 100 %"
+      },
+      {
+       "puce": "KCv83 (10/12/2026) : Options : le réglage de vitesse (jeu normal ou rapide) et la disposition des touches sont enregistrés et retrouvés à chaque partie"
+      },
+      {
+       "puce": "KCv82 (10/12/2026) : Carte : le niveau en cours a sa propre couleur, seul le curseur clignote ; Carte : pourcentage de découverte de la carte affichée et pourcentage total du jeu"
+      },
+      {
+       "puce": "KCv81 (10/12/2026) : Carte : le curseur suit les flèches, on atteint plus facilement chaque niveau (Ailleurs 8 depuis L'Île du Seigneur Lion par exemple)"
+      },
       {
        "puce": "KCv80 (06/12/2026) : Pin's PHOTO-FINISH et ÉCLAIR : objectifs expliqués plus clairement"
       },
@@ -1708,12 +1741,12 @@
     "format": "bps",
     "crc_source": "CE36E6CC",
     "taille_source": 1048576,
-    "crc_sortie": "549FC92E",
+    "crc_sortie": "CA275576",
     "taille_sortie": 2097152,
-    "taille_patch": 104412
+    "taille_patch": 106314
    },
-   "revision": 7,
-   "date_maj": "06/12/2026"
+   "revision": 8,
+   "date_maj": "11/12/2026"
   },
   {
    "ordre": 10,
@@ -2633,12 +2666,11 @@
    "rom_attendue": "Slam Dunk - Shikyou Gekitotsu! (Japan)",
    "nom_sortie": "Slam Dunk (FR).bin",
    "format": "bps",
-   "version": "SDv03",
-   "date_version": "07/12/2026",
+   "version": "SDv04",
+   "date_version": "10/12/2026",
    "nouveautes": [
-    "Générique de fin en français, avec le crédit de la traduction",
-    "Fiches des joueurs de l'introduction traduites",
-    "Ligne de copyright de l'écran titre en lettres latines"
+    "Mode debug : A + START sur l'écran titre, puis choix du chapitre avec GAUCHE / DROITE",
+    "Abréviations des statistiques en français (Tir, 3pt, LF, Reb...)"
    ],
    "id": "slam-dunk",
    "notes": [
@@ -2666,16 +2698,19 @@
      ]
     },
     {
-     "titre": "Encore en japonais",
+     "titre": "Bonus",
      "blocs": [
       {
-       "texte": "Il ne reste que des détails : les panneaux et enseignes des décors, et l'abréviation anglaise des statistiques (Sho, Reb...)."
+       "texte": "Mode debug : sur l'écran titre, maintenir A et appuyer sur START (« DEBUGMODE ON »), puis choisir le chapitre avec GAUCHE / DROITE sur l'écran du titre de chapitre."
       }
      ]
     },
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SDv04 (10/12/2026) : Mode debug : A + START sur l'écran titre, puis choix du chapitre avec GAUCHE / DROITE ; Abréviations des statistiques en français (Tir, 3pt, LF, Reb...)"
+      },
       {
        "puce": "SDv03 (07/12/2026) : Générique de fin en français, avec le crédit de la traduction ; Fiches des joueurs de l'introduction traduites ; Ligne de copyright de l'écran titre en lettres latines"
       },
@@ -2688,6 +2723,7 @@
      ]
     }
    ],
+   "avancement": 92,
    "images": [
     {
      "src": "images/slam-dunk/01_titre.png",
@@ -2718,15 +2754,7 @@
      "legende": "La fiche d'un joueur"
     },
     {
-     "src": "images/slam-dunk/08_match.png",
-     "legende": "La barre d'état du match"
-    },
-    {
-     "src": "images/slam-dunk/09_mot_de_passe.png",
-     "legende": "Une grille latine pour les mots de passe"
-    },
-    {
-     "src": "images/slam-dunk/10_generique.png",
+     "src": "images/slam-dunk/08_generique.png",
      "legende": "Le générique de fin, avec le crédit de la traduction"
     }
    ],
@@ -2735,12 +2763,12 @@
     "format": "bps",
     "crc_source": "CDF5678F",
     "taille_source": 2097152,
-    "crc_sortie": "0EAF9153",
+    "crc_sortie": "9176EB58",
     "taille_sortie": 2097152,
-    "taille_patch": 97440
+    "taille_patch": 97428
    },
-   "revision": 1,
-   "date_maj": "07/12/2026"
+   "revision": 2,
+   "date_maj": "11/12/2026"
   },
   {
    "ordre": 10,
@@ -2800,6 +2828,7 @@
      ]
     }
    ],
+   "avancement": 88,
    "images": [
     {
      "src": "images/sorcerian/01_titre.png",
@@ -2923,7 +2952,7 @@
      ]
     }
    ],
-   "avancement": 85,
+   "avancement": 90,
    "images": [
     {
      "src": "images/starflight/01_nom_du_capitaine.png",
@@ -3329,15 +3358,18 @@
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
    "statut": "Version de test",
-   "resume": "Traduction française du jeu de combat à quatre de Treasure (1994), resté au Japon : « Yu Yu Hakusho - La Bataille des Démons ». Logo, menus, commandes, répliques de victoire et textes des combats en français, avec une nouvelle police accentuée. ROM « world » qui démarre sur toutes les Mega Drive.",
+   "resume": "Traduction française du jeu de combat à quatre de Treasure (1994), resté au Japon : « Yu Yu Hakusho - La Bataille des Démons ». Logo, menus, écrans de sélection, commandes, répliques de victoire, textes des combats et générique de fin en français, avec une nouvelle police accentuée. ROM « world » qui démarre sur toutes les Mega Drive.",
    "couleur": "#2a6ad0",
    "rom_attendue": "Yuu Yuu Hakusho - Makyou Toitsusen (Japan)",
    "nom_sortie": "Yu Yu Hakusho (FR).bin",
    "format": "bps",
-   "version": "YYHv02",
-   "date_version": "07/12/2026",
+   "version": "YYHv03",
+   "date_version": "10/12/2026",
    "nouveautes": [
-    "Nouveau logo en français sur l'écran titre : YU☆YU☆HAKUSHO - La Bataille des Démons."
+    "Mode debug caché : A + START sur le menu du titre.",
+    "Écrans des inscriptions, du choix des équipes et du choix des combattants en français.",
+    "Jauges PV / EN et CHAMPION sur le tableau du tournoi.",
+    "Rangs de fin de Survie (SUPRÊME, INVINCIBLE...) et générique de fin en français, avec le crédit de la traduction."
    ],
    "id": "yu-yu-hakusho",
    "notes": [
@@ -3359,13 +3391,19 @@
        "puce": "Tous les menus : modes de jeu, match libre, tournoi, options, palmarès."
       },
       {
+       "puce": "Les écrans des inscriptions, du choix des équipes et du choix des combattants."
+      },
+      {
        "puce": "Les trois pages de commandes et coups spéciaux."
       },
       {
        "puce": "Les 44 répliques de victoire des 11 personnages."
       },
       {
-       "puce": "Les textes des combats : VS, COMBAT, ALLEZ, noms, arènes, tours du tournoi."
+       "puce": "Les textes des combats : VS, COMBAT, ALLEZ, jauges PV / EN, noms, arènes, tableau du tournoi."
+      },
+      {
+       "puce": "Les rangs de fin de Survie et tout le générique de fin."
       },
       {
        "puce": "Démarre sur toutes les Mega Drive (japonaise, américaine, européenne)."
@@ -3373,19 +3411,19 @@
      ]
     },
     {
-     "titre": "Pas encore traduit",
+     "titre": "Bonus",
      "blocs": [
       {
-       "puce": "L'écran des inscriptions (ENTRY) et l'en-tête du choix des personnages."
-      },
-      {
-       "puce": "Les petits kanji des jauges et le générique de fin."
+       "puce": "Mode debug des développeurs : tenir A et appuyer sur START sur le menu du titre (« DEBUGMODE ON »). Option Debug, mode Handicap, compte à rebours du CONTINUER figé."
       }
      ]
     },
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "YYHv03 (10/12/2026) : Mode debug caché : A + START sur le menu du titre ; Écrans des inscriptions, du choix des équipes et du choix des combattants en français ; Jauges PV / EN et CHAMPION sur le tableau du tournoi ; Rangs de fin de Survie (SUPRÊME, INVINCIBLE...) et générique de fin en français, avec le crédit de la traduction"
+      },
       {
        "puce": "YYHv02 (07/12/2026) : Nouveau logo en français sur l'écran titre : YU☆YU☆HAKUSHO - La Bataille des Démons"
       },
@@ -3395,38 +3433,39 @@
      ]
     }
    ],
+   "avancement": 88,
    "images": [
     {
      "src": "images/yu-yu-hakusho/01_titre.png",
      "legende": "Le nouveau logo et le menu du titre"
     },
     {
-     "src": "images/yu-yu-hakusho/02_mode.png",
-     "legende": "Le choix du mode de jeu"
+     "src": "images/yu-yu-hakusho/02_inscriptions.png",
+     "legende": "L'écran des inscriptions"
     },
     {
-     "src": "images/yu-yu-hakusho/03_vs.png",
-     "legende": "Yusuke contre Itsuki"
+     "src": "images/yu-yu-hakusho/03_combattants.png",
+     "legende": "Le choix des combattants"
     },
     {
      "src": "images/yu-yu-hakusho/04_combat.png",
-     "legende": "COMBAT ! au début du duel"
+     "legende": "COMBAT ! avec les jauges PV / EN"
     },
     {
-     "src": "images/yu-yu-hakusho/05_allez.png",
-     "legende": "ALLEZ !"
-    },
-    {
-     "src": "images/yu-yu-hakusho/06_commandes.png",
-     "legende": "Les commandes expliquées en français"
-    },
-    {
-     "src": "images/yu-yu-hakusho/07_options.png",
-     "legende": "Les options"
-    },
-    {
-     "src": "images/yu-yu-hakusho/08_tournoi.png",
+     "src": "images/yu-yu-hakusho/05_tournoi.png",
      "legende": "Le tableau du tournoi"
+    },
+    {
+     "src": "images/yu-yu-hakusho/06_rang.png",
+     "legende": "Un rang de fin de Survie"
+    },
+    {
+     "src": "images/yu-yu-hakusho/07_generique.png",
+     "legende": "Le générique de fin"
+    },
+    {
+     "src": "images/yu-yu-hakusho/08_fin.png",
+     "legende": "Le crédit de la traduction"
     }
    ],
    "patch": {
@@ -3434,12 +3473,12 @@
     "format": "bps",
     "crc_source": "71CEAC6F",
     "taille_source": 3145728,
-    "crc_sortie": "32BA1FC6",
+    "crc_sortie": "C27C2850",
     "taille_sortie": 4194304,
-    "taille_patch": 62586
+    "taille_patch": 181354
    },
-   "revision": 1,
-   "date_maj": "07/12/2026"
+   "revision": 2,
+   "date_maj": "11/12/2026"
   },
   {
    "ordre": 11,
