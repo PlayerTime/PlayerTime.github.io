@@ -1347,10 +1347,10 @@
    "rom_attendue": "Kid Chameleon (USA, Europe)",
    "nom_sortie": "Kid Chameleon (FR).bin",
    "format": "bps",
-   "version": "KCv90",
-   "date_version": "10/12/2026",
+   "version": "KCv94",
+   "date_version": "11/12/2026",
    "nouveautes": [
-    "Présentation : START arrive directement sur la silhouette de la transformation, sans flash blanc."
+    "Menu de pause : la ligne BESTIAIRE revient, et ECRAN TITRE s'ajoute en plus."
    ],
    "id": "kid-chameleon",
    "notes": [
@@ -1399,7 +1399,7 @@
        "puce": "Le petit carré du curseur des menus de l'écran titre est de retour."
       },
       {
-       "puce": "PIN'S PLAYER TIME : 31 succès à décrocher (écran titre ou menu de pause), avec 2 niveaux secrets à la clé."
+       "puce": "PIN'S PLAYER TIME : 36 succès à décrocher (écran titre ou menu de pause), avec 2 niveaux secrets à la clé."
       },
       {
        "puce": "BESTIAIRE : une fiche par ennemi et par couleur (73), avec le nombre de coups pour le battre, les mondes où on le croise et ses couleurs, et l'ennemi lui-même à sa vraie taille."
@@ -1428,6 +1428,18 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "KCv94 (11/12/2026) : Menu de pause : la ligne BESTIAIRE revient, et ECRAN TITRE s'ajoute en plus"
+      },
+      {
+       "puce": "KCv93 (11/12/2026) : Nouveau pin's ZOOLOGISTE : remplir tout le bestiaire. Le bestiaire s'ouvre depuis sa ligne dans la page PIN'S ; Menu de pause : nouvelle ligne ECRAN TITRE, avec confirmation"
+      },
+      {
+       "puce": "KCv92 (11/12/2026) : Pin's : ÉCONOME retiré ; les pin's du Time Attack passent juste avant CHAPEAU !, qui les demande maintenant aussi ; Les pin's déjà obtenus sont gardés"
+      },
+      {
+       "puce": "KCv91 (11/12/2026) : Carte : changer de niveau depuis la carte affiche maintenant l'écran du titre du niveau"
+      },
       {
        "puce": "KCv90 (10/12/2026) : Présentation : START arrive directement sur la silhouette de la transformation, sans flash blanc"
       },
@@ -1741,11 +1753,11 @@
     "format": "bps",
     "crc_source": "CE36E6CC",
     "taille_source": 1048576,
-    "crc_sortie": "CA275576",
+    "crc_sortie": "EEA0D16D",
     "taille_sortie": 2097152,
-    "taille_patch": 106314
+    "taille_patch": 106876
    },
-   "revision": 8,
+   "revision": 9,
    "date_maj": "11/12/2026"
   },
   {
@@ -2666,11 +2678,10 @@
    "rom_attendue": "Slam Dunk - Shikyou Gekitotsu! (Japan)",
    "nom_sortie": "Slam Dunk (FR).bin",
    "format": "bps",
-   "version": "SDv04",
-   "date_version": "10/12/2026",
+   "version": "SDv05",
+   "date_version": "11/12/2026",
    "nouveautes": [
-    "Mode debug : A + START sur l'écran titre, puis choix du chapitre avec GAUCHE / DROITE",
-    "Abréviations des statistiques en français (Tir, 3pt, LF, Reb...)"
+    "Dialogues : la dernière phrase de chaque réplique attend le bouton, on a le temps de tout lire"
    ],
    "id": "slam-dunk",
    "notes": [
@@ -2708,6 +2719,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SDv05 (11/12/2026) : Dialogues : la dernière phrase de chaque réplique attend le bouton, on a le temps de tout lire"
+      },
       {
        "puce": "SDv04 (10/12/2026) : Mode debug : A + START sur l'écran titre, puis choix du chapitre avec GAUCHE / DROITE ; Abréviations des statistiques en français (Tir, 3pt, LF, Reb...)"
       },
@@ -2763,11 +2777,11 @@
     "format": "bps",
     "crc_source": "CDF5678F",
     "taille_source": 2097152,
-    "crc_sortie": "9176EB58",
+    "crc_sortie": "7A636BCA",
     "taille_sortie": 2097152,
-    "taille_patch": 97428
+    "taille_patch": 97568
    },
-   "revision": 2,
+   "revision": 3,
    "date_maj": "11/12/2026"
   },
   {
