@@ -1347,10 +1347,12 @@
    "rom_attendue": "Kid Chameleon (USA, Europe)",
    "nom_sortie": "Kid Chameleon (FR).bin",
    "format": "bps",
-   "version": "KCv94",
-   "date_version": "11/12/2026",
+   "version": "KCv113",
+   "date_version": "12/12/2026",
    "nouveautes": [
-    "Menu de pause : la ligne BESTIAIRE revient, et ECRAN TITRE s'ajoute en plus."
+    "Pin's du Time Attack : OR MONDE 1 à 4 demandent 6, 8, 6 et 2 médailles d'or dans le monde (le boss compte, sans être obligatoire).",
+    "Le pin's TOUT EN ARGENT est retiré (35 pin's).",
+    "Aucun pin's ne se gagne en mode debug."
    ],
    "id": "kid-chameleon",
    "notes": [
@@ -1399,10 +1401,10 @@
        "puce": "Le petit carré du curseur des menus de l'écran titre est de retour."
       },
       {
-       "puce": "PIN'S PLAYER TIME : 36 succès à décrocher (écran titre ou menu de pause), avec 2 niveaux secrets à la clé."
+       "puce": "PIN'S PLAYER TIME : 35 succès à décrocher (écran titre ou menu de pause), avec 2 niveaux secrets à la clé."
       },
       {
-       "puce": "BESTIAIRE : une fiche par ennemi et par couleur (73), avec le nombre de coups pour le battre, les mondes où on le croise et ses couleurs, et l'ennemi lui-même à sa vraie taille."
+       "puce": "BESTIAIRE : une fiche par ennemi et par couleur (72), avec le nombre de coups pour le battre, les mondes où on le croise et ses couleurs, et l'ennemi lui-même à sa vraie taille."
       }
      ]
     },
@@ -1428,6 +1430,63 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "KCv113 (12/12/2026) : Pin's du Time Attack : OR MONDE 1 à 4 demandent 6, 8, 6 et 2 médailles d'or dans le monde (le boss compte, sans être obligatoire) ; Le pin's TOUT EN ARGENT est retiré (35 pin's) ; Aucun pin's ne se gagne en mode debug"
+      },
+      {
+       "puce": "KCv112 (12/12/2026) : Pin's du Time Attack : ils se débloquent aussi en ouvrant la carte du Time Attack, avec les médailles déjà gagnées"
+      },
+      {
+       "puce": "KCv111 (12/12/2026) : Pin's du Time Attack : les niveaux de boss ne comptent plus"
+      },
+      {
+       "puce": "KCv110 (12/12/2026) : Time Attack : l'argent se gagne avec 5 secondes de plus que l'or, le bronze avec 10 secondes de plus"
+      },
+      {
+       "puce": "KCv109 (12/12/2026) : Pin's du Time Attack : la médaille d'argent suffit (ARGENT MONDE 1 à 4, TOUT EN ARGENT)"
+      },
+      {
+       "puce": "KCv108 (12/12/2026) : Time Attack : les médailles comptent les secondes comme le jeu d'origine (« or en 0:19 » = jusqu'à 0:19.99 au chrono)"
+      },
+      {
+       "puce": "KCv107 (12/12/2026) : Bestiaire : les gouttes sont bien enregistrées quand on les bat"
+      },
+      {
+       "puce": "KCv106 (12/12/2026) : Bestiaire : les boss sont montrés avec leurs yeux verts (une tête entière, le haut du visage pour Heady Metal) ; Bestiaire : la goutte jaune s'appelle maintenant goutte orange"
+      },
+      {
+       "puce": "KCv105 (12/12/2026) : Bestiaire : la foreuse est montrée entière, avec ses deux mèches ; Bestiaire : la goutte « rouge » s'appelle maintenant goutte jaune, sa vraie couleur, et les gouttes sont enregistrées quand on les bat"
+      },
+      {
+       "puce": "KCv104 (11/12/2026) : Bestiaire : le robot est montré entier, avec ses jambes"
+      },
+      {
+       "puce": "KCv103 (11/12/2026) : Bestiaire : le boutefeu est classé selon la couleur qu'il a vraiment en jeu ; la fiche « azur », qui n'existait pas, est retirée (72 fiches) ; Les fiches déjà remplies sont gardées"
+      },
+      {
+       "puce": "KCv102 (11/12/2026) : Bestiaire : la boue et le tank sont montrés entiers, et non plus abîmés comme après un coup"
+      },
+      {
+       "puce": "KCv101 (11/12/2026) : Bestiaire : la boue est bien enregistrée quand on la détruit ; Bestiaire : un ennemi ne peut plus être rangé dans la mauvaise fiche (ex. le tank)"
+      },
+      {
+       "puce": "KCv100 (11/12/2026) : Bestiaire : les « toupies » s'appellent maintenant JUMEAU VERT et JUMEAU JAUNE"
+      },
+      {
+       "puce": "KCv99 (11/12/2026) : Carte : même avec une sauvegarde d'état d'une ancienne version, la flèche prise est bien marquée"
+      },
+      {
+       "puce": "KCv98 (11/12/2026) : Carte : les flèches prises après avoir rechargé une sauvegarde d'état sont bien marquées"
+      },
+      {
+       "puce": "KCv97 (11/12/2026) : Carte : changer de niveau garde le bonus de points de vie d'Iron Knight"
+      },
+      {
+       "puce": "KCv96 (11/12/2026) : Boss : un compteur affiche l'énergie qui reste à chaque tête"
+      },
+      {
+       "puce": "KCv95 (11/12/2026) : Correction : après ÉCRAN TITRE, une nouvelle partie recommence bien au premier niveau"
+      },
       {
        "puce": "KCv94 (11/12/2026) : Menu de pause : la ligne BESTIAIRE revient, et ECRAN TITRE s'ajoute en plus"
       },
@@ -1753,12 +1812,12 @@
     "format": "bps",
     "crc_source": "CE36E6CC",
     "taille_source": 1048576,
-    "crc_sortie": "EEA0D16D",
+    "crc_sortie": "5B213C5F",
     "taille_sortie": 2097152,
-    "taille_patch": 106876
+    "taille_patch": 109580
    },
-   "revision": 9,
-   "date_maj": "11/12/2026"
+   "revision": 10,
+   "date_maj": "12/12/2026"
   },
   {
    "ordre": 10,
