@@ -1347,12 +1347,10 @@
    "rom_attendue": "Kid Chameleon (USA, Europe)",
    "nom_sortie": "Kid Chameleon (FR).bin",
    "format": "bps",
-   "version": "KCv113",
-   "date_version": "12/12/2026",
+   "version": "KCv131",
+   "date_version": "13/12/2026",
    "nouveautes": [
-    "Pin's du Time Attack : OR MONDE 1 à 4 demandent 6, 8, 6 et 2 médailles d'or dans le monde (le boss compte, sans être obligatoire).",
-    "Le pin's TOUT EN ARGENT est retiré (35 pin's).",
-    "Aucun pin's ne se gagne en mode debug."
+    "Player Time Secret II : le drapeau de fin est un peu plus bas."
    ],
    "id": "kid-chameleon",
    "notes": [
@@ -1430,6 +1428,60 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "KCv131 (13/12/2026) : Player Time Secret II : le drapeau de fin est un peu plus bas"
+      },
+      {
+       "puce": "KCv130 (13/12/2026) : Player Time Secret II : le drapeau de fin est un peu plus haut, il faut sauter pour l'attraper"
+      },
+      {
+       "puce": "KCv129 (13/12/2026) : Player Time Secret II : le drapeau de fin a changé de place, à toi de le trouver tout en haut !"
+      },
+      {
+       "puce": "KCv128 (13/12/2026) : Les pin's des niveaux secrets Player Time se gagnent aussi quand le mode debug était activé avant de les lancer"
+      },
+      {
+       "puce": "KCv127 (13/12/2026) : Les niveaux secrets Player Time commencent avec 99 vies"
+      },
+      {
+       "puce": "KCv126 (13/12/2026) : Costumes Player Time : les masques à ramasser ne sortent plus tout noirs, et les couleurs pendant la transformation sont corrigées"
+      },
+      {
+       "puce": "KCv125 (13/12/2026) : Player Time Secret I : le drapeau de la banque est de nouveau accessible"
+      },
+      {
+       "puce": "KCv124 (13/12/2026) : Costumes Player Time : les masques à ramasser dans les niveaux ont aussi les nouvelles couleurs"
+      },
+      {
+       "puce": "KCv123 (13/12/2026) : Player Time Secret I : les murs autour du drapeau sont de retour, à toi de trouver le chemin !"
+      },
+      {
+       "puce": "KCv122 (13/12/2026) : Costumes Player Time : les couleurs du costume apparaissent dès qu'on prend un masque, pendant toute l'animation de transformation"
+      },
+      {
+       "puce": "KCv121 (13/12/2026) : Les niveaux secrets se jouent toujours en mode normal, même lancés depuis une partie en mode facile : pas de choix de masque ni de niveau pendant ces niveaux ; Kid commence toujours les niveaux secrets sans masque"
+      },
+      {
+       "puce": "KCv120 (13/12/2026) : Dans les niveaux secrets Player Time, Kid porte déjà les costumes Player Time : un avant-goût du bonus que l'on débloque pour tout le jeu en les terminant"
+      },
+      {
+       "puce": "KCv119 (13/12/2026) : Nouveau bonus caché : les costumes Player Time ! Après avoir fini les niveaux secrets, chaque forme du Kid peut prendre les couleurs d'un héros de film (Terminator, Flash, RoboCop, Dark Vador, Jason...) ; Les costumes se mettent ou se retirent sur la page PIN'S (ligne PLAYER TIME II, bouton A), et le choix reste dans la sauvegarde ; L'écran de fin des niveaux secrets explique le bonus et fait entendre la voix « Player Time »"
+      },
+      {
+       "puce": "KCv118 (13/12/2026) : L'écran de fin des niveaux secrets affiche le logo Player Time avec le message de remerciement"
+      },
+      {
+       "puce": "KCv117 (13/12/2026) : Player Time Secret I : le drapeau est enfin accessible (à l'entrée de la banque), il mène à Player Time Secret II"
+      },
+      {
+       "puce": "KCv116 (13/12/2026) : Niveaux Player Time Secret : toujours joués comme une partie normale (même depuis le Time Attack), mode debug coupé, minuteur à 9:59"
+      },
+      {
+       "puce": "KCv115 (13/12/2026) : Time Attack : le masque de départ se choisit dans la page d'échange des masques, gratuite, avec les masques prévus pour le niveau"
+      },
+      {
+       "puce": "KCv114 (12/12/2026) : Time Attack : on choisit son masque de départ parmi ceux qu'on a normalement en arrivant dans le niveau (ou sans masque) ; Recommencer le niveau repart avec le même masque"
+      },
       {
        "puce": "KCv113 (12/12/2026) : Pin's du Time Attack : OR MONDE 1 à 4 demandent 6, 8, 6 et 2 médailles d'or dans le monde (le boss compte, sans être obligatoire) ; Le pin's TOUT EN ARGENT est retiré (35 pin's) ; Aucun pin's ne se gagne en mode debug"
       },
@@ -1812,12 +1864,12 @@
     "format": "bps",
     "crc_source": "CE36E6CC",
     "taille_source": 1048576,
-    "crc_sortie": "5B213C5F",
+    "crc_sortie": "59C48F0F",
     "taille_sortie": 2097152,
-    "taille_patch": 109580
+    "taille_patch": 124065
    },
-   "revision": 10,
-   "date_maj": "12/12/2026"
+   "revision": 11,
+   "date_maj": "13/12/2026"
   },
   {
    "ordre": 10,
@@ -5196,422 +5248,6 @@
   {
    "ordre": 20,
    "categorie": "Traductions et améliorations",
-   "titre": "Shining Force Résurrection",
-   "sous_titre": "Traduction française et version enrichie",
-   "plateforme": "Mega Drive",
-   "statut": "En cours",
-   "resume": "Shining Force entièrement traduit depuis le japonais, enrichi avec le contenu de la version GBA (Resurrection of the Dark Dragon) et les mécaniques de Shining Force II : nouveaux héros, cartes de Mawlock, combats, magies, Défis et New Game+. ROM de 3 Mo compatible avec une Mega Drive officielle.",
-   "couleur": "#c8902a",
-   "rom_attendue": "Shining Force (USA)",
-   "nom_sortie": "Shining Force Resurrection (FR).bin",
-   "format": "bps",
-   "version": "SFRv80",
-   "date_version": "25/11/2026",
-   "nouveautes": [
-    "Code de triche : A+START pendant la présentation, puis START en combat pour gagner tout de suite ; les héros en combat gagnent 5 niveaux."
-   ],
-   "id": "shining-force-resurrection",
-   "notes": [
-    {
-     "titre": "",
-     "blocs": [
-      {
-       "texte": "Shining Force Résurrection reprend toute la traduction française de Shining Force (textes retraduits depuis la version japonaise, noms japonais des personnages et des lieux, menus et graphismes en français) et y ajoute le contenu et les mécaniques du remake GBA « Resurrection of the Dark Dragon » et de Shining Force II."
-      },
-      {
-       "texte": "Le patch s'applique à la ROM américaine (USA) ; la ROM obtenue fait 3 Mo et fonctionne sur une Mega Drive officielle."
-      }
-     ]
-    },
-    {
-     "titre": "Ce qui est traduit",
-     "blocs": [
-      {
-       "puce": "Tous les dialogues, retraduits depuis le japonais, avec les noms japonais (personnages, lieux, magies)."
-      },
-      {
-       "puce": "Menus, objets, classes, ennemis et magies en français, lettres accentuées dans les polices."
-      },
-      {
-       "puce": "Écran titre, cartons de chapitre, mot FIN et générique de fin en français."
-      }
-     ]
-    },
-    {
-     "titre": "Contenu de la version GBA",
-     "blocs": [
-      {
-       "puce": "Zuika, Narsha et Mawlock ; les 55 cartes de Mawlock et leurs modes (Effet, Copie, Mouvement, Résurrection)."
-      },
-      {
-       "puce": "127 objets (armes tueuses, masses, anneaux), statistiques des héros et des ennemis de la GBA, 10 nouveaux ennemis."
-      },
-      {
-       "puce": "Les combats ajoutés (Désert, Port, Sanctuaire), les épilogues, l'amitié et les histoires des héros au QG, les bonus de victoire."
-      },
-      {
-       "puce": "Magies NOVA et ÉLAN, cris des boss, musique des héros promus."
-      },
-      {
-       "puce": "Les scènes propres à la GBA jouées sur la carte : arrivée de Narsha à la chute d'Elliott, scènes du château de Runefaust."
-      }
-     ]
-    },
-    {
-     "titre": "Mécaniques de Shining Force II",
-     "blocs": [
-      {
-       "puce": "Contre-attaques, esquive, promotions spéciales, fée démoniaque."
-      },
-      {
-       "puce": "Combats et déplacements plus rapides, scènes de combat de SF2, marche en diagonale hors combat."
-      },
-      {
-       "puce": "Magies de SF2 (RAFALE, DRAIN, KATON, RAIJIN et les invocations DAO, APOLLO, NEPTUN, ATLAS) et 13 objets de SF2."
-      },
-      {
-       "puce": "Liste des membres et fiche de statut comme dans SF2."
-      }
-     ]
-    },
-    {
-     "titre": "En plus",
-     "blocs": [
-      {
-       "puce": "Difficulté au choix (Normal, Difficile, Expert, Infernal), New Game+, combat des boss et Défis pour une partie finie."
-      },
-      {
-       "puce": "Nouveaux dessins (sprites, portraits, décors), eau et feu animés."
-      },
-      {
-       "puce": "Menu de test de combat sur l'écran titre : A+B+C+START."
-      },
-      {
-       "puce": "Mode 2 joueurs : héros contre ennemis, chaque joueur sa manette (code pendant la présentation)."
-      }
-     ]
-    },
-    {
-     "titre": "Historique des versions",
-     "blocs": [
-      {
-       "puce": "SFRv80 (25/11/2026) : Code de triche : A+START pendant la présentation, puis START en combat pour gagner tout de suite ; les héros en combat gagnent 5 niveaux"
-      },
-      {
-       "puce": "SFRv79 (04/11/2026) : Début du jeu : plus de plantage (écran noir) quand Lowe s'en va"
-      },
-      {
-       "puce": "SFRv78 (01/11/2026) : Maître moine : l'arme est déséquipée à la promotion ; Éditeur des héros : magies du Théurge modifiables"
-      },
-      {
-       "puce": "SFRv77 (01/11/2026) : Cartes d'amitié du chapitre 1 : données au QG après les deux premiers combats"
-      },
-      {
-       "puce": "SFRv76 (01/11/2026) : QG : les histoires commencent après deux combats et peuvent être réécoutées ; Éditeur des combats : réglage des bonus de victoire (tours, objet ou or)"
-      },
-      {
-       "puce": "SFRv75 (01/11/2026) : Modes Expert et Infernal : les ennemis se mettent d'abord en formation, puis attaquent ensemble"
-      },
-      {
-       "puce": "SFRv74 (01/11/2026) : Modes Expert et Infernal : les ennemis ne réfléchissent plus de longues secondes avant de jouer"
-      },
-      {
-       "puce": "SFRv73 (01/11/2026) : Les scènes qui se lancent en marchant (le roi à Guardiana...) se déclenchent aussi en tenant la manette"
-      },
-      {
-       "puce": "SFRv72 (01/11/2026) : Hache tambour : couleurs d'origine remises"
-      },
-      {
-       "puce": "SFRv71 (01/11/2026) : Nouvelles icônes pour plusieurs bagues ; Éditeur d'objets : les armes montrent leur vrai dessin de combat, et l'enregistrement n'abîme plus la ROM"
-      },
-      {
-       "puce": "SFRv70 (01/11/2026) : Correction : le jeu se figeait quand un combattant esquivait un coup (par exemple pendant la contre-attaque d'un Nain) ; Correction : après un tir à distance, l'archer reprend sa pose de repos au lieu de garder l'arc tendu"
-      },
-      {
-       "puce": "SFRv69 (01/11/2026) : Combats du port et du sanctuaire (épilogues de Narsha) : nouvelles cartes redessinées ; Combat du désert : Narsha commence au pied de l'autel, comme dans la version GBA"
-      },
-      {
-       "puce": "SFRv68 (01/11/2026) : Combat du désert (épilogue de Narsha) : nouvelle carte redessinée, plus fidèle à la version GBA ; Les ennemis de ce combat sont remis à leur place GBA : le Mage noir et ses gardes sur l'autel, les autres au pied des pyramides"
-      },
-      {
-       "puce": "SFRv67 (30/10/2026) : Les scènes du jeu reçoivent les répliques de la version GBA : Narsha sur le navire avec Max et Mae, les héros face à Kain, Mishaela, Ramladu et Darksol, Narsha et le sage Mahato ; Avant Dark Dragon, chaque membre de l'équipe dit sa réplique de la GBA ; Épilogues de Narsha perdus : Zuika ou Mawlock vient la sauver, comme sur GBA ; Au QG, Narsha, Zuika et Mawlock ont une réplique différente selon la période du voyage"
-      },
-      {
-       "puce": "SFRv66 (30/10/2026) : À la chute d'Elliott, Narsha, Zuika et Mawlock arrivent sur la carte et parlent avec lui, Anri et Max avant de rejoindre la Force (scène de la version GBA) ; Cinq scènes du château de Runefaust ajoutées au début des chapitres 2 à 6 : Ramladu, Darksol, Balbazak, Kain, Mishaela et Mahato"
-      },
-      {
-       "puce": "SFRv65 (29/10/2026) : Mode 2 joueurs : chaque ennemi ne peut être choisi qu'une seule fois par le joueur 2"
-      },
-      {
-       "puce": "SFRv64 (29/10/2026) : Nouveau mode 2 joueurs : haut, bas, gauche, droite puis A+START pendant la présentation ; Le joueur 1 choisit le champ de bataille et jusqu'à 12 héros niveau 20 promus avec leur meilleure arme ; Le joueur 2 choisit jusqu'à 12 ennemis, chacun avec le profil exact d'un héros (Kain = Max, Mage noir = Tao...), et les joue à la manette 2"
-      },
-      {
-       "puce": "SFRv63 (24/10/2026) : Décors des cartes redessinés (arbres, herbe, fleurs, remparts, toits du château) ; L'eau et le feu des cartes bougent aussi quand on se promène, plus seulement en combat"
-      },
-      {
-       "puce": "SFRv62 (24/10/2026) : Menu de test de combat : choix de la bague de chaque héros"
-      },
-      {
-       "puce": "SFRv61 (24/10/2026) : Menu de test de combat : choix de l'arme de chaque héros parmi celles qu'il peut équiper"
-      },
-      {
-       "puce": "SFRv60 (24/10/2026) : TRÉPAS : la Mort rit au moment où elle apparaît, comme dans la version GBA"
-      },
-      {
-       "puce": "SFRv59 (24/10/2026) : Nouveau mode des cartes de Mawlock, Résurrection : un héros tombé revient au combat là où il est tombé, en échange de PM"
-      },
-      {
-       "puce": "SFRv58 (24/10/2026) : Menu des cartes de Mawlock en combat comme sur GBA : on choisit le mode puis la carte, une carte jouée reste retournée, un cadre explique l'effet"
-      },
-      {
-       "puce": "SFRv57 (24/10/2026) : La carte jouée par Mawlock s'affiche en grand pendant la scène de combat, comme sur GBA"
-      },
-      {
-       "puce": "SFRv56 (24/10/2026) : Corrigé : le souffle d'un ennemi à distance bloquait le jeu ; le héros devenait invisible quand un ennemi l'attaquait de loin ; NOVA 4 et ÉLAN : l'écran blanchit comme sur GBA"
-      },
-      {
-       "puce": "SFRv55 (24/10/2026) : NOVA a une animation différente à chaque niveau (version GBA) ; ÉGIDE et ÉLAN s'affichent devant le héros"
-      },
-      {
-       "puce": "SFRv54 (24/10/2026) : Dieux invoqués comme dans Shining Force II : le héros sort de l'écran, le dieu frappe, puis le héros revient"
-      },
-      {
-       "puce": "SFRv53 (24/10/2026) : Corrigé : des scènes de combat restaient bloquées sur un écran noir face à certains ennemis"
-      },
-      {
-       "puce": "SFRv52 (24/10/2026) : Les scènes qui attendent le héros sur une case (Lowe au début du jeu) ne sont plus ratées en marchant vite ou en diagonale"
-      },
-      {
-       "puce": "SFRv51 (24/10/2026) : Marche en diagonale corrigée : le décor ne se casse plus après deux pas en diagonale"
-      },
-      {
-       "puce": "SFRv50 (24/10/2026) : Marche en diagonale hors combat, comme dans Shining Force II : le héros glisse le long des murs au lieu de buter sur les coins"
-      },
-      {
-       "puce": "SFRv49 (23/10/2026) : Musique des héros promus mieux équilibrée"
-      },
-      {
-       "puce": "SFRv48 (23/10/2026) : Amitié de la version GBA : points d'amitié gagnés en combat, histoires des héros racontées au QG et cartes d'amitié données à Mawlock"
-      },
-      {
-       "puce": "SFRv47 (22/10/2026) : Menu de test de combat : on peut tester un combat avec les règles des Défis"
-      },
-      {
-       "puce": "SFRv46 (22/10/2026) : Défis pour une partie finie : 4e nuage chez Simone, combats rejoués avec des ennemis plus forts, comme dans Shining Force II ; Les objets des coffres et des bonus de victoire vont au premier membre qui a de la place"
-      },
-      {
-       "puce": "SFRv45 (21/10/2026) : Les prêtres promus avec la Boule d'ardeur deviennent Maîtres moines (Lowe et Torasu, avec leurs couleurs)"
-      },
-      {
-       "puce": "SFRv44 (21/10/2026) : Menu de test de combat sur l'écran titre (A+B+C+START) : combat, héros, niveaux, difficulté, New Game+ et cartes de Mawlock"
-      },
-      {
-       "puce": "SFRv43 (19/10/2026) : Théurge : magies d'invocation (DAO, APOLLO, NEPTUN, ATLAS), comme le Sorcier de Shining Force II"
-      },
-      {
-       "puce": "SFRv42 (19/10/2026) : Musique des héros promus de la version GBA dans les scènes de combat"
-      },
-      {
-       "puce": "SFRv40 (19/10/2026) : Menu des cartes de Mawlock amélioré ; les cartes qui frappent tous les ennemis ne plantent plus"
-      },
-      {
-       "puce": "SFRv39 (19/10/2026) : Magies de la version GBA : NOVA (Max promu) et ÉLAN (Narsha) ; animations GBA de HÂTE et ÉGIDE"
-      },
-      {
-       "puce": "SFRv38 (19/10/2026) : 8 magies de Shining Force II : RAFALE, DRAIN, KATON, RAIJIN, DAO, APOLLO, NEPTUN, ATLAS, avec leurs animations"
-      },
-      {
-       "puce": "SFRv36 (19/10/2026) : Sous-titre de l'écran titre : « LA RÉSURRECTION DE DARK DRAGON » ; Ennemis plus agressifs en Expert et Infernal"
-      },
-      {
-       "puce": "SFRv35 (18/10/2026) : « Tour N » affiché à chaque tour ; niveaux des cartes de Mawlock (Effet, Copie, Mouvement)"
-      },
-      {
-       "puce": "SFRv34 (18/10/2026) : Scène de Mawlock pendant le trajet en chariot (chapitre 1)"
-      },
-      {
-       "puce": "SFRv33 (18/10/2026) : Les épilogues de la version GBA (Narsha et Zuika) en fin de chapitre"
-      },
-      {
-       "puce": "SFRv32 (18/10/2026) : Illustrations des 55 cartes de Mawlock dans son menu"
-      },
-      {
-       "puce": "SFRv31 (18/10/2026) : Eau, cascades et feu animés ; ciel en parallaxe sur certaines cartes"
-      },
-      {
-       "puce": "SFRv30 (18/10/2026) : Les 3 combats ajoutés de la version GBA : Désert, Port et Sanctuaire"
-      },
-      {
-       "puce": "SFRv27 (18/10/2026) : Les 10 ennemis de la version GBA (Scorpion géant, Kraken, Soul Eater...)"
-      },
-      {
-       "puce": "SFRv23 (18/10/2026) : Cris des boss repris de la version GBA"
-      },
-      {
-       "puce": "SFRv22 (18/10/2026) : Scènes de combat comme dans Shining Force II : entrée rapide, attaques à distance avec changement d'écran"
-      },
-      {
-       "puce": "SFRv21 (18/10/2026) : Nuages de Simone : difficulté, New Game+ et combat des boss pour une partie finie"
-      },
-      {
-       "puce": "SFRv20 (18/10/2026) : Les 55 cartes de Mawlock (GBA) : collection, effets, copie, mouvement"
-      },
-      {
-       "puce": "SFRv19 (17/10/2026) : Zuika, Narsha et Mawlock avec les valeurs de la version GBA ; 34 membres dans la Force"
-      },
-      {
-       "puce": "SFRv18 (17/10/2026) : Nova jouable (il rejoint au chapitre 1)"
-      },
-      {
-       "puce": "SFRv16 (17/10/2026) : Zuika, l'assassin insecte de la version GBA, rejoint la Force au chapitre 4"
-      },
-      {
-       "puce": "SFRv15 (17/10/2026) : Fée démoniaque quand un ennemi se soigne, comme dans Shining Force II"
-      },
-      {
-       "puce": "SFRv14 (17/10/2026) : Esquive comme dans Shining Force II (bond en arrière)"
-      },
-      {
-       "puce": "SFRv13 (17/10/2026) : Promotions spéciales comme dans Shining Force II (Chevalier Pégase, Baron rouge, Maître moine...)"
-      },
-      {
-       "puce": "SFRv12 (17/10/2026) : Nouveaux dessins : sprites de carte, sprites de combat des ennemis et portraits"
-      },
-      {
-       "puce": "SFRv08 (17/10/2026) : Liste des membres et fiche de statut comme dans Shining Force II"
-      },
-      {
-       "puce": "SFRv07 (17/10/2026) : Combats et déplacements plus rapides, comme dans Shining Force II"
-      },
-      {
-       "puce": "SFRv06 (16/10/2026) : Difficulté au choix (Normal, Difficile, Expert, Infernal) et ennemis plus malins"
-      },
-      {
-       "puce": "SFRv05 (16/10/2026) : Contre-attaques et bonus de victoire (gagner en N tours ou moins)"
-      },
-      {
-       "puce": "SFRv04 (16/10/2026) : Ennemis et héros avec les statistiques de la version GBA"
-      },
-      {
-       "puce": "SFRv01 (16/10/2026) : Première version : 127 objets au lieu de 63 (armes tueuses, masses et anneaux de la version GBA, objets de Shining Force II), nouveaux magasins"
-      }
-     ]
-    }
-   ],
-   "avancement": 65,
-   "images": [
-    {
-     "src": "images/shining-force-resurrection/01_titre.png",
-     "legende": "Écran titre : « LA RÉSURRECTION DE DARK DRAGON »"
-    },
-    {
-     "src": "images/shining-force-resurrection/02_intro.png",
-     "legende": "L'introduction, retraduite depuis le japonais"
-    },
-    {
-     "src": "images/shining-force-resurrection/03_simone.png",
-     "legende": "Simone et son grand livre"
-    },
-    {
-     "src": "images/shining-force-resurrection/04_guardiana.png",
-     "legende": "Guardiana avec ses nouveaux décors"
-    },
-    {
-     "src": "images/shining-force-resurrection/05_bonus_victoire.png",
-     "legende": "Bonus de victoire de la version GBA"
-    },
-    {
-     "src": "images/shining-force-resurrection/06_combat.png",
-     "legende": "Premier combat"
-    },
-    {
-     "src": "images/shining-force-resurrection/07_test_combat.png",
-     "legende": "Menu de test de combat (A+B+C+START sur l'écran titre)"
-    },
-    {
-     "src": "images/shining-force-resurrection/08_deux_joueurs_menu.png",
-     "legende": "Mode 2 joueurs : le joueur 2 choisit ses ennemis"
-    },
-    {
-     "src": "images/shining-force-resurrection/09_deux_joueurs_combat.png",
-     "legende": "Mode 2 joueurs : Elliott, joué à la manette 2, attaque Max"
-    },
-    {
-     "src": "images/shining-force-resurrection/10_elliott_narsha.png",
-     "legende": "Narsha arrive auprès d'Elliott (scène de la version GBA)"
-    },
-    {
-     "src": "images/shining-force-resurrection/11_chateau_runefaust.png",
-     "legende": "Au château de Runefaust, Darksol donne ses ordres"
-    },
-    {
-     "src": "images/shining-force-resurrection/12_navire_narsha.png",
-     "legende": "Sur le navire, Narsha se confie à Max (réplique de la version GBA)"
-    },
-    {
-     "src": "images/shining-force-resurrection/13_darksol_narsha.png",
-     "legende": "Narsha face à Darksol, dans le Château des Anciens"
-    },
-    {
-     "src": "images/shining-force-resurrection/14_desert_autel.png",
-     "legende": "Épilogue de Narsha : le Mage noir sur l'autel du désert, nouvelle carte"
-    },
-    {
-     "src": "images/shining-force-resurrection/15_port.png",
-     "legende": "Épilogue de Narsha : le combat du port, nouvelle carte"
-    },
-    {
-     "src": "images/shining-force-resurrection/16_hans_repos.png",
-     "legende": "Hans revient en pose de repos après son tir"
-    },
-    {
-     "src": "images/shining-force-resurrection/17_bagues.png",
-     "legende": "Les nouvelles icônes des bagues (en bas), retouchées par Player Time"
-    },
-    {
-     "src": "images/shining-force-resurrection/18_guardiana_roi.png",
-     "legende": "Guardiana : Varios et le roi accueillent Max"
-    },
-    {
-     "src": "images/shining-force-resurrection/19_expert_tour.png",
-     "legende": "Mode Expert : les ennemis jouent sans attendre"
-    },
-    {
-     "src": "images/shining-force-resurrection/20_expert_formation.png",
-     "legende": "Mode Expert : le Chevalier rune arrive entouré de ses soldats"
-    },
-    {
-     "src": "images/shining-force-resurrection/21_editeur_bonus.png",
-     "legende": "Éditeur des combats : le bonus de victoire de chaque combat"
-    },
-    {
-     "src": "images/shining-force-resurrection/22_editeur_theurge.png",
-     "legende": "Éditeur des héros : les magies du Théurge et leur niveau d'apprentissage"
-    },
-    {
-     "src": "images/shining-force-resurrection/23_depart_lowe.png",
-     "legende": "Début du jeu : Lowe part au château, la partie continue sans plantage"
-    },
-    {
-     "src": "images/shining-force-resurrection/24_triche_victoire.png",
-     "legende": "Code de triche : victoire immédiate avec START, +5 niveaux pour les héros en combat"
-    }
-   ],
-   "patch": {
-    "fichier": "patchs/shining-force-resurrection.bps",
-    "format": "bps",
-    "crc_source": "E0594ABE",
-    "taille_source": 1572864,
-    "crc_sortie": "4FB301E4",
-    "taille_sortie": 3145728,
-    "taille_patch": 1336563
-   },
-   "revision": 4,
-   "date_maj": "25/11/2026"
-  },
-  {
-   "ordre": 20,
-   "categorie": "Traductions et améliorations",
    "titre": "Shining in the Darkness",
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
@@ -8157,83 +7793,68 @@
    "date_maj": "23/11/2026"
   },
   {
-   "ordre": 31,
+   "ordre": 32,
    "categorie": "Traductions et améliorations",
-   "titre": "Shining Force Gaiden : Final Conflict",
-   "sous_titre": "Traduction française et adaptation Mega Drive",
-   "plateforme": "Mega Drive",
-   "statut": "En cours",
-   "resume": "Le dernier Shining Force de la Game Gear, sorti seulement au Japon, traduit en français et rejoué dans le moteur de Shining Force II sur Mega Drive. Version de test : le jeu se joue du début à la fin, certaines cartes et musiques sont encore provisoires.",
-   "couleur": "#8a3fc4",
-   "rom_attendue": "Shining Force II (USA)",
-   "nom_sortie": "Shining Force Final Conflict (FR).bin",
+   "titre": "Shining Force Gaiden : Final Conflict (Game Gear)",
+   "sous_titre": "Traduction française",
+   "plateforme": "Game Gear",
+   "statut": "Version de test",
+   "resume": "Le dernier Shining Force de la Game Gear, sorti seulement au Japon, traduit en français depuis le japonais. Version de test : dialogues, noms complets, menus, logo et cartons de chapitre en français.",
+   "couleur": "#3f6fc4",
+   "rom_attendue": "Shining Force Gaiden - Final Conflict (Japan)",
+   "nom_sortie": "Shining Force Gaiden - Final Conflict (FR).gg",
    "format": "bps",
-   "version": "SFFCv31",
-   "date_version": "19/10/2026",
+   "version": "FCGGv04",
+   "date_version": "13/12/2026",
    "nouveautes": [
-    "Combats 19 et 22 sur des cartes provisoires, en attendant les cartes dessinées."
+    "Noms des monstres en entier sur deux lignes (« Gobelin tireur », « Soldat de l'enfer »…) : la fenêtre s'agrandit quand le nom est long.",
+    "Messages de combat remis en page pour les noms longs.",
+    "Logo de l'écran titre : « GAIDEN » remplace les kanji."
    ],
-   "id": "final-conflict",
+   "id": "final-conflict-gg",
    "notes": [
     {
      "titre": "",
      "blocs": [
       {
-       "texte": "Final Conflict est sorti sur Game Gear, seulement au Japon. Cette version le fait revivre sur Mega Drive dans le moteur de Shining Force II, entièrement en français."
+       "texte": "Final Conflict est le dernier Shining Force de la Game Gear, sorti en 1995 seulement au Japon. Cette traduction est faite depuis le texte japonais, le même que pour la version Mega Drive de Final Conflict publiée sur le site."
       },
       {
-       "texte": "Le patch s'applique sur la ROM Shining Force II (USA) : il contient tout le jeu Final Conflict."
-      },
-      {
-       "texte": "Version de test : le jeu se joue du début à la fin, mais certaines cartes et musiques sont encore provisoires. Le test des combats reste accessible (A + START sur l'écran titre)."
+       "texte": "Le patch s'applique sur la ROM japonaise de la Game Gear. La ROM française fait 1 Mo : le texte français ne tenait pas dans la cartouche d'origine."
       }
      ]
     },
     {
-     "titre": "Traduction",
+     "titre": "Modifications",
      "blocs": [
       {
-       "puce": "Les 1 429 messages traduits depuis le japonais (prologue, dialogues, objets, sorts, monstres)."
+       "puce": "Police française avec minuscules et accents."
       },
       {
-       "puce": "« Kain » comme dans Shining Force 1."
+       "puce": "Fenêtre de dialogue de 5 lignes au lieu de 3, pour lire plus de texte à la fois."
+      },
+      {
+       "puce": "Noms des personnages, classes, sorts et monstres en français ; noms complets des objets sur deux lignes."
+      },
+      {
+       "puce": "Fenêtres élargies pour les noms de 7 lettres (Knuckle, Cynthia, Leblanc)."
+      },
+      {
+       "puce": "Grille de saisie du nom en lettres latines, majuscules et minuscules."
+      },
+      {
+       "puce": "Menus, écran titre et cartons de chapitre en français."
+      },
+      {
+       "puce": "Mode debug caché du jeu accessible : bouton 1 + START sur l'écran titre."
       }
      ]
     },
     {
-     "titre": "Le jeu dans le moteur de Shining Force II",
+     "titre": "Version de test",
      "blocs": [
       {
-       "puce": "Les 22 combats, avec leurs scènes d'avant et d'après, le recrutement et la fin du jeu."
-      },
-      {
-       "puce": "Écran de camp de la Game Gear entre les combats : Q.G., sortie, boutique, sauvegarde."
-      },
-      {
-       "puce": "Personnages, objets, ennemis, résistances et coups critiques de Final Conflict."
-      },
-      {
-       "puce": "Fouille en combat : coffres et cases cachées, ninja et Kojirô à découvrir."
-      },
-      {
-       "puce": "Renforts ennemis qui apparaissent quand la Force atteint leur zone."
-      },
-      {
-       "puce": "Présentation, écran titre, femme au livre et générique de fin de la Game Gear."
-      }
-     ]
-    },
-    {
-     "titre": "Graphismes et musique",
-     "blocs": [
-      {
-       "puce": "Portraits, sprites et cartes repris du remake PC, ou dessinés."
-      },
-      {
-       "puce": "Sprites de combat de la Force par Ivan_Cal (sfmods.com)."
-      },
-      {
-       "puce": "Musiques de Shining Force II choisies selon le rôle de chaque musique de Final Conflict."
+       "texte": "Certains écrans (quartier général, magasin, église) restent à vérifier en jeu."
       }
      ]
     },
@@ -8241,147 +7862,81 @@
      "titre": "Historique des versions",
      "blocs": [
       {
-       "puce": "SFFCv31 (18/10/2026) : Combats 19 et 22 sur des cartes provisoires, en attendant les cartes dessinées"
+       "puce": "FCGGv04 (13/12/2026) : Noms des monstres en entier sur deux lignes (« Gobelin tireur », « Soldat de l'enfer »…) : la fenêtre s'agrandit quand le nom est long ; Messages de combat remis en page pour les noms longs ; Logo de l'écran titre : « GAIDEN » remplace les kanji"
       },
       {
-       "puce": "SFFCv30 (18/10/2026) : Portraits, sprites et cartes de combat repris du remake PC"
+       "puce": "FCGGv03 (13/12/2026) : Noms des objets en entier sur deux lignes (« Plante curative », « Anneau de force »…), comme sur Mega Drive ; La fenêtre de choix de la cible ne coupe plus les noms longs ; Les sauvegardes d'état des versions précédentes ne marchent plus : reprendre une sauvegarde normale"
       },
       {
-       "puce": "SFFCv29 (18/10/2026) : Nouveaux portraits dessinés, avec les yeux qui clignent et la bouche qui bouge"
+       "puce": "FCGGv02 (13/12/2026) : Cartons de chapitre et écran titre traduits ; Les noms longs (Knuckle, Cynthia, Leblanc) ne sont plus coupés dans les fenêtres de combat et de statut ; Mode debug : bouton 1 + START sur l'écran titre ouvre le menu de debug caché du jeu, en français ; Saisie du nom : touche « <- » pour effacer"
       },
       {
-       "puce": "SFFCv28 (17/10/2026) : Sprites de carte et portraits de la Game Gear pour tous les personnages et monstres"
-      },
-      {
-       "puce": "SFFCv27 (17/10/2026) : Sprites de combat de la Force (planches d'Ivan_Cal, sfmods.com)"
-      },
-      {
-       "puce": "SFFCv26 (19/10/2026) : Le sort ATTACK retrouve son animation d'origine"
-      },
-      {
-       "puce": "SFFCv25 (18/10/2026) : Générique de fin de la Game Gear : 13 petites scènes avec les pages de l'équipe, puis l'écran THE END"
-      },
-      {
-       "puce": "SFFCv24 (18/10/2026) : La fin du jeu de Final Conflict"
-      },
-      {
-       "puce": "SFFCv23 (18/10/2026) : Nouvelle partie comme sur la Game Gear : nom du héros, scène d'Hassan, premier combat"
-      },
-      {
-       "puce": "SFFCv22 (18/10/2026) : La femme au livre accueille le joueur à la place de la sorcière"
-      },
-      {
-       "puce": "SFFCv21 (18/10/2026) : Présentation de Final Conflict : prologue, scène d'introduction et écran titre"
-      },
-      {
-       "puce": "SFFCv20 (18/10/2026) : Musiques et bruitages : ceux de Shining Force II qui correspondent le mieux"
-      },
-      {
-       "puce": "SFFCv19 (18/10/2026) : Effets des scènes : décors qui changent, éclairs, téléportations, bruitages"
-      },
-      {
-       "puce": "SFFCv18 (18/10/2026) : Chaque scène se joue dans le bon décor"
-      },
-      {
-       "puce": "SFFCv17 (17/10/2026) : Toutes les scènes d'avant et d'après les combats, avec les portraits"
-      },
-      {
-       "puce": "SFFCv16 (18/10/2026) : Sauvegarde au camp et reprise de la partie"
-      },
-      {
-       "puce": "SFFCv15 (18/10/2026) : Au Q.G., les membres disent leur réplique quand on change l'équipe"
-      },
-      {
-       "puce": "SFFCv14 (17/10/2026) : Écran de camp entre les combats : Q.G., boutique et sortie"
-      },
-      {
-       "puce": "SFFCv13 (18/10/2026) : Fouille en combat : coffres et cases cachées, le ninja et Kojirô à découvrir"
-      },
-      {
-       "puce": "SFFCv12 (18/10/2026) : Les personnages rejoignent la Force au fil de l'histoire"
-      },
-      {
-       "puce": "SFFCv11 (18/10/2026) : Renforts ennemis qui apparaissent quand la Force approche"
-      },
-      {
-       "puce": "SFFCv10 (17/10/2026) : Les 22 combats de Final Conflict sont jouables"
-      },
-      {
-       "puce": "SFFCv09 (18/10/2026) : Résistances, coups critiques, ripostes, or gagné et promotion dès le niveau 10, comme dans Final Conflict"
-      },
-      {
-       "puce": "SFFCv08 (17/10/2026) : Les 73 monstres de Final Conflict"
-      },
-      {
-       "puce": "SFFCv07 (17/10/2026) : Les objets de Final Conflict, dont le Briseur de chaos et le Sabre de Kojirô"
-      },
-      {
-       "puce": "SFFCv06 (17/10/2026) : La Force de Final Conflict : personnages, classes, niveaux, sorts et objets de départ"
-      },
-      {
-       "puce": "SFFCv05 (17/10/2026) : Test des combats : A + START sur l'écran titre"
-      },
-      {
-       "puce": "SFFCv04 (16/10/2026) : Kit pour dessiner les cartes des combats"
-      },
-      {
-       "puce": "SFFCv03 (16/10/2026) : Analyse de la version Game Gear (scènes, combats, statistiques, cartes)"
-      },
-      {
-       "puce": "SFFCv02 (16/10/2026) : Noms des personnages, classes, objets, sorts et monstres traduits"
-      },
-      {
-       "puce": "SFFCv01 (16/10/2026) : Les 1 429 messages traduits depuis le japonais"
+       "puce": "FCGGv01 (13/12/2026) : Première version de test de la traduction française ; Tous les dialogues, le prologue et les messages de combat sont en français ; Noms, menus de combat, statut, saisie du nom et sauvegardes en français ; Encore en japonais : les cartons de chapitre en images"
       }
      ]
     }
    ],
-   "avancement": 15,
    "images": [
     {
-     "src": "images/final-conflict/01_titre.png",
-     "legende": "L'écran titre de Final Conflict"
+     "src": "images/final-conflict-gg/01_intro.png",
+     "legende": "La scène d'introduction : Max face à Mishaela"
     },
     {
-     "src": "images/final-conflict/02_prologue.png",
+     "src": "images/final-conflict-gg/02_titre.png",
+     "legende": "L'écran titre, avec le logo traduit"
+    },
+    {
+     "src": "images/final-conflict-gg/03_prologue.png",
      "legende": "Le prologue, traduit depuis le japonais"
     },
     {
-     "src": "images/final-conflict/03_intro.png",
-     "legende": "La scène d'introduction : Lynx et Mishaela"
+     "src": "images/final-conflict-gg/04_narratrice.png",
+     "legende": "La narratrice qui ouvre le livre de l'histoire"
     },
     {
-     "src": "images/final-conflict/04_femme.png",
-     "legende": "La femme au livre qui accueille le joueur"
+     "src": "images/final-conflict-gg/05_nom.png",
+     "legende": "La saisie du nom du héros, en lettres latines"
     },
     {
-     "src": "images/final-conflict/05_camp.png",
-     "legende": "L'écran de camp entre les combats"
+     "src": "images/final-conflict-gg/06_chapitre.png",
+     "legende": "Les cartons de chapitre, traduits"
     },
     {
-     "src": "images/final-conflict/06_combat.png",
-     "legende": "Un combat sur la carte du temple"
+     "src": "images/final-conflict-gg/07_village.png",
+     "legende": "Les dialogues du port de Hassan"
     },
     {
-     "src": "images/final-conflict/07_scene_combat.png",
-     "legende": "Une attaque en scène de combat"
+     "src": "images/final-conflict-gg/08_combat.png",
+     "legende": "Le premier combat, au temple antique"
     },
     {
-     "src": "images/final-conflict/08_generique.png",
-     "legende": "Le générique de fin de la Game Gear, avec les pages de l'équipe"
+     "src": "images/final-conflict-gg/09_scene_combat.png",
+     "legende": "Les messages des scènes de combat"
+    },
+    {
+     "src": "images/final-conflict-gg/10_statut.png",
+     "legende": "L'écran de statut d'un personnage"
+    },
+    {
+     "src": "images/final-conflict-gg/11_objets.png",
+     "legende": "Les noms des objets en entier, sur deux lignes"
+    },
+    {
+     "src": "images/final-conflict-gg/12_monstres.png",
+     "legende": "Les noms des monstres en entier, sur deux lignes"
     }
    ],
    "patch": {
-    "fichier": "patchs/final-conflict.bps",
+    "fichier": "patchs/final-conflict-gg.bps",
     "format": "bps",
-    "crc_source": "4815E075",
-    "taille_source": 2097152,
-    "crc_sortie": "EE7460D9",
-    "taille_sortie": 2097152,
-    "taille_patch": 833215
+    "crc_source": "6019FE5E",
+    "taille_source": 524288,
+    "crc_sortie": "FB0C21D0",
+    "taille_sortie": 1048576,
+    "taille_patch": 46342
    },
    "revision": 1,
-   "date_maj": "01/11/2026"
+   "date_maj": "13/12/2026"
   },
   {
    "ordre": 36,
