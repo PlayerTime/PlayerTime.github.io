@@ -111,6 +111,7 @@ function etiquettes(p) {
     el('span', { class: 'etiquette', text: p.plateforme }),
     el('span', { class: 'etiquette statut-' + slug(p.statut || ''), text: p.statut }),
     p.credit ? el('span', { class: 'etiquette etiquette-credit', text: p.credit }) : null,
+    p.teste_par ? el('span', { class: 'etiquette etiquette-credit', text: 'Testé par ' + p.teste_par }) : null,
     p.version ? el('span', { class: 'etiquette etiquette-version', text: 'Version ' + p.version }) : null,
     p.date_maj ? el('span', { class: 'etiquette', text: 'Mis à jour le ' + p.date_maj }) : null,
     compteur(p),

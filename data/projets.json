@@ -1341,7 +1341,7 @@
    "titre": "Kid Chameleon",
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
-   "statut": "Version de test",
+   "statut": "Terminée",
    "resume": "Traduction française du jeu de plates-formes de Sega Technical Institute : introduction, menus, pause, écran des bonus, noms des 74 niveaux et fin du jeu, avec les accents. Le mode debug caché des développeurs est en prime accessible.",
    "couleur": "#d83020",
    "rom_attendue": "Kid Chameleon (USA, Europe)",
@@ -1824,7 +1824,7 @@
      ]
     }
    ],
-   "avancement": 90,
+   "avancement": 100,
    "images": [
     {
      "src": "images/kid-chameleon/01_titre.png",
@@ -2848,7 +2848,7 @@
      ]
     }
    ],
-   "avancement": 92,
+   "avancement": 93,
    "images": [
     {
      "src": "images/slam-dunk/01_titre.png",
@@ -3475,6 +3475,121 @@
    },
    "revision": 2,
    "date_maj": "24/11/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Undead Line",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Traduction française du shoot'em up de T&E Soft, faite depuis la version japonaise : histoire de l'introduction et de la fin, menus, options, niveaux et générique. ROM « world » qui démarre sur toutes les Mega Drive.",
+   "couleur": "#2a3a8a",
+   "rom_attendue": "Undead Line (Japan)",
+   "nom_sortie": "Undead Line (FR).bin",
+   "format": "bps",
+   "version": "ULv01",
+   "date_version": "09/12/2026",
+   "nouveautes": [
+    "Première version : tout le jeu en français, traduit depuis le japonais.",
+    "Intro et fin traduites, menus, options, niveaux, générique.",
+    "ROM world : démarre sur toutes les Mega Drive.",
+    "Mode debug : A + START sur l'écran titre."
+   ],
+   "id": "undead-line",
+   "teste_par": "Alucard73",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traduction faite à partir de la version japonaise, la seule sortie sur Mega Drive. Le logo UNDEADLINE est conservé."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "L'histoire de l'introduction et de la fin (texte qui défile), redessinée avec une police accentuée."
+      },
+      {
+       "puce": "Écran titre, menu, options (difficulté, tir automatique, musique, manette)."
+      },
+      {
+       "puce": "Noms des six niveaux, PRÊT, PAUSE, FIN DU JEU, barre de VIE."
+      },
+      {
+       "puce": "Écran des caractéristiques, CONTINUER / CRÉDIT, meilleurs scores."
+      },
+      {
+       "puce": "Générique de fin, avec le crédit de la traduction, et FIN au lieu de END."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "texte": "Sur l'écran titre, tenir A et appuyer sur START : « DEBUGMODE ON » s'affiche et le héros ne perd plus de vie quand il est touché."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "ULv01 (09/12/2026) : Première version : tout le jeu en français, traduit depuis le japonais ; Intro et fin traduites, menus, options, niveaux, générique ; ROM world : démarre sur toutes les Mega Drive ; Mode debug : A + START sur l'écran titre"
+      }
+     ]
+    }
+   ],
+   "avancement": 100,
+   "images": [
+    {
+     "src": "images/undead-line/01_titre.png",
+     "legende": "Écran titre : APPUYEZ SUR START, « Présenté par » et « Fait au Japon »"
+    },
+    {
+     "src": "images/undead-line/02_intro.png",
+     "legende": "L'introduction, traduite depuis le japonais"
+    },
+    {
+     "src": "images/undead-line/03_options.png",
+     "legende": "Les options en français"
+    },
+    {
+     "src": "images/undead-line/04_niveaux.png",
+     "legende": "Choix du niveau : Forêt, Cimetière, Ruines, Rochers, Grotte, Égouts"
+    },
+    {
+     "src": "images/undead-line/05_pret.png",
+     "legende": "Début de partie : PRÊT, barre de VIE"
+    },
+    {
+     "src": "images/undead-line/06_caracteristiques.png",
+     "legende": "Répartition des points entre les niveaux"
+    },
+    {
+     "src": "images/undead-line/07_fin_du_jeu.png",
+     "legende": "FIN DU JEU"
+    },
+    {
+     "src": "images/undead-line/08_generique.png",
+     "legende": "Le générique de fin traduit"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/undead-line.bps",
+    "format": "bps",
+    "crc_source": "FB3CA1E6",
+    "taille_source": 1048576,
+    "crc_sortie": "DEEE0B3C",
+    "taille_sortie": 2097152,
+    "taille_patch": 62018
+   },
+   "revision": 1,
+   "date_maj": "13/12/2026"
   },
   {
    "ordre": 10,
@@ -7392,7 +7507,7 @@
    "titre": "Alisia Dragoon",
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
-   "statut": "Version de test",
+   "statut": "Terminée",
    "resume": "Traduction française d'Alisia Dragoon faite depuis la version japonaise : la prophétie de l'introduction, les scènes d'Ornah, les menus, la barre d'état, le classement final et le générique. ROM « world » qui démarre sur toutes les Mega Drive.",
    "couleur": "#c0302a",
    "rom_attendue": "Alisia Dragoon (Japan)",
@@ -7405,6 +7520,7 @@
     "Choix du familier : « SELECT » devient « CHOIX »"
    ],
    "id": "alisia-dragoon",
+   "teste_par": "Alucard73",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -7456,7 +7572,7 @@
      ]
     }
    ],
-   "avancement": 90,
+   "avancement": 100,
    "images": [
     {
      "src": "images/alisia-dragoon/01_titre.png",
@@ -7804,12 +7920,11 @@
    "rom_attendue": "Shining Force Gaiden - Final Conflict (Japan)",
    "nom_sortie": "Shining Force Gaiden - Final Conflict (FR).gg",
    "format": "bps",
-   "version": "FCGGv04",
+   "version": "FCGGv05",
    "date_version": "13/12/2026",
    "nouveautes": [
-    "Noms des monstres en entier sur deux lignes (« Gobelin tireur », « Soldat de l'enfer »…) : la fenêtre s'agrandit quand le nom est long.",
-    "Messages de combat remis en page pour les noms longs.",
-    "Logo de l'écran titre : « GAIDEN » remplace les kanji."
+    "PV et PM à la place de HP et MP, dans les fenêtres comme dans les messages.",
+    "Lettres des icônes des menus traduites (ATT, MAG, OBJ, FIN…)."
    ],
    "id": "final-conflict-gg",
    "notes": [
@@ -7862,6 +7977,9 @@
      "titre": "Historique des versions",
      "blocs": [
       {
+       "puce": "FCGGv05 (13/12/2026) : PV et PM à la place de HP et MP, dans les fenêtres comme dans les messages ; Lettres des icônes des menus traduites (ATT, MAG, OBJ, FIN…)"
+      },
+      {
        "puce": "FCGGv04 (13/12/2026) : Noms des monstres en entier sur deux lignes (« Gobelin tireur », « Soldat de l'enfer »…) : la fenêtre s'agrandit quand le nom est long ; Messages de combat remis en page pour les noms longs ; Logo de l'écran titre : « GAIDEN » remplace les kanji"
       },
       {
@@ -7876,6 +7994,7 @@
      ]
     }
    ],
+   "avancement": 88,
    "images": [
     {
      "src": "images/final-conflict-gg/01_intro.png",
@@ -7914,15 +8033,11 @@
      "legende": "Les messages des scènes de combat"
     },
     {
-     "src": "images/final-conflict-gg/10_statut.png",
-     "legende": "L'écran de statut d'un personnage"
-    },
-    {
-     "src": "images/final-conflict-gg/11_objets.png",
+     "src": "images/final-conflict-gg/10_objets.png",
      "legende": "Les noms des objets en entier, sur deux lignes"
     },
     {
-     "src": "images/final-conflict-gg/12_monstres.png",
+     "src": "images/final-conflict-gg/11_monstres.png",
      "legende": "Les noms des monstres en entier, sur deux lignes"
     }
    ],
@@ -7931,11 +8046,11 @@
     "format": "bps",
     "crc_source": "6019FE5E",
     "taille_source": 524288,
-    "crc_sortie": "FB0C21D0",
+    "crc_sortie": "C4692387",
     "taille_sortie": 1048576,
-    "taille_patch": 46342
+    "taille_patch": 46962
    },
-   "revision": 1,
+   "revision": 2,
    "date_maj": "13/12/2026"
   },
   {
