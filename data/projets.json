@@ -2169,12 +2169,10 @@
    "rom_attendue": "Madou Monogatari I (Japan)",
    "nom_sortie": "Madou Monogatari I (FR).bin",
    "format": "bps",
-   "version": "MMv06",
-   "date_version": "25/11/2026",
+   "version": "MMv08",
+   "date_version": "14/12/2026",
    "nouveautes": [
-    "Mode debug : tenir A et appuyer sur START sur l'écran titre (« DEBUGMODE ON »)",
-    "En mode debug : Arle ne perd plus de santé, magie pleine, or au maximum",
-    "En mode debug : le menu « Cadeau » (test son, voix, Madou Ondo) est débloqué"
+    "Écran titre : « PRESSE START » ondule maintenant lettre par lettre, comme l'original"
    ],
    "id": "madou-monogatari-1",
    "notes": [
@@ -2197,7 +2195,7 @@
        "puce": "Noms des monstres et personnages traduits d'après leur sens japonais"
       },
       {
-       "puce": "Le logo du titre (« La Tour Magique ») et le slogan de Compile"
+       "puce": "Le sous-titre « La Tour Magique » sous le logo japonais, et le slogan de Compile"
       },
       {
        "texte": "Une nouvelle police avec tous les accents affiche deux lettres par case : les phrases tiennent dans les petites fenêtres du jeu."
@@ -2221,6 +2219,12 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "MMv08 (14/12/2026) : Écran titre : « PRESSE START » ondule maintenant lettre par lettre, comme l'original"
+      },
+      {
+       "puce": "MMv07 (13/12/2026) : Le logo japonais d'origine revient sur l'écran titre ; Un petit sous-titre « La Tour Magique » est ajouté sous le logo"
+      },
       {
        "puce": "MMv06 (25/11/2026) : Mode debug : tenir A et appuyer sur START sur l'écran titre (« DEBUGMODE ON ») ; En mode debug : Arle ne perd plus de santé, magie pleine, or au maximum ; En mode debug : le menu « Cadeau » (test son, voix, Madou Ondo) est débloqué"
       },
@@ -2246,7 +2250,7 @@
    "images": [
     {
      "src": "images/madou-monogatari-1/01_titre.png",
-     "legende": "L'écran titre avec le logo « La Tour Magique »"
+     "legende": "L'écran titre : logo d'origine et sous-titre « La Tour Magique »"
     },
     {
      "src": "images/madou-monogatari-1/02_menu_titre.png",
@@ -2278,12 +2282,12 @@
     "format": "bps",
     "crc_source": "DD82C401",
     "taille_source": 2097152,
-    "crc_sortie": "30B07668",
+    "crc_sortie": "30BA8528",
     "taille_sortie": 3145728,
-    "taille_patch": 108033
+    "taille_patch": 105371
    },
-   "revision": 2,
-   "date_maj": "25/11/2026"
+   "revision": 3,
+   "date_maj": "16/12/2026"
   },
   {
    "ordre": 10,
@@ -2679,10 +2683,10 @@
    "rom_attendue": "Bishoujo Senshi Sailor Moon (Japan)",
    "nom_sortie": "Sailor Moon (FR).bin",
    "format": "bps",
-   "version": "SMv02",
-   "date_version": "23/11/2026",
+   "version": "SMv03",
+   "date_version": "15/12/2026",
    "nouveautes": [
-    "Mode debug : A + START sur l'écran titre affiche DEBUGMODE ON, la guerrière ne perd plus de vie."
+    "Générique de fin traduit : les titres sont en français et les noms de l'équipe en lettres latines (il était resté en japonais)."
    ],
    "id": "sailor-moon",
    "notes": [
@@ -2701,7 +2705,7 @@
        "puce": "Tous les dialogues : 74 scènes avec les héroïnes, Luna, Artémis, les boss et l'Homme Masqué."
       },
       {
-       "puce": "L'histoire d'ouverture (elle passe si on attend sur l'écran titre) et les 5 fins."
+       "puce": "L'histoire d'ouverture (elle passe si on attend sur l'écran titre), les 5 fins et le générique de fin."
       },
       {
        "puce": "Écran titre (logo SAILOR MOON), choix de la guerrière, cartons des 5 niveaux, options, résultats, CONTINUER ? et PERDU !."
@@ -2726,6 +2730,9 @@
      "titre": "Historique des versions",
      "blocs": [
       {
+       "puce": "SMv03 (15/12/2026) : Générique de fin traduit : les titres sont en français et les noms de l'équipe en lettres latines (il était resté en japonais)"
+      },
+      {
        "puce": "SMv02 (23/11/2026) : Mode debug : A + START sur l'écran titre affiche DEBUGMODE ON, la guerrière ne perd plus de vie"
       },
       {
@@ -2734,7 +2741,7 @@
      ]
     }
    ],
-   "avancement": 90,
+   "avancement": 93,
    "images": [
     {
      "src": "images/sailor-moon/01_titre.png",
@@ -2763,6 +2770,10 @@
     {
      "src": "images/sailor-moon/07_resultats.png",
      "legende": "Les résultats de fin de niveau"
+    },
+    {
+     "src": "images/sailor-moon/08_generique.png",
+     "legende": "Le générique de fin, en français"
     }
    ],
    "patch": {
@@ -2770,12 +2781,12 @@
     "format": "bps",
     "crc_source": "5E246938",
     "taille_source": 2097152,
-    "crc_sortie": "EEC7E798",
+    "crc_sortie": "4E167BF6",
     "taille_sortie": 3145728,
-    "taille_patch": 298076
+    "taille_patch": 316709
    },
-   "revision": 1,
-   "date_maj": "24/11/2026"
+   "revision": 2,
+   "date_maj": "16/12/2026"
   },
   {
    "ordre": 10,
@@ -3603,13 +3614,10 @@
    "rom_attendue": "Yuu Yuu Hakusho - Makyou Toitsusen (Japan)",
    "nom_sortie": "Yu Yu Hakusho (FR).bin",
    "format": "bps",
-   "version": "YYHv03",
-   "date_version": "10/12/2026",
+   "version": "YYHv04",
+   "date_version": "15/12/2026",
    "nouveautes": [
-    "Mode debug caché : A + START sur le menu du titre.",
-    "Écrans des inscriptions, du choix des équipes et du choix des combattants en français.",
-    "Jauges PV / EN et CHAMPION sur le tableau du tournoi.",
-    "Rangs de fin de Survie (SUPRÊME, INVINCIBLE...) et générique de fin en français, avec le crédit de la traduction."
+    "Nouveau code : B + START sur le menu du titre débloque le mode Handicap (1 contre 2, 1 contre 3)."
    ],
    "id": "yu-yu-hakusho",
    "notes": [
@@ -3654,13 +3662,19 @@
      "titre": "Bonus",
      "blocs": [
       {
-       "puce": "Mode debug des développeurs : tenir A et appuyer sur START sur le menu du titre (« DEBUGMODE ON »). Option Debug, mode Handicap, compte à rebours du CONTINUER figé."
+       "puce": "Mode debug des développeurs : tenir A et appuyer sur START sur le menu du titre (« DEBUGMODE ON ») : option Debug, compte à rebours du CONTINUER figé."
+      },
+      {
+       "puce": "Mode Handicap tout de suite : tenir B et appuyer sur START sur le menu du titre (« HANDICAP ON »). Sinon, il se débloque en finissant la Survie."
       }
      ]
     },
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "YYHv04 (15/12/2026) : Nouveau code : B + START sur le menu du titre débloque le mode Handicap (1 contre 2, 1 contre 3)"
+      },
       {
        "puce": "YYHv03 (10/12/2026) : Mode debug caché : A + START sur le menu du titre ; Écrans des inscriptions, du choix des équipes et du choix des combattants en français ; Jauges PV / EN et CHAMPION sur le tableau du tournoi ; Rangs de fin de Survie (SUPRÊME, INVINCIBLE...) et générique de fin en français, avec le crédit de la traduction"
       },
@@ -3713,12 +3727,12 @@
     "format": "bps",
     "crc_source": "71CEAC6F",
     "taille_source": 3145728,
-    "crc_sortie": "C27C2850",
+    "crc_sortie": "C454BC94",
     "taille_sortie": 4194304,
-    "taille_patch": 181354
+    "taille_patch": 181756
    },
-   "revision": 2,
-   "date_maj": "11/12/2026"
+   "revision": 3,
+   "date_maj": "16/12/2026"
   },
   {
    "ordre": 11,
@@ -7622,6 +7636,210 @@
    },
    "revision": 2,
    "date_maj": "23/11/2026"
+  },
+  {
+   "ordre": 30,
+   "categorie": "Traductions et améliorations",
+   "titre": "Dragon Ball Z : La Légende des Braves",
+   "sous_titre": "Traduction française (depuis le japonais)",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Nouvelle traduction française de Dragon Ball Z Buyuu Retsuden, faite depuis la version japonaise, avec les noms du dessin animé. Elle rétablit ce que la version française de 1994 avait retiré.",
+   "couleur": "#f08020",
+   "rom_attendue": "Dragon Ball Z - Buyuu Retsuden (Japan)",
+   "nom_sortie": "Dragon Ball Z - La Legende des Braves (FR).bin",
+   "format": "bps",
+   "version": "DBZv13",
+   "date_version": "15/12/2026",
+   "nouveautes": [
+    "Écran titre : B + START ouvre le menu de debug, A + START rend le joueur 1 invincible en mode histoire",
+    "Dans le menu de debug, START ramène au menu principal en gardant la vitesse TURBO choisie"
+   ],
+   "id": "dragon-ball-z-buyuu-retsuden",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Tout le jeu : écran titre, menus, options, techniques, choix du personnage, mode histoire (88 titres d’épisode), duel et ses réglages"
+      },
+      {
+       "puce": "Les dialogues avant chaque combat et la réplique du gagnant (272 textes)"
+      },
+      {
+       "puce": "Les fins des 11 personnages et le générique, avec « TRADUCTION FRANÇAISE / PLAYER TIME »"
+      },
+      {
+       "puce": "Le choix des noms dans les options : VF du dessin animé (Sangoku, Végéta, Freezer…) ou japonais (Son Goku, Vegeta, Freeza…)"
+      },
+      {
+       "puce": "Le jeu démarre sur toutes les Mega Drive (japonaise, américaine, européenne)"
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "Voix ajoutées (Voice Hack V2.01), toujours actives"
+      },
+      {
+       "puce": "Après le logo SEGA : couleurs retouchées et ombres transparentes, au choix"
+      },
+      {
+       "puce": "Écran titre : B + START ouvre le menu de debug caché, traduit (avec le réglage TURBO de la vitesse)"
+      },
+      {
+       "puce": "Écran titre : A + START rend le joueur 1 invincible en mode histoire"
+      },
+      {
+       "puce": "Astuce d’origine : tenir A pendant le logo SEGA à l’allumage accélère le jeu (×1,25)"
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "DBZv13 (15/12/2026) : Écran titre : B + START ouvre le menu de debug, A + START rend le joueur 1 invincible en mode histoire ; Dans le menu de debug, START ramène au menu principal en gardant la vitesse TURBO choisie"
+      },
+      {
+       "puce": "DBZv12 (15/12/2026) : Le menu de debug caché est accessible (écran titre : tenir A et appuyer sur START) et traduit ; Son réglage TURBO change la vitesse des combats"
+      },
+      {
+       "puce": "DBZv11 (15/12/2026) : Les voix du Voice Hack V2.01 sont intégrées et toujours actives ; Un menu après le logo SEGA permet d’activer les couleurs retouchées et les ombres transparentes"
+      },
+      {
+       "puce": "DBZv10 (15/12/2026) : Les dialogues avant chaque combat et les répliques du gagnant sont traduits du japonais (272 textes) ; Les fins des 11 personnages sont traduites ; Tout le jeu est maintenant en français ; l'option NOMS change aussi les noms dans les dialogues et les fins"
+      },
+      {
+       "puce": "DBZv09 (15/12/2026) : L'écran des réglages du duel est traduit : décors, musiques, victoires et défaites, vie et force ; Le copyright de l'écran titre est écrit en lettres latines"
+      },
+      {
+       "puce": "DBZv08 (15/12/2026) : APPUYEZ SUR START sur l'écran titre et l'écran CONTINUER (au lieu de PRESS/PUSH START BUTTON) ; [VIE] et [FORCE] au-dessus des barres pendant les combats"
+      },
+      {
+       "puce": "DBZv07 (15/12/2026) : Nouvelle option NOMS dans les Options : noms du dessin animé français ou noms japonais, partout dans le jeu ; L'écran titre affiche « La Légende des Braves » ; Les noms sous les barres de vie sont en français ; Écrans CONTINUER et FIN DE PARTIE traduits, avec des chiffres sur la pancarte du Grand Kaio ; Menu après un duel (CHOIX DU PERSO / REJOUER / QUITTER) et générique de fin traduits"
+      },
+      {
+       "puce": "DBZv06 (15/12/2026) : Mode histoire : l'en-tête du chapitre est traduit (SAGA SANGOKU, SAGA FREEZER…)"
+      },
+      {
+       "puce": "DBZv05 (15/12/2026) : L'encart du mode histoire est plus large : les titres d'épisode sont traduits en entier (jusqu'à 20 lettres par ligne)"
+      },
+      {
+       "puce": "DBZv04 (15/12/2026) : Mode histoire : les titres d'épisode des 11 personnages sont traduits (88 encarts) ; « BATTLE » devient « COMBAT », le dernier combat s'appelle « COMBAT FINAL »"
+      },
+      {
+       "puce": "DBZv03 (15/12/2026) : Choix du personnage en français : SANGOKU, SANGOHAN, VÉGÉTA, C-18, KRILIN, FREEZER, RECOOM, GINYU… ; JOUEUR 1 / JOUEUR 2 / ORDINATEUR, CIBLE FINALE ! et COMBAT SUIVANT sur les écrans de présentation"
+      },
+      {
+       "puce": "DBZv02 (15/12/2026) : Options 2 en français : niveau, continues, aide, titres des musiques, bruitages ; La liste des techniques des 11 personnages est traduite (avec « TENU » et « EN L'AIR » dans les manipulations)"
+      },
+      {
+       "puce": "DBZv01 (15/12/2026) : Première version de travail : menu principal et options en français ; Le jeu démarre maintenant sur toutes les consoles"
+      }
+     ]
+    }
+   ],
+   "avancement": 90,
+   "images": [
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/01_titre.png",
+     "legende": "L'écran titre : La Légende des Braves"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/02_menu_patchs.png",
+     "legende": "Au démarrage : couleurs retouchées et ombres transparentes au choix, voix toujours actives"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/03_menu_debug.png",
+     "legende": "Le menu de debug caché, traduit : tenir B et appuyer sur START sur l’écran titre"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/04_option_noms.png",
+     "legende": "Options : noms du dessin animé ou noms japonais, au choix"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/05_menu_principal.png",
+     "legende": "Le menu principal en français"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/06_sous_menu_duel.png",
+     "legende": "Le choix du duel : 1P contre l'ordinateur, 1P contre 2P, ordinateur contre ordinateur"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/07_options.png",
+     "legende": "Les options, avec le réglage du radar que la version de 1994 avait supprimé"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/08_options_2.png",
+     "legende": "Options 2 : niveau (avec le niveau SUPER caché), continues, aide, test musique"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/09_techniques.png",
+     "legende": "La liste des techniques de chaque personnage, avec leur manipulation"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/10_choix_perso.png",
+     "legende": "Le choix du personnage, avec les noms du dessin animé"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/11_vs.png",
+     "legende": "L'écran de présentation du combat"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/12_histoire.png",
+     "legende": "Le mode histoire : chaque combat a son titre d'épisode"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/13_combat_noms.png",
+     "legende": "Les noms sous les barres de vie"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/14_continue.png",
+     "legende": "L'écran CONTINUER, avec les chiffres sur la pancarte du Grand Kaio"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/15_fin_de_partie.png",
+     "legende": "FIN DE PARTIE"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/16_menu_apres_duel.png",
+     "legende": "Le menu après un duel"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/17_generique.png",
+     "legende": "Le générique de fin traduit"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/18_reglages_duel.png",
+     "legende": "Les réglages avant un duel : décor, musique, vie et force"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/19_replique_avant.png",
+     "legende": "Le dialogue avant chaque combat du mode histoire"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/20_replique_gagnant.png",
+     "legende": "La réplique du gagnant après le combat"
+    },
+    {
+     "src": "images/dragon-ball-z-buyuu-retsuden/21_fin_krilin.png",
+     "legende": "Les fins des 11 personnages, entièrement traduites"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/dragon-ball-z-buyuu-retsuden.bps",
+    "format": "bps",
+    "crc_source": "AF8F3371",
+    "taille_source": 2097152,
+    "crc_sortie": "5D13B5AB",
+    "taille_sortie": 3145728,
+    "taille_patch": 357049
+   },
+   "revision": 1,
+   "date_maj": "16/12/2026"
   },
   {
    "ordre": 30,
