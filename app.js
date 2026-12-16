@@ -618,6 +618,17 @@ function encartDiscord(p) {
     boutonDiscord('Rejoindre le Discord'));
 }
 
+/* bande-annonce YouTube (« video » : identifiant de la vidéo), en haut de la page du jeu */
+function video(p) {
+  if (!p.video || !/^[A-Za-z0-9_-]{11}$/.test(p.video)) return null;
+  return el('section', { class: 'fenetre video-jeu' },
+    el('h2', { text: 'Bande-annonce' }),
+    el('div', { class: 'video-cadre' },
+      el('iframe', { src: 'https://www.youtube-nocookie.com/embed/' + p.video, title: 'Bande-annonce de ' + p.titre,
+        loading: 'lazy', allow: 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share',
+        referrerpolicy: 'strict-origin-when-cross-origin', allowfullscreen: true })));
+}
+
 function dessinerJeu(p) {
   const v = $('#vue-jeu');
   v.replaceChildren(
@@ -626,6 +637,7 @@ function dessinerJeu(p) {
       el('h2', { class: 'jeu-titre', text: p.titre }),
       p.sous_titre ? el('p', { class: 'jeu-sous', text: p.sous_titre }) : null,
       etiquettes(p)),
+    video(p),
     el('div', { class: 'jeu-grille' }, galerie(p), panneau(p)),
     notes(p),
     encartDiscord(p));
