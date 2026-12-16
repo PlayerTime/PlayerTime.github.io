@@ -2678,15 +2678,18 @@
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
    "statut": "Version de test",
-   "resume": "Traduction française complète du beat'em up Sailor Moon sur Mega Drive, à partir de la version japonaise : dialogues, histoire, fins, écran titre et tous les menus, avec les noms du dessin animé français. ROM « world » qui démarre sur toutes les Mega Drive.",
+   "resume": "Traduction française complète du beat'em up Sailor Moon sur Mega Drive, à partir de la version japonaise, avec les noms du dessin animé français. Nouveau : un mode 2 joueurs en même temps, comme sur Super Nintendo. ROM « world » qui démarre sur toutes les Mega Drive.",
    "couleur": "#e050b0",
    "rom_attendue": "Bishoujo Senshi Sailor Moon (Japan)",
    "nom_sortie": "Sailor Moon (FR).bin",
    "format": "bps",
-   "version": "SMv03",
-   "date_version": "15/12/2026",
+   "version": "SMv04",
+   "date_version": "16/12/2026",
    "nouveautes": [
-    "Générique de fin traduit : les titres sont en français et les noms de l'équipe en lettres latines (il était resté en japonais)."
+    "Nouveau : mode 2 joueurs en même temps, comme sur Super Nintendo. Sur l'écran titre, choisir 2 JOUEURS, puis chaque joueuse choisit sa guerrière (manette 1, puis manette 2).",
+    "Chaque joueuse a sa barre de vie, son portrait qui réagit aux coups, ses voix et ses 5 vies.",
+    "L'écran suit les deux guerrières ; les objets de soin profitent à celle qui les ramasse.",
+    "Le mode 1 joueur ne change pas."
    ],
    "id": "sailor-moon",
    "notes": [
@@ -2719,6 +2722,9 @@
      "titre": "Améliorations",
      "blocs": [
       {
+       "puce": "Mode 2 joueurs en même temps (le jeu d'origine est à 1 joueur) : menu 1 JOUEUR / 2 JOUEURS, chaque joueuse choisit sa guerrière, avec sa barre de vie, son portrait, ses voix et ses 5 vies. Si la joueuse 2 perd toutes ses vies, START sur la manette 2 la fait revenir."
+      },
+      {
        "puce": "ROM « world » : le verrou de région est retiré, le jeu démarre sur toutes les Mega Drive."
       },
       {
@@ -2729,6 +2735,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SMv04 (16/12/2026) : Nouveau : mode 2 joueurs en même temps, comme sur Super Nintendo. Sur l'écran titre, choisir 2 JOUEURS, puis chaque joueuse choisit sa guerrière (manette 1, puis manette 2) ; Chaque joueuse a sa barre de vie, son portrait qui réagit aux coups, ses voix et ses 5 vies ; L'écran suit les deux guerrières ; les objets de soin profitent à celle qui les ramasse ; Le mode 1 joueur ne change pas"
+      },
       {
        "puce": "SMv03 (15/12/2026) : Générique de fin traduit : les titres sont en français et les noms de l'équipe en lettres latines (il était resté en japonais)"
       },
@@ -2745,27 +2754,27 @@
    "images": [
     {
      "src": "images/sailor-moon/01_titre.png",
-     "legende": "Écran titre redessiné en français"
+     "legende": "L'écran titre, avec le nouveau choix 2 JOUEURS"
     },
     {
-     "src": "images/sailor-moon/02_choix.png",
-     "legende": "Choix de la guerrière"
+     "src": "images/sailor-moon/02_deux_joueuses.png",
+     "legende": "À deux en même temps : chaque joueuse a sa barre, son portrait et ses vies"
     },
     {
-     "src": "images/sailor-moon/03_carton.png",
+     "src": "images/sailor-moon/03_choix_joueuse2.png",
+     "legende": "La joueuse 2 choisit sa guerrière avec la manette 2"
+    },
+    {
+     "src": "images/sailor-moon/04_carton.png",
      "legende": "Carton de début de niveau"
     },
     {
-     "src": "images/sailor-moon/04_dialogue.png",
+     "src": "images/sailor-moon/05_dialogue.png",
      "legende": "Dialogues en jeu avec une police accentuée"
     },
     {
-     "src": "images/sailor-moon/05_histoire.png",
+     "src": "images/sailor-moon/06_histoire.png",
      "legende": "L'histoire d'ouverture : le retour de la Reine Béryl"
-    },
-    {
-     "src": "images/sailor-moon/06_options.png",
-     "legende": "Les options"
     },
     {
      "src": "images/sailor-moon/07_resultats.png",
@@ -2781,11 +2790,11 @@
     "format": "bps",
     "crc_source": "5E246938",
     "taille_source": 2097152,
-    "crc_sortie": "4E167BF6",
+    "crc_sortie": "78DB4216",
     "taille_sortie": 3145728,
-    "taille_patch": 316709
+    "taille_patch": 350014
    },
-   "revision": 2,
+   "revision": 3,
    "date_maj": "16/12/2026"
   },
   {
