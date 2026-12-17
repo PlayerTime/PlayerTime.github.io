@@ -2684,13 +2684,10 @@
    "rom_attendue": "Bishoujo Senshi Sailor Moon (Japan)",
    "nom_sortie": "Sailor Moon (FR).bin",
    "format": "bps",
-   "version": "SMv04",
-   "date_version": "16/12/2026",
+   "version": "SMv09",
+   "date_version": "17/12/2026",
    "nouveautes": [
-    "Nouveau : mode 2 joueurs en même temps, comme sur Super Nintendo. Sur l'écran titre, choisir 2 JOUEURS, puis chaque joueuse choisit sa guerrière (manette 1, puis manette 2).",
-    "Chaque joueuse a sa barre de vie, son portrait qui réagit aux coups, ses voix et ses 5 vies.",
-    "L'écran suit les deux guerrières ; les objets de soin profitent à celle qui les ramasse.",
-    "Le mode 1 joueur ne change pas."
+    "Générique de fin : à la fin du défilement, du texte parasite s'affichait par-dessus les derniers noms et le générique repartait du début à côté du logo SEGA. Corrigé : les derniers noms sortent de l'écran, puis le logo SEGA apparaît seul, comme dans le jeu d'origine."
    ],
    "id": "sailor-moon",
    "notes": [
@@ -2730,12 +2727,56 @@
       },
       {
        "puce": "Mode debug : A + START (tenus ensemble) sur l'écran titre affiche DEBUGMODE ON ; la guerrière devient invincible. Le jeu normal n'est pas changé."
+      },
+      {
+       "puce": "Code B + START sur l'écran titre : « METALLIA ON » s'affiche et le dernier combat, contre la Reine Métallia, devient accessible dans tous les niveaux de difficulté (sans le code, il est réservé au mode DIFFICILE)."
+      },
+      {
+       "puce": "Mode debug (A + START sur l'écran titre) : en plus de l'invincibilité, A + START pendant un niveau termine la zone en cours et passe à la suivante. C'est un code de test laissé dans la cartouche par les développeurs, mais inaccessible dans le jeu d'origine."
+      },
+      {
+       "puce": "Manette 6 boutons : en mode 1 joueur, le bouton Z change de guerrière en plein niveau (Moon, Mercure, Mars, Jupiter, Vénus). Les dialogues, l'écran de score et la fin suivent la guerrière à l'écran. Avec une manette 3 boutons, le jeu se joue comme avant."
+      }
+     ]
+    },
+    {
+     "titre": "Liste des coups",
+     "blocs": [
+      {
+       "puce": "Enchaînement : A répété quand le coup touche (5 coups de suite)."
+      },
+      {
+       "puce": "Attaque chargée : tenir A environ 1 seconde puis relâcher. Attaque à distance propre à chaque guerrière, qui ne coûte pas de vie."
+      },
+      {
+       "puce": "Coups sautés : B puis A (sur place), direction + B puis A (en avant), et BAS + A en l'air pour l'attaque plongeante."
+      },
+      {
+       "puce": "Prise : marcher contre un ennemi pour l'attraper. Ensuite A pour le frapper, ou GAUCHE / DROITE + A pour le projeter du côté choisi."
+      },
+      {
+       "puce": "Coup spécial : C. Puissant, mais il coûte un peu de vie."
       }
      ]
     },
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SMv09 (17/12/2026) : Générique de fin : à la fin du défilement, du texte parasite s'affichait par-dessus les derniers noms et le générique repartait du début à côté du logo SEGA. Corrigé : les derniers noms sortent de l'écran, puis le logo SEGA apparaît seul, comme dans le jeu d'origine"
+      },
+      {
+       "puce": "SMv08 (17/12/2026) : Nouveau, avec une manette 6 boutons : en mode 1 joueur, le bouton Z change de guerrière pendant un niveau (Moon, Mercure, Mars, Jupiter, Vénus, puis de nouveau Moon). Elle garde sa barre de vie et ses vies ; L'histoire suit la guerrière à l'écran : les ennemis s'adressent à elle, et c'est elle qu'on voit sur l'écran de score et à la fin du jeu ; Avec une manette 3 boutons, rien ne change"
+      },
+      {
+       "puce": "SMv07 (17/12/2026) : Mode debug : une fois « DEBUGMODE ON » affiché (A + START sur l'écran titre), A + START pendant un niveau termine la zone et passe à la suivante. Ce code de test des développeurs existait dans la cartouche d'origine, sans aucun moyen de s'en servir ; Sans le mode debug, rien ne change : START met toujours le jeu en pause"
+      },
+      {
+       "puce": "SMv06 (17/12/2026) : Nouveau code : sur l'écran titre, tenir B + START. « METALLIA ON » s'affiche, et le dernier combat contre la Reine Métallia est débloqué en FACILE et en NORMAL (il est normalement réservé au mode DIFFICILE)"
+      },
+      {
+       "puce": "SMv05 (17/12/2026) : Options : FACILE et DIFFICILE étaient inversés depuis la première version (choisir FACILE lançait en fait le mode difficile). C'est corrigé ; Rappel : le dernier combat, contre la Reine Métallia, n'apparaît qu'en mode DIFFICILE"
+      },
       {
        "puce": "SMv04 (16/12/2026) : Nouveau : mode 2 joueurs en même temps, comme sur Super Nintendo. Sur l'écran titre, choisir 2 JOUEURS, puis chaque joueuse choisit sa guerrière (manette 1, puis manette 2) ; Chaque joueuse a sa barre de vie, son portrait qui réagit aux coups, ses voix et ses 5 vies ; L'écran suit les deux guerrières ; les objets de soin profitent à celle qui les ramasse ; Le mode 1 joueur ne change pas"
       },
@@ -2791,12 +2832,12 @@
     "format": "bps",
     "crc_source": "5E246938",
     "taille_source": 2097152,
-    "crc_sortie": "78DB4216",
+    "crc_sortie": "D3131DEA",
     "taille_sortie": 3145728,
-    "taille_patch": 350014
+    "taille_patch": 360556
    },
-   "revision": 3,
-   "date_maj": "16/12/2026"
+   "revision": 4,
+   "date_maj": "17/12/2026"
   },
   {
    "ordre": 10,
