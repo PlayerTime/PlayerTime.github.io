@@ -2684,10 +2684,11 @@
    "rom_attendue": "Bishoujo Senshi Sailor Moon (Japan)",
    "nom_sortie": "Sailor Moon (FR).bin",
    "format": "bps",
-   "version": "SMv09",
-   "date_version": "17/12/2026",
+   "version": "SMv10",
+   "date_version": "18/12/2026",
    "nouveautes": [
-    "Générique de fin : à la fin du défilement, du texte parasite s'affichait par-dessus les derniers noms et le générique repartait du début à côté du logo SEGA. Corrigé : les derniers noms sortent de l'écran, puis le logo SEGA apparaît seul, comme dans le jeu d'origine."
+    "Introduction (quand on laisse tourner l'écran titre) : le texte n'était pas calé sur les images. Une réplique pouvait rester affichée, ou arriver, alors que l'image était déjà passée au personnage suivant. Chaque réplique française dure maintenant exactement le même temps que la réplique japonaise.",
+    "Même correction pour le texte des scènes de fin."
    ],
    "id": "sailor-moon",
    "notes": [
@@ -2763,6 +2764,9 @@
      "titre": "Historique des versions",
      "blocs": [
       {
+       "puce": "SMv10 (18/12/2026) : Introduction (quand on laisse tourner l'écran titre) : le texte n'était pas calé sur les images. Une réplique pouvait rester affichée, ou arriver, alors que l'image était déjà passée au personnage suivant. Chaque réplique française dure maintenant exactement le même temps que la réplique japonaise ; Même correction pour le texte des scènes de fin"
+      },
+      {
        "puce": "SMv09 (17/12/2026) : Générique de fin : à la fin du défilement, du texte parasite s'affichait par-dessus les derniers noms et le générique repartait du début à côté du logo SEGA. Corrigé : les derniers noms sortent de l'écran, puis le logo SEGA apparaît seul, comme dans le jeu d'origine"
       },
       {
@@ -2832,12 +2836,12 @@
     "format": "bps",
     "crc_source": "5E246938",
     "taille_source": 2097152,
-    "crc_sortie": "D3131DEA",
+    "crc_sortie": "B57B399D",
     "taille_sortie": 3145728,
     "taille_patch": 360556
    },
-   "revision": 4,
-   "date_maj": "17/12/2026"
+   "revision": 5,
+   "date_maj": "18/12/2026"
   },
   {
    "ordre": 10,
