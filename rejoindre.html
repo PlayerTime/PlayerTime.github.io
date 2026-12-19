@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rejoindre une partie – Émulateur Player Time</title>
+<meta property="og:title" content="Rejoins ma partie sur l'Émulateur Player Time">
+<meta property="og:description" content="Clique pour entrer dans la partie en ligne (Mega Drive, Master System, jusqu'à 4 joueurs).">
+<style>
+  body { font-family: system-ui, Segoe UI, Arial, sans-serif; background: #111; color: #eee; margin: 0;
+         display: flex; min-height: 100vh; align-items: center; justify-content: center; }
+  .carte { background: #1d1d24; border-radius: 14px; padding: 28px 32px; max-width: 520px; width: 90%;
+           box-shadow: 0 8px 30px #0008; }
+  h1 { font-size: 1.4em; margin-top: 0; }
+  .code { font-family: Consolas, monospace; font-size: 1.25em; background: #000; padding: 6px 10px;
+          border-radius: 6px; display: inline-block; margin: 4px 0; letter-spacing: 1px; }
+  button, a.bouton { background: #e33; color: #fff; border: 0; border-radius: 8px; padding: 12px 18px;
+          font-size: 1em; cursor: pointer; text-decoration: none; display: inline-block; margin: 8px 8px 0 0; }
+  button.second { background: #444; }
+  .note { color: #aaa; font-size: .9em; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="carte">
+  <h1>Rejoindre une partie en ligne</h1>
+  <p>Un ami t'invite à jouer avec lui sur l'<b>Émulateur Player Time</b>.</p>
+  <div id="codes"></div>
+  <p>
+    <button id="ouvrir">Ouvrir l'émulateur et rejoindre</button>
+    <button id="copier" class="second">Copier le code</button>
+  </p>
+  <p class="note" id="message"></p>
+  <p class="note">Rien ne s'ouvre ? Ouvre l'émulateur toi-même : menu <b>En ligne ▸ Rejoindre une partie</b>,
+    puis clique sur « Coller l'invitation » (après avoir cliqué sur « Copier le code »).<br>
+    Il faut l'Émulateur Player Time 0.59.1 ou plus récent, sur un ordinateur Windows.</p>
+</div>
+<script>
+  "use strict";
+  var brut = decodeURIComponent((location.hash || "").replace(/^#/, ""));
+  var codes = (brut.toUpperCase().match(/PT-?[0-9A-Z]{5}-?[0-9A-Z]{5}/g) || []);
+  var zone = document.getElementById("codes");
+  var message = document.getElementById("message");
+  if (!codes.length) {
+    zone.textContent = "Ce lien ne contient pas de code de partie : demande à ton ami de te renvoyer l'invitation.";
+    document.getElementById("ouvrir").disabled = true;
+    document.getElementById("copier").disabled = true;
+  } else {
+    var t = document.createElement("div");
+    t.textContent = "Code de la partie :";
+    zone.appendChild(t);
+    codes.forEach(function (c) {
+      var s = document.createElement("div");
+      s.className = "code";
+      s.textContent = c;
+      zone.appendChild(s);
+    });
+  }
+  function ouvrir() {
+    location.href = "playertime://rejoindre/" + codes.join("_");
+    message.textContent = "Si ton navigateur demande d'ouvrir « Player Time Émulateur », accepte.";
+  }
+  document.getElementById("ouvrir").addEventListener("click", ouvrir);
+  document.getElementById("copier").addEventListener("click", function () {
+    navigator.clipboard.writeText(codes.join(" ")).then(function () {
+      message.textContent = "Code copié.";
+    });
+  });
+</script>
+</body>
+</html>
