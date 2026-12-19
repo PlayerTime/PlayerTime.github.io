@@ -2714,11 +2714,12 @@
    "rom_attendue": "Bishoujo Senshi Sailor Moon (Japan)",
    "nom_sortie": "Sailor Moon (FR).bin",
    "format": "bps",
-   "version": "SMv10",
-   "date_version": "18/12/2026",
+   "version": "SMv12",
+   "date_version": "19/12/2026",
    "nouveautes": [
-    "Introduction (quand on laisse tourner l'écran titre) : le texte n'était pas calé sur les images. Une réplique pouvait rester affichée, ou arriver, alors que l'image était déjà passée au personnage suivant. Chaque réplique française dure maintenant exactement le même temps que la réplique japonaise.",
-    "Même correction pour le texte des scènes de fin."
+    "Mode 2 joueurs : les coups entre joueuses font maintenant les mêmes dégâts que contre les ennemis (la force de chaque coup de chaque guerrière), et les enchaînements peuvent se poursuivre sur l'autre joueuse.",
+    "Un ennemi lancé qui touche l'autre joueuse lui fait les mêmes dégâts qu'à un ennemi.",
+    "OPTIONS : la ligne s'appelle maintenant DÉGÂTS ALLIÉES (OUI par défaut)."
    ],
    "id": "sailor-moon",
    "notes": [
@@ -2767,6 +2768,9 @@
       },
       {
        "puce": "Manette 6 boutons : en mode 1 joueur, le bouton Z change de guerrière en plein niveau (Moon, Mercure, Mars, Jupiter, Vénus). Les dialogues, l'écran de score et la fin suivent la guerrière à l'écran. Avec une manette 3 boutons, le jeu se joue comme avant."
+      },
+      {
+       "puce": "Mode 2 joueurs : les joueuses peuvent se frapper, avec les mêmes dégâts que contre les ennemis, et un ennemi lancé peut renverser l'autre joueuse. Réglable dans OPTIONS (DÉGÂTS ALLIÉES : OUI / NON)."
       }
      ]
     },
@@ -2793,6 +2797,12 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SMv12 (19/12/2026) : Mode 2 joueurs : les coups entre joueuses font maintenant les mêmes dégâts que contre les ennemis (la force de chaque coup de chaque guerrière), et les enchaînements peuvent se poursuivre sur l'autre joueuse ; Un ennemi lancé qui touche l'autre joueuse lui fait les mêmes dégâts qu'à un ennemi ; OPTIONS : la ligne s'appelle maintenant DÉGÂTS ALLIÉES (OUI par défaut)"
+      },
+      {
+       "puce": "SMv11 (19/12/2026) : Mode 2 joueurs : les coups portent maintenant entre joueuses. Un coup au corps à corps enlève un peu de vie à l'autre joueuse (3 à 5 points sur 64) ; Mode 2 joueurs : un ennemi lancé qui passe sur l'autre joueuse la renverse (7 à 9 points). Celle qui a lancé ne peut pas être touchée par son propre lancer ; OPTIONS : nouvelle ligne TIRS AMIS (OUI / NON) pour couper ces dégâts entre joueuses. L'écran des options a maintenant 7 lignes"
+      },
       {
        "puce": "SMv10 (18/12/2026) : Introduction (quand on laisse tourner l'écran titre) : le texte n'était pas calé sur les images. Une réplique pouvait rester affichée, ou arriver, alors que l'image était déjà passée au personnage suivant. Chaque réplique française dure maintenant exactement le même temps que la réplique japonaise ; Même correction pour le texte des scènes de fin"
       },
@@ -2866,12 +2876,15 @@
     "format": "bps",
     "crc_source": "5E246938",
     "taille_source": 2097152,
-    "crc_sortie": "B57B399D",
+    "crc_sortie": "2C0CE58F",
     "taille_sortie": 3145728,
-    "taille_patch": 360556
+    "taille_patch": 361491,
+    "crc_anciens": [
+     "B57B399D"
+    ]
    },
-   "revision": 5,
-   "date_maj": "18/12/2026"
+   "revision": 6,
+   "date_maj": "19/12/2026"
   },
   {
    "ordre": 10,
