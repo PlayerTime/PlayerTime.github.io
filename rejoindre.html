@@ -37,7 +37,7 @@
 <script>
   "use strict";
   var brut = decodeURIComponent((location.hash || "").replace(/^#/, ""));
-  var codes = (brut.toUpperCase().match(/PT-?[0-9A-Z]{5}-?[0-9A-Z]{5}/g) || []);
+  var codes = (brut.toUpperCase().match(/PT6-(?:[0-9A-Z]{5}-){5}[0-9A-Z]{4}|PT-?[0-9A-Z]{5}-?[0-9A-Z]{5}/g) || []);
   var zone = document.getElementById("codes");
   var message = document.getElementById("message");
   if (!codes.length) {

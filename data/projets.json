@@ -93,9 +93,9 @@
    "sous_titre": "Mega Drive, Master System et Mega CD, avec jeu en ligne et atelier graphique",
    "plateforme": "Windows",
    "statut": "En cours",
-   "version": "0.59.1",
+   "version": "0.59.2",
    "resume": "Mon émulateur en français pour Windows (cœur BlastEm) : Mega Drive, Master System et Mega CD, jeu en ligne de 2 à 4 joueurs, patchs de traduction .bps et .ips ouverts directement, atelier graphique pour modifier les graphismes et les textes d'un jeu, débogage et deux consoles par câble.",
-   "nom_sortie": "Emulateur_Player_Time_0.59.1_Windows.zip",
+   "nom_sortie": "Emulateur_Player_Time_0.59.2_Windows.zip",
    "format": "jeu",
    "couleur": "#3a7bd5",
    "titre_panneau": "Télécharger l'émulateur",
@@ -103,8 +103,10 @@
    "titre_notes": "À propos de l'émulateur",
    "texte_telechargement": "Logiciel libre et gratuit pour Windows 10 et 11 (64 bits), rien à installer : décompresse tout le .zip et double-clique sur « Emulateur Mega Drive.exe ». Aucun jeu ni BIOS n'est fourni.",
    "texte_don": "L'émulateur est gratuit. Si tu veux m'aider à le continuer, tu peux faire un don.",
-   "date_version": "19/12/2026",
+   "date_version": "20/12/2026",
    "nouveautes": [
+    "Jeu en ligne plus simple par Internet : l'émulateur demande à la box d'ouvrir le port tout seul (si elle l'accepte) et donne aussi un code IPv6",
+    "Quand tu héberges, l'émulateur vérifie le pare-feu Windows et propose de le corriger (une autorisation administrateur, une seule fois)",
     "Jeu en ligne de 2 à 4 joueurs, chacun sur son ordinateur, avec rollback : ta manette répond tout de suite",
     "Invitations par Discord et Messenger : un clic sur le lien et l'émulateur rejoint la partie",
     "Jeux Master System en ligne aussi",
@@ -153,10 +155,16 @@
        "puce": "Invitations par Discord et Messenger : un clic sur le lien et l'émulateur entre dans la partie."
       },
       {
-       "puce": "Seul l'hôte a besoin du jeu ; tout le monde doit avoir la version 0.59.1."
+       "puce": "Seul l'hôte a besoin du jeu ; tout le monde doit avoir la version 0.59.2."
       },
       {
-       "puce": "Par Internet, le plus simple est d'installer Radmin VPN (gratuit) chez chacun ; sinon l'hôte ouvre le port TCP 7845 de sa box."
+       "puce": "Par Internet (nouveau dans la 0.59.2) : l'émulateur de l'hôte demande à sa box d'ouvrir le port tout seul, puis le referme à la fin ; l'invitation contient aussi un code IPv6. Le salon indique si la box a accepté."
+      },
+      {
+       "puce": "Pare-feu Windows : quand tu héberges, l'émulateur vérifie qu'il n'est pas bloqué et propose de corriger (Windows demande l'autorisation administrateur, une seule fois)."
+      },
+      {
+       "puce": "Si ça ne passe pas : Radmin VPN (gratuit) chez chacun, sur le même réseau Radmin, ou ouverture du port TCP 7845 dans la box de l'hôte."
       }
      ]
     },
@@ -250,14 +258,17 @@
     }
    ],
    "patch": {
-    "fichier": "https://github.com/PlayerTime/PlayerTime.github.io/releases/download/telechargement-emulateur-mega-drive/Emulateur_Player_Time_0.59.1_Windows.zip",
+    "fichier": "https://github.com/PlayerTime/PlayerTime.github.io/releases/download/telechargement-emulateur-mega-drive/Emulateur_Player_Time_0.59.2_Windows.zip",
     "format": "jeu",
-    "taille_patch": 60602882,
+    "taille_patch": 60798749,
     "externe": true,
-    "crc_sortie": "B10148DC"
+    "crc_sortie": "6EFE4F1A",
+    "crc_anciens": [
+     "B10148DC"
+    ]
    },
-   "revision": 4,
-   "date_maj": "19/12/2026"
+   "revision": 5,
+   "date_maj": "20/12/2026"
   },
   {
    "ordre": 1,
