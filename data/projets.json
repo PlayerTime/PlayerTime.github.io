@@ -5170,10 +5170,12 @@
    "rom_attendue": "Shining Force CD (USA) - image redump .bin/.cue",
    "nom_sortie": "Shining Force CD (FR).bin",
    "format": "sfcd",
-   "version": "SFCDv40",
-   "date_version": "29/11/2026",
+   "version": "SFCDv41",
+   "date_version": "21/12/2026",
    "nouveautes": [
-    "Correction d'une réplique restée en anglais (« Of course ! ») dans le livre 1 : l'elfe dit maintenant « Bien sûr ! »."
+    "Échange d'objets avec un personnage à l'inventaire plein : le bon nom et le bon objet s'affichent, et le jeu ne plante plus avec un objet équipé.",
+    "Mêmes corrections sur quelques autres messages (objet inutilisable, passage de niveau, promotion avec objet).",
+    "Nouveau : une version undub (voix japonaises d'origine dans les scènes doublées) est proposée au choix, pour chaque console."
    ],
    "id": "shining-force-cd",
    "video": "0gDqPbj5V-c",
@@ -5236,6 +5238,9 @@
        "puce": "Trois patchs : USA (Sega CD), Europe (Mega-CD) et Japon (Mega-CD), tous à appliquer sur l'image redump américaine."
       },
       {
+       "puce": "Version undub au choix : mêmes textes et sous-titres français, mais les scènes doublées gardent les voix japonaises d'origine (qualité 8 bits d'époque, musique en qualité CD). Pistes réalisées par Metallicash."
+      },
+      {
        "puce": "Mode debug : à l'écran titre, maintenir A puis appuyer sur START (« DEBUGMODE ON »), puis START pour jouer. Il débloque les 4 livres et le musée dès le départ, met l'or au maximum, permet de traverser les obstacles en maintenant B sur la carte, et en combat, un appui sur START donne la victoire à la fin de l'action en cours, avec 5 niveaux de plus pour les personnages sur le terrain. Rien n'est actif si on ne fait pas la manipulation."
       }
      ]
@@ -5243,6 +5248,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SFCDv41 (21/12/2026) : Échange d'objets avec un personnage à l'inventaire plein : le bon nom et le bon objet s'affichent, et le jeu ne plante plus avec un objet équipé ; Mêmes corrections sur quelques autres messages (objet inutilisable, passage de niveau, promotion avec objet) ; Nouveau : une version undub (voix japonaises d'origine dans les scènes doublées) est proposée au choix, pour chaque console"
+      },
       {
        "puce": "SFCDv40 (29/11/2026) : Correction d'une réplique restée en anglais (« Of course ! ») dans le livre 1 : l'elfe dit maintenant « Bien sûr ! »"
       },
@@ -5416,7 +5424,7 @@
    "patch": {
     "fichier": "patchs/shining-force-cd.patch",
     "format": "sfcd",
-    "taille_patch": 1196526,
+    "taille_patch": 1195758,
     "voix": {
      "fichier": "patchs/shining-force-cd-voix.zip",
      "taille": 29674679,
@@ -5443,46 +5451,82 @@
      {
       "console": "Sega CD américain",
       "fichier": "patchs/shining-force-cd.patch",
-      "taille_patch": 1196526
+      "taille_patch": 1195758
      },
      {
       "console": "Mega-CD européen",
       "fichier": "patchs/shining-force-cd-2.patch",
-      "taille_patch": 1198211
+      "taille_patch": 1197499
      },
      {
       "console": "Mega-CD japonais",
       "fichier": "patchs/shining-force-cd-3.patch",
-      "taille_patch": 1197096
+      "taille_patch": 1196359
+     },
+     {
+      "console": "Sega CD américain – voix japonaises (undub)",
+      "fichier": "patchs/shining-force-cd-4.patch",
+      "taille_patch": 1195758
+     },
+     {
+      "console": "Mega-CD européen – voix japonaises (undub)",
+      "fichier": "patchs/shining-force-cd-5.patch",
+      "taille_patch": 1197499
+     },
+     {
+      "console": "Mega-CD japonais – voix japonaises (undub)",
+      "fichier": "patchs/shining-force-cd-6.patch",
+      "taille_patch": 1196359
      }
     ],
     "bps_megacd": [
      {
       "console": "Sega CD américain",
       "bps_image": "patchs/shining-force-cd-image.bps",
-      "taille_image": 1987578,
+      "taille_image": 1987579,
       "bps_piste": "patchs/shining-force-cd-piste01.bps",
-      "taille_piste": 1987574
+      "taille_piste": 1987575
      },
      {
       "console": "Mega-CD européen",
       "bps_image": "patchs/shining-force-cd-2-image.bps",
-      "taille_image": 1988738,
+      "taille_image": 1988739,
       "bps_piste": "patchs/shining-force-cd-2-piste01.bps",
-      "taille_piste": 1988734
+      "taille_piste": 1988735
      },
      {
       "console": "Mega-CD japonais",
       "bps_image": "patchs/shining-force-cd-3-image.bps",
-      "taille_image": 1990006,
+      "taille_image": 1990007,
       "bps_piste": "patchs/shining-force-cd-3-piste01.bps",
-      "taille_piste": 1990002
+      "taille_piste": 1990003
+     },
+     {
+      "console": "Sega CD américain – voix japonaises (undub)",
+      "bps_image": "patchs/shining-force-cd-4-image.bps",
+      "taille_image": 1987579,
+      "bps_piste": "patchs/shining-force-cd-4-piste01.bps",
+      "taille_piste": 1987575
+     },
+     {
+      "console": "Mega-CD européen – voix japonaises (undub)",
+      "bps_image": "patchs/shining-force-cd-5-image.bps",
+      "taille_image": 1988739,
+      "bps_piste": "patchs/shining-force-cd-5-piste01.bps",
+      "taille_piste": 1988735
+     },
+     {
+      "console": "Mega-CD japonais – voix japonaises (undub)",
+      "bps_image": "patchs/shining-force-cd-6-image.bps",
+      "taille_image": 1990007,
+      "bps_piste": "patchs/shining-force-cd-6-piste01.bps",
+      "taille_piste": 1990003
      }
     ],
     "crc_piste01": "5339BDB1"
    },
-   "revision": 10,
-   "date_maj": "29/11/2026"
+   "revision": 11,
+   "date_maj": "21/12/2026"
   },
   {
    "ordre": 20,
@@ -6394,17 +6438,18 @@
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
    "statut": "Version de test",
-   "resume": "La version japonaise de Wonder Boy in Monster World, entièrement traduite en français depuis le japonais : dialogues, menus, écran titre et générique, avec une nouvelle police accentuée.",
+   "resume": "Wonder Boy in Monster World entièrement traduit en français depuis le japonais (dialogues, menus, écran titre), sur la version US du jeu, avec un mode facile aux règles de la version japonaise et un bestiaire.",
    "couleur": "#3060d0",
-   "rom_attendue": "Wonder Boy V - Monster World III (Japan)",
+   "rom_attendue": "Wonder Boy in Monster World (USA, Europe)",
    "nom_sortie": "Wonder Boy V - Monster World III (FR).bin",
    "format": "bps",
-   "version": "MW3v28",
-   "date_version": "02/12/2026",
+   "version": "MW3v29",
+   "date_version": "20/12/2026",
    "nouveautes": [
-    "Bestiaire refait : liste des monstres par pages, image de chaque monstre à sa taille réelle avec ses couleurs, fiche complète en dessous.",
-    "Les images des monstres sont lues dans votre ROM : le patch ne contient aucun graphisme du jeu.",
-    "Noms officiels repris quand ils existent (Crabe rampant, Fantôme, Super squelette)."
+    "La traduction est maintenant faite sur la version US du jeu (Wonder Boy in Monster World), avec les textes toujours traduits du japonais.",
+    "Nouveau choix au début : mode normal (règles de la version US) ou mode facile (règles de la version japonaise : retour à l'auberge à la mort, ennemis moins durs à la fin).",
+    "Le patch se fait désormais sur la ROM US, au format .bps.",
+    "Les anciennes sauvegardes ne marchent plus : il faut recommencer une partie."
    ],
    "id": "wonder-boy-v-monster-world-iii",
    "notes": [
@@ -6418,16 +6463,19 @@
        "puce": "Les menus, les noms d'objets et le bandeau des objets obtenus."
       },
       {
-       "puce": "L'écran titre et le générique de fin."
+       "puce": "L'écran titre (logo US gardé) et les intitulés du générique de fin."
       },
       {
-       "puce": "Une nouvelle police avec accents et minuscules, et des fenêtres de 5 lignes."
+       "puce": "Une nouvelle police avec accents, et des fenêtres de 5 lignes."
       },
       {
        "puce": "Ajout : les caractéristiques et effets des objets en boutique et dans le menu d'équipement (absents de la version japonaise)."
       },
       {
-       "puce": "Ajout : un MODE DIFFICILE au choix sur l'écran titre, avec les règles et les combats de la version occidentale (fin de partie à la mort, seuil de mort plus sévère, Roi des démons et boss final plus durs)."
+       "puce": "Ajout : le choix MODE NORMAL (règles de la version US) ou MODE FACILE (règles de la version japonaise : retour à l'auberge à la mort, pas de flammes du Roi des démons, boss final et derniers ennemis moins durs)."
+      },
+      {
+       "puce": "Ajout : un BESTIAIRE dans le menu pause, avec l'image et la fiche de chaque monstre vaincu."
       },
       {
        "puce": "Ajout : un MODE DEBUG (maintenir A et appuyer sur START à l'écran titre, puis A dans le menu pause) : équipement, objets, magie, cœurs, or, invincibilité, caméra libre, téléportation."
@@ -6437,12 +6485,18 @@
       },
       {
        "texte": "La ROM fonctionne sur toutes les Mega Drive, y compris la Mega Drive Mini et la Mega SG."
+      },
+      {
+       "texte": "Le patch s'applique sur la ROM US « Wonder Boy in Monster World (USA, Europe) » ; aucun graphisme du jeu n'est contenu dans le patch."
       }
      ]
     },
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "MW3v29 (20/12/2026) : La traduction est maintenant faite sur la version US du jeu (Wonder Boy in Monster World), avec les textes toujours traduits du japonais ; Nouveau choix au début : mode normal (règles de la version US) ou mode facile (règles de la version japonaise : retour à l'auberge à la mort, ennemis moins durs à la fin) ; Le patch se fait désormais sur la ROM US, au format .bps ; Les anciennes sauvegardes ne marchent plus : il faut recommencer une partie"
+      },
       {
        "puce": "MW3v28 (02/12/2026) : Bestiaire refait : liste des monstres par pages, image de chaque monstre à sa taille réelle avec ses couleurs, fiche complète en dessous ; Les images des monstres sont lues dans votre ROM : le patch ne contient aucun graphisme du jeu ; Noms officiels repris quand ils existent (Crabe rampant, Fantôme, Super squelette)"
       },
@@ -6534,80 +6588,59 @@
    "images": [
     {
      "src": "images/wonder-boy-v-monster-world-iii/01_titre.png",
-     "legende": "L'écran titre, avec « MONSTER WORLD » à la place des katakana."
+     "legende": "L'écran titre."
     },
     {
      "src": "images/wonder-boy-v-monster-world-iii/02_menu_titre.png",
-     "legende": "Écran titre : nouvelle partie ou continuer."
+     "legende": "Nouvelle partie ou continuer."
     },
     {
-     "src": "images/wonder-boy-v-monster-world-iii/03_intro.png",
+     "src": "images/wonder-boy-v-monster-world-iii/03_choix_difficulte.png",
+     "legende": "Mode normal (règles de la version US) ou mode facile (règles de la version japonaise)."
+    },
+    {
+     "src": "images/wonder-boy-v-monster-world-iii/04_intro.png",
      "legende": "L'introduction en français."
     },
     {
-     "src": "images/wonder-boy-v-monster-world-iii/04_dialogue.png",
-     "legende": "Des fenêtres de dialogue de 5 lignes."
+     "src": "images/wonder-boy-v-monster-world-iii/05_dialogue.png",
+     "legende": "Le Sphinx et son quiz, traduits du japonais."
     },
     {
-     "src": "images/wonder-boy-v-monster-world-iii/05_boutique.png",
-     "legende": "Les boutiques et leurs marchands."
+     "src": "images/wonder-boy-v-monster-world-iii/06_menu.png",
+     "legende": "Le menu pause, avec le bestiaire."
     },
     {
-     "src": "images/wonder-boy-v-monster-world-iii/06_panneau.png",
-     "legende": "Les panneaux des villages."
-    },
-    {
-     "src": "images/wonder-boy-v-monster-world-iii/07_menu.png",
-     "legende": "Le menu d'équipement traduit."
-    },
-    {
-     "src": "images/wonder-boy-v-monster-world-iii/08_objets.png",
-     "legende": "Les objets-clés."
-    },
-    {
-     "src": "images/wonder-boy-v-monster-world-iii/09_equipement.png",
+     "src": "images/wonder-boy-v-monster-world-iii/07_equipement.png",
      "legende": "Les caractéristiques de chaque équipement, au-dessus de son nom."
     },
     {
-     "src": "images/wonder-boy-v-monster-world-iii/10_boutique_stats.png",
-     "legende": "En boutique, le marchand donne les caractéristiques et l'effet de l'objet."
+     "src": "images/wonder-boy-v-monster-world-iii/08_bestiaire.png",
+     "legende": "Le bestiaire : image et fiche de chaque monstre vaincu."
     },
     {
-     "src": "images/wonder-boy-v-monster-world-iii/11_fin_de_partie.png",
-     "legende": "En mode difficile, la mort mène à l'écran « Fin de partie », comme en version occidentale."
+     "src": "images/wonder-boy-v-monster-world-iii/09_fin_de_partie.png",
+     "legende": "En mode normal, la mort mène à l'écran « Fin de partie »."
     },
     {
-     "src": "images/wonder-boy-v-monster-world-iii/12_bio_meka_scie.png",
-     "legende": "Mode difficile : le boss final avec la scie et le sol qui défile de la version occidentale."
-    },
-    {
-     "src": "images/wonder-boy-v-monster-world-iii/13_roi_demons_feu.png",
-     "legende": "Mode difficile : les flammes du Roi des démons."
-    },
-    {
-     "src": "images/wonder-boy-v-monster-world-iii/14_choix_difficulte.png",
-     "legende": "Après « Nouvelle partie » : mode facile (règles japonaises) ou mode difficile (règles occidentales)."
-    },
-    {
-     "src": "images/wonder-boy-v-monster-world-iii/15_menu_debug.png",
+     "src": "images/wonder-boy-v-monster-world-iii/10_menu_debug.png",
      "legende": "Le mode debug ajouté à la VF (A + START à l'écran titre, puis A dans le menu pause)."
-    },
-    {
-     "src": "images/wonder-boy-v-monster-world-iii/16_bestiaire.png",
-     "legende": "Le bestiaire : portrait et fiche de chaque monstre vaincu"
     }
    ],
    "patch": {
     "fichier": "patchs/wonder-boy-v-monster-world-iii.bps",
     "format": "bps",
-    "crc_source": "45A50F96",
-    "taille_source": 655360,
-    "crc_sortie": "B34AA368",
+    "crc_source": "1592F5B0",
+    "taille_source": 786432,
+    "crc_sortie": "0E233875",
     "taille_sortie": 1048576,
-    "taille_patch": 87279
+    "taille_patch": 79362,
+    "crc_anciens": [
+     "B34AA368"
+    ]
    },
-   "revision": 6,
-   "date_maj": "03/12/2026"
+   "revision": 7,
+   "date_maj": "21/12/2026"
   },
   {
    "ordre": 21,
