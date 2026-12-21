@@ -78,7 +78,10 @@ async function charger() {
     for (const p of DONNEES.projets) {
       (p.images || []).forEach(im => { im.src = BASE + im.src; });
       if (p.patch && p.patch.fichier && !/^https?:/.test(p.patch.fichier)) p.patch.fichier = BASE + p.patch.fichier;
-      if (p.patch && Array.isArray(p.patch.variantes)) p.patch.variantes.forEach(v => { v.fichier = BASE + v.fichier; });
+      if (p.patch && Array.isArray(p.patch.variantes)) p.patch.variantes.forEach(v => {
+        v.fichier = BASE + v.fichier;
+        if (v.voix && v.voix.fichier) v.voix.fichier = BASE + v.voix.fichier;
+      });
       if (p.patch && p.patch.voix && p.patch.voix.fichier) p.patch.voix.fichier = BASE + p.patch.voix.fichier;
     }
   } catch (e) {
@@ -417,8 +420,10 @@ function panneau(p) {
       const patch = new Uint8Array(await r.arrayBuffer());
       let res;
       if (cd) {
+        // pistes audio (et donc .cue) du patch choisi : voix françaises ou voix japonaises (undub)
+        const voix = (variante && variante.voix) || (variantes ? null : info.voix);
         res = await Patcheur.patcherSFCD([...fichiers], patch, p.nom_sortie, log, progres,
-          info.voix ? { url: info.voix.fichier + '?r=' + p.revision } : null);
+          voix ? { url: voix.fichier + '?r=' + p.revision, langue: voix.langue } : null);
       } else {
         res = await Patcheur.patcherCartouche(fichiers[0], patch, info, log);
         res[0].nom = p.nom_sortie;
@@ -447,7 +452,7 @@ function panneau(p) {
   box.append(
     el('p', { text: cd
       ? 'Sélectionne ton image de Shining Force CD (USA). Le patch vérifie le jeu puis crée la version française, que tu télécharges.'
-        + (variantes ? ' Choisis d’abord la console sur laquelle tu vas jouer : le jeu traduit est le même, seul le démarrage du disque change.' : '')
+        + (variantes ? ' Choisis d’abord ta console et la langue des voix : le jeu traduit est le même, seuls le démarrage du disque et les voix des scènes parlées changent.' : '')
       : 'Sélectionne ta ROM officielle. Le patch la vérifie puis crée la version française, que tu télécharges.' }),
     el('p', { class: 'attendue', text: `ROM attendue : ${p.rom_attendue}` + (info.crc_source ? ` (CRC32 ${info.crc_source}).` : '.') }),
     choixConsole, depot, barre, journal, sorties,
@@ -489,6 +494,12 @@ function blocBpsCD(p, info) {
   if (!liste.length) return null;
   const base = (p.nom_sortie || p.id).replace(/\.[^.]+$/, '');
   const zone = el('div');
+  const zoneVoix = el('div');
+  // pistes audio de la console choisie (voix françaises ou voix japonaises / undub)
+  const voixDe = k => {
+    const vs = Array.isArray(info.variantes) ? info.variantes : null;
+    return vs ? (vs[Math.min(k, vs.length - 1)] || {}).voix : info.voix;
+  };
   const bloc = el('div', { class: 'bloc-bps' },
     el('h3', { text: 'Ou télécharger le patch' }),
     el('p', { text: 'Pour patcher toi-même avec Floating IPS (Flips) ou Beat : ouvre le patch, puis choisis le fichier .bin '
@@ -496,12 +507,7 @@ function blocBpsCD(p, info) {
     zone,
     el('p', { class: 'meta-patch', text: 'Garde ensuite ton .cue : renomme le .bin patché comme dans le .cue, '
       + 'ou change le nom du fichier dans la ligne FILE du .cue. Les pistes audio d’origine ne changent pas.' }),
-    info.voix ? el('div', { class: 'ligne-bps' },
-      el('p', { text: 'Voix françaises (intro et fins des livres 1 à 3) : des pistes audio en plus, les mêmes pour les 3 consoles. '
-        + 'Mets-les à côté de ton jeu et ajoute les lignes du LISEZMOI à la fin de ton .cue (sinon ces scènes sont muettes).' }),
-      el('a', { class: 'bouton bouton-secondaire', href: info.voix.fichier + '?r=' + p.revision,
-        download: base + ' - voix francaises.zip', text: `Voix françaises (.zip, ${ko(info.voix.taille)})`,
-        onclick: () => Stats.evenement(cheminCompteur(p) + '-voix', 'Voix FR : ' + p.titre) })) : null);
+    zoneVoix);
   const lien = (fichier, nom, taille) => el('a', { class: 'bouton bouton-secondaire', href: BASE + fichier + '?r=' + p.revision, download: nom,
     text: `${nom} (${ko(taille)})`,
     onclick: () => {
@@ -510,6 +516,15 @@ function blocBpsCD(p, info) {
     } });
   bloc.choisir = k => {
     const b = liste[Math.min(k, liste.length - 1)];
+    const v = voixDe(k);
+    const jp = v && v.langue === 'japonaises';
+    zoneVoix.replaceChildren(v ? el('div', { class: 'ligne-bps' },
+      el('p', { text: (jp ? 'Voix japonaises (undub)' : 'Voix françaises') + ' (intro et fins des livres 1 à 3) : des pistes audio en plus, '
+        + 'propres à ce patch. Mets-les à côté de ton jeu et ajoute les lignes du LISEZMOI à la fin de ton .cue (sinon ces scènes sont muettes).' }),
+      el('a', { class: 'bouton bouton-secondaire', href: v.fichier + '?r=' + p.revision,
+        download: base + (jp ? ' - voix japonaises.zip' : ' - voix francaises.zip'),
+        text: `${jp ? 'Voix japonaises' : 'Voix françaises'} (.zip, ${ko(v.taille)})`,
+        onclick: () => Stats.evenement(cheminCompteur(p) + '-voix', (jp ? 'Voix JP : ' : 'Voix FR : ') + p.titre) })) : null);
     const suffixe = liste.length > 1 && b.console ? ` [${b.console}]` : '';
     zone.replaceChildren(
       b.console && liste.length > 1 ? el('p', { class: 'attendue', text: 'Console choisie : ' + b.console }) : null,

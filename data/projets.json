@@ -5179,6 +5179,7 @@
    ],
    "id": "shining-force-cd",
    "video": "0gDqPbj5V-c",
+   "teste_par": "Player Time, hdx",
    "notes": [
     {
      "titre": "",
@@ -5445,57 +5446,196 @@
        "num": 39,
        "nom": "Shining Force CD (FR) (Piste 39).bin"
       }
-     ]
+     ],
+     "langue": "françaises"
     },
     "variantes": [
      {
-      "console": "Sega CD américain",
+      "console": "Sega CD américain – voix françaises",
       "fichier": "patchs/shining-force-cd.patch",
-      "taille_patch": 1195758
+      "taille_patch": 1195758,
+      "voix": {
+       "fichier": "patchs/shining-force-cd-voix.zip",
+       "taille": 29674679,
+       "pistes": [
+        {
+         "num": 36,
+         "nom": "Shining Force CD (FR) (Piste 36).bin"
+        },
+        {
+         "num": 37,
+         "nom": "Shining Force CD (FR) (Piste 37).bin"
+        },
+        {
+         "num": 38,
+         "nom": "Shining Force CD (FR) (Piste 38).bin"
+        },
+        {
+         "num": 39,
+         "nom": "Shining Force CD (FR) (Piste 39).bin"
+        }
+       ],
+       "langue": "françaises"
+      }
      },
      {
-      "console": "Mega-CD européen",
+      "console": "Mega-CD européen – voix françaises",
       "fichier": "patchs/shining-force-cd-2.patch",
-      "taille_patch": 1197499
+      "taille_patch": 1197499,
+      "voix": {
+       "fichier": "patchs/shining-force-cd-voix.zip",
+       "taille": 29674679,
+       "pistes": [
+        {
+         "num": 36,
+         "nom": "Shining Force CD (FR) (Piste 36).bin"
+        },
+        {
+         "num": 37,
+         "nom": "Shining Force CD (FR) (Piste 37).bin"
+        },
+        {
+         "num": 38,
+         "nom": "Shining Force CD (FR) (Piste 38).bin"
+        },
+        {
+         "num": 39,
+         "nom": "Shining Force CD (FR) (Piste 39).bin"
+        }
+       ],
+       "langue": "françaises"
+      }
      },
      {
-      "console": "Mega-CD japonais",
+      "console": "Mega-CD japonais – voix françaises",
       "fichier": "patchs/shining-force-cd-3.patch",
-      "taille_patch": 1196359
+      "taille_patch": 1196359,
+      "voix": {
+       "fichier": "patchs/shining-force-cd-voix.zip",
+       "taille": 29674679,
+       "pistes": [
+        {
+         "num": 36,
+         "nom": "Shining Force CD (FR) (Piste 36).bin"
+        },
+        {
+         "num": 37,
+         "nom": "Shining Force CD (FR) (Piste 37).bin"
+        },
+        {
+         "num": 38,
+         "nom": "Shining Force CD (FR) (Piste 38).bin"
+        },
+        {
+         "num": 39,
+         "nom": "Shining Force CD (FR) (Piste 39).bin"
+        }
+       ],
+       "langue": "françaises"
+      }
      },
      {
       "console": "Sega CD américain – voix japonaises (undub)",
-      "fichier": "patchs/shining-force-cd-4.patch",
-      "taille_patch": 1195758
+      "fichier": "patchs/shining-force-cd.patch",
+      "taille_patch": 1195758,
+      "voix": {
+       "fichier": "patchs/shining-force-cd-voix-2.zip",
+       "taille": 29653391,
+       "pistes": [
+        {
+         "num": 36,
+         "nom": "Shining Force CD (FR) (Piste 36).bin"
+        },
+        {
+         "num": 37,
+         "nom": "Shining Force CD (FR) (Piste 37).bin"
+        },
+        {
+         "num": 38,
+         "nom": "Shining Force CD (FR) (Piste 38).bin"
+        },
+        {
+         "num": 39,
+         "nom": "Shining Force CD (FR) (Piste 39).bin"
+        }
+       ],
+       "langue": "japonaises"
+      }
      },
      {
       "console": "Mega-CD européen – voix japonaises (undub)",
-      "fichier": "patchs/shining-force-cd-5.patch",
-      "taille_patch": 1197499
+      "fichier": "patchs/shining-force-cd-2.patch",
+      "taille_patch": 1197499,
+      "voix": {
+       "fichier": "patchs/shining-force-cd-voix-2.zip",
+       "taille": 29653391,
+       "pistes": [
+        {
+         "num": 36,
+         "nom": "Shining Force CD (FR) (Piste 36).bin"
+        },
+        {
+         "num": 37,
+         "nom": "Shining Force CD (FR) (Piste 37).bin"
+        },
+        {
+         "num": 38,
+         "nom": "Shining Force CD (FR) (Piste 38).bin"
+        },
+        {
+         "num": 39,
+         "nom": "Shining Force CD (FR) (Piste 39).bin"
+        }
+       ],
+       "langue": "japonaises"
+      }
      },
      {
       "console": "Mega-CD japonais – voix japonaises (undub)",
-      "fichier": "patchs/shining-force-cd-6.patch",
-      "taille_patch": 1196359
+      "fichier": "patchs/shining-force-cd-3.patch",
+      "taille_patch": 1196359,
+      "voix": {
+       "fichier": "patchs/shining-force-cd-voix-2.zip",
+       "taille": 29653391,
+       "pistes": [
+        {
+         "num": 36,
+         "nom": "Shining Force CD (FR) (Piste 36).bin"
+        },
+        {
+         "num": 37,
+         "nom": "Shining Force CD (FR) (Piste 37).bin"
+        },
+        {
+         "num": 38,
+         "nom": "Shining Force CD (FR) (Piste 38).bin"
+        },
+        {
+         "num": 39,
+         "nom": "Shining Force CD (FR) (Piste 39).bin"
+        }
+       ],
+       "langue": "japonaises"
+      }
      }
     ],
     "bps_megacd": [
      {
-      "console": "Sega CD américain",
+      "console": "Sega CD américain – voix françaises",
       "bps_image": "patchs/shining-force-cd-image.bps",
       "taille_image": 1987579,
       "bps_piste": "patchs/shining-force-cd-piste01.bps",
       "taille_piste": 1987575
      },
      {
-      "console": "Mega-CD européen",
+      "console": "Mega-CD européen – voix françaises",
       "bps_image": "patchs/shining-force-cd-2-image.bps",
       "taille_image": 1988739,
       "bps_piste": "patchs/shining-force-cd-2-piste01.bps",
       "taille_piste": 1988735
      },
      {
-      "console": "Mega-CD japonais",
+      "console": "Mega-CD japonais – voix françaises",
       "bps_image": "patchs/shining-force-cd-3-image.bps",
       "taille_image": 1990007,
       "bps_piste": "patchs/shining-force-cd-3-piste01.bps",
@@ -5503,23 +5643,23 @@
      },
      {
       "console": "Sega CD américain – voix japonaises (undub)",
-      "bps_image": "patchs/shining-force-cd-4-image.bps",
+      "bps_image": "patchs/shining-force-cd-image.bps",
       "taille_image": 1987579,
-      "bps_piste": "patchs/shining-force-cd-4-piste01.bps",
+      "bps_piste": "patchs/shining-force-cd-piste01.bps",
       "taille_piste": 1987575
      },
      {
       "console": "Mega-CD européen – voix japonaises (undub)",
-      "bps_image": "patchs/shining-force-cd-5-image.bps",
+      "bps_image": "patchs/shining-force-cd-2-image.bps",
       "taille_image": 1988739,
-      "bps_piste": "patchs/shining-force-cd-5-piste01.bps",
+      "bps_piste": "patchs/shining-force-cd-2-piste01.bps",
       "taille_piste": 1988735
      },
      {
       "console": "Mega-CD japonais – voix japonaises (undub)",
-      "bps_image": "patchs/shining-force-cd-6-image.bps",
+      "bps_image": "patchs/shining-force-cd-3-image.bps",
       "taille_image": 1990007,
-      "bps_piste": "patchs/shining-force-cd-6-piste01.bps",
+      "bps_piste": "patchs/shining-force-cd-3-piste01.bps",
       "taille_piste": 1990003
      }
     ],

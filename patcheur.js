@@ -290,14 +290,15 @@ const Patcheur = (() => {
     const sortie = new Blob(parts, { type: 'application/octet-stream' });
     // pistes audio des voix françaises (archive .zip publiée à côté du patch)
     let pistes = [];
+    const langue = (voix && voix.langue) || 'françaises';
     if (voix && voix.url) {
-      log('Téléchargement des voix françaises…');
+      log(`Téléchargement des voix ${langue}…`);
       const r = await fetch(voix.url, { cache: 'no-store' });
-      if (!r.ok) throw new ErreurPatch('Les voix françaises sont introuvables sur le site. Réessaie plus tard.');
+      if (!r.ok) throw new ErreurPatch(`Les voix ${langue} sont introuvables sur le site. Réessaie plus tard.`);
       pistes = (await lireZip(new Uint8Array(await r.arrayBuffer())))
         .filter(f => /Piste (\d+)\)\.bin$/i.test(f.nom))
         .map(f => ({ num: +f.nom.match(/Piste (\d+)\)\.bin$/i)[1], donnees: f.donnees }));
-      log(`Voix françaises : ${pistes.length} piste${pistes.length > 1 ? 's' : ''} audio.`);
+      log(`Voix ${langue} : ${pistes.length} piste${pistes.length > 1 ? 's' : ''} audio.`);
     }
     progres(85);
     log('Vérification du résultat…');
@@ -321,14 +322,14 @@ const Patcheur = (() => {
           morceaux.push(pi.donnees); taille += pi.donnees.length;
         }
         imageFinale = new Blob(morceaux, { type: 'application/octet-stream' });
-        log('Voix françaises ajoutées à la fin du .bin.');
+        log(`Voix ${langue} ajoutées à la fin du .bin.`);
       } else {
         for (const pi of pistes) {
           const nom = `${baseNom} (Piste ${String(pi.num).padStart(2, '0')}).bin`;
           fichiersPistes.push({ blob: new Blob([pi.donnees], { type: 'application/octet-stream' }), nom });
           ajoutCue.push(`FILE "${nom}" BINARY`, `  TRACK ${String(pi.num).padStart(2, '0')} AUDIO`, '    INDEX 00 00:00:00', '    INDEX 01 00:02:00');
         }
-        log('Voix françaises : télécharge aussi les fichiers « (Piste NN).bin » et mets-les à côté du jeu.');
+        log(`Voix ${langue} : télécharge aussi les fichiers « (Piste NN).bin » et mets-les à côté du jeu.`);
       }
     }
     const res = [{ blob: imageFinale, nom: nomBin }];
@@ -337,7 +338,7 @@ const Patcheur = (() => {
       const lignes = txt.split(/\r?\n/).map(l => (/^\s*FILE\s/i.test(l) && l.includes(bin.name)) ? l.replace(bin.name, nomBin) : l);
       while (lignes.length && !lignes[lignes.length - 1].trim()) lignes.pop();
       res.push({ blob: new Blob([lignes.concat(ajoutCue).join('\r\n') + '\r\n'], { type: 'text/plain' }), nom: baseNom + '.cue' });
-      log('Fichier .cue créé' + (ajoutCue.length ? ' (avec les pistes des voix françaises) : ouvre ce .cue pour jouer.' : '.'));
+      log('Fichier .cue créé' + (ajoutCue.length ? ` (avec les pistes des voix ${langue}) : ouvre ce .cue pour jouer.` : '.'));
     } else if (brut) {
       log(`Pense à copier ton .cue et à remplacer le nom du .bin par « ${nomBin} ».`);
       if (ajoutCue.length) log('Puis ajoute à la fin du .cue : ' + ajoutCue.map(l => l.trim()).join(' / '));
