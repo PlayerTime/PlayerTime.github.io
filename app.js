@@ -1,6 +1,11 @@
 'use strict';
 
 const $ = (s, el = document) => el.querySelector(s);
+// append / replaceChildren ignorent les éléments absents (null) au lieu d'écrire « null » dans la page
+for (const m of ['append', 'replaceChildren']) {
+  const f = Element.prototype[m];
+  Element.prototype[m] = function (...a) { return f.apply(this, a.filter(x => x != null)); };
+}
 const el = (tag, attrs = {}, ...enfants) => {
   const e = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) {
@@ -400,7 +405,7 @@ function panneau(p) {
   const journal = el('ul', { class: 'journal', 'aria-live': 'polite' });
   const barre = el('div', { class: 'barre', hidden: true }, el('div'));
   const sorties = el('div', { class: 'telechargements' });
-  const input = el('input', { type: 'file', multiple: cd, accept: cd ? '.bin,.iso,.img,.cue' : '.bin,.md,.gen,.smd,.sms,.gg,.32x,.sg,.zip' });
+  const input = el('input', { type: 'file', multiple: cd, accept: cd ? '.bin,.iso,.img,.cue' : '.bin,.md,.gen,.smd,.sms,.gg,.32x,.sg,.pce,.zip' });
   const depot = el('label', { class: 'depot' },
     input,
     el('strong', { text: cd ? (variantes ? '2. Choisir l’image du jeu (.bin et .cue)' : 'Choisir l’image du jeu (.bin et .cue)') : 'Choisir la ROM officielle' }),

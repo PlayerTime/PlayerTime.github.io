@@ -1181,10 +1181,10 @@
    "rom_attendue": "Dynamite Headdy (Japan)",
    "nom_sortie": "Dynamite Headdy (FR).bin",
    "format": "bps",
-   "version": "DHv19",
-   "date_version": "29/11/2026",
+   "version": "DHv22",
+   "date_version": "21/12/2026",
    "nouveautes": [
-    "Panneau BUT de la scène dans l'espace : il n'affiche plus GOAL quand il clignote"
+    "Choix de scène (mode debug) : HAUT / BAS pour choisir l'acte (2-1, 2-2, 2-3...)"
    ],
    "id": "dynamite-headdy",
    "notes": [
@@ -1248,6 +1248,15 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "DHv22 (21/12/2026) : Choix de scène (mode debug) : HAUT / BAS pour choisir l'acte (2-1, 2-2, 2-3...)"
+      },
+      {
+       "puce": "DHv21 (21/12/2026) : Cibles TEST : le mot CIBLE n'affiche plus TARGET quand il clignote"
+      },
+      {
+       "puce": "DHv20 (21/12/2026) : Cibles TEST : TARGET traduit en CIBLE"
+      },
       {
        "puce": "DHv19 (29/11/2026) : Panneau BUT de la scène dans l'espace : il n'affiche plus GOAL quand il clignote"
       },
@@ -1368,12 +1377,15 @@
     "format": "bps",
     "crc_source": "D03CDB53",
     "taille_source": 2097152,
-    "crc_sortie": "CF4AE14C",
+    "crc_sortie": "34C06FC0",
     "taille_sortie": 3145728,
-    "taille_patch": 316272
+    "taille_patch": 317720,
+    "crc_anciens": [
+     "CF4AE14C"
+    ]
    },
-   "revision": 5,
-   "date_maj": "29/11/2026"
+   "revision": 6,
+   "date_maj": "21/12/2026"
   },
   {
    "ordre": 10,
@@ -8964,6 +8976,103 @@
    },
    "revision": 1,
    "date_maj": "25/10/2026"
+  },
+  {
+   "ordre": 201,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Cadash",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "PC Engine",
+   "statut": "Terminée",
+   "resume": "Le jeu d'action et de plates-formes de Taito, avec ses éléments de jeu de rôle, entièrement en français sur PC Engine : textes et graphismes traduits par Alucard73.",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Cadash (USA).pce (No-Intro), CRC32 BB0B3AEF",
+   "nom_sortie": "Cadash (FR).pce",
+   "format": "bps",
+   "version": "v1.0",
+   "date_version": "19/12/2026",
+   "traduit": [
+    "Tous les textes du jeu (100 %)",
+    "Tous les graphismes (100 %) : écran de choix des classes, menus"
+   ],
+   "id": "alucard73-cadash",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), version 1.0 du 19/12/2026."
+      }
+     ]
+    },
+    {
+     "titre": "L'histoire",
+     "blocs": [
+      {
+       "texte": "La belle princesse Sarasa a été enlevée par l'infâme mage Baarogue. Le roi demande votre aide pour la ramener et détruire Baarogue. Choisissez votre classe (Guerrier, Mage, Prêtre ou Ninja) et avancez à travers les niveaux en faisant le ménage parmi les monstres pour gagner des niveaux et de l'expérience."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Script : 100 %."
+      },
+      {
+       "puce": "Graphismes : 100 %."
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Cadash (USA).pce (No-Intro), 512 Ko, CRC32 BB0B3AEF."
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-cadash/01_intro.jpg",
+     "legende": "L'introduction"
+    },
+    {
+     "src": "images/alucard73-cadash/02_princesse.jpg",
+     "legende": "L'enlèvement de la princesse Sarasa"
+    },
+    {
+     "src": "images/alucard73-cadash/03_classes.jpg",
+     "legende": "Le choix des classes, en français"
+    },
+    {
+     "src": "images/alucard73-cadash/04_roi.jpg",
+     "legende": "Le roi accueille le héros"
+    },
+    {
+     "src": "images/alucard73-cadash/05_dialogue.jpg",
+     "legende": "Les dialogues en français"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-cadash.bps",
+    "format": "bps",
+    "crc_source": "BB0B3AEF",
+    "taille_source": 524288,
+    "crc_sortie": "F528D8B2",
+    "taille_sortie": 524288,
+    "taille_patch": 11299
+   },
+   "revision": 1,
+   "date_maj": "21/12/2026"
   },
   {
    "ordre": 202,
