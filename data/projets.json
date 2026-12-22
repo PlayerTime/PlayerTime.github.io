@@ -90,12 +90,12 @@
    "ordre": 0,
    "categorie": "Mes outils",
    "titre": "Émulateur Player Time",
-   "sous_titre": "Mega Drive, Master System et Mega CD, avec jeu en ligne et atelier graphique",
+   "sous_titre": "Mega Drive, Master System, Game Gear, Mega CD, PC Engine et Saturn, avec jeu en ligne, direct et atelier graphique",
    "plateforme": "Windows",
    "statut": "En cours",
-   "version": "0.59.2",
-   "resume": "Mon émulateur en français pour Windows (cœur BlastEm) : Mega Drive, Master System et Mega CD, jeu en ligne de 2 à 4 joueurs, patchs de traduction .bps et .ips ouverts directement, atelier graphique pour modifier les graphismes et les textes d'un jeu, débogage et deux consoles par câble.",
-   "nom_sortie": "Emulateur_Player_Time_0.59.2_Windows.zip",
+   "version": "0.71.0",
+   "resume": "Mon émulateur en français pour Windows : Mega Drive, Master System, Game Gear, Mega CD, PC Engine (CD-ROM² et SuperGrafx) et Saturn, jeu en ligne de 2 à 4 joueurs, direct sur Twitch, YouTube et TikTok, vidéos, écran télé CRT, retour arrière, patchs de traduction .bps et .ips ouverts directement, atelier graphique, débogage, et mise à jour en un clic.",
+   "nom_sortie": "Emulateur_Player_Time_0.71.0_Windows.zip",
    "format": "jeu",
    "couleur": "#3a7bd5",
    "titre_panneau": "Télécharger l'émulateur",
@@ -103,14 +103,19 @@
    "titre_notes": "À propos de l'émulateur",
    "texte_telechargement": "Logiciel libre et gratuit pour Windows 10 et 11 (64 bits), rien à installer : décompresse tout le .zip et double-clique sur « Emulateur Mega Drive.exe ». Aucun jeu ni BIOS n'est fourni.",
    "texte_don": "L'émulateur est gratuit. Si tu veux m'aider à le continuer, tu peux faire un don.",
-   "date_version": "20/12/2026",
+   "date_version": "22/12/2026",
    "nouveautes": [
-    "Jeu en ligne plus simple par Internet : l'émulateur demande à la box d'ouvrir le port tout seul (si elle l'accepte) et donne aussi un code IPv6",
-    "Quand tu héberges, l'émulateur vérifie le pare-feu Windows et propose de le corriger (une autorisation administrateur, une seule fois)",
-    "Jeu en ligne de 2 à 4 joueurs, chacun sur son ordinateur, avec rollback : ta manette répond tout de suite",
-    "Invitations par Discord et Messenger : un clic sur le lien et l'émulateur rejoint la partie",
-    "Jeux Master System en ligne aussi",
-    "Seul l'hôte a besoin du jeu : il est envoyé aux autres joueurs au lancement"
+    "Manette Saturn à côté des jeux Saturn (Ctrl+M) ; la manette suit la console : Mega Drive, PC Engine ou Saturn",
+    "Logo Player Time au-dessus de la manette, au choix (menu Affichage)",
+    "Menus et barre du bas masquables même en fenêtre (Ctrl+B, ou clic droit pour les faire revenir)",
+    "Deux consoles par câble : ne se ferme plus au lancement",
+    "Mise à jour de l'émulateur en un clic : il prévient quand une nouvelle version sort et l'installe tout seul ; réglages, sauvegardes et BIOS gardés",
+    "Nouvelles consoles : Saturn (avec ton BIOS), PC Engine, PC Engine CD-ROM² et SuperGrafx, Game Gear",
+    "Direct sur Twitch, YouTube et TikTok, avec ton micro, la manette à l'écran et le chat dans une fenêtre à côté",
+    "Vidéos TikTok (verticale) et YouTube (large) en un seul enregistrement, avec la manette à l'écran",
+    "Écran télé CRT (Ctrl+T), aussi dans les vidéos et le direct",
+    "Retour arrière : maintiens une touche pour revenir jusqu'à 60 secondes en arrière",
+    "Jeux récents dans le menu Fichier, jeux dans un .zip ouverts directement"
    ],
    "id": "emulateur-mega-drive",
    "notes": [
@@ -118,7 +123,38 @@
      "titre": "",
      "blocs": [
       {
-       "texte": "C'est l'émulateur que j'utilise pour créer, tester et traduire des jeux. Il est construit autour du cœur de BlastEm, l'un des émulateurs Mega Drive les plus précis, avec une interface en français."
+       "texte": "C'est l'émulateur que j'utilise pour créer, tester et traduire des jeux. Il est construit autour du cœur de BlastEm, l'un des émulateurs Mega Drive les plus précis, avec une interface en français, et sait aussi jouer à la Game Gear, au Mega CD, à la PC Engine et à la Saturn."
+      }
+     ]
+    },
+    {
+     "titre": "Nouveau dans la 0.71",
+     "blocs": [
+      {
+       "puce": "La manette à côté du jeu (Ctrl+M) suit la console : manette Saturn pour les jeux Saturn, PC Engine ou Mega Drive pour les autres."
+      },
+      {
+       "puce": "Le logo Player Time au-dessus de la manette est au choix (menu Affichage)."
+      },
+      {
+       "puce": "Les menus et la barre du bas peuvent être masqués même en fenêtre (Ctrl+B ; Ctrl+B ou clic droit pour les faire revenir)."
+      },
+      {
+       "puce": "Deux consoles par câble : ne se ferme plus au lancement."
+      }
+     ]
+    },
+    {
+     "titre": "Depuis la 0.70 : la mise à jour en un clic",
+     "blocs": [
+      {
+       "puce": "Au démarrage, l'émulateur regarde sur le site si une nouvelle version existe et propose « Installer maintenant »."
+      },
+      {
+       "puce": "Il télécharge et vérifie la nouvelle version, se ferme, l'installe et se rouvre tout seul."
+      },
+      {
+       "puce": "Tout est gardé : réglages et touches, sauvegardes, BIOS et mémoires des consoles, dossier Atelier. Une copie de l'ancienne version est gardée, et remise toute seule si la copie échoue."
       }
      ]
     },
@@ -126,7 +162,16 @@
      "titre": "Pour jouer",
      "blocs": [
       {
-       "puce": "Mega Drive et Master System ; Mega CD avec ton propre BIOS (non fourni)."
+       "puce": "Mega Drive, Master System et Game Gear ; PC Engine et SuperGrafx."
+      },
+      {
+       "puce": "Mega CD, Saturn et PC Engine CD-ROM² avec ton propre BIOS (non fourni). La Saturn demande un PC assez puissant."
+      },
+      {
+       "puce": "Retour arrière (maintenir une touche), jeux récents, jeux dans un .zip ouverts directement."
+      },
+      {
+       "puce": "Écran télé CRT (Ctrl+T) : lignes, courbure et intensité au choix."
       },
       {
        "puce": "Plein écran, forme TV 4:3 ou pixels carrés, pixels nets."
@@ -138,7 +183,24 @@
        "puce": "Pause, avance rapide, sauvegardes à tout moment (F5 / F8), captures d'écran (F12)."
       },
       {
-       "puce": "Enregistrement vidéo MP4 avec le son (Ctrl+F12), pixels nets. Demande ffmpeg, gratuit, à installer à part."
+       "puce": "Enregistrement vidéo MP4 avec le son (Ctrl+F12), pixels nets ; en un seul enregistrement, une vidéo verticale pour TikTok et une large pour YouTube, avec la manette à l'écran. Demande ffmpeg, gratuit, à installer à part."
+      }
+     ]
+    },
+    {
+     "titre": "Le direct (Twitch, YouTube, TikTok)",
+     "blocs": [
+      {
+       "puce": "Diffuse ta partie en direct depuis le menu Direct, en image large ou verticale pour TikTok."
+      },
+      {
+       "puce": "Ton micro (choix, test, volume ; touche V pour le couper), la manette et le logo à côté ou sous le jeu."
+      },
+      {
+       "puce": "Le chat du direct dans une fenêtre à côté du jeu."
+      },
+      {
+       "puce": "Demande ffmpeg, comme les vidéos."
       }
      ]
     },
@@ -149,13 +211,13 @@
        "puce": "Chacun joue sur son ordinateur, avec rollback : ta manette répond tout de suite, l'émulateur corrige seul les retards du réseau."
       },
       {
-       "puce": "Jeux Mega Drive et Master System (pas encore les jeux Mega CD)."
+       "puce": "Jeux sur cartouche (pas les jeux sur CD)."
       },
       {
        "puce": "Invitations par Discord et Messenger : un clic sur le lien et l'émulateur entre dans la partie."
       },
       {
-       "puce": "Seul l'hôte a besoin du jeu ; tout le monde doit avoir la version 0.59.2."
+       "puce": "Seul l'hôte a besoin du jeu ; tout le monde doit avoir la même version."
       },
       {
        "puce": "Par Internet (nouveau dans la 0.59.2) : l'émulateur de l'hôte demande à sa box d'ouvrir le port tout seul, puis le referme à la fin ; l'invitation contient aussi un code IPv6. Le salon indique si la box a accepté."
@@ -234,10 +296,10 @@
        "puce": "Logiciel libre et gratuit sous licence GNU GPL v3, code source inclus (dossier source et SOURCES.txt)."
       },
       {
-       "puce": "Cœurs : BlastEm (Michael Pavone et ses contributeurs, GPL v3, modifié) et Genesis Plus GX pour le Mega CD (Charles MacDonald et Eke-Eke, licence non commerciale)."
+       "puce": "Cœurs : BlastEm (Michael Pavone et ses contributeurs, GPL v3, modifié), Genesis Plus GX pour le Mega CD et la Game Gear (Charles MacDonald et Eke-Eke, licence non commerciale), Beetle PCE Fast, Beetle SuperGrafx et Beetle Saturn (Mednafen et libretro, GPL v2)."
       },
       {
-       "puce": "Aucun jeu ni BIOS n'est fourni. Mega Drive, Master System et Mega CD sont des marques de SEGA ; cet émulateur n'est pas lié à SEGA."
+       "puce": "Aucun jeu ni BIOS n'est fourni. Mega Drive, Master System, Game Gear, Mega CD et Saturn sont des marques de SEGA, PC Engine et SuperGrafx de leurs propriétaires ; cet émulateur n'est lié à aucune de ces sociétés."
       }
      ]
     }
@@ -258,17 +320,18 @@
     }
    ],
    "patch": {
-    "fichier": "https://github.com/PlayerTime/PlayerTime.github.io/releases/download/telechargement-emulateur-mega-drive/Emulateur_Player_Time_0.59.2_Windows.zip",
+    "fichier": "https://github.com/PlayerTime/PlayerTime.github.io/releases/download/telechargement-emulateur-mega-drive/Emulateur_Player_Time_0.71.0_Windows.zip",
     "format": "jeu",
-    "taille_patch": 60798749,
+    "taille_patch": 66047842,
     "externe": true,
-    "crc_sortie": "6EFE4F1A",
+    "crc_sortie": "28FE7363",
     "crc_anciens": [
-     "B10148DC"
+     "B10148DC",
+     "6EFE4F1A"
     ]
    },
-   "revision": 5,
-   "date_maj": "20/12/2026"
+   "revision": 6,
+   "date_maj": "22/12/2026"
   },
   {
    "ordre": 1,
