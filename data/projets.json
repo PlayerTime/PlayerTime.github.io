@@ -5182,12 +5182,10 @@
    "rom_attendue": "Shining Force CD (USA) - image redump .bin/.cue",
    "nom_sortie": "Shining Force CD (FR).bin",
    "format": "sfcd",
-   "version": "SFCDv41",
-   "date_version": "21/12/2026",
+   "version": "SFCDv42",
+   "date_version": "22/12/2026",
    "nouveautes": [
-    "Échange d'objets avec un personnage à l'inventaire plein : le bon nom et le bon objet s'affichent, et le jeu ne plante plus avec un objet équipé.",
-    "Mêmes corrections sur quelques autres messages (objet inutilisable, passage de niveau, promotion avec objet).",
-    "Nouveau : une version undub (voix japonaises d'origine dans les scènes doublées) est proposée au choix, pour chaque console."
+    "Changement d'équipier au QG : le message dit maintenant correctement qui laisse sa place à qui, et la question « Qui va lui laisser sa place ? » remplace « Choisissez qui prendra la relève »."
    ],
    "id": "shining-force-cd",
    "video": "0gDqPbj5V-c",
@@ -5261,6 +5259,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SFCDv42 (22/12/2026) : Changement d'équipier au QG : le message dit maintenant correctement qui laisse sa place à qui, et la question « Qui va lui laisser sa place ? » remplace « Choisissez qui prendra la relève »"
+      },
       {
        "puce": "SFCDv41 (21/12/2026) : Échange d'objets avec un personnage à l'inventaire plein : le bon nom et le bon objet s'affichent, et le jeu ne plante plus avec un objet équipé ; Mêmes corrections sur quelques autres messages (objet inutilisable, passage de niveau, promotion avec objet) ; Nouveau : une version undub (voix japonaises d'origine dans les scènes doublées) est proposée au choix, pour chaque console"
       },
@@ -5437,7 +5438,7 @@
    "patch": {
     "fichier": "patchs/shining-force-cd.patch",
     "format": "sfcd",
-    "taille_patch": 1195758,
+    "taille_patch": 1198029,
     "voix": {
      "fichier": "patchs/shining-force-cd-voix.zip",
      "taille": 29674679,
@@ -5465,7 +5466,7 @@
      {
       "console": "Sega CD américain – voix françaises",
       "fichier": "patchs/shining-force-cd.patch",
-      "taille_patch": 1195758,
+      "taille_patch": 1198029,
       "voix": {
        "fichier": "patchs/shining-force-cd-voix.zip",
        "taille": 29674679,
@@ -5493,7 +5494,7 @@
      {
       "console": "Mega-CD européen – voix françaises",
       "fichier": "patchs/shining-force-cd-2.patch",
-      "taille_patch": 1197499,
+      "taille_patch": 1199772,
       "voix": {
        "fichier": "patchs/shining-force-cd-voix.zip",
        "taille": 29674679,
@@ -5521,7 +5522,7 @@
      {
       "console": "Mega-CD japonais – voix françaises",
       "fichier": "patchs/shining-force-cd-3.patch",
-      "taille_patch": 1196359,
+      "taille_patch": 1198653,
       "voix": {
        "fichier": "patchs/shining-force-cd-voix.zip",
        "taille": 29674679,
@@ -5549,7 +5550,7 @@
      {
       "console": "Sega CD américain – voix japonaises (undub)",
       "fichier": "patchs/shining-force-cd.patch",
-      "taille_patch": 1195758,
+      "taille_patch": 1198029,
       "voix": {
        "fichier": "patchs/shining-force-cd-voix-2.zip",
        "taille": 29653391,
@@ -5577,7 +5578,7 @@
      {
       "console": "Mega-CD européen – voix japonaises (undub)",
       "fichier": "patchs/shining-force-cd-2.patch",
-      "taille_patch": 1197499,
+      "taille_patch": 1199772,
       "voix": {
        "fichier": "patchs/shining-force-cd-voix-2.zip",
        "taille": 29653391,
@@ -5605,7 +5606,7 @@
      {
       "console": "Mega-CD japonais – voix japonaises (undub)",
       "fichier": "patchs/shining-force-cd-3.patch",
-      "taille_patch": 1196359,
+      "taille_patch": 1198653,
       "voix": {
        "fichier": "patchs/shining-force-cd-voix-2.zip",
        "taille": 29653391,
@@ -5677,8 +5678,8 @@
     ],
     "crc_piste01": "5339BDB1"
    },
-   "revision": 11,
-   "date_maj": "21/12/2026"
+   "revision": 12,
+   "date_maj": "22/12/2026"
   },
   {
    "ordre": 20,
