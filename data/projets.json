@@ -9051,11 +9051,11 @@
    "resume": "Le jeu d'action et de plates-formes de Taito, avec ses éléments de jeu de rôle, entièrement en français sur PC Engine : textes et graphismes traduits par Alucard73.",
    "couleur": "#5aa0d8",
    "credit": "Traduction : Alucard73",
-   "rom_attendue": "Cadash (USA).pce (No-Intro), CRC32 BB0B3AEF",
+   "rom_attendue": "Cadash (Japan).pce (No-Intro), CRC32 8DC0D85F",
    "nom_sortie": "Cadash (FR).pce",
    "format": "bps",
-   "version": "v1.0",
-   "date_version": "19/12/2026",
+   "version": "v1.1",
+   "date_version": "23/12/2026",
    "traduit": [
     "Tous les textes du jeu (100 %)",
     "Tous les graphismes (100 %) : écran de choix des classes, menus"
@@ -9069,7 +9069,7 @@
        "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
       },
       {
-       "texte": "Traduction française d'Alucard73 (RG Alucania), version 1.0 du 19/12/2026."
+       "texte": "Traduction française d'Alucard73 (RG Alucania), version 1.1 du 23/12/2026."
       }
      ]
     },
@@ -9077,7 +9077,7 @@
      "titre": "L'histoire",
      "blocs": [
       {
-       "texte": "La belle princesse Sarasa a été enlevée par l'infâme mage Baarogue. Le roi demande votre aide pour la ramener et détruire Baarogue. Choisissez votre classe (Guerrier, Mage, Prêtre ou Ninja) et avancez à travers les niveaux en faisant le ménage parmi les monstres pour gagner des niveaux et de l'expérience."
+       "texte": "Au temps où les hommes côtoyaient les monstres, le démon Barlog surgit de nulle part et entreprit de détruire le pays. Choisissez votre classe (Guerrier, Mage, Prêtre ou Ninja) et avancez à travers les niveaux en faisant le ménage parmi les monstres pour gagner des niveaux et de l'expérience."
       }
      ]
     },
@@ -9096,47 +9096,65 @@
      "titre": "Le patch",
      "blocs": [
       {
-       "puce": "À appliquer sur Cadash (USA).pce (No-Intro), 512 Ko, CRC32 BB0B3AEF."
+       "puce": "Depuis la version 1.1, le patch s'applique sur la version japonaise : Cadash (Japan).pce (No-Intro), 384 Ko, CRC32 8DC0D85F."
       },
       {
        "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    },
+    {
+     "titre": "Historique",
+     "blocs": [
+      {
+       "puce": "v1.1 (23/12/2026) : traduction faite à partir de la version japonaise du jeu."
+      },
+      {
+       "puce": "v1.0 (19/12/2026) : traduction initiale (version américaine)."
       }
      ]
     }
    ],
    "images": [
     {
-     "src": "images/alucard73-cadash/01_intro.jpg",
-     "legende": "L'introduction"
+     "src": "images/alucard73-cadash/01_intro.png",
+     "legende": "L'introduction : le démon Barlog"
     },
     {
-     "src": "images/alucard73-cadash/02_princesse.jpg",
-     "legende": "L'enlèvement de la princesse Sarasa"
+     "src": "images/alucard73-cadash/02_titre.png",
+     "legende": "L'écran titre en français"
     },
     {
-     "src": "images/alucard73-cadash/03_classes.jpg",
-     "legende": "Le choix des classes, en français"
+     "src": "images/alucard73-cadash/03_classes.png",
+     "legende": "Le choix des classes : Guerrier, Mage, Prêtre, Ninja"
     },
     {
-     "src": "images/alucard73-cadash/04_roi.jpg",
+     "src": "images/alucard73-cadash/04_roi.png",
      "legende": "Le roi accueille le héros"
     },
     {
-     "src": "images/alucard73-cadash/05_dialogue.jpg",
-     "legende": "Les dialogues en français"
+     "src": "images/alucard73-cadash/05_dirzar.png",
+     "legende": "Le royaume de Dirzar"
+    },
+    {
+     "src": "images/alucard73-cadash/06_objet.png",
+     "legende": "La barre d'état en français"
     }
    ],
    "patch": {
     "fichier": "patchs/alucard73-cadash.bps",
     "format": "bps",
-    "crc_source": "BB0B3AEF",
-    "taille_source": 524288,
-    "crc_sortie": "F528D8B2",
+    "crc_source": "8DC0D85F",
+    "taille_source": 393216,
+    "crc_sortie": "99099480",
     "taille_sortie": 524288,
-    "taille_patch": 11299
+    "taille_patch": 142720,
+    "crc_anciens": [
+     "F528D8B2"
+    ]
    },
-   "revision": 1,
-   "date_maj": "21/12/2026"
+   "revision": 2,
+   "date_maj": "23/12/2026"
   },
   {
    "ordre": 202,
