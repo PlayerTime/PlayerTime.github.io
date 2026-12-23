@@ -630,11 +630,10 @@
    "rom_attendue": "Alien Soldier (Japan)",
    "nom_sortie": "Alien Soldier (FR).bin",
    "format": "bps",
-   "version": "ASv20",
-   "date_version": "23/12/2026",
+   "version": "ASv19",
+   "date_version": "20/11/2026",
    "nouveautes": [
-    "Voix françaises (voix de synthèse) : Prêt ?, Combat !, En avant !, Je l'ai !, Puissance !, Il arrive !",
-    "Le titre, Game over et les noms des boss restent en anglais."
+    "La bulle HELP de l'étape de la jungle devient AIDE."
    ],
    "id": "alien-soldier",
    "notes": [
@@ -666,9 +665,6 @@
       },
       {
        "puce": "Lettres accentuées ajoutées à la police du jeu."
-      },
-      {
-       "puce": "Six voix digitalisées refaites en français (voix de synthèse)."
       }
      ]
     },
@@ -690,16 +686,13 @@
      "titre": "Laissé en anglais volontairement",
      "blocs": [
       {
-       "puce": "Le logo ALIEN SOLDIER, le grand logo GAME OVER, les noms des boss, et les voix « Alien Soldier », « Game over » et les noms des boss prononcés."
+       "puce": "Le logo ALIEN SOLDIER, le grand logo GAME OVER, les noms des boss et les voix digitalisées."
       }
      ]
     },
     {
      "titre": "Historique des versions",
      "blocs": [
-      {
-       "puce": "ASv20 (23/12/2026) : Voix françaises (voix de synthèse) : Prêt ?, Combat !, En avant !, Je l'ai !, Puissance !, Il arrive ! ; Le titre, Game over et les noms des boss restent en anglais"
-      },
       {
        "puce": "ASv19 (20/11/2026) : La bulle HELP de l'étape de la jungle devient AIDE"
       },
@@ -788,14 +781,15 @@
     "format": "bps",
     "crc_source": "90FA1539",
     "taille_source": 2097152,
-    "crc_sortie": "4F2DEF9E",
+    "crc_sortie": "FEC9DBDA",
     "taille_sortie": 2097152,
-    "taille_patch": 33787,
+    "taille_patch": 20344,
     "crc_anciens": [
-     "FEC9DBDA"
+     "FEC9DBDA",
+     "4F2DEF9E"
     ]
    },
-   "revision": 4,
+   "revision": 5,
    "date_maj": "23/12/2026"
   },
   {
