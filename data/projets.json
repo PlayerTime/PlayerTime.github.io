@@ -630,10 +630,11 @@
    "rom_attendue": "Alien Soldier (Japan)",
    "nom_sortie": "Alien Soldier (FR).bin",
    "format": "bps",
-   "version": "ASv19",
-   "date_version": "20/11/2026",
+   "version": "ASv20",
+   "date_version": "23/12/2026",
    "nouveautes": [
-    "La bulle HELP de l'étape de la jungle devient AIDE."
+    "Voix françaises (voix de synthèse) : Prêt ?, Combat !, En avant !, Je l'ai !, Puissance !, Il arrive !",
+    "Le titre, Game over et les noms des boss restent en anglais."
    ],
    "id": "alien-soldier",
    "notes": [
@@ -665,6 +666,9 @@
       },
       {
        "puce": "Lettres accentuées ajoutées à la police du jeu."
+      },
+      {
+       "puce": "Six voix digitalisées refaites en français (voix de synthèse)."
       }
      ]
     },
@@ -686,13 +690,16 @@
      "titre": "Laissé en anglais volontairement",
      "blocs": [
       {
-       "puce": "Le logo ALIEN SOLDIER, le grand logo GAME OVER, les noms des boss et les voix digitalisées."
+       "puce": "Le logo ALIEN SOLDIER, le grand logo GAME OVER, les noms des boss, et les voix « Alien Soldier », « Game over » et les noms des boss prononcés."
       }
      ]
     },
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "ASv20 (23/12/2026) : Voix françaises (voix de synthèse) : Prêt ?, Combat !, En avant !, Je l'ai !, Puissance !, Il arrive ! ; Le titre, Game over et les noms des boss restent en anglais"
+      },
       {
        "puce": "ASv19 (20/11/2026) : La bulle HELP de l'étape de la jungle devient AIDE"
       },
@@ -781,12 +788,15 @@
     "format": "bps",
     "crc_source": "90FA1539",
     "taille_source": 2097152,
-    "crc_sortie": "FEC9DBDA",
+    "crc_sortie": "4F2DEF9E",
     "taille_sortie": 2097152,
-    "taille_patch": 20344
+    "taille_patch": 33787,
+    "crc_anciens": [
+     "FEC9DBDA"
+    ]
    },
-   "revision": 3,
-   "date_maj": "20/11/2026"
+   "revision": 4,
+   "date_maj": "23/12/2026"
   },
   {
    "ordre": 10,
@@ -11980,12 +11990,17 @@
    "traducteur": {
     "niveau": 24,
     "titre": "Apprenti traducteur IV",
-    "points": 70
+    "points": 68
    },
    "testeur": {
     "niveau": 24,
     "titre": "Traqueur de coquilles IV",
     "points": 67
+   },
+   "createur": {
+    "niveau": 8,
+    "titre": "Bricoleur de BASIC III",
+    "points": 12
    }
   },
   {
@@ -11999,6 +12014,11 @@
     "niveau": 23,
     "titre": "Traqueur de coquilles III",
     "points": 66
+   },
+   "createur": {
+    "niveau": 1,
+    "titre": "Gribouilleur de sprites I",
+    "points": 0
    }
   },
   {
@@ -12012,6 +12032,11 @@
     "niveau": 11,
     "titre": "Chasseur de bugs I",
     "points": 18
+   },
+   "createur": {
+    "niveau": 1,
+    "titre": "Gribouilleur de sprites I",
+    "points": 0
    }
   },
   {
@@ -12025,6 +12050,11 @@
     "niveau": 7,
     "titre": "Testeur du dimanche II",
     "points": 9
+   },
+   "createur": {
+    "niveau": 1,
+    "titre": "Gribouilleur de sprites I",
+    "points": 0
    }
   },
   {
@@ -12038,6 +12068,11 @@
     "niveau": 4,
     "titre": "Joueur curieux IV",
     "points": 3
+   },
+   "createur": {
+    "niveau": 1,
+    "titre": "Gribouilleur de sprites I",
+    "points": 0
    }
   },
   {
@@ -12051,6 +12086,11 @@
     "niveau": 4,
     "titre": "Joueur curieux IV",
     "points": 3
+   },
+   "createur": {
+    "niveau": 1,
+    "titre": "Gribouilleur de sprites I",
+    "points": 0
    }
   },
   {
@@ -12064,6 +12104,11 @@
     "niveau": 4,
     "titre": "Joueur curieux IV",
     "points": 3
+   },
+   "createur": {
+    "niveau": 1,
+    "titre": "Gribouilleur de sprites I",
+    "points": 0
    }
   }
  ]

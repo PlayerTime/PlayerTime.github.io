@@ -433,3 +433,8 @@ dialog.fenetre-jeux { width: min(640px, 94vw); }
 .jeux-membre a { color: var(--texte); font-weight: 600; text-decoration: underline; text-decoration-color: var(--cadre-ombre); }
 .jeux-membre a:hover, .jeux-membre a:focus-visible { color: var(--cadre); }
 .jeux-membre-infos { display: block; font-size: .8rem; color: var(--texte-doux); }
+
+/* grade Créateur */
+.grade-creation .membre-niveau { background: #e7f6dc; border-color: #7fbf7f; box-shadow: 0 3px 0 #4c8a4c; }
+.grade-creation .membre-titre, .collection-creation h4 { color: #a8e0a0; }
+.collection-creation .titre-case.debloque { background: #e7f6dc; border-color: #7fbf7f; }
