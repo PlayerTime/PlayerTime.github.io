@@ -9603,27 +9603,55 @@
  "equipe": [
   {
    "nom": "Player Time",
-   "niveau": 33,
-   "titre": "Dompteur d'hexadécimal III",
-   "points": 118
+   "traducteur": {
+    "niveau": 23,
+    "titre": "Apprenti traducteur III",
+    "points": 62
+   },
+   "testeur": {
+    "niveau": 21,
+    "titre": "Traqueur de coquilles I",
+    "points": 56
+   }
   },
   {
    "nom": "Marcoz",
-   "niveau": 16,
-   "titre": "Lecteur de notices I",
-   "points": 36
+   "traducteur": {
+    "niveau": 11,
+    "titre": "Chasseur de codes I",
+    "points": 18
+   },
+   "testeur": {
+    "niveau": 11,
+    "titre": "Chasseur de bugs I",
+    "points": 18
+   }
   },
   {
    "nom": "Alucard73",
-   "niveau": 11,
-   "titre": "Chasseur de codes I",
-   "points": 18
+   "traducteur": {
+    "niveau": 5,
+    "titre": "Souffleur de cartouche V",
+    "points": 6
+   },
+   "testeur": {
+    "niveau": 8,
+    "titre": "Testeur du dimanche III",
+    "points": 12
+   }
   },
   {
    "nom": "hdx",
-   "niveau": 4,
-   "titre": "Souffleur de cartouche IV",
-   "points": 3
+   "traducteur": {
+    "niveau": 1,
+    "titre": "Souffleur de cartouche I",
+    "points": 0
+   },
+   "testeur": {
+    "niveau": 4,
+    "titre": "Joueur curieux IV",
+    "points": 3
+   }
   }
  ]
 }
