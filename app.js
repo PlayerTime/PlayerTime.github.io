@@ -190,6 +190,7 @@ function dessinerListe() {
 
 /* ---------- Choix par console (grandes vignettes) + choix par lettre ---------- */
 const ICONES = {
+  'Game Boy': "<svg viewBox=\"0 0 32 32\" shape-rendering=\"crispEdges\"><path fill=\"#16161d\" d=\"M10 6h12v1H10zM9 7h1v1H9zM22 7h1v1H22zM9 8h1v1H9zM22 8h1v1H22zM9 9h1v1H9zM22 9h1v1H22zM9 10h1v1H9zM22 10h1v1H22zM9 11h1v1H9zM22 11h1v1H22zM9 12h1v1H9zM22 12h1v1H22zM9 13h1v1H9zM22 13h1v1H22zM9 14h1v1H9zM22 14h1v1H22zM9 15h1v1H9zM22 15h1v1H22zM9 16h1v1H9zM22 16h1v1H22zM9 17h1v1H9zM11 17h1v1H11zM22 17h1v1H22zM9 18h4v1H9zM22 18h1v1H22zM9 19h1v1H9zM11 19h1v1H11zM22 19h1v1H22zM9 20h1v1H9zM22 20h1v1H22zM9 21h1v1H9zM22 21h1v1H22zM9 22h1v1H9zM22 22h1v1H22zM10 23h1v1H10zM21 23h1v1H21zM11 24h10v1H11z\"/><path fill=\"#c9cfdc\" d=\"M10 7h12v1H10zM10 8h1v1H10zM20 8h2v1H20zM10 9h1v1H10zM21 9h1v1H21zM10 10h1v1H10zM21 10h1v1H21zM10 11h1v1H10zM21 11h1v1H21zM10 12h1v1H10zM21 12h1v1H21zM10 13h1v1H10zM21 13h1v1H21zM10 14h1v1H10zM21 14h1v1H21zM10 15h1v1H10zM20 15h2v1H20zM10 16h12v1H10zM10 17h1v1H10zM12 17h10v1H12zM13 18h5v1H13zM20 18h2v1H20zM10 19h1v1H10zM12 19h4v1H12zM18 19h4v1H18zM10 20h12v1H10zM10 21h5v1H10zM19 21h3v1H19zM10 22h11v1H10zM11 23h10v1H11z\"/><path fill=\"#9a9aae\" d=\"M11 8h9v1H11zM11 9h1v1H11zM20 9h1v1H20zM11 10h1v1H11zM20 10h1v1H20zM11 11h1v1H11zM20 11h1v1H20zM11 12h1v1H11zM20 12h1v1H20zM11 13h1v1H11zM20 13h1v1H20zM11 14h1v1H11zM20 14h1v1H20zM11 15h9v1H11z\"/><path fill=\"#55556a\" d=\"M12 9h8v1H12zM12 10h1v1H12zM19 10h1v1H19zM12 11h1v1H12zM19 11h1v1H19zM12 12h1v1H12zM19 12h1v1H19zM12 13h1v1H12zM19 13h1v1H19zM12 14h8v1H12zM15 21h4v1H15zM21 22h1v1H21z\"/><path fill=\"#7fbf7f\" d=\"M13 10h6v1H13zM13 11h6v1H13zM13 12h6v1H13zM13 13h6v1H13z\"/><path fill=\"#8a5cc7\" d=\"M18 18h2v1H18zM16 19h2v1H16z\"/></svg>",
   // dessins pixel originaux inspirés de l'allure des consoles, sans logo (remplaçables par console-<nom>.png)
   'Mega Drive': '<svg viewBox="0 0 32 32" shape-rendering="crispEdges"><path fill="#2c2c38" d="M11 7h8v1H11zM11 8h1v1H11zM18 8h1v1H18zM11 9h1v1H11zM18 9h1v1H18zM11 10h1v1H11zM18 10h1v1H18zM12 11h7v1H12zM25 20h3v1H25zM4 22h24v1H4z"/><path fill="#55556a" d="M12 8h6v1H12zM12 9h1v1H12zM17 9h1v1H17zM12 10h1v1H12zM17 10h1v1H17zM11 13h8v1H11zM9 14h2v1H9zM19 14h2v1H19zM8 15h1v1H8zM21 15h1v1H21zM7 16h1v1H7zM22 16h1v1H22zM7 17h1v1H7zM22 17h1v1H22zM8 18h1v1H8zM21 18h1v1H21zM9 19h2v1H9zM19 19h2v1H19zM11 20h8v1H11z"/><path fill="#f2c94c" d="M13 9h4v1H13z"/><path fill="#d0312d" d="M13 10h4v1H13zM4 20h1v1H4z"/><path fill="#16161d" d="M6 11h6v1H6zM19 11h6v1H19zM4 12h23v1H4zM3 13h8v1H3zM19 13h9v1H19zM2 14h7v1H2zM11 14h8v1H11zM21 14h8v1H21zM2 15h6v1H2zM9 15h12v1H9zM22 15h7v1H22zM2 16h5v1H2zM8 16h14v1H8zM23 16h6v1H23zM2 17h5v1H2zM8 17h14v1H8zM23 17h6v1H23zM2 18h6v1H2zM9 18h12v1H9zM22 18h7v1H22zM2 19h7v1H2zM11 19h8v1H11zM21 19h8v1H21zM2 20h2v1H2zM5 20h6v1H5zM19 20h6v1H19zM28 20h1v1H28zM2 21h27v1H2zM3 22h1v1H3zM28 22h1v1H28zM4 23h24v1H4z"/></svg>',
   'Master System': '<svg viewBox="0 0 32 32" shape-rendering="crispEdges"><path fill="#2c2c38" d="M19 8h8v1H19zM19 9h1v1H19zM26 9h1v1H26zM20 10h6v1H20zM24 18h4v1H24zM24 19h4v1H24zM3 21h26v1H3z"/><path fill="#55556a" d="M20 9h6v1H20zM4 14h24v1H4zM4 16h24v1H4z"/><path fill="#16161d" d="M3 10h17v1H3zM26 10h3v1H26zM2 11h28v1H2zM2 12h2v1H2zM28 12h2v1H28zM2 13h28v1H2zM2 14h2v1H2zM28 14h2v1H28zM2 15h28v1H2zM2 16h2v1H2zM28 16h2v1H28zM2 17h28v1H2zM2 18h2v1H2zM6 18h2v1H6zM10 18h14v1H10zM28 18h2v1H28zM2 19h2v1H2zM6 19h2v1H6zM10 19h14v1H10zM28 19h2v1H28zM2 20h28v1H2zM2 21h1v1H2zM29 21h1v1H29zM3 22h26v1H3z"/><path fill="#d0312d" d="M4 12h24v1H4zM4 18h2v1H4zM8 18h2v1H8zM4 19h2v1H4zM8 19h2v1H8z"/></svg>',
@@ -407,7 +408,7 @@ function panneau(p) {
   const journal = el('ul', { class: 'journal', 'aria-live': 'polite' });
   const barre = el('div', { class: 'barre', hidden: true }, el('div'));
   const sorties = el('div', { class: 'telechargements' });
-  const input = el('input', { type: 'file', multiple: cd, accept: cd ? '.bin,.iso,.img,.cue' : '.bin,.md,.gen,.smd,.sms,.gg,.32x,.sg,.pce,.zip' });
+  const input = el('input', { type: 'file', multiple: cd, accept: cd ? '.bin,.iso,.img,.cue' : '.bin,.md,.gen,.smd,.sms,.gg,.32x,.sg,.pce,.gb,.gbc,.zip' });
   const depot = el('label', { class: 'depot' },
     input,
     el('strong', { text: cd ? (variantes ? '2. Choisir l’image du jeu (.bin et .cue)' : 'Choisir l’image du jeu (.bin et .cue)') : 'Choisir la ROM officielle' }),
@@ -479,18 +480,21 @@ function panneau(p) {
 
 /* ---------- Téléchargement du patch .bps, pour patcher soi-même ---------- */
 function blocBps(p, info) {
-  if (info.format !== 'bps') return null;
-  const nom = (p.nom_sortie || p.id).replace(/\.[^.]+$/, '') + '.bps';
+  if (info.format !== 'bps' && info.format !== 'ips') return null;
+  const ips = info.format === 'ips';
+  const nom = (p.nom_sortie || p.id).replace(/\.[^.]+$/, '') + (ips ? '.ips' : '.bps');
   return el('div', { class: 'bloc-bps' },
     el('h3', { text: 'Ou télécharger le patch' }),
     el('p', { text: 'Pour patcher toi-même avec Floating IPS (Flips), Beat, ou directement dans RetroArch, '
-      + 'MiSTer ou une cartouche flash qui accepte les patchs. Format BPS : il vérifie que ta ROM est la bonne.' }),
+      + 'MiSTer ou une cartouche flash qui accepte les patchs. ' + (ips
+        ? 'Format IPS : il ne vérifie pas ta ROM, contrôle bien qu’elle correspond à celle indiquée.'
+        : 'Format BPS : il vérifie que ta ROM est la bonne.') }),
     el('p', { class: 'attendue', text: `À appliquer sur : ${p.rom_attendue}` + (info.crc_source ? ` (CRC32 ${info.crc_source})` : '') + '.' }),
     el('a', { class: 'bouton bouton-secondaire', href: info.fichier + '?r=' + p.revision, download: nom,
       text: `Télécharger ${nom} (${ko(info.taille_patch)})`,
       onclick: () => {
         // compté avec les patchs faits en ligne : le compteur de la page reste le total des téléchargements
-        Stats.evenement(cheminCompteur(p), 'Patch BPS : ' + p.titre);
+        Stats.evenement(cheminCompteur(p), (ips ? 'Patch IPS : ' : 'Patch BPS : ') + p.titre);
         setTimeout(() => document.querySelectorAll(`.etiquette-compteur[data-id="${p.id}"]`).forEach(sp => remplirCompteur(sp, p)), 300);
       } }));
 }
@@ -681,6 +685,13 @@ function ecrireTitre() {
 
 $('#visionneuse').addEventListener('click', e => {
   if (e.target.matches('[data-fermer]') || e.target === e.currentTarget) e.currentTarget.close();
+});
+// fenêtre « tous les grades » d'un membre de l'équipe
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-grades]');
+  if (b) { const d = document.getElementById(b.dataset.grades); if (d && d.showModal) d.showModal(); return; }
+  const d = e.target.closest('dialog.fenetre-grades');
+  if (d && (e.target.matches('[data-fermer]') || e.target === d)) d.close();
 });
 window.addEventListener('hashchange', router);
 ecrireTitre();

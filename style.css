@@ -397,3 +397,26 @@ html { scroll-behavior: smooth; }
 .raccourcis[hidden] { display: none; }
 .bouton-equipe { background: #9fd8f0; color: var(--nuit); box-shadow: 0 4px 0 #4f8aa6; }
 .equipe { scroll-margin-top: 16px; }
+
+/* fenêtre « tous les grades » */
+.bouton-grades { margin-top: 12px; width: 100%; font-size: .95rem; padding: 9px 12px 10px; }
+dialog.fenetre-grades { position: fixed; inset: 0; margin: auto; height: fit-content; width: min(920px, 94vw); max-height: 90vh; overflow: auto; padding: 16px 18px 20px; color: var(--texte); }
+dialog.fenetre-grades::backdrop { background: #000c; }
+.grades-tete { display: flex; justify-content: space-between; align-items: center; gap: 12px; position: sticky; top: -16px;
+  margin: -16px -18px 8px; padding: 14px 18px 10px; background: var(--fenetre-haut); z-index: 1; }
+.grades-tete h3 { margin: 0; font: 600 1.45rem/1.15 var(--pixel); color: var(--cadre); }
+.collection h4 { margin: 14px 0 10px; font: 600 1.15rem/1.2 var(--pixel); display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+.collection h4 span { font-size: .9rem; color: var(--texte-doux); }
+.collection-traduction h4 { color: var(--cadre); }
+.collection-test h4 { color: #9fd8f0; }
+.titres { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.titre-case { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 4px; padding: 10px 6px 8px;
+  border-radius: 5px; border: 2px solid transparent; }
+.titre-case .grade-icone { width: 40px; height: 40px; }
+.titre-case.debloque { background: #fff3d0; color: var(--nuit); border-color: var(--cadre); }
+.collection-test .titre-case.debloque { background: #e2f4fb; border-color: #9fd8f0; }
+.titre-case.actuel { outline: 3px solid var(--ok); outline-offset: 2px; }
+.titre-case.verrouille { background: #0d1233aa; color: var(--texte-doux); border: 2px dashed #3c4aa0; }
+.titre-nom { font: 600 .92rem/1.15 var(--pixel); }
+.titre-nom b { color: #1f7a3a; }
+.titre-case small { font-size: .74rem; opacity: .85; }

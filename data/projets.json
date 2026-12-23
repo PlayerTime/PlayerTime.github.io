@@ -9643,22 +9643,2149 @@
    },
    "revision": 1,
    "date_maj": "01/11/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Alien 3",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Alien 3 sur Megadrive vous plonge directement après la fin du film \"Aliens\". Ellen Ripley, personnage principal de la saga, est en sommeil cryogénique à bord du Sulaco. Un alien s'est infiltré à bord, décimant l'équipage et…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Alien 3 (USA, Europe) (Rev A).md",
+   "nom_sortie": "Alien 3 (FR).md",
+   "format": "ips",
+   "version": "v1.00",
+   "date_version": "24 Novembre 2020",
+   "id": "alucard73-alien-3",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.00 du 24 Novembre 2020."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Hacking, traduction et tests.."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Alien 3 sur Megadrive vous plonge directement après la fin du film \"Aliens\". Ellen Ripley, personnage principal de la saga, est en sommeil cryogénique à bord du Sulaco. Un alien s'est infiltré à bord, décimant l'équipage et provoquant le crash du vaisseau sur la planète Fiorina 161. Aidez Ripley à survivre et sauvez les prisonniers des griffes des aliens en attendant que les secours arrivent."
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Script : 100 % Graphismes: 0 % Si vous rencontrez un bug, vous pouvez me contacter sur le Forum de la Traf. Au format, vous pouvez utiliser LunarIPS ou Floating IPS. Archive utilisée: Alien 3 (USA, Europe) (Rev A).md CRC32: B327FD1B Size: 524288"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Alien 3 (USA, Europe) (Rev A).md (512 Ko, CRC32 B327FD1B)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1307"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [],
+   "patch": {
+    "fichier": "patchs/alucard73-alien-3.ips",
+    "format": "ips",
+    "crc_source": "B327FD1B",
+    "taille_source": 524288,
+    "taille_patch": 1399
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Bubsy in : Claws Encounters of the Furred Kind",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Dans Bubsy in: Claws Encounters of the Furred Kind, les ennemis sont des extraterrestres appelés Woolies cherchant à voler les réserves de pelotes de laine de la Terre. Bubsy possédant la plus grande collection de pelotes de…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Bubsy in - Claws Encounters of the Furred Kind (USA, Europe).md",
+   "nom_sortie": "Bubsy in - Claws Encounters of the Furred Kind (FR).md",
+   "format": "ips",
+   "version": "v1.1",
+   "date_version": "10 Mars 2022",
+   "id": "alucard73-bubsy",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.1 du 10 Mars 2022."
+      },
+      {
+       "texte": "Équipe : RGAlucania : Hacking, Traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Dans Bubsy in: Claws Encounters of the Furred Kind, les ennemis sont des extraterrestres appelés Woolies cherchant à voler les réserves de pelotes de laine de la Terre. Bubsy possédant la plus grande collection de pelotes de laine, il décide d'arrêter les Woolies avant qu'ils ne dérobent les siennes. (source : Wikipédia)"
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Le patch [MD] Bubsy_FR_1.0.ips est à utiliser avec la rom de Bubsy in - Claws Encounters of the Furred Kind (USA, Europe).md Size:2097152 CRC32:3E30D365"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Bubsy in - Claws Encounters of the Furred Kind (USA, Europe).md (2048 Ko, CRC32 3E30D365)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1402"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [],
+   "patch": {
+    "fichier": "patchs/alucard73-bubsy.ips",
+    "format": "ips",
+    "crc_source": "3E30D365",
+    "taille_source": 2097152,
+    "taille_patch": 19508
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions et améliorations",
+   "titre": "Cadash",
+   "sous_titre": "Traduction française par Player Time",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Le jeu se situe dans un monde médiéval fantastique similaire de type sword-and-sorcery comme Le Seigneur des Anneaux. Les démons et les abominations de la nature qui résident dans le royaume souterrain de Cadash n'ont pas oublié…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Player Time",
+   "rom_attendue": "Cadash (USA, Korea).md",
+   "nom_sortie": "Cadash (FR).md",
+   "format": "ips",
+   "version": "v0.95",
+   "date_version": "10 Mars 2022",
+   "avancement": 95,
+   "id": "cadash-md",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traduction française de Player Time, v0.95 du 10 Mars 2022."
+      },
+      {
+       "texte": "Équipe : PlayerTime : Hacking, Traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Le jeu se situe dans un monde médiéval fantastique similaire de type sword-and-sorcery comme Le Seigneur des Anneaux. Les démons et les abominations de la nature qui résident dans le royaume souterrain de Cadash n'ont pas oublié que, des milliers d'années auparavant, ils ont partagé la lumière avec les humains. C'est alors que se leva parmi eux un être particulièrement puissant, un sorcier démoniaque né d'une femme humaine - le Balrog (Baarogue ou Baalogue dans la version arcade, et Barlog dans la version TurboGrafx). Le Balrog promit à ses disciples qu'ils pourraient, à terme, sortir de leur prison souterraine et régner sur le monde des hommes, en se vengeant de leur défaite au combat et de leur exil, si le Balrog pouvait mêler son sang à celui d'un roi humain. Le Balrog et ses armées démoniaques se sont renforcées au cours des siècles, et sont maintenant assez puissants pour émerger à la surface et faire la guerre aux royaumes humains non préparés qui n'avaient pas connu la guerre depuis des millénaires. Ces derniers tombent tous rapidement entre les mains du Balrog. Le monde humain est presque entièrement dévasté par le Balrog. Cependant, cela n'est pas suffisant pour le Balrog, dont le prix est le plus puissant de tous les royaumes humains, le royaume de Dirzir. Une nuit, la belle princesse Salassa est enlevée par le Balrog dans le donjon de Deerzar, la capitale de Dirzir, et emmenée sous terre au redoutable château Cadash. Là, le Balrog prévoit d'initier le rituel qui le liera magiquement à la princesse humaine, devenant ainsi tout-puissant et invincible. Dilsarl, le vieux roi de Dirzir, désemparé et impuissant, a juré de donner tout son royaume à celui qui sauverait sa fille unique bien-aimée, et de nombreux héros courageux ont disparu dans les profondeurs de Cadash dans cette quête."
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Le patch [MD] Cadash_FR_0.95.ips est à utiliser avec la rom de Cadash (USA, Korea).md Size:524288 CRC32:13BDF374"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Cadash (USA, Korea).md (512 Ko, CRC32 13BDF374)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1407"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [],
+   "patch": {
+    "fichier": "patchs/cadash-md.ips",
+    "format": "ips",
+    "crc_source": "13BDF374",
+    "taille_source": 524288,
+    "taille_patch": 15539
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Desert Strike : Return to the Gulf",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Desert Strike : Return to the Gulf sur Super NES est le premier jeu de la série Strike. L'histoire prend place un an après la guerre du Golf alors qu'un général tyrannique menace le Moyen-Orient et les Etats-Unis. Le président…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Desert Strike - Return to the Gulf (USA, Europe).md",
+   "nom_sortie": "Desert Strike - Return to the Gulf (FR).md",
+   "format": "ips",
+   "version": "v1.2",
+   "date_version": "17 Août 2020",
+   "teste_par": "Alucard73, Player Time",
+   "id": "alucard73-desert-strike",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.2 du 17 Août 2020."
+      },
+      {
+       "texte": "Équipe : Player Time : Aide pour les pointeurs, détection d’erreurs RGAlucania : Romhack, traduction, beta test."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Desert Strike : Return to the Gulf sur Super NES est le premier jeu de la série Strike. L'histoire prend place un an après la guerre du Golf alors qu'un général tyrannique menace le Moyen-Orient et les Etats-Unis. Le président vous charge d'abattre le général Kilbaba et ses terroristes, avant qu'ils n'engagent un conflit nucléaire mondial. Vous pilotez un hélicoptère Apache et vos objectifs sont divers : porter secours, détruire des objectifs, détourner des missiles..."
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Normalement, l'archive ZIP doit contenir : [MD]DesertStrikeFR_1.2.ips - Le patch IPS de Désert Strike LisezMoi.txt - Le fichier que vous êtes en train de lire Pour utiliser cette traduction, il faut utiliser un le Patcheur Lunar IPS Ce patch est à utiliser avec la rom Desert Strike - Return to the Gulf (USA, Europe).md Size:1048576 CRC32:67A9860B ---------------------------------- Script : 99 % Graphismes: 0 % ---------------------------------- Reste à faire : - Les accents (non trouvé) - Ecran de fin de niveau"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Desert Strike - Return to the Gulf (USA, Europe).md (1024 Ko, CRC32 67A9860B)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1291"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-desert-strike/01.jpg",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-desert-strike/02.jpg",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-desert-strike/03.jpg",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-desert-strike/04.jpg",
+     "legende": ""
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-desert-strike.ips",
+    "format": "ips",
+    "crc_source": "67A9860B",
+    "taille_source": 1048576,
+    "taille_patch": 28605
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Devilish : The Next Possession",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Devilish est un casse-briques amélioré. En effet, vous dirigez horizontalement et verticalement deux barres, sur lesquelles rebondit votre bille casse-briques. Franchissez les obstacles, éliminez vos ennemis à coups de bille, et…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Devilish - The Next Possession (USA).md",
+   "nom_sortie": "Devilish - The Next Possession (FR).md",
+   "format": "ips",
+   "version": "v1.0 bêta",
+   "date_version": "24 Octobre 2020",
+   "id": "alucard73-devilish",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 bêta du 24 Octobre 2020."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Devilish est un casse-briques amélioré. En effet, vous dirigez horizontalement et verticalement deux barres, sur lesquelles rebondit votre bille casse-briques. Franchissez les obstacles, éliminez vos ennemis à coups de bille, et terrassez les boss de fin de niveau pour annuler la malédiction qui a frappé le prince et la princesse."
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Pour utiliser cette traduction, il faut utiliser le Patcheur Lunar IPS Ce patch est à utiliser avec la rom Devilish - The Next Possession (USA).md Size:524288 CRC32:D3F300AC"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Devilish - The Next Possession (USA).md (512 Ko, CRC32 D3F300AC)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1301"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-devilish/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-devilish/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-devilish/03.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-devilish/04.png",
+     "legende": ""
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-devilish.ips",
+    "format": "ips",
+    "crc_source": "D3F300AC",
+    "taille_source": 524288,
+    "taille_patch": 3731
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Gain Ground",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Gain Ground sur Megadrive est un jeu alliant action et stratégie. Les missions proposent deux types d'objectifs, traverser une zone sans mourir ou tuer l'intégralité des ennemis. Pour ce faire, vous disposez de différentes unités…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Gain Ground (USA).md",
+   "nom_sortie": "Gain Ground (FR).md",
+   "format": "ips",
+   "version": "v1.0",
+   "date_version": "11 Novembre 2023",
+   "id": "alucard73-gain-ground",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 du 11 Novembre 2023."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Romhacker, traducteur."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Gain Ground sur Megadrive est un jeu alliant action et stratégie. Les missions proposent deux types d'objectifs, traverser une zone sans mourir ou tuer l'intégralité des ennemis. Pour ce faire, vous disposez de différentes unités possédant leurs propres caractéristiques et la stratégie consiste à choisir judicieusement quel soldat serait le plus efficace dans une situation donnée. (description de l'auteur du patch)."
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Vous pouvez utiliser LunarIPS ou Floating IPS. Archive utilisée: Gain Ground (USA).md CRC32: 83E7B8AE Size: 524288 Ce qui a été fait : Script : 100 % Graphismes: 0 % A noter que le patch proposé comporte une version 0,95 et 1.0"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Gain Ground (USA).md (512 Ko, CRC32 83E7B8AE)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1494"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-gain-ground/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-gain-ground/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-gain-ground/03.png",
+     "legende": ""
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-gain-ground.ips",
+    "format": "ips",
+    "crc_source": "83E7B8AE",
+    "taille_source": 524288,
+    "taille_patch": 17784
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Hokuto no Ken",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Last Battle est un beat'em all sur Megadrive. Le joueur incarne Kenshiro, combattant émérite, accompagné de ses acolytes Bat et Lin. Son but sera de délivrer le monde d'un puissant empire à la seule force de ses poings. Traversez…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Hokuto no Ken - Shin Seikimatsu Kyuuseishu Densetsu (Japan).md",
+   "nom_sortie": "Hokuto no Ken (FR).md",
+   "format": "ips",
+   "version": "v0.9",
+   "date_version": "15 Août 2025",
+   "avancement": 90,
+   "id": "alucard73-hokuto-no-ken",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v0.9 du 15 Août 2025."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Romhacker, traducteur."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Last Battle est un beat'em all sur Megadrive. Le joueur incarne Kenshiro, combattant émérite, accompagné de ses acolytes Bat et Lin. Son but sera de délivrer le monde d'un puissant empire à la seule force de ses poings. Traversez les niveaux en vous battant contre les ennemis et en évitant les pièges avant de vous mesurer aux nombreux boss du jeu. (source : l'auteur du patch)"
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Tous les dialogues sont traduits, mais pas les graphiques."
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Hokuto no Ken - Shin Seikimatsu Kyuuseishu Densetsu (Japan).md (512 Ko, CRC32 1B6585E7)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1668"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-hokuto-no-ken/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-hokuto-no-ken/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-hokuto-no-ken/03.png",
+     "legende": ""
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-hokuto-no-ken.ips",
+    "format": "ips",
+    "crc_source": "1B6585E7",
+    "taille_source": 524288,
+    "taille_patch": 20466
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "James Bond 007 : The Duel",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "James Bond 007 : The Duel sur Megadrive est un jeu de plates-formes vous permettant d'incarner le célèbre agent secret britannique. Comme toujours, Bond affronte un professeur mégalomane qui tente de mettre le monde à sa merci.…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "James Bond 007 - The Duel (USA).md",
+   "nom_sortie": "James Bond 007 - The Duel (FR).md",
+   "format": "ips",
+   "version": "v1.01",
+   "date_version": "8 Mars 2022",
+   "id": "alucard73-james-bond-007-the-duel",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.01 du 8 Mars 2022."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Hacking, traduction et tests.."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "James Bond 007 : The Duel sur Megadrive est un jeu de plates-formes vous permettant d'incarner le célèbre agent secret britannique. Comme toujours, Bond affronte un professeur mégalomane qui tente de mettre le monde à sa merci. Durant ses péripéties, 007 fera de nombreuses rencontres, certaines douloureuses comme Jaws, d'autres plus heureuses comme les James Bond Girls. ( source : JVC )"
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "James Bond 007 - The Duel (USA).md CRC32: 4E614548 Size: 524288"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur James Bond 007 - The Duel (USA).md (512 Ko, CRC32 4E614548)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1306"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [],
+   "patch": {
+    "fichier": "patchs/alucard73-james-bond-007-the-duel.ips",
+    "format": "ips",
+    "crc_source": "4E614548",
+    "taille_source": 524288,
+    "taille_patch": 18121
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Joe & Mac : Caveman Ninja",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Retournez à l'âge des cavernes grâce à Joe & Mac : Caveman Ninja sur Megadrive. Seul ou en coopération, vous incarnez Joe et Mac, deux hommes de Cro-Magnon qui vont devoir se battre pour retrouver les femmes capturées par des…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Joe & Mac (USA).md",
+   "nom_sortie": "Joe & Mac - Caveman Ninja (FR).md",
+   "format": "ips",
+   "version": "v1.00",
+   "date_version": "24 Novembre 2020",
+   "id": "alucard73-joe-mac",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.00 du 24 Novembre 2020."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Hacking, traduction et tests.."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Retournez à l'âge des cavernes grâce à Joe & Mac : Caveman Ninja sur Megadrive. Seul ou en coopération, vous incarnez Joe et Mac, deux hommes de Cro-Magnon qui vont devoir se battre pour retrouver les femmes capturées par des créatures préhistoriques. Et si les autres hommes des cavernes peuvent être facilement vaincus à coups d'os ou de massues, il faudra ruser pour ne pas se faire croquer par le grand tyrannosaure. ( source : JVC )"
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Script : 100 % Graphismes: 99 % Si vous rencontrez un bug, vous pouvez me contacter sur le Forum de la Traf. Au format, vous pouvez utiliser LunarIPS ou Floating IPS. Archive utilisée: Joe & Mac (USA).md CRC32: 85BCC1C7 Size: 1048576"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Joe & Mac (USA).md (1024 Ko, CRC32 85BCC1C7)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1309"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [],
+   "patch": {
+    "fichier": "patchs/alucard73-joe-mac.ips",
+    "format": "ips",
+    "crc_source": "85BCC1C7",
+    "taille_source": 1048576,
+    "taille_patch": 929
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Jungle Strike",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Jungle Strike est la suite de Desert Strike sorti en 1993. Kalbaba veut venger son père, tué par les Américains dans le précédent épisode, et s'allie au Sud-Américain Carlos Ortega pour attaquer les Etats-Unis. Vous contrôlez…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Jungle Strike (USA, Europe).md",
+   "nom_sortie": "Jungle Strike (FR).md",
+   "format": "ips",
+   "version": "v1.0 bêta",
+   "date_version": "4 Octobre 2020",
+   "id": "alucard73-jungle-strike",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 bêta du 4 Octobre 2020."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Hacking, traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Jungle Strike est la suite de Desert Strike sorti en 1993. Kalbaba veut venger son père, tué par les Américains dans le précédent épisode, et s'allie au Sud-Américain Carlos Ortega pour attaquer les Etats-Unis. Vous contrôlez plusieurs types d'engins de guerre pour parcourir la jungle en Amérique du Sud afin de déjouer leurs plans."
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Ce patch est à utiliser avec la rom Jungle Strike (USA, Europe).md Size:2097152 CRC32:A5D29735"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Jungle Strike (USA, Europe).md (2048 Ko, CRC32 A5D29735)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1300"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-jungle-strike/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-jungle-strike/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-jungle-strike/03.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-jungle-strike/04.png",
+     "legende": ""
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-jungle-strike.ips",
+    "format": "ips",
+    "crc_source": "A5D29735",
+    "taille_source": 2097152,
+    "taille_patch": 59529
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Last Action Hero",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Last Action Hero sur Megadrive est inspiré du film du même nom mettat en scène Arnold Schwarzenegger. Vous êtes Jack Slater, un héros de films d'action, qui doit tout faire pour empêcher le cruel Benedict de s'emparer du ticket…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Last Action Hero (USA, Europe).md",
+   "nom_sortie": "Last Action Hero (FR).md",
+   "format": "ips",
+   "version": "v1.00",
+   "date_version": "24 Novembre 2020",
+   "id": "alucard73-last-action-hero",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.00 du 24 Novembre 2020."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Hacking, traduction et tests.."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Last Action Hero sur Megadrive est inspiré du film du même nom mettat en scène Arnold Schwarzenegger. Vous êtes Jack Slater, un héros de films d'action, qui doit tout faire pour empêcher le cruel Benedict de s'emparer du ticket de cinéma magique, permettant de passer de l'écran à la réalité. ( source : JVC )"
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Script : 100 % Graphismes: 0 % Si vous rencontrez un bug, vous pouvez me contacter sur le Forum de la Traf. Au format, vous pouvez utiliser LunarIPS ou Floating IPS. Archive utilisée: Last Action Hero (USA, Europe).md CRC32: 15357DDE Size: 1048576"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Last Action Hero (USA, Europe).md (1024 Ko, CRC32 15357DDE)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1310"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [],
+   "patch": {
+    "fichier": "patchs/alucard73-last-action-hero.ips",
+    "format": "ips",
+    "crc_source": "15357DDE",
+    "taille_source": 1048576,
+    "taille_patch": 2853
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions et améliorations",
+   "titre": "Light Crusader",
+   "sous_titre": "Traduction française par Player Time",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Le roi Fréderick fait appel à un chevalier de talent, David, afin de découvrir qui est à l'origine de la malédiction lancée sur Green Rod. D'abord envoyé dans le hameau chercher des réponses, ses pérégrinations le mèneront…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Player Time",
+   "rom_attendue": "Light Crusader (USA).md",
+   "nom_sortie": "Light Crusader (FR).md",
+   "format": "ips",
+   "version": "v1.0",
+   "date_version": "7 Mars 2022",
+   "id": "light-crusader",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traduction française de Player Time, v1.0 du 7 Mars 2022."
+      },
+      {
+       "texte": "Équipe : PlayerTime : Hacking, Traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Le roi Fréderick fait appel à un chevalier de talent, David, afin de découvrir qui est à l'origine de la malédiction lancée sur Green Rod. D'abord envoyé dans le hameau chercher des réponses, ses pérégrinations le mèneront jusqu'à un cimetière, dont l'une des tombes se trouve être un passage secret vers un immense mausolée situé sous la ville. Petit à petit, David va apprendre que ce mausolée est présent depuis des lustres pour garder une entité démoniaque prisonnière sous terre, et que ceux qui se cachent derrière cette malédiction cherchent à le libérer, afin de se venger du Roi. David devra affronter une multitude de monstres et de créatures sinistres afin de sauver les habitants enlevés et offerts en sacrifice au démon, fera d'étonnantes rencontres et sera soumis à des énigmes complexes afin de progresser dans le mausolée et de sauver à la fois Green Rod, mais aussi le monde entier... (source : Wikipédia)"
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Le patch [MD] Light Crusader_FR_1.0.ips est à utiliser avec la rom de Light Crusader (USA).md Size:2097152 CRC32:BEB715DC"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Light Crusader (USA).md (2048 Ko, CRC32 BEB715DC)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1405"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [],
+   "patch": {
+    "fichier": "patchs/light-crusader.ips",
+    "format": "ips",
+    "crc_source": "BEB715DC",
+    "taille_source": 2097152,
+    "taille_patch": 827
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Mamono Hunter Yohko",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Mamono Hunter Yohko : Dai-7 no Keishou est un jeu de plates-formes basé sur la série animée Devil Hunter Yohko. Vous incarnez Yohko qui doit accomplir sa destinée et chasser les démons de la surface de la Terre. Vous pouvez…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Mamono Hunter Youko - Dai 7 no Keishou (Japan).md",
+   "nom_sortie": "Mamono Hunter Yohko (FR).md",
+   "format": "ips",
+   "version": "v1.0",
+   "date_version": "30 Mai 2022",
+   "id": "alucard73-mamono-hunter-yohko",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 du 30 Mai 2022."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Hacking, Traduction, Testing.."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Mamono Hunter Yohko : Dai-7 no Keishou est un jeu de plates-formes basé sur la série animée Devil Hunter Yohko. Vous incarnez Yohko qui doit accomplir sa destinée et chasser les démons de la surface de la Terre. Vous pouvez utiliser pour cela plusieurs armes afin de vous débarrasser des ennemis et ainsi traverser les niveaux sans encombre."
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Mamono Hunter Youko - Dai 7 no Keishou (Japan).md CRC32: 10BB359B Size: 524288"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Mamono Hunter Youko - Dai 7 no Keishou (Japan).md (512 Ko, CRC32 10BB359B)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1419"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [],
+   "patch": {
+    "fichier": "patchs/alucard73-mamono-hunter-yohko.ips",
+    "format": "ips",
+    "crc_source": "10BB359B",
+    "taille_source": 524288,
+    "taille_patch": 17912
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Ninja Gaiden Shadow",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Game Boy",
+   "statut": "Terminée",
+   "resume": "Shadow Warriors (ou Ninja Gaiden : Shadow aux US) est un jeu d'action sur Gameboy dans lequel vous devrez manier le sabre pour frayer votre chemin à travers 5 niveaux jusqu'à atteindre le boss final. Celui-ci est un dictateur…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Ninja Gaiden Shadow (USA).gb",
+   "nom_sortie": "Ninja Gaiden Shadow (FR).gb",
+   "format": "ips",
+   "version": "v1.0",
+   "date_version": "8 Décembre 2022",
+   "id": "alucard73-ninja-gaiden-shadow",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 du 8 Décembre 2022."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Hackeur, Traducteur, Testeur."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Shadow Warriors (ou Ninja Gaiden : Shadow aux US) est un jeu d'action sur Gameboy dans lequel vous devrez manier le sabre pour frayer votre chemin à travers 5 niveaux jusqu'à atteindre le boss final. Celui-ci est un dictateur menaçant la liberté du pays."
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Le patch [GB] Ninja_Gaiden_Shadow_FR_1.0.ips est à utiliser avec la rom de Ninja Gaiden Shadow (USA).gb Size:131072 CRC32:D3741A3A"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Ninja Gaiden Shadow (USA).gb (128 Ko, CRC32 D3741A3A)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1417"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [],
+   "patch": {
+    "fichier": "patchs/alucard73-ninja-gaiden-shadow.ips",
+    "format": "ips",
+    "crc_source": "D3741A3A",
+    "taille_source": 131072,
+    "taille_patch": 876
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Rastan Saga II",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Rastan Saga II est un jeu d'action / plates-formes sur Megadrive. Un groupe maléfique s'est emparé d'un bâtiment sacré : le Skyscraper et compte bien s'en servir pour conquérir le monde. Vous incarnez un féroce guerrier et vous…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Rastan Saga II (USA).md",
+   "nom_sortie": "Rastan Saga II (FR).md",
+   "format": "ips",
+   "version": "v1.00",
+   "date_version": "24 Novembre 2020",
+   "id": "alucard73-rastan-saga-ii-md",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.00 du 24 Novembre 2020."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Hacking, traduction et tests.."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Rastan Saga II est un jeu d'action / plates-formes sur Megadrive. Un groupe maléfique s'est emparé d'un bâtiment sacré : le Skyscraper et compte bien s'en servir pour conquérir le monde. Vous incarnez un féroce guerrier et vous devez parcourir plusieurs niveaux en prenant soin de démolir tous vos ennemis. Les boss de fin de niveau laissent derrière eux des gemmes, indispensables pour progresser dans le jeu. ( source : JVC )"
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Script : 100 % Graphismes: 0 % Si vous rencontrez un bug, vous pouvez me contacter sur le Forum de la Traf. Au format, vous pouvez utiliser LunarIPS ou Floating IPS. Archive utilisée: Rastan Saga II (USA).md CRC32: C7EE8965 Size: 524288"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Rastan Saga II (USA).md (512 Ko, CRC32 C7EE8965)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1311"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [],
+   "patch": {
+    "fichier": "patchs/alucard73-rastan-saga-ii-md.ips",
+    "format": "ips",
+    "crc_source": "C7EE8965",
+    "taille_source": 524288,
+    "taille_patch": 1179
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Rastan Saga II",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "PC Engine",
+   "statut": "Terminée",
+   "resume": "Rastan Saga II est un jeu d'action / plates-formes sur Turbografx. Un groupe maléfique s'est emparé d'un bâtiment sacré: le Skyscraper et compte bien s'en servir pour conquérir le monde. Vous incarnez un féroce guerrier et vous…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Rastan Saga II (Japan).pce",
+   "nom_sortie": "Rastan Saga II (FR).pce",
+   "format": "ips",
+   "version": "v1.0",
+   "date_version": "18 Avril 2025",
+   "id": "alucard73-rastan-saga-ii-pce",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 du 18 Avril 2025."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Romhacker, traducteur."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Rastan Saga II est un jeu d'action / plates-formes sur Turbografx. Un groupe maléfique s'est emparé d'un bâtiment sacré: le Skyscraper et compte bien s'en servir pour conquérir le monde. Vous incarnez un féroce guerrier et vous devez parcourir plusieurs niveaux en prenant soin de démolir tous vos ennemis. Les boss de fin de niveau laissent derrière eux des gemmes, indispensables pour progresser dans le jeu. (source : l'auteur du patch)"
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Vous pouvez utiliser LunarIPS ou Floating IPS. ROM utilisée NO-Intro: Rastan Saga II (Japan).pce CRC32: 00C38E69 Size: 393216"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Rastan Saga II (Japan).pce (384 Ko, CRC32 00C38E69)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1652"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-rastan-saga-ii-pce/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-rastan-saga-ii-pce/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-rastan-saga-ii-pce/03.png",
+     "legende": ""
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-rastan-saga-ii-pce.ips",
+    "format": "ips",
+    "crc_source": "00C38E69",
+    "taille_source": 393216,
+    "taille_patch": 1212
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Second Samurai",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Second Samurai est un jeu d'action/plates-formes sur Megadrive se déroulant dans l'ancien Japon. Le héros doit ce coup-ci rattraper le Roi Démon qui a réussi à voyager dans le temps. Offrant une jouabilité orientée arcade, Second…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Second Samurai (Europe).md",
+   "nom_sortie": "Second Samurai (FR).md",
+   "format": "ips",
+   "version": "v1.0",
+   "date_version": "26 Décembre 2020",
+   "id": "alucard73-second-samurai",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 du 26 Décembre 2020."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Hacking, traduction et tests."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Second Samurai est un jeu d'action/plates-formes sur Megadrive se déroulant dans l'ancien Japon. Le héros doit ce coup-ci rattraper le Roi Démon qui a réussi à voyager dans le temps. Offrant une jouabilité orientée arcade, Second Samurai propose au joueur de traverser une dizaine de niveaux en éliminant un maximum d'ennemis. Plusieurs sections sont cachées et un peu d'exploration sera nécessaire pour déverrouiller tous les secrets du jeu."
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Dans les Options j'ai du abréger le mot Musique par Mus, le jeu buggais si c'était complet. Les noms des montres ont pas été traduits dans les crédits. Si vous rencontrer un bug, vous pouvez me contacter sur le Forum de la Traf. Au format, vous pouvez utiliser LunarIPS ou Floating IPS. Archive utilisée: Second Samurai (Europe).md CRC32: 78E92143 Size: 1048576"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Second Samurai (Europe).md (1024 Ko, CRC32 78E92143)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1318"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [],
+   "patch": {
+    "fichier": "patchs/alucard73-second-samurai.ips",
+    "format": "ips",
+    "crc_source": "78E92143",
+    "taille_source": 1048576,
+    "taille_patch": 5513
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions et améliorations",
+   "titre": "Splatterhouse 3",
+   "sous_titre": "Traduction française par Player Time",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Splatterhouse 3 est un beat'em all sur Megadrive. Une entité maléfique nommée \"The Evil One\" a kidnappé la femme et le fils de Rick et ce dernier n'a donc plus le choix : il doit à nouveau porter le masque du démon qui le…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Player Time",
+   "rom_attendue": "Splatterhouse 3 (USA).md",
+   "nom_sortie": "Splatterhouse 3 (FR).md",
+   "format": "ips",
+   "version": "v0.95",
+   "date_version": "17 Août 2020",
+   "avancement": 95,
+   "id": "splatterhouse-3",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traduction française de Player Time, v0.95 du 17 Août 2020."
+      },
+      {
+       "texte": "Équipe : Player Time : Hack et Traduction RGAlucania : Traduction et correction."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Splatterhouse 3 est un beat'em all sur Megadrive. Une entité maléfique nommée \"The Evil One\" a kidnappé la femme et le fils de Rick et ce dernier n'a donc plus le choix : il doit à nouveau porter le masque du démon qui le transforme en tueur sanguinaire. Le joueur devra se débarrasser de nombreux ennemis à travers les six niveaux que compte le jeu. Il est possible de ramasser des bonus ainsi que des armes en cours de route afin d'affronter les redoutables boss."
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Normalement, l'archive ZIP doit contenir : [MD] SplatterHouse 3 (v0.95).ips - Le patch IPS de Désert Strike LisezMoi.txt - Le fichier que vous êtes en train de lire Pour utiliser cette traduction, il faut utiliser un le Patcheur Lunar IPS Ce patch est à utiliser avec la rom Splatterhouse 3 (USA).md Size:1048576 CRC32:00F05D07 -------------------------------------- Script : 95 % Graphismes: 0 % -------------------------------------- Reste à faire : - Les accents (non trouvé) - Certains mots (LEVEL, Retry, Password) que j'ai pas trouve le pointeur"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Splatterhouse 3 (USA).md (1024 Ko, CRC32 00F05D07)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1292"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/splatterhouse-3/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/splatterhouse-3/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/splatterhouse-3/03.png",
+     "legende": ""
+    },
+    {
+     "src": "images/splatterhouse-3/04.png",
+     "legende": ""
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/splatterhouse-3.ips",
+    "format": "ips",
+    "crc_source": "00F05D07",
+    "taille_source": 1048576,
+    "taille_patch": 8659
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Splatterhouse Part 2",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Splatterhouse Part 2 (ou Splatterhouse 2 en occident, ndk) est un beat'em all sur Megadrive. Le joueur contrôle Rick qui est prêt à tout pour sauver sa copine Jennifer, même à mettre un masque maudit qui le transforme en tueur…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Splatterhouse Part 2 (Japan).md",
+   "nom_sortie": "Splatterhouse Part 2 (FR).md",
+   "format": "ips",
+   "version": "v1.0",
+   "date_version": "11 Novembre 2023",
+   "teste_par": "Munch",
+   "id": "alucard73-splatterhouse-part-2",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 du 11 Novembre 2023."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Romhacking, traduction Munch : Test et relecture."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Splatterhouse Part 2 (ou Splatterhouse 2 en occident, ndk) est un beat'em all sur Megadrive. Le joueur contrôle Rick qui est prêt à tout pour sauver sa copine Jennifer, même à mettre un masque maudit qui le transforme en tueur assoiffé de sang. En plus de ses poings et de ses pieds, Rick peut espérer se défendre en ramassant différentes armes (bombes, fusil à pompe, tronçonneuse...) au cours des huit niveaux que compte le jeu. (source : description de l'auteur du patch)."
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Vous pouvez utiliser LunarIPS ou Floating IPS. ROM utilisée: Splatterhouse Part 2 (Japan).md CRC32: 9FB70301 Size: 1048576 Tout a été traduit à 100 %."
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Splatterhouse Part 2 (Japan).md (1024 Ko, CRC32 9FB70301)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1496"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-splatterhouse-part-2/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-splatterhouse-part-2/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-splatterhouse-part-2/03.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-splatterhouse-part-2/04.png",
+     "legende": ""
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-splatterhouse-part-2.ips",
+    "format": "ips",
+    "crc_source": "9FB70301",
+    "taille_source": 1048576,
+    "taille_patch": 23774
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Streets of Rage 3 (Bare Knuckle III)",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Le terrible Mr. X et son syndicat sont de retour dans Streets of Rage 3 sur Megadrive. Celui-ci a conçu des robots plus vrais que nature afin de remplacer les fonctionnaires municipaux et faire main basse sur la ville. Axel,…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Bare Knuckle III (Japan).md",
+   "nom_sortie": "Streets of Rage 3 (Bare Knuckle III) (FR).md",
+   "format": "ips",
+   "version": "v1.0",
+   "date_version": "26 Septembre 2024",
+   "teste_par": "Kayser, Munch, Thorbjorn",
+   "id": "alucard73-streets-of-rage-3",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 du 26 Septembre 2024."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Traducteur, hacker Kayser : Test et relecture Munch : Test et relecture Thorbjorn : Test et relecture."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Le terrible Mr. X et son syndicat sont de retour dans Streets of Rage 3 sur Megadrive. Celui-ci a conçu des robots plus vrais que nature afin de remplacer les fonctionnaires municipaux et faire main basse sur la ville. Axel, Skate et Blaze reprennent du service dans ce beat'em all avec de nouvelles armes et techniques de combat. Le jeu propose aussi des personnages secrets et plusieurs fins possibles."
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Vous pouvez utiliser LunarIPS ou Floating IPS. ROM utilisée: Bare Knuckle III (Japan).md CRC32: 5D09236F Size: 3145728 Traduction : Script : 100 % Graphismes: 50 %"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Bare Knuckle III (Japan).md (3072 Ko, CRC32 5D09236F)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1572"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-streets-of-rage-3/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-streets-of-rage-3/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-streets-of-rage-3/03.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-streets-of-rage-3/04.png",
+     "legende": ""
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-streets-of-rage-3.ips",
+    "format": "ips",
+    "crc_source": "5D09236F",
+    "taille_source": 3145728,
+    "taille_patch": 41913
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "The Legend of Galahad",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Galahad est un jeu de plates-formes/action sur Megadrive se déroulant dans un univers fantastique. Le héros peut sauter, marcher et bien sûr attaquer. Il lui faut pourfendre les nombreux ennemis qui croisent sa route pour tenter…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Legend of Galahad, The ~ Galahad (USA, Europe).md",
+   "nom_sortie": "The Legend of Galahad (FR).md",
+   "format": "ips",
+   "version": "v1.01",
+   "date_version": "12 Décembre 2021",
+   "id": "alucard73-galahad",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.01 du 12 Décembre 2021."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Hacking, Traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Galahad est un jeu de plates-formes/action sur Megadrive se déroulant dans un univers fantastique. Le héros peut sauter, marcher et bien sûr attaquer. Il lui faut pourfendre les nombreux ennemis qui croisent sa route pour tenter de récupérer la Princesse Lucanna, enlevée par Thanatos. Plusieurs bonus peuvent être ramassés dans les niveaux pour être ensuite échangés contre de meilleures attaques ou défenses."
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Legend of Galahad, The ~ Galahad (USA, Europe).md CRC32: 679557BC Size: 1048576"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Legend of Galahad, The ~ Galahad (USA, Europe).md (1024 Ko, CRC32 679557BC)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1308"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [],
+   "patch": {
+    "fichier": "patchs/alucard73-galahad.ips",
+    "format": "ips",
+    "crc_source": "679557BC",
+    "taille_source": 1048576,
+    "taille_patch": 25059
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Trouble Shooter",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Trouble Shooter (Battle Mania au Japon) est un jeu vidéo de type shoot them up sorti en 1991 sur Mega Drive. Le jeu a été développé et édité par Vic Tokai. (source : Wikipédia)",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Trouble Shooter (USA).md",
+   "nom_sortie": "Trouble Shooter (FR).md",
+   "format": "ips",
+   "version": "v1.0",
+   "date_version": "11 Novembre 2023",
+   "teste_par": "Munch",
+   "id": "alucard73-trouble-shooter",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 du 11 Novembre 2023."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Hacking, traduction Munch : Test et relecture."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Trouble Shooter (Battle Mania au Japon) est un jeu vidéo de type shoot them up sorti en 1991 sur Mega Drive. Le jeu a été développé et édité par Vic Tokai. (source : Wikipédia)"
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Vous pouvez utiliser LunarIPS ou Floating IPS. ROM utilisée: Trouble Shooter (USA).md CRC32:BECFC39B Size: 524288 Ce qui a été fait : Script : 100 % Graphismes: 0 % Ce qui n'a pas été fait : Les Options (problème avec le nombre de caractères)"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Trouble Shooter (USA).md (512 Ko, CRC32 BECFC39B)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1495"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-trouble-shooter/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-trouble-shooter/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-trouble-shooter/03.png",
+     "legende": ""
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-trouble-shooter.ips",
+    "format": "ips",
+    "crc_source": "BECFC39B",
+    "taille_source": 524288,
+    "taille_patch": 25421
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Valkyrie no Densetsu",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "PC Engine",
+   "statut": "Terminée",
+   "resume": "Valkyrie no Densetsu sur PC Engine est un jeu de rôle/action dans lequel le joueur incarne une Valkyrie. Vous faucherez du monstre au cours de 7 niveaux accompagné de vos amis Xandra et Koakuman pour repousser les forces du mal.…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Valkyrie no Densetsu (Japan).pce",
+   "nom_sortie": "Valkyrie no Densetsu (FR).pce",
+   "format": "ips",
+   "version": "v1.01",
+   "date_version": "18 Avril 2025",
+   "id": "alucard73-valkyrie-no-densetsu",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.01 du 18 Avril 2025."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Romhacker, traducteur."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Valkyrie no Densetsu sur PC Engine est un jeu de rôle/action dans lequel le joueur incarne une Valkyrie. Vous faucherez du monstre au cours de 7 niveaux accompagné de vos amis Xandra et Koakuman pour repousser les forces du mal. Le titre propose aussi quelques éléments de jeu de rôle, comme des phases de dialogue et la possibilité d'acheter différentes armes et armures avec l'argent récolté. (source : l'auteur du patch)"
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Vous pouvez utiliser LunarIPS ou Floating IPS. ROM utilisée No-Intro: Valkyrie no Densetsu (Japan).pce CRC32: A3303978 Size: 524288"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Valkyrie no Densetsu (Japan).pce (512 Ko, CRC32 A3303978)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1653"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-valkyrie-no-densetsu/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-valkyrie-no-densetsu/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-valkyrie-no-densetsu/03.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-valkyrie-no-densetsu/04.png",
+     "legende": ""
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-valkyrie-no-densetsu.ips",
+    "format": "ips",
+    "crc_source": "A3303978",
+    "taille_source": 524288,
+    "taille_patch": 6639
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Vigilante",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "PC Engine",
+   "statut": "Terminée",
+   "resume": "Vigilante est un beat-em-up à défilement latéral. Il met en scène un personnage coriace qui parcourt les rues pour combattre le gang des Rogues qui a kidnappé sa petite amie Maria. Le jeu propose cinq lieux distincts, tels que…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Vigilante (USA).pce",
+   "nom_sortie": "Vigilante (FR).pce",
+   "format": "ips",
+   "version": "v1.0",
+   "date_version": "18 Avril 2025",
+   "id": "alucard73-vigilante",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 du 18 Avril 2025."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Romhacker, traducteur."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Vigilante est un beat-em-up à défilement latéral. Il met en scène un personnage coriace qui parcourt les rues pour combattre le gang des Rogues qui a kidnappé sa petite amie Maria. Le jeu propose cinq lieux distincts, tels que les rues de la ville et un dépotoir, avec de nombreux voyous aux caractéristiques différentes. Vous vous battez avec vos poings, vos pieds et une chaîne, debout, accroupi ainsi que des attaques sautées. Chaque niveau comporte un boss final qui nécessite une tactique spécifique. Les ennemis surgissent continuellement des côtés gauche et droit de l'écran jusqu'à ce que le boss soit atteint. Il faut donc avancer à un rythme soutenu pour atteindre la fin du niveau avant que le temps ne soit écoulé. Lorsque les ennemis s'approchent trop près, ils agrippent le personnage et des pressions rapides à gauche et à droite sont nécessaires pour le libérer, car il est alors vulnérable aux attaques. (source : l'auteur du patch)"
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Vous pouvez utiliser LunarIPS ou Floating IPS. ROM utilisée No-Intro: Vigilante (USA).pce CRC32: 79D49A0D Size: 393216 Non traduits : - STAGE CLEAR - Lettre avec accent"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Vigilante (USA).pce (384 Ko, CRC32 79D49A0D)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1654"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-vigilante/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-vigilante/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-vigilante/03.png",
+     "legende": ""
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-vigilante.ips",
+    "format": "ips",
+    "crc_source": "79D49A0D",
+    "taille_source": 393216,
+    "taille_patch": 577
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Vixen 357",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Disponible sur Megadrive, Vixen 357 est un jeu de stratégie vous proposant d'entrer dans un monde futuriste peuplé de robots militaires. Dirigez vos propres troupes et partez à l'assaut de vos ennemis. (source : l'auteur du patch)",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Vixen 357 (Japan).md",
+   "nom_sortie": "Vixen 357 (FR).md",
+   "format": "ips",
+   "version": "v1.0",
+   "date_version": "18 Avril 2025",
+   "id": "alucard73-vixen-357",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 du 18 Avril 2025."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Romhacker, traducteur PlayerTime : Outil de traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Disponible sur Megadrive, Vixen 357 est un jeu de stratégie vous proposant d'entrer dans un monde futuriste peuplé de robots militaires. Dirigez vos propres troupes et partez à l'assaut de vos ennemis. (source : l'auteur du patch)"
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Vous pouvez utiliser LunarIPS ou Floating IPS. ROM utilisée: Vixen 357 (Japan).md CRC32: 3AFA2D7B Size: 1048576"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Vixen 357 (Japan).md (1024 Ko, CRC32 3AFA2D7B)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1651"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-vixen-357/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-vixen-357/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-vixen-357/03.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-vixen-357/04.png",
+     "legende": ""
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-vixen-357.ips",
+    "format": "ips",
+    "crc_source": "3AFA2D7B",
+    "taille_source": 1048576,
+    "taille_patch": 144286
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 250,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "World Court Tennis",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "PC Engine",
+   "statut": "Terminée",
+   "resume": "Choisissez de jouer en simple ou en double, seul ou avec 3 amis sur l'herbe, la terre battue, ou le dur. Vous pouvez effectuer des lobs, slicer la balle, ou simplement frapper. Vous avez également un mode Aventure. (source :…",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "World Court Tennis (USA).pce",
+   "nom_sortie": "World Court Tennis (FR).pce",
+   "format": "ips",
+   "version": "v1.0",
+   "date_version": "18 Avril 2025",
+   "id": "alucard73-world-court-tennis",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 du 18 Avril 2025."
+      },
+      {
+       "texte": "Équipe : Alucard73 : Romhacker, traducteur."
+      }
+     ]
+    },
+    {
+     "titre": "Le jeu",
+     "blocs": [
+      {
+       "texte": "Choisissez de jouer en simple ou en double, seul ou avec 3 amis sur l'herbe, la terre battue, ou le dur. Vous pouvez effectuer des lobs, slicer la balle, ou simplement frapper. Vous avez également un mode Aventure. (source : l'auteur du patch)"
+      }
+     ]
+    },
+    {
+     "titre": "Notes du traducteur",
+     "blocs": [
+      {
+       "texte": "Vous pouvez utiliser LunarIPS ou Floating IPS. ROM utilisée NO-Intro: World Court Tennis (USA).pce CRC32: A4457DF0 Size: 262144 Traduction manquante : - les noms des terrains de tennis comme HARD,LAWN, CLAY - Le mot QUEST (pas trouvé) - Le tableau de score (previous sets, games points) qui sont également en anglais dans le vrai tennis en France"
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur World Court Tennis (USA).pce (256 Ko, CRC32 A4457DF0)."
+      },
+      {
+       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1655"
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-world-court-tennis/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-world-court-tennis/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-world-court-tennis/03.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-world-court-tennis/04.png",
+     "legende": ""
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-world-court-tennis.ips",
+    "format": "ips",
+    "crc_source": "A4457DF0",
+    "taille_source": 262144,
+    "taille_patch": 5367
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
   }
  ],
  "images_consoles": {},
  "titre_page": "Player Time – Homebrew Mega Drive et traductions françaises (Mega Drive, Master System, Mega CD)",
  "equipe": [
   {
-   "nom": "Player Time",
+   "nom": "Alucard73",
    "traducteur": {
-    "niveau": 23,
-    "titre": "Apprenti traducteur III",
-    "points": 62
+    "niveau": 24,
+    "titre": "Apprenti traducteur IV",
+    "points": 69
    },
    "testeur": {
-    "niveau": 21,
-    "titre": "Traqueur de coquilles I",
-    "points": 56
+    "niveau": 23,
+    "titre": "Traqueur de coquilles III",
+    "points": 66
+   }
+  },
+  {
+   "nom": "Player Time",
+   "traducteur": {
+    "niveau": 24,
+    "titre": "Apprenti traducteur IV",
+    "points": 67
+   },
+   "testeur": {
+    "niveau": 23,
+    "titre": "Traqueur de coquilles III",
+    "points": 64
    }
   },
   {
@@ -9675,20 +11802,46 @@
    }
   },
   {
-   "nom": "Alucard73",
+   "nom": "Munch",
    "traducteur": {
-    "niveau": 5,
-    "titre": "Souffleur de cartouche V",
-    "points": 6
+    "niveau": 1,
+    "titre": "Souffleur de cartouche I",
+    "points": 0
    },
    "testeur": {
-    "niveau": 8,
-    "titre": "Testeur du dimanche III",
-    "points": 12
+    "niveau": 7,
+    "titre": "Testeur du dimanche II",
+    "points": 9
    }
   },
   {
    "nom": "hdx",
+   "traducteur": {
+    "niveau": 1,
+    "titre": "Souffleur de cartouche I",
+    "points": 0
+   },
+   "testeur": {
+    "niveau": 4,
+    "titre": "Joueur curieux IV",
+    "points": 3
+   }
+  },
+  {
+   "nom": "Kayser",
+   "traducteur": {
+    "niveau": 1,
+    "titre": "Souffleur de cartouche I",
+    "points": 0
+   },
+   "testeur": {
+    "niveau": 4,
+    "titre": "Joueur curieux IV",
+    "points": 3
+   }
+  },
+  {
+   "nom": "Thorbjorn",
    "traducteur": {
     "niveau": 1,
     "titre": "Souffleur de cartouche I",

@@ -89,12 +89,34 @@ const Patcheur = (() => {
     return dst;
   }
 
+  // ---------- IPS ----------
+  function appliquerIPS(src, patch) {
+    const txt = String.fromCharCode(...patch.subarray(0, 5));
+    if (txt !== 'PATCH') throw new ErreurPatch('Le patch IPS est invalide.');
+    let out = new Uint8Array(src), o = 5;
+    const grandir = n => { if (n > out.length) { const t = new Uint8Array(n); t.set(out); out = t; } };
+    while (o + 3 <= patch.length) {
+      if (patch[o] === 0x45 && patch[o + 1] === 0x4F && patch[o + 2] === 0x46) {   // « EOF »
+        if (patch.length >= o + 6) out = out.slice(0, (patch[o + 3] << 16) | (patch[o + 4] << 8) | patch[o + 5]);
+        return out;
+      }
+      const off = (patch[o] << 16) | (patch[o + 1] << 8) | patch[o + 2];
+      const n = (patch[o + 3] << 8) | patch[o + 4]; o += 5;
+      if (n) { grandir(off + n); out.set(patch.subarray(o, o + n), off); o += n; }
+      else {
+        const r = (patch[o] << 8) | patch[o + 1], v = patch[o + 2]; o += 3;
+        grandir(off + r); out.fill(v, off, off + r);
+      }
+    }
+    throw new ErreurPatch('Le patch IPS est incomplet.');
+  }
+
   /* Prépare la ROM d'une cartouche : .zip, en-tête SMD de 512 octets, vérification du CRC. */
   async function patcherCartouche(file, patch, info, log) {
     let nom = file.name, data;
     if (nom.toLowerCase().endsWith('.zip')) {
       log("Lecture de l'archive .zip…");
-      const z = await lireZip(file, ['.bin', '.md', '.gen', '.smd', '.68k', '.sms', '.gg', '.32x', '.sg', '.pce']);
+      const z = await lireZip(file, ['.bin', '.md', '.gen', '.smd', '.68k', '.sms', '.gg', '.32x', '.sg', '.pce', '.gb', '.gbc']);
       nom = z.nom; data = z.data;
     } else {
       data = new Uint8Array(await file.arrayBuffer());
@@ -112,6 +134,11 @@ const Patcheur = (() => {
         'Choisis la ROM officielle sans modification.');
     }
     log('ROM reconnue. Application du patch…');
+    if (info.format === 'ips') {
+      const out = appliquerIPS(data, patch);
+      log('Patch appliqué.');
+      return [{ blob: new Blob([out], { type: 'application/octet-stream' }) }];
+    }
     const out = appliquerBPS(data, patch);
     if (crc32(out) !== parseInt(info.crc_sortie, 16)) throw new ErreurPatch('La vérification après le patch a échoué.');
     log('Patch appliqué et vérifié.');
@@ -351,5 +378,5 @@ const Patcheur = (() => {
     return res;
   }
 
-  return { crc32, appliquerBPS, patcherCartouche, patcherSFCD, ErreurPatch };
+  return { crc32, appliquerBPS, appliquerIPS, patcherCartouche, patcherSFCD, ErreurPatch };
 })();
