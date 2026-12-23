@@ -420,3 +420,16 @@ dialog.fenetre-grades::backdrop { background: #000c; }
 .titre-nom { font: 600 .92rem/1.15 var(--pixel); }
 .titre-nom b { color: #1f7a3a; }
 .titre-case small { font-size: .74rem; opacity: .85; }
+
+/* listes « Jeux traduits » / « Jeux testés » d'un membre */
+.boutons-membre { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.boutons-membre:empty { display: none; }
+.bouton-jeux { flex: 1 1 120px; font-size: .9rem; padding: 8px 10px 9px; }
+.boutons-membre + .bouton-grades { margin-top: 8px; }
+dialog.fenetre-jeux { width: min(640px, 94vw); }
+.grades-tete h3 span { font-size: 1rem; color: var(--texte-doux); }
+.jeux-membre { list-style: none; margin: 6px 0 0; padding: 0; columns: 2 260px; column-gap: 24px; }
+.jeux-membre li { break-inside: avoid; padding: 6px 0; border-bottom: 1px dotted var(--cadre-ombre); }
+.jeux-membre a { color: var(--texte); font-weight: 600; text-decoration: underline; text-decoration-color: var(--cadre-ombre); }
+.jeux-membre a:hover, .jeux-membre a:focus-visible { color: var(--cadre); }
+.jeux-membre-infos { display: block; font-size: .8rem; color: var(--texte-doux); }

@@ -2969,7 +2969,7 @@
      ]
     }
    ],
-   "avancement": 93,
+   "avancement": 95,
    "images": [
     {
      "src": "images/sailor-moon/01_titre.png",
@@ -9027,6 +9027,97 @@
    "date_maj": "25/11/2026"
   },
   {
+   "ordre": 60,
+   "categorie": "Traductions et améliorations",
+   "titre": "Barney Cache-cache",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Terminée",
+   "resume": "Le jeu de cache-cache du dinosaure violet, pour les tout-petits. Textes et voix en français : Barney parle enfin leur langue !",
+   "couleur": "#8a2be2",
+   "rom_attendue": "Barney's Hide & Seek Game (USA)",
+   "nom_sortie": "Barney Cache-cache (FR).bin",
+   "format": "bps",
+   "version": "BARv02",
+   "date_version": "23/12/2026",
+   "nouveautes": [
+    "Barney parle français : 148 répliques avec des voix françaises de synthèse",
+    "Écran titre, conseils aux parents et générique traduits",
+    "Fonctionne sur toutes les Mega Drive",
+    "Prononciation revue (« six », « N'oublie pas que je t'aime ! »…)"
+   ],
+   "id": "barney-cache-cache",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Toutes les répliques de Barney, avec des voix françaises de synthèse"
+      },
+      {
+       "puce": "Écran titre, conseils aux parents et générique"
+      },
+      {
+       "puce": "Fonctionne sur toutes les Mega Drive"
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "BARv02 (23/12/2026) : Barney parle français : 148 répliques avec des voix françaises de synthèse ; Écran titre, conseils aux parents et générique traduits ; Fonctionne sur toutes les Mega Drive ; Prononciation revue (« six », « N'oublie pas que je t'aime ! »…)"
+      },
+      {
+       "puce": "BARv01 (23/12/2026) : Première version : Barney parle français ! ; Écran titre, conseils et générique traduits"
+      }
+     ]
+    }
+   ],
+   "avancement": 100,
+   "images": [
+    {
+     "src": "images/barney-cache-cache/01_titre.png",
+     "legende": "L'écran titre en français"
+    },
+    {
+     "src": "images/barney-cache-cache/02_conseils.png",
+     "legende": "Les conseils pour les grands"
+    },
+    {
+     "src": "images/barney-cache-cache/03_cache_cache.png",
+     "legende": "La partie de cache-cache commence"
+    },
+    {
+     "src": "images/barney-cache-cache/04_foret.png",
+     "legende": "Dans la forêt"
+    },
+    {
+     "src": "images/barney-cache-cache/05_musique.png",
+     "legende": "Au village de la musique"
+    },
+    {
+     "src": "images/barney-cache-cache/06_mer.png",
+     "legende": "Sous la mer"
+    },
+    {
+     "src": "images/barney-cache-cache/07_ferme.png",
+     "legende": "À la ferme : « Stop ! Attends, c'est dangereux ! »"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/barney-cache-cache.bps",
+    "format": "bps",
+    "crc_source": "1EFA9D53",
+    "taille_source": 1048576,
+    "crc_sortie": "4F5DC07D",
+    "taille_sortie": 2097152,
+    "taille_patch": 842159
+   },
+   "revision": 1,
+   "date_maj": "23/12/2026"
+  },
+  {
    "ordre": 201,
    "categorie": "Traductions de Marcoz",
    "titre": "Alex Kidd in Miracle World – Extended Edition",
@@ -9706,7 +9797,20 @@
      ]
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "src": "images/alucard73-alien-3/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-alien-3/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-alien-3/03.png",
+     "legende": ""
+    }
+   ],
    "patch": {
     "fichier": "patchs/alucard73-alien-3.ips",
     "format": "ips",
@@ -9779,7 +9883,24 @@
      ]
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "src": "images/alucard73-bubsy/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-bubsy/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-bubsy/03.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-bubsy/04.png",
+     "legende": ""
+    }
+   ],
    "patch": {
     "fichier": "patchs/alucard73-bubsy.ips",
     "format": "ips",
@@ -10277,7 +10398,16 @@
      ]
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "src": "images/alucard73-james-bond-007-the-duel/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-james-bond-007-the-duel/02.png",
+     "legende": ""
+    }
+   ],
    "patch": {
     "fichier": "patchs/alucard73-james-bond-007-the-duel.ips",
     "format": "ips",
@@ -10350,7 +10480,20 @@
      ]
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "src": "images/alucard73-joe-mac/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-joe-mac/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-joe-mac/03.png",
+     "legende": ""
+    }
+   ],
    "patch": {
     "fichier": "patchs/alucard73-joe-mac.ips",
     "format": "ips",
@@ -10513,7 +10656,20 @@
      ]
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "src": "images/alucard73-last-action-hero/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-last-action-hero/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-last-action-hero/03.png",
+     "legende": ""
+    }
+   ],
    "patch": {
     "fichier": "patchs/alucard73-last-action-hero.ips",
     "format": "ips",
@@ -10583,6 +10739,7 @@
      ]
     }
    ],
+   "avancement": 100,
    "images": [],
    "patch": {
     "fichier": "patchs/light-crusader.ips",
@@ -10656,7 +10813,16 @@
      ]
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "src": "images/alucard73-mamono-hunter-yohko/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-mamono-hunter-yohko/02.png",
+     "legende": ""
+    }
+   ],
    "patch": {
     "fichier": "patchs/alucard73-mamono-hunter-yohko.ips",
     "format": "ips",
@@ -10729,7 +10895,24 @@
      ]
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "src": "images/alucard73-ninja-gaiden-shadow/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-ninja-gaiden-shadow/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-ninja-gaiden-shadow/03.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-ninja-gaiden-shadow/04.png",
+     "legende": ""
+    }
+   ],
    "patch": {
     "fichier": "patchs/alucard73-ninja-gaiden-shadow.ips",
     "format": "ips",
@@ -10802,7 +10985,20 @@
      ]
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "src": "images/alucard73-rastan-saga-ii-md/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-rastan-saga-ii-md/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-rastan-saga-ii-md/03.png",
+     "legende": ""
+    }
+   ],
    "patch": {
     "fichier": "patchs/alucard73-rastan-saga-ii-md.ips",
     "format": "ips",
@@ -11304,7 +11500,24 @@
      ]
     }
    ],
-   "images": [],
+   "images": [
+    {
+     "src": "images/alucard73-galahad/01.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-galahad/02.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-galahad/03.png",
+     "legende": ""
+    },
+    {
+     "src": "images/alucard73-galahad/04.png",
+     "legende": ""
+    }
+   ],
    "patch": {
     "fichier": "patchs/alucard73-galahad.ips",
     "format": "ips",
@@ -11763,6 +11976,19 @@
  "titre_page": "Player Time – Homebrew Mega Drive et traductions françaises (Mega Drive, Master System, Mega CD)",
  "equipe": [
   {
+   "nom": "Player Time",
+   "traducteur": {
+    "niveau": 24,
+    "titre": "Apprenti traducteur IV",
+    "points": 70
+   },
+   "testeur": {
+    "niveau": 24,
+    "titre": "Traqueur de coquilles IV",
+    "points": 67
+   }
+  },
+  {
    "nom": "Alucard73",
    "traducteur": {
     "niveau": 24,
@@ -11773,19 +11999,6 @@
     "niveau": 23,
     "titre": "Traqueur de coquilles III",
     "points": 66
-   }
-  },
-  {
-   "nom": "Player Time",
-   "traducteur": {
-    "niveau": 24,
-    "titre": "Apprenti traducteur IV",
-    "points": 67
-   },
-   "testeur": {
-    "niveau": 23,
-    "titre": "Traqueur de coquilles III",
-    "points": 64
    }
   },
   {
