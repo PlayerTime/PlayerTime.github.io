@@ -368,3 +368,20 @@ body { padding-bottom: 120px; }
 .video-jeu h2 { margin-top: 0; }
 .video-cadre { position: relative; width: 100%; max-width: 800px; margin: 0 auto; aspect-ratio: 16 / 9; background: #000; border-radius: 6px; overflow: hidden; }
 .video-cadre iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* ---------- L'équipe : grades des traducteurs et testeurs ---------- */
+.equipe-intro { color: var(--texte-doux); margin: -4px 0 14px; max-width: 75ch; }
+.liste-equipe { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.membre { display: flex; gap: 14px; align-items: flex-start; padding: 14px 16px; }
+.membre-niveau { flex: none; width: 64px; height: 64px; display: grid; place-content: center; text-align: center;
+  font: 700 1.7rem/1 var(--pixel); color: var(--nuit); background: var(--cadre);
+  border-radius: 4px; box-shadow: inset 0 0 0 2px var(--cadre-ombre); }
+.membre-niveau small { display: block; font-size: .7rem; letter-spacing: .08em; margin-bottom: 2px; }
+.membre-corps { flex: 1; min-width: 0; }
+.membre-corps h3 { font: 600 1.3rem/1.15 var(--pixel); margin: 0; }
+.membre-titre { margin: 2px 0 8px; color: var(--cadre); font: 600 1rem/1.2 var(--pixel); }
+.membre-detail { margin: 6px 0 0; color: var(--texte-doux); font-size: .9rem; }
+.membre .avancement { flex-direction: column; align-items: stretch; gap: 5px; }
+.membre .avancement-texte { white-space: normal; line-height: 1.3; }
+.membre .avancement-piste { width: 100%; flex: none; }

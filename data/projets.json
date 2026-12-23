@@ -9599,5 +9599,31 @@
   }
  ],
  "images_consoles": {},
- "titre_page": "Player Time – Homebrew Mega Drive et traductions françaises (Mega Drive, Master System, Mega CD)"
+ "titre_page": "Player Time – Homebrew Mega Drive et traductions françaises (Mega Drive, Master System, Mega CD)",
+ "equipe": [
+  {
+   "nom": "Player Time",
+   "niveau": 33,
+   "titre": "Dompteur d'hexadécimal III",
+   "points": 118
+  },
+  {
+   "nom": "Marcoz",
+   "niveau": 16,
+   "titre": "Lecteur de notices I",
+   "points": 36
+  },
+  {
+   "nom": "Alucard73",
+   "niveau": 11,
+   "titre": "Chasseur de codes I",
+   "points": 18
+  },
+  {
+   "nom": "hdx",
+   "niveau": 4,
+   "titre": "Souffleur de cartouche IV",
+   "points": 3
+  }
+ ]
 }
