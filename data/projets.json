@@ -90,21 +90,29 @@
    "ordre": 0,
    "categorie": "Mes outils",
    "titre": "Émulateur Player Time",
-   "sous_titre": "Mega Drive, Master System, Game Gear, Mega CD, PC Engine et Saturn, avec jeu en ligne, direct et atelier graphique",
+   "sous_titre": "Mega Drive, Master System, Game Gear, Mega CD, 32X, PC Engine et Saturn, avec page Mes jeux, jeu en ligne, direct et atelier graphique",
    "plateforme": "Windows",
    "statut": "En cours",
-   "version": "0.71.0",
-   "resume": "Mon émulateur en français pour Windows : Mega Drive, Master System, Game Gear, Mega CD, PC Engine (CD-ROM² et SuperGrafx) et Saturn, jeu en ligne de 2 à 4 joueurs, direct sur Twitch, YouTube et TikTok, vidéos, écran télé CRT, retour arrière, patchs de traduction .bps et .ips ouverts directement, atelier graphique, débogage, et mise à jour en un clic.",
-   "nom_sortie": "Emulateur_Player_Time_0.71.0_Windows.zip",
+   "version": "0.76.19",
+   "resume": "Mon émulateur en français pour Windows : Mega Drive, Master System, Game Gear, Mega CD, 32X, PC Engine (CD-ROM² et SuperGrafx) et Saturn, page « Mes jeux » avec les jaquettes, CD Mega CD et PC Engine sans BIOS de console, manettes Xbox réglées toutes seules, jeu en ligne de 2 à 4 joueurs, direct sur Twitch, YouTube et TikTok, vidéos, écran télé CRT, retour arrière, patchs de traduction .bps et .ips ouverts directement, atelier graphique, débogage, et mise à jour en un clic.",
+   "nom_sortie": "Emulateur_Player_Time_0.76.19_Windows.zip",
    "format": "jeu",
    "couleur": "#3a7bd5",
    "titre_panneau": "Télécharger l'émulateur",
    "titre_page": "Émulateur Player Time : émulateur Mega Drive gratuit pour Windows, en français | Player Time",
    "titre_notes": "À propos de l'émulateur",
-   "texte_telechargement": "Logiciel libre et gratuit pour Windows 10 et 11 (64 bits), rien à installer : décompresse tout le .zip et double-clique sur « Emulateur Mega Drive.exe ». Aucun jeu ni BIOS n'est fourni.",
+   "texte_telechargement": "Logiciel libre et gratuit pour Windows 10 et 11 (64 bits), rien à installer : décompresse tout le .zip et double-clique sur « Emulateur Mega Drive.exe ». Aucun jeu n'est fourni, ni aucun BIOS de console : le BIOS Mega CD et la carte système PC Engine CD inclus sont faits pour Player Time.",
    "texte_don": "L'émulateur est gratuit. Si tu veux m'aider à le continuer, tu peux faire un don.",
-   "date_version": "22/12/2026",
+   "date_version": "23/12/2026",
    "nouveautes": [
+    "Page « Mes jeux » (Ctrl+J) : tous tes jeux avec leur jaquette, le temps joué, favoris et badge « VF disponible »",
+    "Jeux 32X (cœur PicoDrive, aucun BIOS à fournir)",
+    "CD Mega CD et PC Engine CD sans BIOS de console : BIOS Mega CD et carte système Player Time fournis, le jeu démarre directement",
+    "Jeux rangés dans des .7z (collections GoodGen) lancés sans les décompresser",
+    "Manettes Xbox réglées toutes seules pour chaque console, configurations retenues par modèle de manette, écran « Qui joue ? »",
+    "Changer de jeu en un bouton (Ctrl+L ou bouton Xbox), menus et fenêtres à la manette",
+    "Manette et logo déplaçables dans la fenêtre ; direct plus léger et réducteur de bruit du micro",
+    "Correctifs : plus de jeux figés avec le retour arrière (Alien Soldier), Mega CD européens en 60 Hz",
     "Manette Saturn à côté des jeux Saturn (Ctrl+M) ; la manette suit la console : Mega Drive, PC Engine ou Saturn",
     "Logo Player Time au-dessus de la manette, au choix (menu Affichage)",
     "Menus et barre du bas masquables même en fenêtre (Ctrl+B, ou clic droit pour les faire revenir)",
@@ -123,12 +131,44 @@
      "titre": "",
      "blocs": [
       {
-       "texte": "C'est l'émulateur que j'utilise pour créer, tester et traduire des jeux. Il est construit autour du cœur de BlastEm, l'un des émulateurs Mega Drive les plus précis, avec une interface en français, et sait aussi jouer à la Game Gear, au Mega CD, à la PC Engine et à la Saturn."
+       "texte": "C'est l'émulateur que j'utilise pour créer, tester et traduire des jeux. Il est construit autour du cœur de BlastEm, l'un des émulateurs Mega Drive les plus précis, avec une interface en français, et sait aussi jouer à la Game Gear, au Mega CD, à la 32X, à la PC Engine et à la Saturn."
       }
      ]
     },
     {
-     "titre": "Nouveau dans la 0.71",
+     "titre": "Nouveau depuis la 0.71",
+     "blocs": [
+      {
+       "puce": "Page « Mes jeux » (Ctrl+J), l'écran d'accueil : choisis ta console, puis ton jeu, avec sa jaquette (Europe, USA ou Japon), le temps joué, la dernière partie et le badge « VF disponible ». Une seule case par jeu avec toutes ses versions, favoris, lettres A à Z, tout à la manette."
+      },
+      {
+       "puce": "Jeux 32X avec le cœur PicoDrive : aucun BIOS à fournir."
+      },
+      {
+       "puce": "Les CD Mega CD et PC Engine marchent sans BIOS de console : un BIOS Mega CD et une carte système PC Engine faits pour Player Time sont fournis, et le jeu démarre directement. Le BIOS ou la carte d'origine restent au choix."
+      },
+      {
+       "puce": "Les jeux rangés dans des .7z (collections GoodGen « GoodMerged ») se lancent sans les décompresser."
+      },
+      {
+       "puce": "Manettes Xbox reconnues et réglées toutes seules pour chaque console ; une configuration par modèle de manette (8BitDo, Retro-bit...) ; écran « Qui joue ? » pour l'ordre des joueurs."
+      },
+      {
+       "puce": "Changer de jeu en un bouton (Ctrl+L, ou bouton Xbox de la manette) ; toutes les fenêtres se valident à la manette."
+      },
+      {
+       "puce": "Manette et logo Player Time déplaçables et redimensionnables dans la fenêtre."
+      },
+      {
+       "puce": "Direct plus léger pour les petits PC, réducteur de bruit du micro."
+      },
+      {
+       "puce": "Correctifs : plus de jeux figés sur un écran noir avec le retour arrière (Alien Soldier), jeux Mega CD européens en 60 Hz."
+      }
+     ]
+    },
+    {
+     "titre": "Dans la 0.71",
      "blocs": [
       {
        "puce": "La manette à côté du jeu (Ctrl+M) suit la console : manette Saturn pour les jeux Saturn, PC Engine ou Mega Drive pour les autres."
@@ -165,10 +205,13 @@
        "puce": "Mega Drive, Master System et Game Gear ; PC Engine et SuperGrafx."
       },
       {
-       "puce": "Mega CD, Saturn et PC Engine CD-ROM² avec ton propre BIOS (non fourni). La Saturn demande un PC assez puissant."
+       "puce": "Mega CD et PC Engine CD-ROM² sans rien d'autre (BIOS Player Time fournis), 32X sans BIOS."
       },
       {
-       "puce": "Retour arrière (maintenir une touche), jeux récents, jeux dans un .zip ouverts directement."
+       "puce": "Saturn avec ton propre BIOS (non fourni). La Saturn demande un PC assez puissant."
+      },
+      {
+       "puce": "Retour arrière (maintenir une touche), jeux récents, jeux dans un .zip ou un .7z ouverts directement."
       },
       {
        "puce": "Écran télé CRT (Ctrl+T) : lignes, courbure et intensité au choix."
@@ -296,10 +339,13 @@
        "puce": "Logiciel libre et gratuit sous licence GNU GPL v3, code source inclus (dossier source et SOURCES.txt)."
       },
       {
-       "puce": "Cœurs : BlastEm (Michael Pavone et ses contributeurs, GPL v3, modifié), Genesis Plus GX pour le Mega CD et la Game Gear (Charles MacDonald et Eke-Eke, licence non commerciale), Beetle PCE Fast, Beetle SuperGrafx et Beetle Saturn (Mednafen et libretro, GPL v2)."
+       "puce": "Cœurs : BlastEm (Michael Pavone et ses contributeurs, GPL v3, modifié), Genesis Plus GX pour le Mega CD et la Game Gear (Charles MacDonald et Eke-Eke, licence non commerciale), PicoDrive pour la 32X (notaz et ses contributeurs, licence non commerciale), Beetle PCE Fast, Beetle SuperGrafx et Beetle Saturn (Mednafen et libretro, GPL v2)."
       },
       {
-       "puce": "Aucun jeu ni BIOS n'est fourni. Mega Drive, Master System, Game Gear, Mega CD et Saturn sont des marques de SEGA, PC Engine et SuperGrafx de leurs propriétaires ; cet émulateur n'est lié à aucune de ces sociétés."
+       "puce": "BIOS Mega CD Player Time (écrit pour l'émulateur, avec « buram » de Ian Karlsson, licence MIT) et carte système PC Engine CD Player Time (version modifiée d'OpenSCD BIOS d'Imaha486, licence zlib), sources incluses. 7-Zip (Igor Pavlov, LGPL) pour les .7z."
+      },
+      {
+       "puce": "Aucun jeu ni BIOS de console n'est fourni. Mega Drive, Master System, Game Gear, Mega CD, 32X et Saturn sont des marques de SEGA, PC Engine et SuperGrafx de leurs propriétaires ; cet émulateur n'est lié à aucune de ces sociétés."
       }
      ]
     }
@@ -320,18 +366,19 @@
     }
    ],
    "patch": {
-    "fichier": "https://github.com/PlayerTime/PlayerTime.github.io/releases/download/telechargement-emulateur-mega-drive/Emulateur_Player_Time_0.71.0_Windows.zip",
+    "fichier": "https://github.com/PlayerTime/PlayerTime.github.io/releases/download/telechargement-emulateur-mega-drive/Emulateur_Player_Time_0.76.19_Windows.zip",
     "format": "jeu",
-    "taille_patch": 66047842,
+    "taille_patch": 68988785,
     "externe": true,
-    "crc_sortie": "28FE7363",
+    "crc_sortie": "E0B0C8AB",
     "crc_anciens": [
      "B10148DC",
-     "6EFE4F1A"
+     "6EFE4F1A",
+     "28FE7363"
     ]
    },
-   "revision": 6,
-   "date_maj": "22/12/2026"
+   "revision": 7,
+   "date_maj": "23/12/2026"
   },
   {
    "ordre": 1,
