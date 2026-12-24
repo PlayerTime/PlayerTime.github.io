@@ -126,6 +126,7 @@
     "Jeux récents dans le menu Fichier, jeux dans un .zip ouverts directement"
    ],
    "id": "emulateur-mega-drive",
+   "teste_par": "Player Time, Alucard73",
    "notes": [
     {
      "titre": "",
@@ -11990,19 +11991,19 @@
   {
    "nom": "Player Time",
    "traducteur": {
-    "niveau": 39,
-    "titre": "Écuyer de la Force IV",
-    "points": 163
+    "niveau": 29,
+    "titre": "Gratteur de ROM IV",
+    "points": 97
    },
    "testeur": {
-    "niveau": 50,
-    "titre": "Inspecteur des dialogues V",
-    "points": 257
+    "niveau": 34,
+    "titre": "Briseur de sauvegardes IV",
+    "points": 125
    },
    "createur": {
-    "niveau": 31,
-    "titre": "Compositeur de bips I",
-    "points": 107
+    "niveau": 18,
+    "titre": "Poseur de tuiles III",
+    "points": 41
    }
   },
   {
@@ -12013,27 +12014,9 @@
     "points": 69
    },
    "testeur": {
-    "niveau": 23,
-    "titre": "Traqueur de coquilles III",
-    "points": 66
-   },
-   "createur": {
-    "niveau": 1,
-    "titre": "Gribouilleur de sprites I",
-    "points": 0
-   }
-  },
-  {
-   "nom": "hdx",
-   "traducteur": {
-    "niveau": 1,
-    "titre": "Souffleur de cartouche I",
-    "points": 0
-   },
-   "testeur": {
-    "niveau": 21,
-    "titre": "Traqueur de coquilles I",
-    "points": 53
+    "niveau": 26,
+    "titre": "Explorateur de menus I",
+    "points": 81
    },
    "createur": {
     "niveau": 1,
@@ -12047,6 +12030,24 @@
     "niveau": 11,
     "titre": "Chasseur de codes I",
     "points": 18
+   },
+   "testeur": {
+    "niveau": 11,
+    "titre": "Chasseur de bugs I",
+    "points": 18
+   },
+   "createur": {
+    "niveau": 1,
+    "titre": "Gribouilleur de sprites I",
+    "points": 0
+   }
+  },
+  {
+   "nom": "hdx",
+   "traducteur": {
+    "niveau": 1,
+    "titre": "Souffleur de cartouche I",
+    "points": 0
    },
    "testeur": {
     "niveau": 11,

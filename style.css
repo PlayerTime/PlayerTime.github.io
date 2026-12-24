@@ -474,3 +474,18 @@ dialog.fenetre-jeux { width: min(640px, 94vw); }
 .medaille b { font-variant-numeric: tabular-nums; }
 .medaille { border-radius: 14px; }
 .medaille b { white-space: nowrap; }
+
+/* présentation des grades : nom du grade en haut, médailles en bas */
+.grade { display: block; }
+.grade-ligne { display: flex; gap: 12px; align-items: flex-start; }
+.grade-sorte { margin: 0 0 8px; font: 600 1.35rem/1.1 var(--pixel); letter-spacing: .06em; text-transform: uppercase; color: var(--cadre); }
+.grade-creation .grade-sorte { color: #a8e0a0; }
+.grade-test .grade-sorte { color: #9fd8f0; }
+.membre-titre { margin: 0 0 6px; }
+.medailles { margin: 8px 0 0; gap: 4px; }
+.medaille { font-size: .72rem; padding: 2px 8px; gap: 4px; border-radius: 999px; box-shadow: 0 1px 0 #8a6a24; white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+.medaille.rang-2 { box-shadow: 0 1px 0 #7d849a; }
+.medaille.rang-3 { box-shadow: 0 1px 0 #8a5a30; }
+.medaille { text-overflow: clip; }
+.medaille-nom { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.medaille b, .medaille span[aria-hidden] { flex: none; }
