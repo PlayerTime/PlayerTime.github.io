@@ -438,3 +438,39 @@ dialog.fenetre-jeux { width: min(640px, 94vw); }
 .grade-creation .membre-niveau { background: #e7f6dc; border-color: #7fbf7f; box-shadow: 0 3px 0 #4c8a4c; }
 .grade-creation .membre-titre, .collection-creation h4 { color: #a8e0a0; }
 .collection-creation .titre-case.debloque { background: #e7f6dc; border-color: #7fbf7f; }
+
+/* chiffres lisibles : la police pixel confond 2, 5 et 8, on garde la police du texte pour les nombres */
+.avancement-texte, .membre-niveau span, .titre-case small, .jeux-membre-infos, .grades-tete h3 span {
+  font-family: var(--corps); font-variant-numeric: tabular-nums;
+}
+.membre-niveau span { font-weight: 800; font-size: 1.15rem; }
+
+/* boutons de l'accueil, pages à part, tableau des scores */
+.raccourcis { gap: 12px; flex-wrap: wrap; }
+.bouton-scores { background: #f0c96a; box-shadow: 0 4px 0 #8a6a24; }
+.retour { margin: 0 0 14px; }
+.page-scores .equipe-intro a, .equipe .equipe-intro a { color: var(--cadre); }
+.scores { padding: 14px 16px; margin-bottom: 18px; }
+.scores h3 { margin: 0 0 10px; font: 600 1.25rem/1.2 var(--pixel); color: var(--cadre); }
+.tableau-scores { overflow-x: auto; }
+.tableau-scores table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.tableau-scores th { text-align: left; font: 600 .8rem/1.2 var(--pixel); letter-spacing: .06em; text-transform: uppercase;
+  color: var(--texte-doux); padding: 6px 8px; border-bottom: 2px solid var(--cadre-ombre); }
+.tableau-scores td { padding: 7px 8px; border-bottom: 1px dotted var(--cadre-ombre); vertical-align: top; }
+.tableau-scores td small { display: block; color: var(--texte-doux); font-size: .78rem; }
+.tableau-scores td a { color: var(--texte); font-weight: 600; }
+.tableau-scores .nombre { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tableau-scores .rang { font-weight: 700; width: 2.2em; font-variant-numeric: tabular-nums; }
+.tableau-scores tr.podium td { background: #e8c46a1a; }
+.tableau-scores tr.podium .rang { font-size: 1.25rem; }
+.scores-note { margin: 8px 0 0; color: var(--texte-doux); font-size: .85rem; }
+
+/* médailles du tableau des scores sur les fiches de l'équipe */
+.medailles { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.medaille { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px;
+  font-size: .88rem; font-weight: 600; color: var(--nuit); background: #f0c96a; box-shadow: 0 2px 0 #8a6a24; }
+.medaille.rang-2 { background: #d9dde8; box-shadow: 0 2px 0 #7d849a; }
+.medaille.rang-3 { background: #e6a46a; box-shadow: 0 2px 0 #8a5a30; }
+.medaille b { font-variant-numeric: tabular-nums; }
+.medaille { border-radius: 14px; }
+.medaille b { white-space: nowrap; }

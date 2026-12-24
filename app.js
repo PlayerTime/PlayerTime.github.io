@@ -303,6 +303,9 @@ function ongletsConsoles(zone) {
 
 function router() {
   if (!DONNEES) return;
+  // pages à part (équipe, tableau des scores) : rien à dessiner
+  const vuePage = document.getElementById('vue-page');
+  if (vuePage && !vuePage.hidden) { Stats.vue(location.pathname.replace(/^.*?\/(equipe|scores)\/.*$/, '/$1'), document.title); return; }
   // anciens liens « #/jeu/<id> » : redirigés vers la vraie page du jeu
   const ancien = location.hash.match(/^#\/jeu\/([\w-]+)/);
   if (ancien) { location.replace(BASE + 'jeu/' + ancien[1] + '/'); return; }
@@ -686,8 +689,15 @@ function ecrireTitre() {
 $('#visionneuse').addEventListener('click', e => {
   if (e.target.matches('[data-fermer]') || e.target === e.currentTarget) e.currentTarget.close();
 });
-// fenêtre « tous les grades » d'un membre de l'équipe
+// fenêtre « tous les grades » d'un membre de l'équipe ; bouton « Retour » des pages à part
 document.addEventListener('click', e => {
+  const r = e.target.closest('[data-retour]');
+  if (r) {
+    let memeSite = false;
+    try { memeSite = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch (x) { /* rien */ }
+    if (memeSite && history.length > 1) { e.preventDefault(); history.back(); }
+    return;
+  }
   const b = e.target.closest('[data-grades]');
   if (b) { const d = document.getElementById(b.dataset.grades); if (d && d.showModal) d.showModal(); return; }
   const d = e.target.closest('dialog.fenetre-grades');

@@ -630,10 +630,12 @@
    "rom_attendue": "Alien Soldier (Japan)",
    "nom_sortie": "Alien Soldier (FR).bin",
    "format": "bps",
-   "version": "ASv19",
-   "date_version": "20/11/2026",
+   "version": "ASv27",
+   "date_version": "24/12/2026",
    "nouveautes": [
-    "La bulle HELP de l'étape de la jungle devient AIDE."
+    "Nouveau réglage VOIX dans les options : ANGLAIS (voix d'origine, par défaut) ou FRANÇAIS.",
+    "7 voix en français (voix de synthèse) : Prêt ?, Combat !, On y va !, Je l'ai !, Puissance max !, Alerte ! et À l'aide !",
+    "Chaque voix est adaptée au personnage : une femme pour l'alerte avant un boss, une petite voix aiguë pour l'ourson."
    ],
    "id": "alien-soldier",
    "notes": [
@@ -672,6 +674,9 @@
      "titre": "Améliorations",
      "blocs": [
       {
+       "puce": "Voix au choix dans les options : anglais (d'origine, par défaut) ou français. Les voix françaises sont des voix de synthèse."
+      },
+      {
        "puce": "ROM « world » : le verrou de région est retiré, le jeu démarre sur toutes les Mega Drive (japonaise, américaine, européenne)."
       },
       {
@@ -686,13 +691,16 @@
      "titre": "Laissé en anglais volontairement",
      "blocs": [
       {
-       "puce": "Le logo ALIEN SOLDIER, le grand logo GAME OVER, les noms des boss et les voix digitalisées."
+       "puce": "Le logo ALIEN SOLDIER, le grand logo GAME OVER et les noms des boss, à l'écran comme dans les voix."
       }
      ]
     },
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "ASv27 (24/12/2026) : Nouveau réglage VOIX dans les options : ANGLAIS (voix d'origine, par défaut) ou FRANÇAIS ; 7 voix en français (voix de synthèse) : Prêt ?, Combat !, On y va !, Je l'ai !, Puissance max !, Alerte ! et À l'aide ! ; Chaque voix est adaptée au personnage : une femme pour l'alerte avant un boss, une petite voix aiguë pour l'ourson"
+      },
       {
        "puce": "ASv19 (20/11/2026) : La bulle HELP de l'étape de la jungle devient AIDE"
       },
@@ -772,8 +780,8 @@
      "legende": "Choix des armes"
     },
     {
-     "src": "images/alien-soldier/05_final_05_options.png",
-     "legende": "Le menu des options, avec le jukebox et le test des voix"
+     "src": "images/alien-soldier/05_final_06_options_voix.png",
+     "legende": "Les options, avec le choix des voix : anglais ou français"
     }
    ],
    "patch": {
@@ -781,16 +789,16 @@
     "format": "bps",
     "crc_source": "90FA1539",
     "taille_source": 2097152,
-    "crc_sortie": "FEC9DBDA",
+    "crc_sortie": "151142C7",
     "taille_sortie": 2097152,
-    "taille_patch": 20344,
+    "taille_patch": 38783,
     "crc_anciens": [
      "FEC9DBDA",
      "4F2DEF9E"
     ]
    },
-   "revision": 5,
-   "date_maj": "23/12/2026"
+   "revision": 6,
+   "date_maj": "24/12/2026"
   },
   {
    "ordre": 10,
@@ -11982,19 +11990,19 @@
   {
    "nom": "Player Time",
    "traducteur": {
-    "niveau": 24,
-    "titre": "Apprenti traducteur IV",
-    "points": 68
+    "niveau": 39,
+    "titre": "Écuyer de la Force IV",
+    "points": 163
    },
    "testeur": {
-    "niveau": 24,
-    "titre": "Traqueur de coquilles IV",
-    "points": 67
+    "niveau": 50,
+    "titre": "Inspecteur des dialogues V",
+    "points": 257
    },
    "createur": {
-    "niveau": 8,
-    "titre": "Bricoleur de BASIC III",
-    "points": 12
+    "niveau": 31,
+    "titre": "Compositeur de bips I",
+    "points": 107
    }
   },
   {
@@ -12008,6 +12016,24 @@
     "niveau": 23,
     "titre": "Traqueur de coquilles III",
     "points": 66
+   },
+   "createur": {
+    "niveau": 1,
+    "titre": "Gribouilleur de sprites I",
+    "points": 0
+   }
+  },
+  {
+   "nom": "hdx",
+   "traducteur": {
+    "niveau": 1,
+    "titre": "Souffleur de cartouche I",
+    "points": 0
+   },
+   "testeur": {
+    "niveau": 21,
+    "titre": "Traqueur de coquilles I",
+    "points": 53
    },
    "createur": {
     "niveau": 1,
@@ -12044,24 +12070,6 @@
     "niveau": 7,
     "titre": "Testeur du dimanche II",
     "points": 9
-   },
-   "createur": {
-    "niveau": 1,
-    "titre": "Gribouilleur de sprites I",
-    "points": 0
-   }
-  },
-  {
-   "nom": "hdx",
-   "traducteur": {
-    "niveau": 1,
-    "titre": "Souffleur de cartouche I",
-    "points": 0
-   },
-   "testeur": {
-    "niveau": 4,
-    "titre": "Joueur curieux IV",
-    "points": 3
    },
    "createur": {
     "niveau": 1,

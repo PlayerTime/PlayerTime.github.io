@@ -1,5 +1,6 @@
 ﻿Journal du pack de patchs Player Time (le plus récent en haut)
 
+24/12/2026 : correctif pour Alien Soldier (ASv27, remplace ASv19)
 23/12/2026 : correctif pour Alien Soldier (ASv19, remplace ASv20)
 23/12/2026 : correctif pour Alien Soldier (ASv20, remplace ASv19)
 23/12/2026 : ajout de Light Crusader (v1.0)
