@@ -188,6 +188,12 @@ export class Camera {
     this.toile = new OffscreenCanvas(256, 224);
     this.ctx2d = this.toile.getContext('2d', { willReadFrequently: true });
   }
+  // retour dans l'émulateur après une autre appli : Android coupe la caméra, on la rallume
+  async relancer() {
+    const piste = this.flux?.getVideoTracks()[0];
+    if (piste && piste.readyState === 'live' && !piste.muted && this.video && !this.video.paused) return;
+    try { await this.ouvrir(this.face); } catch (e) { console.warn('caméra', e); }
+  }
   fermer() {
     this.flux?.getTracks().forEach((t) => t.stop());
     this.flux = null; this.video = null;
@@ -195,6 +201,9 @@ export class Camera {
   // image XRGB8888 (Uint32, petit-boutiste) recadrée au format de la caméra Game Boy
   image() {
     const v = this.video;
+    if (v && v.currentTime === this.dernierTemps && performance.now() - (this.depuis || 0) > 1500 && !this.relance) {
+      this.relance = this.relancer().finally(() => { this.relance = null; this.depuis = performance.now(); });
+    } else if (v && v.currentTime !== this.dernierTemps) { this.dernierTemps = v.currentTime; this.depuis = performance.now(); }
     if (!v || v.readyState < 2 || !v.videoWidth) return null;
     const L = 256, H = 224, c = this.ctx2d;
     const vw = v.videoWidth, vh = v.videoHeight;
