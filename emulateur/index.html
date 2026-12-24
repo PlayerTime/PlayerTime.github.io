@@ -196,7 +196,10 @@
   </div>
 
   <div id="manette" aria-hidden="true">
-    <button type="button" class="pilule p-camera seulement-camera" id="b-camera">📷 Changer de caméra</button>
+    <div class="p-camera seulement-camera">
+      <button type="button" class="pilule" id="b-camera">📷 Changer de caméra</button>
+      <button type="button" class="pilule" id="b-photos">💾 Enregistrer mes photos</button>
+    </div>
     <div class="croix" id="croix" data-place="croix">
       <span class="fl h"></span><span class="fl b"></span><span class="fl g"></span><span class="fl d"></span>
     </div>
@@ -303,6 +306,6 @@
   </div>
 </section>
 
-<script type="module" src="emu.js?v=2.1.2"></script>
+<script type="module" src="emu.js?v=2.1.3"></script>
 </body>
 </html>

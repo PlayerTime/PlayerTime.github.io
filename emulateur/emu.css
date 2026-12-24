@@ -359,3 +359,6 @@ dialog#dialogue-photos .grille, dialog#dialogue-en-ligne .grille, dialog#dialogu
 /* bouton caméra sur l'écran de jeu (Game Boy Camera) */
 .p-camera { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); z-index: 3; pointer-events: auto; white-space: nowrap; }
 @media (orientation: landscape) { .p-camera { top: calc(8px + env(safe-area-inset-top)); left: calc(8px + env(safe-area-inset-left)); transform: none; } }
+.p-camera { display: flex; gap: 8px; }
+body:not(.jeu-camera) .p-camera { display: none; }
+.p-camera .pilule { min-width: 0; padding-left: 12px; padding-right: 12px; }

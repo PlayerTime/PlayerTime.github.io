@@ -11,7 +11,7 @@ import { Liaison, PiloteRollback, nouveauCode, codePropre, lienInvitation } from
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '2.1.1';
+export const VERSION_APPLI = '2.1.3';
 const DATE_APPLI = '24/12/2026';
 const OWNER = 'menu';
 
@@ -1648,6 +1648,32 @@ async function photosGB() {
   }
   return photos;
 }
+// Bouton de l'écran de jeu : enregistre sur le téléphone les photos pas encore enregistrées
+async function enregistrerNouvellesPhotos() {
+  await partie?.flushSaves?.();
+  const photos = await photosGB();
+  let deja = [];
+  try { deja = JSON.parse(localStorage.getItem('pt-emu-photos-gardees') || '[]'); } catch { /* */ }
+  const nouvelles = [];
+  for (const p of photos) {
+    const h = crc32(new Uint8Array(await p.blob.arrayBuffer()));
+    if (!deja.includes(h)) nouvelles.push({ ...p, h });
+  }
+  if (!nouvelles.length) {
+    bulle(photos.length ? 'Toutes tes photos sont déjà enregistrées' : 'Pas encore de photo : prends-en une, puis A pour la garder dans le jeu');
+    return;
+  }
+  for (const p of nouvelles) {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(p.blob);
+    a.download = p.nom.replace('.png', ' - ' + p.h.slice(0, 4) + '.png');
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    await new Promise((r) => setTimeout(r, 400));
+  }
+  localStorage.setItem('pt-emu-photos-gardees', JSON.stringify([...deja, ...nouvelles.map((p) => p.h)].slice(-200)));
+  bulle(nouvelles.length > 1 ? nouvelles.length + ' photos enregistrées dans Téléchargements' : 'Photo enregistrée dans Téléchargements');
+}
 async function montrerPhotosGB() {
   await partie?.flushSaves?.();
   const photos = await photosGB();
@@ -1718,6 +1744,7 @@ function mettreEnFond() {
 function revenir() {
   if (!partie || document.hidden) return;
   partie.resume(FOND); // sans effet si c'est le menu qui tient la pause
+  partie.camera?.relancer();
   garderEcranAllume();
 }
 document.addEventListener('visibilitychange', () => (document.hidden ? mettreEnFond() : revenir()));
@@ -1758,6 +1785,9 @@ async function demarrer() {
   brancherKit();
   brancherEnLigne();
   $('#photos-fermer').addEventListener('click', () => $('#dialogue-photos').close());
+  // bouton caméra sur la manette : pointerup (la manette bloque les « click » du tactile)
+  $('#b-camera').addEventListener('pointerup', (e) => { e.preventDefault(); action('camera'); });
+  $('#b-photos').addEventListener('pointerup', (e) => { e.preventDefault(); enregistrerNouvellesPhotos(); });
   $('#dialogue-photos').addEventListener('close', () => partie?.resume('photos'));
   appliquerDisposition();
   brancherInstallation();
