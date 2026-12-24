@@ -6,7 +6,8 @@ Chaque cœur libretro est compilé en WebAssembly avec Emscripten 7.0.5 et lié 
 
 Cœur         Consoles                              Source (commit)                                   Licence
 gambatte     Game Boy, Game Boy Color, GB Camera   github.com/libretro/gambatte-libretro c0d68b5      GPL v2
-             + gambatte_camera_player_time.patch (capteur de la Game Boy Camera, image de la caméra)
+             + gambatte_camera_imprimante_player_time.patch (capteur de la Game Boy Camera, image de la caméra,
+               port série relié à l'imprimante Game Boy : imprimante_gb.c + pt_imprimante.c, code Player Time)
 picodrive    Mega Drive, Master System, Game Gear,  github.com/libretro/picodrive dbdec263          non commerciale (COPYING_PicoDrive.txt)
              32X
 pce          PC Engine / TurboGrafx-16              github.com/libretro/beetle-pce-fast-libretro 2e08e70  GPL v2
@@ -14,7 +15,8 @@ snes9x       Super Nintendo                         github.com/libretro/snes9x a
 
 Recompiler (Linux) :
   source emsdk/emsdk_env.sh
-  gambatte : git apply gambatte_camera_player_time.patch ; emmake make platform=emscripten STATIC_LINKING=0
+  gambatte : git apply gambatte_camera_imprimante_player_time.patch ; emmake make platform=emscripten STATIC_LINKING=0
+             puis lier.sh avec imprimante_gb.o et pt_imprimante.o en 3e argument et FN_PLUS (fonctions _pt_imprimante_*)
   picodrive : emmake make -f Makefile.libretro platform=emscripten STATIC_LINKING=0
   pce : emmake make platform=emscripten STATIC_LINKING=0
   snes9x : cd libretro ; emmake make platform=emscripten STATIC_LINKING=0

@@ -7,16 +7,17 @@ import BlastemSDK, { BLASTEM_CONTROLS } from './blastem/blastem.sdk.js';
 import * as PSTA from './kit-psta.js';
 import { PartieRetro, CONSOLES, COEURS, ETIQUETTES, consoleDe, prechargerCoeur, Camera } from './retro/retro.js';
 import { Liaison, PiloteRollback, nouveauCode, codePropre, lienInvitation } from './retro/en_ligne.js';
+import { dessinerTicket, bruitImprimante, PAPIERS } from './retro/imprimante.js';
 
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '2.2.0';
+export const VERSION_APPLI = '2.3.0';
 const DATE_APPLI = '24/12/2026';
 const OWNER = 'menu';
 
 // ------------------------------------------------------------------ réglages
-const DEFAUTS = { v: 2, coeurMD: 'picodrive', camFace: 'user', camOk: false, region: 'auto', shader: 'standard', lisse: false, scan: false, six: false, vibre: false, diag: false, taille: 100, opacite: 75, disp: {}, clavier: {} };
+const DEFAUTS = { v: 2, coeurMD: 'picodrive', camFace: 'user', camOk: false, region: 'auto', shader: 'standard', lisse: false, scan: false, six: false, vibre: false, diag: false, taille: 100, opacite: 75, disp: {}, clavier: {}, papier: 'blanc', animPapier: true };
 function lireReglages() {
   try {
     const lu = JSON.parse(localStorage.getItem('pt-emu-reglages') || '{}');
@@ -856,9 +857,11 @@ async function lancerRetro(cons, octets, nom, titre, enLigne = null) {
     await p.demarrer({
       console: cons, octets, nom, ecran: $('#ecran'), espace: espace(nom), reglages: enLigne?.reglages || R,
       camera: !!camera, sansSauvegarde: !!enLigne,
+      imprimante: !enLigne && (cons === 'gb' || cons === 'gbc'),
       progres: (r, t) => { const e = $('#ecran .chargement-coeur'); if (e) e.textContent = `Chargement du cœur ${COEURS[info.coeur].nom}… ${(r / 1048576).toFixed(1)}${t ? ' / ' + (t / 1048576).toFixed(1) : ''} Mo`; },
     });
     p.camera = camera;
+    p.surImpression = (px, lignes) => recevoirTicket(px, lignes);
     partie = p;
     $('#ecran canvas').tabIndex = 0;
     document.body.classList.toggle('jeu-camera', !!camera);
@@ -1657,6 +1660,65 @@ async function photosGB() {
   return photos;
 }
 // Bouton de l'écran de jeu : enregistre sur le téléphone les photos pas encore enregistrées
+// ------------------------------------------------------------------ imprimante Game Boy
+// Le jeu imprime (Game Boy Camera, Pokémon, Zelda DX…) : le ticket sort de l'imprimante à l'écran,
+// sur le papier choisi, avec l'animation et le bruit (au choix), puis on l'enregistre ou on le partage.
+let ticket = null, arretBruit = null, numTicket = 0;
+function recevoirTicket(px, lignes) {
+  ticket = { px, lignes, n: ++numTicket };
+  const d = $('#dialogue-imprimante');
+  if (!d.open) { partie?.pause('imprimante'); d.showModal(); }
+  montrerTicket(R.animPapier);
+}
+function montrerTicket(anime) {
+  if (!ticket) return;
+  const toile = dessinerTicket(ticket.px, ticket.lignes, R.papier, 3);
+  toile.className = 'ticket';
+  const zone = $('#ticket-papier');
+  zone.replaceChildren(toile);
+  arretBruit?.(); arretBruit = null;
+  for (const b of document.querySelectorAll('#ticket-couleurs button')) b.classList.toggle('choisi', b.dataset.papier === R.papier);
+  $('#ticket-anim').checked = !!R.animPapier;
+  if (anime && toile.animate) {
+    const duree = Math.min(6, Math.max(1.4, ticket.lignes / 36));
+    toile.animate([{ transform: 'translateY(-100%)' }, { transform: 'translateY(0)' }],
+      { duration: duree * 1000, easing: `steps(${Math.max(8, Math.round(duree * 9))}, end)` });
+    arretBruit = bruitImprimante(partie?.son?.ctx, duree);
+  }
+}
+function nomTicket() {
+  const t = romCourante ? nomPropre(romCourante.nom).replace(/\s*\(.*$/, '') : 'Game Boy';
+  return `${t} - impression ${ticket.n}.png`;
+}
+function brancherImprimante() {
+  const d = $('#dialogue-imprimante');
+  $('#ticket-couleurs').replaceChildren(...Object.entries(PAPIERS).map(([k, p]) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.dataset.papier = k; b.title = p.nom; b.textContent = p.nom;
+    b.style.setProperty('--papier', p.fond);
+    b.onclick = () => { R.papier = k; ecrireReglages(); montrerTicket(false); };
+    return b;
+  }));
+  $('#ticket-anim').onchange = (e) => { R.animPapier = e.target.checked; ecrireReglages(); };
+  $('#ticket-enregistrer').onclick = () => {
+    $('#ticket-papier canvas')?.toBlob((blob) => {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob); a.download = nomTicket(); a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+      bulle('Impression enregistrée dans Téléchargements');
+    }, 'image/png');
+  };
+  $('#ticket-partager').hidden = !navigator.share;
+  $('#ticket-partager').onclick = () => {
+    $('#ticket-papier canvas')?.toBlob((blob) => {
+      const f = new File([blob], nomTicket(), { type: 'image/png' });
+      navigator.share({ files: [f], title: 'Impression Game Boy' }).catch(() => {});
+    }, 'image/png');
+  };
+  $('#ticket-fermer').onclick = () => d.close();
+  d.addEventListener('close', () => { arretBruit?.(); arretBruit = null; partie?.resume('imprimante'); });
+}
+
 async function enregistrerNouvellesPhotos() {
   await partie?.flushSaves?.();
   const photos = await photosGB();
@@ -1814,6 +1876,7 @@ async function demarrer() {
   brancherClavier();
   brancherKit();
   brancherEnLigne();
+  brancherImprimante();
   $('#photos-fermer').addEventListener('click', () => $('#dialogue-photos').close());
   // bouton caméra sur la manette : pointerup (la manette bloque les « click » du tactile)
   // (pas en mode « placer les touches » : là, on les déplace)

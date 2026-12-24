@@ -393,8 +393,8 @@ body[data-manette="pce"] .rond, body[data-manette="snes"] .rond { transform: non
 body[data-manette="gg"] .rang-abc [data-k="b"] { margin-top: calc(-22px * var(--t)); }
 body[data-manette="gg"] .p-start {
   left: auto; bottom: auto; right: calc(56px + env(safe-area-inset-right)); top: calc(50% - 130px * var(--t));
-  transform: none; min-width: 0; width: calc(54px * var(--t)); height: calc(54px * var(--t)); padding: 0;
-  border-radius: 50%; font-size: calc(.5rem * var(--t)); letter-spacing: 0; overflow: hidden; border-color: #3a5fb0; background: #1d2a4d;
+  transform: none; min-width: 0; width: max(48px, calc(54px * var(--t))); height: max(48px, calc(54px * var(--t))); padding: 0;
+  border-radius: 50%; font-size: .5rem; letter-spacing: 0; overflow: hidden; border-color: #3a5fb0; background: #1d2a4d;
 }
 /* Game Boy : SELECT et START penchés, côte à côte, au centre en bas */
 body[data-manette="gb"] .p-start, body[data-manette="gb"] .p-mode { transform: translateX(-50%) rotate(-25deg); }
@@ -416,3 +416,29 @@ body[data-manette="snes"] [data-k="b"] { grid-area: 3 / 2; border-color: #d8b030
   .p-epaule { top: calc(8px + env(safe-area-inset-top)); }
   body[data-manette="snes"] .p-r { right: calc(60px + env(safe-area-inset-right)); }
 }
+body[data-manette="gg"] #manette .p-start { font-size: 10px; letter-spacing: 0; }
+
+/* ---- 2.3 : imprimante Game Boy ---- */
+dialog#dialogue-imprimante {
+  width: min(94vw, 420px); max-height: 94vh; overflow: auto;
+  background: linear-gradient(180deg, var(--fenetre-haut), var(--fenetre-bas));
+  color: inherit; border: 2px solid var(--cadre); border-radius: 14px; padding: 1em 1.2em;
+}
+dialog#dialogue-imprimante::backdrop { background: #000c; }
+dialog#dialogue-imprimante h2 { margin: 0 0 .5em; }
+dialog#dialogue-imprimante .grille { display: grid; grid-template-columns: 1fr; gap: .5em; margin-top: .8em; }
+.imprimante { display: grid; justify-items: center; }
+.fente {
+  width: 100%; height: 26px; border-radius: 10px 10px 4px 4px; position: relative; z-index: 2;
+  background: linear-gradient(180deg, #d8d4cc, #a9a59c); box-shadow: 0 3px 6px #0008;
+}
+.fente::after { content: ''; position: absolute; left: 8%; right: 8%; bottom: 6px; height: 4px; border-radius: 2px; background: #2a2a2e; }
+.ticket-papier { width: 86%; max-height: 52vh; overflow: hidden auto; margin-top: -6px; }
+.ticket-papier canvas { display: block; width: 100%; height: auto; image-rendering: pixelated; }
+.ticket-couleurs { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.ticket-couleurs button {
+  font: inherit; font-size: .8rem; padding: 6px 10px; border-radius: 16px; cursor: pointer;
+  background: var(--papier); color: #333; border: 2px solid transparent;
+}
+.ticket-couleurs button.choisi { border-color: var(--cadre); box-shadow: 0 0 0 2px #0008 inset; }
+dialog#dialogue-imprimante .case { display: flex; gap: .5em; align-items: center; justify-content: center; margin-top: .6em; font-size: .9rem; }

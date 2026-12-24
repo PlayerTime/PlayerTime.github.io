@@ -283,6 +283,9 @@ export class PartieRetro {
     const pDonnees = M._pt_malloc(o.octets.length);
     M.HEAPU8.set(o.octets, pDonnees);
     if (!M._pt_charger(pChemin, pDonnees, o.octets.length)) throw new Error('Le cœur ' + COEURS[this.info.coeur].nom + ' refuse ce jeu.');
+    // Imprimante Game Boy branchée sur le port série (cœur Gambatte seulement, jamais en ligne)
+    this.imprimante = null;
+    if (o.imprimante && M._pt_imprimante_brancher) { M._pt_imprimante_brancher(1); this.imprimante = { vues: 0 }; }
     this.ips = M._pt_ips() || 60;
     this.frequence = M._pt_frequence() || 44100;
 
@@ -359,6 +362,15 @@ export class PartieRetro {
     const M = this.M;
     for (let p = 0; p < manettes.length; p++) M._pt_manette(p, manettes[p] | 0);
     M._pt_run();
+    if (this.imprimante) {
+      M._pt_imprimante_image();
+      const n = M._pt_imprimante_feuilles();
+      if (n !== this.imprimante.vues) {
+        this.imprimante.vues = n;
+        const l = M._pt_imprimante_lignes(), p = M._pt_imprimante_papier();
+        if (l) this.surImpression?.(M.HEAPU8.slice(p, p + 160 * l), l);
+      }
+    }
   }
   afficher() {
     const M = this.M;

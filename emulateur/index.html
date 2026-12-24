@@ -103,7 +103,7 @@
         <input type="file" id="fichier" multiple accept=".bin,.gen,.md,.smd,.zip,.cue,.iso,.chd,.32x,.sms,.gg,.gb,.gbc,.pce,.sfc,.smc,application/octet-stream,application/zip">
       </label>
       <p class="aide">Mega Drive : .bin, .gen, .md, .smd · 32X : .32x · Master System : .sms · Game Gear : .gg<br>
-      Game Boy : .gb, .gbc (la Game Boy Camera utilise la caméra du téléphone) · PC Engine : .pce · Super Nintendo : .sfc, .smc<br>
+      Game Boy : .gb, .gbc (la Game Boy Camera utilise la caméra du téléphone, et l’imprimante Game Boy est branchée) · PC Engine : .pce · Super Nintendo : .sfc, .smc<br>
       Toutes ces ROM marchent aussi dans un .zip.<br>
       Mega CD : le .cue avec tous ses .bin (choisis-les ensemble), un .chd, un .iso, ou un .zip qui les contient.<br>
       Tes fichiers restent sur ton appareil, rien n'est envoyé.<br>
@@ -285,6 +285,22 @@
     </div>
   </dialog>
 
+  <dialog id="dialogue-imprimante">
+    <h2>🖨 Imprimante Game Boy</h2>
+    <div class="imprimante">
+      <div class="fente"></div>
+      <div id="ticket-papier" class="ticket-papier"></div>
+    </div>
+    <p class="aide">Couleur du papier :</p>
+    <div id="ticket-couleurs" class="ticket-couleurs"></div>
+    <label class="case"><input type="checkbox" id="ticket-anim"> Animation et bruit du papier qui sort</label>
+    <div class="grille">
+      <button type="button" class="bouton bouton-or" id="ticket-enregistrer">📥 Enregistrer sur mon téléphone</button>
+      <button type="button" class="bouton" id="ticket-partager">📤 Partager…</button>
+      <button type="button" class="bouton petit" id="ticket-fermer">Fermer et reprendre le jeu</button>
+    </div>
+  </dialog>
+
   <dialog id="dialogue-camera">
     <h2>📷 Game Boy Camera</h2>
     <p>Ce jeu veut utiliser la caméra de ton téléphone pour prendre des photos, comme la vraie caméra de la Game Boy.
@@ -306,6 +322,6 @@
   </div>
 </section>
 
-<script type="module" src="emu.js?v=2.2.0"></script>
+<script type="module" src="emu.js?v=2.3.0"></script>
 </body>
 </html>
