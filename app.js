@@ -689,6 +689,9 @@ function ecrireTitre() {
 $('#visionneuse').addEventListener('click', e => {
   if (e.target.matches('[data-fermer]') || e.target === e.currentTarget) e.currentTarget.close();
 });
+// icônes de console des spécialités (page de l'équipe)
+document.querySelectorAll('[data-icone-console]').forEach(el => { el.innerHTML = ICONES[el.dataset.iconeConsole] || ICONES['Toutes'] || ''; });
+
 // fenêtre « tous les grades » d'un membre de l'équipe ; bouton « Retour » des pages à part
 document.addEventListener('click', e => {
   const r = e.target.closest('[data-retour]');

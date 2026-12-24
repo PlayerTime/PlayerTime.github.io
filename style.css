@@ -489,3 +489,25 @@ dialog.fenetre-jeux { width: min(640px, 94vw); }
 .medaille { text-overflow: clip; }
 .medaille-nom { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .medaille b, .medaille span[aria-hidden] { flex: none; }
+
+/* spécialités par console */
+.medaille.specialite { background: #b9a8f0; box-shadow: 0 1px 0 #5b4a9a; }
+.titre-specialites { margin: 12px 0 6px; font: 600 .95rem/1.2 var(--pixel); color: var(--texte); }
+.liste-specialites { margin: 0; padding-left: 1.1em; color: var(--texte-doux); font-size: .88rem; }
+.liste-specialites li { margin: 3px 0; }
+.liste-specialites b { color: var(--texte); }
+.grade-specialiste .grade-sorte, .collection-specialiste h4 { color: #c9b8ff; }
+.grade-specialiste .medailles { margin-top: 0; }
+.medaille-equipe { font-size: 1.1em; margin-left: 4px; vertical-align: 2px; text-transform: none; }
+.medaille .icone-console { display: inline-flex; width: 18px; height: 18px; flex: none; }
+.medaille .icone-console svg { width: 100%; height: 100%; }
+.medaille-console { flex: none; }
+
+/* grosse icône de console pour les médailles d'or de spécialiste */
+.champions-console { list-style: none; margin: 0 0 10px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.champion-console { position: relative; width: 84px; padding: 8px 4px 6px; display: flex; flex-direction: column; align-items: center; gap: 4px;
+  background: #efe9ff; border: 3px solid #e8c46a; border-radius: 6px; box-shadow: 0 3px 0 #8a6a24; text-align: center; }
+.champion-icone { display: block; width: 56px; height: 56px; }
+.champion-icone svg, .champion-icone img { width: 100%; height: 100%; }
+.champion-medaille { position: absolute; top: -10px; right: -8px; font-size: 1.4rem; }
+.champion-nom { font: 700 .72rem/1.1 var(--corps); color: var(--nuit); }
