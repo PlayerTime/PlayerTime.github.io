@@ -6,11 +6,12 @@
 import BlastemSDK, { BLASTEM_CONTROLS } from './blastem/blastem.sdk.js';
 import * as PSTA from './kit-psta.js';
 import { PartieRetro, CONSOLES, COEURS, ETIQUETTES, consoleDe, prechargerCoeur, Camera } from './retro/retro.js';
+import { Liaison, PiloteRollback, nouveauCode, codePropre, lienInvitation } from './retro/en_ligne.js';
 
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '2.0';
+export const VERSION_APPLI = '2.1';
 const DATE_APPLI = '24/12/2026';
 const OWNER = 'menu';
 
@@ -841,33 +842,146 @@ async function lancer(octets, nom, titre, trad, estDisque = false) {
 }
 
 // Les autres consoles (et la Mega Drive avec PicoDrive) : retro/retro.js
-async function lancerRetro(cons, octets, nom, titre) {
+async function lancerRetro(cons, octets, nom, titre, enLigne = null) {
   montrerManette(CONSOLES[cons].manette);
   const info = CONSOLES[cons];
   try {
     // Game Boy Camera : la caméra du téléphone, seulement si le joueur dit oui
-    const estCamera = (cons === 'gb' || cons === 'gbc') && octets[0x147] === 0xFC;
+    const estCamera = !enLigne && (cons === 'gb' || cons === 'gbc') && octets[0x147] === 0xFC;
     let camera = null;
     if (estCamera) camera = await demanderCamera();
     message('');
     const p = new PartieRetro();
     $('#ecran').replaceChildren(Object.assign(document.createElement('p'), { className: 'chargement-coeur', textContent: 'Chargement du cœur ' + COEURS[info.coeur].nom + '…' }));
     await p.demarrer({
-      console: cons, octets, nom, ecran: $('#ecran'), espace: espace(nom), reglages: R,
-      camera: !!camera,
+      console: cons, octets, nom, ecran: $('#ecran'), espace: espace(nom), reglages: enLigne?.reglages || R,
+      camera: !!camera, sansSauvegarde: !!enLigne,
       progres: (r, t) => { const e = $('#ecran .chargement-coeur'); if (e) e.textContent = `Chargement du cœur ${COEURS[info.coeur].nom}… ${(r / 1048576).toFixed(1)}${t ? ' / ' + (t / 1048576).toFixed(1) : ''} Mo`; },
     });
     p.camera = camera;
     partie = p;
     $('#ecran canvas').tabIndex = 0;
     document.body.classList.toggle('jeu-camera', !!camera);
+    document.body.classList.add('jeu-retro');
     garderEcranAllume();
     bulle((titre || nomPropre(nom)) + ' · ' + info.nom);
+    return p;
   } catch (e) {
     console.error(e);
     $('#jeu').hidden = true;
     $('#accueil').hidden = false;
     message('Impossible de lancer le jeu : ' + e.message, 'erreur');
+  }
+}
+
+// ------------------------------------------------------------------ jeu en ligne (retro/en_ligne.js)
+let liaison = null, pilote = null, minuteurAttente = 0;
+const rappelsEnLigne = {
+  attente(oui) {
+    if (!oui) { clearTimeout(minuteurAttente); minuteurAttente = 0; return; }
+    minuteurAttente ||= setTimeout(() => bulle('En attente de l\'autre joueur…'), 1200);
+  },
+  desynchro() { bulle('Attention : les deux consoles ne montrent plus la même chose.'); },
+};
+function finEnLigne(texte) {
+  if (partie) partie.pilote = null;
+  pilote?.detruire(); pilote = null;
+  liaison?.fermer(); liaison = null;
+  document.body.classList.remove('en-ligne');
+  if (partie?.pausedBy.has('en-ligne')) partie.resume('en-ligne');
+  if (texte) bulle(texte);
+}
+function etatEnLigne(texte) { $('#en-ligne-etat').textContent = texte; }
+// L'hôte : la partie tourne déjà sur son téléphone
+async function hebergerEnLigne() {
+  if (!partie?.estRetro) return;
+  if (liaison) { $('#dialogue-en-ligne').showModal(); return; }
+  const code = nouveauCode();
+  $('#en-ligne-code').textContent = code;
+  $('#en-ligne-hote').hidden = false;
+  etatEnLigne('Connexion…');
+  fermerMenu();
+  partie.pause('en-ligne');
+  $('#dialogue-en-ligne').showModal();
+  liaison = new Liaison();
+  liaison.surFin = () => finEnLigne('L\'autre joueur est parti : tu continues seul.');
+  try {
+    await liaison.heberger(code, () => {
+      etatEnLigne('Ton ami arrive : envoi du jeu…');
+      liaison.surMessage = (m) => {
+        if (m?.t !== 'pret') return;
+        pilote = new PiloteRollback(partie, liaison, 0, rappelsEnLigne);
+        partie.pilote = pilote;
+        liaison.envoyer({ t: 'go' });
+        document.body.classList.add('en-ligne');
+        $('#dialogue-en-ligne').close();
+        partie.resume('en-ligne');
+        bulle('Partie en ligne : tu es le joueur 1');
+      };
+      const etat = partie.etat();
+      liaison.envoyer({
+        t: 'debut', console: partie.console, nom: romCourante.nom, titre: romCourante.titre || '',
+        rom: romCourante.octets, etat, reglages: { region: R.region, six: R.six },
+      });
+    });
+    etatEnLigne('Donne ce code à ton ami, ou envoie-lui le lien. Il n\'a pas besoin du jeu.');
+  } catch (e) {
+    etatEnLigne(e.message);
+    liaison?.fermer(); liaison = null;
+  }
+}
+// L'invité : il reçoit le jeu et l'état de l'hôte
+async function rejoindreEnLigne(code) {
+  code = codePropre(code);
+  if (code.length !== 6) { message('Le code de partie a 6 lettres ou chiffres (ex. K7M-Q2P).', 'erreur'); return; }
+  message('Connexion à la partie ' + code.slice(0, 3) + '-' + code.slice(3) + '…');
+  liaison = new Liaison();
+  try {
+    const debut = new Promise((ok) => { liaison.surMessage = (m) => { if (m?.t === 'debut') ok(m); }; });
+    liaison.surFin = () => finEnLigne('L\'hôte est parti : la partie en ligne est finie.');
+    await liaison.rejoindre(code);
+    message('Réception du jeu…');
+    const m = await debut;
+    const rom = new Uint8Array(m.rom);
+    romCourante = { octets: rom, nom: m.nom, titre: m.titre, version: '' };
+    $('#accueil').hidden = true;
+    $('#jeu').hidden = false;
+    pleinEcran(true);
+    const p = await lancerRetro(m.console, rom, m.nom, m.titre, { reglages: { ...R, ...m.reglages } });
+    if (!p) throw new Error('le jeu n\'a pas pu démarrer');
+    p.pause('en-ligne');
+    if (!p.chargerEtat(new Uint8Array(m.etat))) throw new Error('état de la partie illisible');
+    pilote = new PiloteRollback(p, liaison, 1, { ...rappelsEnLigne, message: (x) => {
+      if (x?.t === 'go') { document.body.classList.add('en-ligne'); p.resume('en-ligne'); bulle('Partie en ligne : tu es le joueur 2'); }
+    } });
+    p.pilote = pilote;
+    liaison.envoyer({ t: 'pret' });
+  } catch (e) {
+    liaison?.fermer(); liaison = null;
+    $('#jeu').hidden = true; $('#accueil').hidden = false;
+    message('Partie en ligne impossible : ' + e.message, 'erreur');
+  }
+}
+function brancherEnLigne() {
+  $('#en-ligne-copier').addEventListener('click', async () => {
+    const lien = lienInvitation($('#en-ligne-code').textContent);
+    try { await navigator.clipboard.writeText(lien); etatEnLigne('Lien copié ! Colle-le à ton ami (Messenger, Discord, SMS…).'); }
+    catch { etatEnLigne(lien); }
+  });
+  $('#en-ligne-partager').hidden = !navigator.share;
+  $('#en-ligne-partager').addEventListener('click', () => {
+    const code = $('#en-ligne-code').textContent;
+    navigator.share?.({ title: 'Partie Player Time', text: 'Viens jouer avec moi ! Code : ' + code, url: lienInvitation(code) }).catch(() => {});
+  });
+  $('#en-ligne-annuler').addEventListener('click', () => { $('#dialogue-en-ligne').close(); if (!pilote) finEnLigne(''); });
+  $('#btn-rejoindre').addEventListener('click', () => rejoindreEnLigne($('#code-rejoindre').value));
+  $('#code-rejoindre').addEventListener('keydown', (e) => { if (e.key === 'Enter') rejoindreEnLigne(e.target.value); });
+  const invite = new URLSearchParams(location.search).get('rejoindre');
+  if (invite) {
+    $('#code-rejoindre').value = codePropre(invite).replace(/^(...)(...)$/, '$1-$2');
+    $('#bloc-rejoindre').open = true;
+    $('#bloc-rejoindre').classList.add('invite');
+    $('#btn-rejoindre').textContent = '▶ Rejoindre la partie de mon ami';
   }
 }
 
@@ -1454,6 +1568,7 @@ function majInfoSlot() {
 }
 async function action(nom) {
   const slot = Number($('#slot').value);
+  if (pilote && ['sauver', 'charger', 'reset'].includes(nom)) { $('#menu-info').textContent = 'Pas pendant une partie en ligne.'; return; }
   try {
     switch (nom) {
       case 'menu': ouvrirMenu(); break;
@@ -1478,8 +1593,11 @@ async function action(nom) {
           fermerMenu(); bulle(face === 'user' ? 'Caméra avant (selfie)' : 'Caméra arrière');
         }
         break;
+      case 'en-ligne':
+        await hebergerEnLigne();
+        break;
       case 'photos':
-        await exporterPhotosGB();
+        await montrerPhotosGB();
         break;
       case 'test':
         R.diag = !R.diag; ecrireReglages(); appliquerReglagesVisuels();
@@ -1497,6 +1615,67 @@ async function action(nom) {
   }
 }
 
+// Game Boy Camera : les photos de l'album en vraies images (PNG), à garder sur le téléphone.
+// Album à $11B2 (30 cases : numéro de la photo, $FF = vide), photo n°i à $2000 + i*$1000 :
+// 16×14 tuiles Game Boy de 2 bits (128×112 pixels). Comme l'export de l'émulateur PC.
+async function photosGB() {
+  const o = partie?.sramActuelle?.();
+  if (!o || o.length < 0x20000) return [];
+  const album = o.subarray(0x11B2, 0x11B2 + 30);
+  const liste = [...album].map((n, i) => [n, i]).filter(([n]) => n !== 0xFF).sort((a, b) => a[0] - b[0]);
+  const gris = [255, 170, 85, 0];
+  const photos = [];
+  for (const [n, i] of liste) {
+    const d = o.subarray(0x2000 + i * 0x1000, 0x2000 + i * 0x1000 + 0xE00);
+    const petit = new ImageData(128, 112);
+    for (let t = 0; t < 16 * 14; t++) {
+      const tx = t % 16, ty = Math.floor(t / 16);
+      for (let l = 0; l < 8; l++) {
+        const lo = d[t * 16 + l * 2], hi = d[t * 16 + l * 2 + 1];
+        for (let b = 0; b < 8; b++) {
+          const v = gris[((lo >> (7 - b)) & 1) | (((hi >> (7 - b)) & 1) << 1)];
+          const k = ((ty * 8 + l) * 128 + tx * 8 + b) * 4;
+          petit.data[k] = petit.data[k + 1] = petit.data[k + 2] = v; petit.data[k + 3] = 255;
+        }
+      }
+    }
+    const c1 = document.createElement('canvas'); c1.width = 128; c1.height = 112;
+    c1.getContext('2d').putImageData(petit, 0, 0);
+    const c = document.createElement('canvas'); c.width = 512; c.height = 448; // ×4, pixels nets
+    const x = c.getContext('2d'); x.imageSmoothingEnabled = false; x.drawImage(c1, 0, 0, 512, 448);
+    const blob = await new Promise((ok) => c.toBlob(ok, 'image/png'));
+    photos.push({ numero: n + 1, blob, nom: `Game Boy Camera - photo ${String(n + 1).padStart(2, '0')}.png` });
+  }
+  return photos;
+}
+async function montrerPhotosGB() {
+  await partie?.flushSaves?.();
+  const photos = await photosGB();
+  const grille = $('#photos-grille');
+  for (const im of grille.querySelectorAll('img')) URL.revokeObjectURL(im.src);
+  grille.replaceChildren(...photos.map((p) => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(p.blob); a.download = p.nom; a.title = p.nom;
+    const im = document.createElement('img'); im.src = a.href; im.alt = 'Photo ' + p.numero;
+    a.append(im);
+    return a;
+  }));
+  $('#photos-vide').hidden = photos.length > 0;
+  $('#photos-tout').hidden = !photos.length;
+  $('#photos-tout').onclick = async () => {
+    const fichiers = photos.map((p) => new File([p.blob], p.nom, { type: 'image/png' }));
+    // téléphone : la feuille de partage permet « Enregistrer les images » dans la galerie
+    if (navigator.canShare?.({ files: fichiers })) {
+      try { await navigator.share({ files: fichiers, title: 'Mes photos Game Boy Camera' }); return; } catch (e) { if (e.name === 'AbortError') return; }
+    }
+    for (const a of grille.querySelectorAll('a')) { a.click(); await new Promise((r) => setTimeout(r, 300)); }
+  };
+  $('#photos-sav').onclick = () => exporterPhotosGB();
+  fermerMenu();
+  partie.pause('photos');
+  $('#dialogue-photos').showModal();
+}
+
 // Game Boy Camera : la sauvegarde de la cartouche (photos comprises) téléchargée en .sav,
 // à ouvrir dans l'émulateur PC ou un outil d'export de photos
 async function exporterPhotosGB() {
@@ -1508,7 +1687,7 @@ async function exporterPhotosGB() {
   a.download = (romCourante ? nomPropre(romCourante.nom) : 'game-boy-camera') + '.sav';
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 5000);
-  fermerMenu(); bulle('Sauvegarde et photos téléchargées (.sav)');
+  bulle('Sauvegarde de la cartouche téléchargée (.sav)');
 }
 
 // ------------------------------------------------------------------ confort téléphone
@@ -1576,6 +1755,9 @@ async function demarrer() {
   brancherPlacement();
   brancherClavier();
   brancherKit();
+  brancherEnLigne();
+  $('#photos-fermer').addEventListener('click', () => $('#dialogue-photos').close());
+  $('#dialogue-photos').addEventListener('close', () => partie?.resume('photos'));
   appliquerDisposition();
   brancherInstallation();
 

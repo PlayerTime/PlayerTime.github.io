@@ -1309,10 +1309,10 @@
    "rom_attendue": "Dynamite Headdy (Japan)",
    "nom_sortie": "Dynamite Headdy (FR).bin",
    "format": "bps",
-   "version": "DHv22",
-   "date_version": "21/12/2026",
+   "version": "DHv23",
+   "date_version": "24/12/2026",
    "nouveautes": [
-    "Choix de scène (mode debug) : HAUT / BAS pour choisir l'acte (2-1, 2-2, 2-3...)"
+    "Options : ligne SITE avec un QR code vers la page du jeu, pour toujours trouver la dernière version"
    ],
    "id": "dynamite-headdy",
    "notes": [
@@ -1376,6 +1376,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "DHv23 (24/12/2026) : Options : ligne SITE avec un QR code vers la page du jeu, pour toujours trouver la dernière version"
+      },
       {
        "puce": "DHv22 (21/12/2026) : Choix de scène (mode debug) : HAUT / BAS pour choisir l'acte (2-1, 2-2, 2-3...)"
       },
@@ -1498,6 +1501,10 @@
     {
      "src": "images/dynamite-headdy/13_continuer.png",
      "legende": "Nouveau : reprendre la partie sauvegardée"
+    },
+    {
+     "src": "images/dynamite-headdy/14_options_site_qr.png",
+     "legende": "Options > SITE : le QR code vers la page du jeu"
     }
    ],
    "patch": {
@@ -1505,15 +1512,16 @@
     "format": "bps",
     "crc_source": "D03CDB53",
     "taille_source": 2097152,
-    "crc_sortie": "34C06FC0",
+    "crc_sortie": "CFEA4F7B",
     "taille_sortie": 3145728,
-    "taille_patch": 317720,
+    "taille_patch": 322740,
     "crc_anciens": [
-     "CF4AE14C"
+     "CF4AE14C",
+     "34C06FC0"
     ]
    },
-   "revision": 6,
-   "date_maj": "21/12/2026"
+   "revision": 7,
+   "date_maj": "24/12/2026"
   },
   {
    "ordre": 10,

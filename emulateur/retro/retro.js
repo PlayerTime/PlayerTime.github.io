@@ -250,7 +250,7 @@ export class PartieRetro {
     this.tactile = 0; this.clavierMasque = 0;
     this.son = new Son();
     this.camera = null;
-    this.avantImage = null; // rappel du jeu en ligne : donne les manettes de chaque image
+    this.pilote = null; // jeu en ligne (en_ligne.js)
   }
 
   // options : { console, octets, nom, ecran, espace, reglages, bios: {nom: octets}, camera: bool, progres }
@@ -288,7 +288,8 @@ export class PartieRetro {
     addEventListener('resize', this.redim);
 
     // sauvegarde de la cartouche
-    this.dossier = await dossier(['playertime-emu', 'retro', o.console, o.espace]).catch(() => null);
+    // invité d'une partie en ligne : on ne touche pas à ses propres sauvegardes
+    this.dossier = o.sansSauvegarde ? null : await dossier(['playertime-emu', 'retro', o.console, o.espace]).catch(() => null);
     await this.chargerSRAM();
     this.minuteurSRAM = setInterval(() => this.sauverSRAM(), 4000);
 
@@ -395,12 +396,15 @@ export class PartieRetro {
     this.dette -= n;
     if (this.dette > 4) this.dette = 0;
     for (let i = 0; i < n; i++) {
-      this.numero = (this.numero || 0) + 1;
       const locales = this.manettesLocales();
-      const manettes = this.avantImage ? this.avantImage(locales) : locales;
-      if (!manettes) { this.dette = 0; break; } // jeu en ligne : on attend l'autre joueur
+      if (this.pilote) { // jeu en ligne : le pilote fait avancer (et recalcule) les images
+        if (!this.pilote.avancer(locales[0] | locales[1])) { this.dette = 0; break; }
+        this.numero = (this.numero || 0) + 1;
+        continue;
+      }
+      this.numero = (this.numero || 0) + 1;
       this.envoyerCamera();
-      this.uneImage(manettes);
+      this.uneImage(locales);
       this.envoyerSon();
     }
     this.afficher();
@@ -424,6 +428,17 @@ export class PartieRetro {
     const M = this.M, p = M._pt_malloc(octets.length);
     M.HEAPU8.set(octets, p);
     try { return !!M._pt_etat_charger(p, octets.length); } finally { M._pt_free(p); }
+  }
+  // pour le rollback : états rangés directement dans la mémoire du cœur
+  sauverEtatDans(ptr, n) { return this.M._pt_etat_sauver(ptr, n); }
+  chargerEtatDe(ptr, n) { return this.M._pt_etat_charger(ptr, n); }
+  crcRAM() {
+    const n = this.M._pt_memoire_taille(2), p = this.M._pt_memoire(2);
+    if (!n || !p) return 0;
+    const v = this.M.HEAPU8.subarray(p, p + n);
+    let h = 0x811C9DC5;
+    for (let i = 0; i < n; i++) { h ^= v[i]; h = Math.imul(h, 0x01000193); }
+    return h >>> 0;
   }
   get states() {
     const self = this;

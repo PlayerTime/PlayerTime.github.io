@@ -110,6 +110,13 @@
       Si une traduction française Player Time existe pour ce jeu, l'émulateur la propose tout seul.</p>
     </div>
 
+    <details class="bloc reglages" id="bloc-rejoindre">
+      <summary>🌐 Rejoindre une partie en ligne</summary>
+      <p class="aide">Ton ami lance son jeu, puis menu ☰ → « Jouer en ligne » : il te donne un code. Tu n'as pas besoin du jeu, il te l'envoie.</p>
+      <label>Code de la partie <input type="text" id="code-rejoindre" placeholder="K7M-Q2P" maxlength="8" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+      <button type="button" class="bouton bouton-or" id="btn-rejoindre">▶ Rejoindre</button>
+    </details>
+
     <details class="bloc reglages" id="reglages">
       <summary>Réglages</summary>
       <label>Cœur Mega Drive
@@ -233,8 +240,9 @@
       <button type="button" class="bouton" data-action="changer">🎮 Changer de jeu</button>
       <button type="button" class="bouton" data-action="test">🔧 Test des touches</button>
       <button type="button" class="bouton" data-action="placer">✥ Placer les touches</button>
+      <button type="button" class="bouton seulement-retro" data-action="en-ligne">🌐 Jouer en ligne</button>
       <button type="button" class="bouton seulement-camera" data-action="camera">📷 Changer de caméra</button>
-      <button type="button" class="bouton seulement-camera" data-action="photos">🖼 Télécharger mes photos</button>
+      <button type="button" class="bouton seulement-camera" data-action="photos">🖼 Mes photos</button>
     </div>
     <label class="emplacement">Emplacement
       <select id="slot">
@@ -243,6 +251,33 @@
     </label>
     <p id="menu-info" class="aide"></p>
     <p class="aide version-appli"></p>
+  </dialog>
+
+  <dialog id="dialogue-en-ligne">
+    <h2>🌐 Jouer en ligne</h2>
+    <div id="en-ligne-hote" hidden>
+      <p>Code de la partie :</p>
+      <p class="code-partie" id="en-ligne-code"></p>
+      <div class="grille">
+        <button type="button" class="bouton bouton-or" id="en-ligne-copier">🔗 Copier le lien pour mon ami</button>
+        <button type="button" class="bouton" id="en-ligne-partager">📤 Partager…</button>
+      </div>
+    </div>
+    <p id="en-ligne-etat" class="aide"></p>
+    <p class="aide">Tu es le joueur 1, ton ami le joueur 2. Le jeu est en pause jusqu'à son arrivée.</p>
+    <button type="button" class="bouton petit" id="en-ligne-annuler">Fermer</button>
+  </dialog>
+
+  <dialog id="dialogue-photos">
+    <h2>🖼 Mes photos Game Boy Camera</h2>
+    <p class="aide">Les photos enregistrées dans l'album du jeu. Touche une photo pour l'enregistrer, ou garde le doigt dessus.</p>
+    <div id="photos-grille" class="photos-grille"></div>
+    <p id="photos-vide" class="aide">L'album est vide : prends une photo dans le jeu (SHOOT), puis enregistre-la avec A.</p>
+    <div class="grille">
+      <button type="button" class="bouton bouton-or" id="photos-tout">📥 Enregistrer toutes les photos sur mon téléphone</button>
+      <button type="button" class="bouton petit" id="photos-sav">Télécharger la sauvegarde du jeu (.sav)</button>
+      <button type="button" class="bouton petit" id="photos-fermer">Fermer</button>
+    </div>
   </dialog>
 
   <dialog id="dialogue-camera">
@@ -266,6 +301,6 @@
   </div>
 </section>
 
-<script type="module" src="emu.js?v=2.0"></script>
+<script type="module" src="emu.js?v=2.1"></script>
 </body>
 </html>

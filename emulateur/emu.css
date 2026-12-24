@@ -333,3 +333,26 @@ dialog#dialogue-camera .grille { display: grid; gap: .5em; margin: .8em 0; }
 /* Manette Game Boy, PC Engine, Master System : 2 boutons ; on les écarte un peu */
 body[data-manette="gb"] .rang-abc, body[data-manette="pce"] .rang-abc,
 body[data-manette="sms"] .rang-abc, body[data-manette="gg"] .rang-abc { gap: calc(18px * var(--t)); }
+/* jeu en ligne */
+body:not(.jeu-retro) .seulement-retro { display: none; }
+dialog#dialogue-en-ligne {
+  width: min(92vw, 420px);
+  background: linear-gradient(180deg, var(--fenetre-haut), var(--fenetre-bas));
+  color: inherit; border: 2px solid var(--cadre); border-radius: 14px; padding: 1.2em;
+}
+dialog#dialogue-en-ligne::backdrop { background: #000b; }
+dialog#dialogue-en-ligne .grille { display: grid; gap: .5em; margin: .8em 0; }
+.code-partie { font-size: 2.2rem; font-weight: 800; letter-spacing: .15em; text-align: center; color: var(--cadre); margin: .2em 0; }
+#bloc-rejoindre.invite { border: 2px solid var(--cadre); }
+#code-rejoindre { font-size: 1.3rem; letter-spacing: .12em; text-transform: uppercase; width: 9em; }
+/* photos Game Boy Camera */
+dialog#dialogue-photos {
+  width: min(94vw, 560px); max-height: 90vh;
+  background: linear-gradient(180deg, var(--fenetre-haut), var(--fenetre-bas));
+  color: inherit; border: 2px solid var(--cadre); border-radius: 14px; padding: 1.2em;
+}
+dialog#dialogue-photos::backdrop { background: #000b; }
+dialog#dialogue-photos .grille { display: grid; gap: .5em; margin-top: .8em; }
+.photos-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; max-height: 50vh; overflow: auto; }
+.photos-grille img { width: 100%; image-rendering: pixelated; border: 2px solid #555; border-radius: 6px; display: block; }
+dialog#dialogue-photos .grille, dialog#dialogue-en-ligne .grille, dialog#dialogue-camera .grille { grid-template-columns: 1fr; }
