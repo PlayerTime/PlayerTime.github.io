@@ -356,9 +356,63 @@ dialog#dialogue-photos .grille { display: grid; gap: .5em; margin-top: .8em; }
 .photos-grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; max-height: 50vh; overflow: auto; }
 .photos-grille img { width: 100%; image-rendering: pixelated; border: 2px solid #555; border-radius: 6px; display: block; }
 dialog#dialogue-photos .grille, dialog#dialogue-en-ligne .grille, dialog#dialogue-camera .grille { grid-template-columns: 1fr; }
-/* bouton caméra sur l'écran de jeu (Game Boy Camera) */
-.p-camera { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); z-index: 3; pointer-events: auto; white-space: nowrap; }
-@media (orientation: landscape) { .p-camera { top: calc(8px + env(safe-area-inset-top)); left: calc(8px + env(safe-area-inset-left)); transform: none; } }
-.p-camera { display: flex; gap: 8px; }
-body:not(.jeu-camera) .p-camera { display: none; }
-.p-camera .pilule { min-width: 0; padding-left: 12px; padding-right: 12px; }
+/* Game Boy Camera : 2 boutons déplaçables (placer les touches), position gardée pour chaque sens.
+   Portrait : l'un sous l'autre sous l'image ; paysage : un de chaque côté de l'image. */
+.p-cam { position: absolute; z-index: 3; pointer-events: auto; min-width: 0; padding-left: 12px; padding-right: 12px; white-space: nowrap; }
+#b-camera { left: calc(12px + env(safe-area-inset-left)); top: 8px; }
+#b-photos { left: calc(12px + env(safe-area-inset-left)); top: calc(16px + 2.4em); }
+body:not(.jeu-camera) .p-cam { display: none; }
+@media (orientation: landscape) {
+  .p-cam { white-space: normal; max-width: 9.5em; line-height: 1.25; text-align: center; }
+  .p-cam span { display: block; }
+  #b-camera { left: calc(8px + env(safe-area-inset-left)); top: calc(8px + env(safe-area-inset-top)); }
+  #b-photos { left: auto; right: calc(8px + env(safe-area-inset-right)); top: calc(58px + env(safe-area-inset-top)); }
+}
+/* Portrait : ☰ sous l'image, en haut à droite de la manette (il ne mord plus sur le jeu) */
+@media (orientation: portrait) and (hover: none) {
+  #manette { grid-row: 2; grid-column: 1; }
+  #barre-jeu { position: relative; grid-row: 2; grid-column: 1; justify-self: end; align-self: start; top: 6px; right: calc(6px + env(safe-area-inset-right)); height: 0; }
+}
+/* Paysage : START au-dessus des boutons, MODE / SELECT au-dessus de la croix (plus sur l'image) */
+@media (orientation: landscape) {
+  .p-start { left: auto; right: calc(18px + env(safe-area-inset-right)); bottom: calc(40px + 190px * var(--t) + env(safe-area-inset-bottom)); transform: none; }
+  .p-mode { left: calc(14px + 75px * var(--t) + env(safe-area-inset-left)); bottom: calc(34px + 160px * var(--t) + env(safe-area-inset-bottom)); transform: translateX(-50%); }
+}
+
+/* ---- 2.2 : chaque console a la disposition de sa vraie manette ---- */
+.p-epaule { position: absolute; top: 8px; min-width: calc(90px * var(--t)); border-radius: 12px 12px 6px 6px; }
+.p-l { left: calc(12px + env(safe-area-inset-left)); }
+.p-r { right: calc(60px + env(safe-area-inset-right)); }
+body:not([data-manette="snes"]) .p-epaule { display: none; }
+/* boutons droits (pas en biais) : Master System, Game Gear, PC Engine, Super Nintendo */
+body[data-manette="sms"] .boutons, body[data-manette="gg"] .boutons,
+body[data-manette="pce"] .boutons, body[data-manette="snes"] .boutons { transform: translateY(-50%); }
+body[data-manette="sms"] .rond, body[data-manette="gg"] .rond,
+body[data-manette="pce"] .rond, body[data-manette="snes"] .rond { transform: none; }
+/* Game Gear : boutons 1 et 2 un peu décalés, START petit bouton rond au-dessus */
+body[data-manette="gg"] .rang-abc [data-k="b"] { margin-top: calc(-22px * var(--t)); }
+body[data-manette="gg"] .p-start {
+  left: auto; bottom: auto; right: calc(56px + env(safe-area-inset-right)); top: calc(50% - 130px * var(--t));
+  transform: none; min-width: 0; width: calc(54px * var(--t)); height: calc(54px * var(--t)); padding: 0;
+  border-radius: 50%; font-size: calc(.5rem * var(--t)); letter-spacing: 0; overflow: hidden; border-color: #3a5fb0; background: #1d2a4d;
+}
+/* Game Boy : SELECT et START penchés, côte à côte, au centre en bas */
+body[data-manette="gb"] .p-start, body[data-manette="gb"] .p-mode { transform: translateX(-50%) rotate(-25deg); }
+/* Super Nintendo : X en haut, Y à gauche, A à droite, B en bas ; L et R en haut */
+body[data-manette="snes"] .boutons { display: grid; grid-template-columns: repeat(3, auto); grid-template-rows: repeat(3, auto); gap: 0; }
+body[data-manette="snes"] .rang { display: contents; }
+body[data-manette="snes"] .rang-xyz [data-k="x"], body[data-manette="snes"] .rang-xyz [data-k="z"] { display: none !important; }
+body[data-manette="snes"] .rond { width: calc(54px * var(--t)); height: calc(54px * var(--t)); font-size: calc(1.15rem * var(--t)); }
+body[data-manette="snes"] [data-k="y"] { grid-area: 1 / 2; border-color: #4a6fd0; }
+body[data-manette="snes"] [data-k="a"] { grid-area: 2 / 1; border-color: #3c9a4a; }
+body[data-manette="snes"] [data-k="c"] { grid-area: 2 / 3; border-color: #c8403a; }
+body[data-manette="snes"] [data-k="b"] { grid-area: 3 / 2; border-color: #d8b030; }
+@media (orientation: landscape) {
+  body[data-manette="sms"] .boutons, body[data-manette="gg"] .boutons,
+  body[data-manette="pce"] .boutons, body[data-manette="snes"] .boutons { transform: none; }
+  body[data-manette="gg"] .p-start { top: auto; right: calc(56px + env(safe-area-inset-right)); bottom: calc(40px + 120px * var(--t) + env(safe-area-inset-bottom)); }
+  body[data-manette="gb"] .p-start { transform: rotate(-25deg); }
+  body[data-manette="gb"] .p-mode { transform: translateX(-50%) rotate(-25deg); }
+  .p-epaule { top: calc(8px + env(safe-area-inset-top)); }
+  body[data-manette="snes"] .p-r { right: calc(60px + env(safe-area-inset-right)); }
+}

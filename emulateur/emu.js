@@ -11,7 +11,7 @@ import { Liaison, PiloteRollback, nouveauCode, codePropre, lienInvitation } from
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '2.1.3';
+export const VERSION_APPLI = '2.2.0';
 const DATE_APPLI = '24/12/2026';
 const OWNER = 'menu';
 
@@ -997,6 +997,7 @@ function montrerManette(type) {
   // Super Nintendo : 6 boutons et Select toujours là ; Game Boy / PC Engine : Select toujours là
   document.body.classList.toggle('six-force', type === 'snes');
   document.body.classList.toggle('mode-force', ['gb', 'pce', 'snes'].includes(type));
+  appliquerDisposition(); // chaque console a sa disposition (celle de sa vraie manette, ou celle choisie)
 }
 
 // Caméra du téléphone pour la Game Boy Camera : on demande d'abord (une fois, réponse gardée)
@@ -1463,8 +1464,15 @@ const Diag = (() => {
 // ------------------------------------------------------------------ placer les touches
 // Chaque bloc (croix, boutons A B C / X Y Z, START, MODE) peut être glissé au doigt.
 // Position gardée en fraction de la zone de la manette, à part pour le portrait et le paysage.
-const TRANSFORMS = { boutons: ' rotate(-18deg)' };
+// Boutons en biais seulement pour les manettes qui les ont en biais (Mega Drive, Game Boy)
+const EN_BIAIS = ['md', 'md-blastem', 'gb'];
+const TRANSFORMS = { get boutons() { return EN_BIAIS.includes(document.body.dataset.manette || 'md') ? ' rotate(-18deg)' : ''; } };
 const orientation = () => (matchMedia('(orientation: landscape)').matches ? 'paysage' : 'portrait');
+// Placement gardé à part pour chaque console (la Mega Drive garde ses anciennes clés portrait / paysage)
+const cleDisp = () => {
+  const m = document.body.dataset.manette || 'md';
+  return (m === 'md' || m === 'md-blastem') ? orientation() : m + '-' + orientation();
+};
 function placer(el, pos) {
   if (pos) {
     el.style.left = (pos.x * 100) + '%';
@@ -1477,7 +1485,7 @@ function placer(el, pos) {
   }
 }
 function appliquerDisposition() {
-  const d = (R.disp || {})[orientation()] || {};
+  const d = (R.disp || {})[cleDisp()] || {};
   for (const el of document.querySelectorAll('#manette [data-place]')) placer(el, d[el.dataset.place]);
 }
 addEventListener('resize', appliquerDisposition);
@@ -1508,7 +1516,7 @@ function brancherPlacement() {
     if (!tenu || e.pointerId !== tenu.pid) return;
     tenu.el.classList.remove('tenu');
     if (tenu.pos) {
-      const o = orientation();
+      const o = cleDisp();
       R.disp = R.disp || {};
       R.disp[o] = { ...(R.disp[o] || {}), [tenu.id]: tenu.pos };
       ecrireReglages();
@@ -1524,9 +1532,9 @@ function brancherPlacement() {
     ecrireReglages(); appliquerReglagesVisuels();
   });
   $('#p-reset').addEventListener('click', () => {
-    if (R.disp) delete R.disp[orientation()];
+    if (R.disp) delete R.disp[cleDisp()];
     ecrireReglages(); appliquerDisposition();
-    bulle('Placement par défaut (' + orientation() + ')');
+    bulle('Disposition d\'origine de la console (' + orientation() + ')');
   });
   $('#p-ok').addEventListener('click', () => {
     document.body.classList.remove('placement');
@@ -1718,7 +1726,28 @@ async function exporterPhotosGB() {
 }
 
 // ------------------------------------------------------------------ confort téléphone
+// Plein écran voulu : si le navigateur en sort (autre appli, téléphone tourné), on y revient
+// au premier toucher (le navigateur exige un geste de la personne pour repasser en plein écran).
+let veutPleinEcran = false;
+let retourArme = false;
+function revenirPleinEcran() {
+  retourArme = false;
+  removeEventListener('pointerup', revenirPleinEcran, true);
+  removeEventListener('touchend', revenirPleinEcran, true);
+  if (!veutPleinEcran || document.fullscreenElement || $('#jeu').hidden) return;
+  try { document.documentElement.requestFullscreen?.({ navigationUI: 'hide' })?.catch(() => {}); } catch { /* */ }
+}
+function armerPleinEcran() {
+  if (retourArme || !veutPleinEcran || document.fullscreenElement || $('#jeu').hidden) return;
+  if (!document.documentElement.requestFullscreen) return;
+  retourArme = true;
+  addEventListener('pointerup', revenirPleinEcran, true);
+  addEventListener('touchend', revenirPleinEcran, true);
+}
+document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement) armerPleinEcran(); });
+matchMedia('(orientation: landscape)').addEventListener?.('change', () => setTimeout(armerPleinEcran, 300));
 function pleinEcran(oui) {
+  veutPleinEcran = oui;
   try {
     if (oui && !document.fullscreenElement) {
       const p = document.documentElement.requestFullscreen?.({ navigationUI: 'hide' });
@@ -1746,6 +1775,7 @@ function revenir() {
   partie.resume(FOND); // sans effet si c'est le menu qui tient la pause
   partie.camera?.relancer();
   garderEcranAllume();
+  armerPleinEcran();
 }
 document.addEventListener('visibilitychange', () => (document.hidden ? mettreEnFond() : revenir()));
 // pour le diagnostic (console du navigateur) : ptEmu.partie.pausedBy
@@ -1786,8 +1816,10 @@ async function demarrer() {
   brancherEnLigne();
   $('#photos-fermer').addEventListener('click', () => $('#dialogue-photos').close());
   // bouton caméra sur la manette : pointerup (la manette bloque les « click » du tactile)
-  $('#b-camera').addEventListener('pointerup', (e) => { e.preventDefault(); action('camera'); });
-  $('#b-photos').addEventListener('pointerup', (e) => { e.preventDefault(); enregistrerNouvellesPhotos(); });
+  // (pas en mode « placer les touches » : là, on les déplace)
+  const enPlacement = () => document.body.classList.contains('placement');
+  $('#b-camera').addEventListener('pointerup', (e) => { e.preventDefault(); if (!enPlacement()) action('camera'); });
+  $('#b-photos').addEventListener('pointerup', (e) => { e.preventDefault(); if (!enPlacement()) enregistrerNouvellesPhotos(); });
   $('#dialogue-photos').addEventListener('close', () => partie?.resume('photos'));
   appliquerDisposition();
   brancherInstallation();
