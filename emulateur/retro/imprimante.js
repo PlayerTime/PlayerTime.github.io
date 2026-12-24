@@ -2,14 +2,17 @@
 // avec ses petites bordures dentelées, et le bruit de l'imprimante thermique.
 // Le cœur (imprimante_gb.c) donne le papier : 160 pixels de large, une teinte 0 à 3 par pixel.
 
+// Les trois papiers thermiques vendus par Nintendo (paquet de 3 rouleaux : un blanc, un jaune, un bleu).
+// Teintes relevées sur des scans de vrais tickets par Raphaël Boichot (GameboyPrinterPaperSimulation) :
+// blanc pur, jaune très pâle 247,250,220 et bleu pâle tirant sur le vert d'eau 220,250,242.
+// Rouleau de 38 mm de large, image imprimée de 22 mm (160 pixels) au milieu.
 export const PAPIERS = {
-  blanc: { nom: 'Blanc', fond: '#f6f5ef' },
-  creme: { nom: 'Crème', fond: '#f1e6c8' },
-  jaune: { nom: 'Jaune', fond: '#f3e78a' },
-  rose: { nom: 'Rose', fond: '#f5c6d4' },
-  bleu: { nom: 'Bleu', fond: '#c9e0f3' },
+  blanc: { nom: 'Blanc', fond: '#ffffff' },
+  jaune: { nom: 'Jaune', fond: '#f7fadc' },
+  bleu: { nom: 'Bleu', fond: '#dcfaf2' },
 };
-const ENCRE = [0x22, 0x22, 0x2a];
+// L'impression thermique n'est pas d'un noir franc : gris très foncé, avec des points irréguliers.
+const ENCRE = [0x26, 0x29, 0x26];
 const FORCE = [0, 0.36, 0.68, 1]; // teinte 0 (papier) à 3 (noir)
 
 function rvb(hex) { const n = parseInt(hex.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; }
@@ -17,8 +20,9 @@ function rvb(hex) { const n = parseInt(hex.slice(1), 16); return [n >> 16, (n >>
 // Dessine le ticket : papier aux bords dentelés en haut et en bas, marges blanches, image agrandie.
 export function dessinerTicket(px, lignes, papier = 'blanc', echelle = 3) {
   const fond = rvb((PAPIERS[papier] || PAPIERS.blanc).fond);
-  const marge = 8, dent = 4, ombre = 3;
-  const L = (160 + marge * 2) * echelle, Hpapier = (lignes + marge * 2) * echelle;
+  // 38 mm de papier pour 22 mm d'image : 160 px d'image -> 276 px de papier, 58 px de chaque côté
+  const marge = 58, margeH = 10, dent = 4, ombre = 3;
+  const L = (160 + marge * 2) * echelle, Hpapier = (lignes + margeH * 2) * echelle;
   const D = dent * echelle;
   const toile = document.createElement('canvas');
   toile.width = L + ombre * 2; toile.height = Hpapier + D * 2 + ombre * 2;
@@ -43,14 +47,20 @@ export function dessinerTicket(px, lignes, papier = 'blanc', echelle = 3) {
   const d = img.data, lw = 160 * echelle;
   for (let y = 0; y < lignes; y++) {
     for (let x = 0; x < 160; x++) {
-      const t = teintes[px[y * 160 + x] & 3];
+      const v = px[y * 160 + x] & 3;
+      let t = teintes[v];
+      if (v) { // grain de l'impression : chaque point brûle un peu plus ou un peu moins
+        const g = (((x * 73856093) ^ (y * 19349663)) >>> 0) % 1000 / 1000 - 0.5;
+        const f = Math.min(1, Math.max(0, FORCE[v] + g * 0.22));
+        t = fond.map((c0, i) => Math.round(c0 + (ENCRE[i] - c0) * f));
+      }
       for (let sy = 0; sy < echelle; sy++) {
         let o = ((y * echelle + sy) * lw + x * echelle) * 4;
         for (let sx = 0; sx < echelle; sx++, o += 4) { d[o] = t[0]; d[o + 1] = t[1]; d[o + 2] = t[2]; d[o + 3] = 255; }
       }
     }
   }
-  c.putImageData(img, ombre + marge * echelle, ombre + D + marge * echelle);
+  c.putImageData(img, ombre + marge * echelle, ombre + D + margeH * echelle);
   return toile;
 }
 

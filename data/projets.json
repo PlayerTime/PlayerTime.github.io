@@ -491,7 +491,7 @@
    "sous_titre": "Mega Drive, Master System, Game Gear, Game Boy, PC Engine, Super Nintendo… sur téléphone, sans rien installer",
    "plateforme": "Navigateur (Android, iPhone, PC)",
    "statut": "Version de test",
-   "version": "2.3.0",
+   "version": "2.3.1",
    "date_version": "24/12/2026",
    "resume": "Un émulateur rétro qui tourne directement dans le navigateur du téléphone, avec manette tactile : Mega Drive, 32X, Master System, Game Gear, Game Boy (et Game Boy Camera avec l'appareil photo du téléphone), PC Engine et Super Nintendo. Il reconnaît tout seul les jeux traduits et lance la version française, et on peut jouer à deux en ligne avec un simple code.",
    "format": "lien",
@@ -560,7 +560,7 @@
        "puce": "« Enregistrer mes photos » range tes photos de l'album dans la galerie du téléphone, en grand format PNG."
       },
       {
-       "puce": "L'imprimante Game Boy est branchée : quand le jeu imprime, le ticket sort à l'écran avec son cadre, sur le papier de ton choix (blanc, crème, jaune, rose ou bleu), avec l'animation et le bruit de l'imprimante si tu veux. Elle marche aussi avec les autres jeux qui impriment (Pokémon, Zelda DX…)."
+       "puce": "L'imprimante Game Boy est branchée : quand le jeu imprime, le ticket sort à l'écran avec son cadre, sur le papier de ton choix, comme les rouleaux de Nintendo (blanc, jaune ou bleu), avec l'animation et le bruit de l'imprimante si tu veux. Elle marche aussi avec les autres jeux qui impriment (Pokémon, Zelda DX…)."
       }
      ]
     },
@@ -666,7 +666,7 @@
     "format": "lien",
     "lien": "emulateur/"
    },
-   "revision": 4,
+   "revision": 5,
    "date_maj": "24/12/2026"
   },
   {

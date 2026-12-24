@@ -12,7 +12,7 @@ import { dessinerTicket, bruitImprimante, PAPIERS } from './retro/imprimante.js'
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '2.3.0';
+export const VERSION_APPLI = '2.3.1';
 const DATE_APPLI = '24/12/2026';
 const OWNER = 'menu';
 
@@ -1666,6 +1666,7 @@ async function photosGB() {
 let ticket = null, arretBruit = null, numTicket = 0;
 function recevoirTicket(px, lignes) {
   ticket = { px, lignes, n: ++numTicket };
+  if (!PAPIERS[R.papier]) R.papier = 'blanc';
   const d = $('#dialogue-imprimante');
   if (!d.open) { partie?.pause('imprimante'); d.showModal(); }
   montrerTicket(R.animPapier);

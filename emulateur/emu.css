@@ -433,7 +433,7 @@ dialog#dialogue-imprimante .grille { display: grid; grid-template-columns: 1fr; 
   background: linear-gradient(180deg, #d8d4cc, #a9a59c); box-shadow: 0 3px 6px #0008;
 }
 .fente::after { content: ''; position: absolute; left: 8%; right: 8%; bottom: 6px; height: 4px; border-radius: 2px; background: #2a2a2e; }
-.ticket-papier { width: 86%; max-height: 52vh; overflow: hidden auto; margin-top: -6px; }
+.ticket-papier { width: 92%; max-height: 52vh; overflow: hidden auto; margin-top: -6px; }
 .ticket-papier canvas { display: block; width: 100%; height: auto; image-rendering: pixelated; }
 .ticket-couleurs { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
 .ticket-couleurs button {
