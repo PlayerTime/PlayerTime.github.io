@@ -4251,6 +4251,140 @@
   {
    "ordre": 15,
    "categorie": "Traductions et améliorations",
+   "titre": "Game Boy Camera",
+   "sous_titre": "Traduction française",
+   "plateforme": "Game Boy",
+   "statut": "Version de test",
+   "resume": "L'appareil photo de la Game Boy enfin en français : prise de vue, trucages, album, dessin, montage, impression, jeux et même les écrans cachés. Première traduction Game Boy de Player Time.",
+   "couleur": "#8bac0f",
+   "rom_attendue": "Game Boy Camera (USA, Europe) (SGB Enhanced)",
+   "nom_sortie": "Game Boy Camera (FR).gb",
+   "format": "bps",
+   "version": "GBCv04",
+   "date_version": "24/12/2026",
+   "traduit": [
+    "Tous les menus, avec les accents",
+    "Album, trucages, dessin, montage, impression et échange",
+    "Les jeux et le studio du DJ",
+    "Les écrans cachés et le générique"
+   ],
+   "nouveautes": [
+    "Première version publique : la Game Boy Camera entièrement en français.",
+    "Accueil, prise de vue, retardateur, intervalle, trucages, album, dessin, tampons, zones et montage de films traduits.",
+    "Impression, échange de photos et messages d'erreur traduits.",
+    "Les jeux aussi : Space Fever II, Ball, Run! Run! Run! et le studio du DJ.",
+    "Les écrans cachés (identité, bilan, records) et le générique sont en français."
+   ],
+   "id": "game-boy-camera",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Dans ce jeu, presque tout le texte est dessiné : chaque mot a donc été redessiné dans le style de l'écran d'origine."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Accueil, menus de prise de vue, réglages, retardateur et intervalle."
+      },
+      {
+       "puce": "Trucages, album, dessin, tampons, zones, diaporama, animation et montage de films."
+      },
+      {
+       "puce": "Impression, échange de photos et messages d'erreur."
+      },
+      {
+       "puce": "Space Fever II, Ball, Run! Run! Run! et le studio du DJ avec son synthé."
+      },
+      {
+       "puce": "Écrans cachés (identité, bilan, records, effacement de la mémoire) et générique."
+      }
+     ]
+    },
+    {
+     "titre": "Laissé tel quel",
+     "blocs": [
+      {
+       "puce": "Les noms des jeux et quelques réglages du studio du DJ (TEMPO, GAIN, NOTE...)."
+      }
+     ]
+    },
+    {
+     "titre": "Bon à savoir",
+     "blocs": [
+      {
+       "puce": "Les photos et les sauvegardes de la version anglaise restent compatibles."
+      },
+      {
+       "puce": "Il faut un émulateur qui gère la Game Boy Camera. La vraie cartouche ne peut pas être réécrite : sur console, il faut une cartouche programmable compatible avec le capteur photo."
+      },
+      {
+       "puce": "Version testée sur émulateur, avec une caméra et une imprimante simulées, pas encore sur une vraie Game Boy. Signale-nous les problèmes !"
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "GBCv04 (24/12/2026) : Première version publique : la Game Boy Camera entièrement en français ; Accueil, prise de vue, retardateur, intervalle, trucages, album, dessin, tampons, zones et montage de films traduits ; Impression, échange de photos et messages d'erreur traduits ; Les jeux aussi : Space Fever II, Ball, Run! Run! Run! et le studio du DJ ; Les écrans cachés (identité, bilan, records) et le générique sont en français"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/game-boy-camera/01_accueil.png",
+     "legende": "L'écran d'accueil : PHOTO, VOIR et JOUE"
+    },
+    {
+     "src": "images/game-boy-camera/02_menu_photo.png",
+     "legende": "Le menu de prise de vue"
+    },
+    {
+     "src": "images/game-boy-camera/03_magie.png",
+     "legende": "Les trucages : objectifs, montage, panorama"
+    },
+    {
+     "src": "images/game-boy-camera/04_seance.png",
+     "legende": "Diaporama, animation et zones"
+    },
+    {
+     "src": "images/game-boy-camera/05_lien.png",
+     "legende": "Tirer ses photos ou les échanger"
+    },
+    {
+     "src": "images/game-boy-camera/06_jeu_dj.png",
+     "legende": "Le studio du DJ"
+    },
+    {
+     "src": "images/game-boy-camera/07_jeux.png",
+     "legende": "Space Fever II, le jeu de tir"
+    },
+    {
+     "src": "images/game-boy-camera/08_cache_generique.png",
+     "legende": "Le message caché des auteurs"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/game-boy-camera.bps",
+    "format": "bps",
+    "crc_source": "4640909F",
+    "taille_source": 1048576,
+    "crc_sortie": "9B22DA94",
+    "taille_sortie": 1048576,
+    "taille_patch": 46724
+   },
+   "revision": 1,
+   "date_maj": "25/12/2026"
+  },
+  {
+   "ordre": 15,
+   "categorie": "Traductions et améliorations",
    "titre": "Langrisser II",
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
@@ -12168,12 +12302,12 @@
    "traducteur": {
     "niveau": 29,
     "titre": "Gratteur de ROM IV",
-    "points": 97
+    "points": 98
    },
    "testeur": {
     "niveau": 34,
     "titre": "Briseur de sauvegardes IV",
-    "points": 125
+    "points": 126
    },
    "createur": {
     "niveau": 18,
