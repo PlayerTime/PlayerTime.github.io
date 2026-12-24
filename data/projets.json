@@ -487,13 +487,13 @@
   {
    "ordre": 1,
    "categorie": "Mes outils",
-   "titre": "Émulateur Mega Drive en ligne",
-   "sous_titre": "Jouable sur téléphone, sans rien installer",
+   "titre": "Émulateur rétro en ligne",
+   "sous_titre": "Mega Drive, Master System, Game Gear, Game Boy, PC Engine, Super Nintendo… sur téléphone, sans rien installer",
    "plateforme": "Navigateur (Android, iPhone, PC)",
    "statut": "Version de test",
-   "version": "0.6",
-   "date_version": "26/11/2026",
-   "resume": "Un émulateur Mega Drive qui tourne directement dans le navigateur du téléphone, avec manette tactile. Il reconnaît tout seul les jeux traduits sur le site et lance la version française.",
+   "version": "2.1.3",
+   "date_version": "24/12/2026",
+   "resume": "Un émulateur rétro qui tourne directement dans le navigateur du téléphone, avec manette tactile : Mega Drive, 32X, Master System, Game Gear, Game Boy (et Game Boy Camera avec l'appareil photo du téléphone), PC Engine et Super Nintendo. Il reconnaît tout seul les jeux traduits et lance la version française, et on peut jouer à deux en ligne avec un simple code.",
    "format": "lien",
    "lien": "emulateur/",
    "couleur": "#2f6fd0",
@@ -503,9 +503,10 @@
    "points_lien": [
     "Gratuit, sans publicité",
     "Android, iPhone et PC",
+    "Jeu à deux en ligne avec un code",
     "Marche aussi hors ligne"
    ],
-   "titre_page": "Émulateur Mega Drive en ligne gratuit pour téléphone, en français | Player Time",
+   "titre_page": "Émulateur rétro en ligne gratuit pour téléphone (Mega Drive, Game Boy, Super Nintendo…), en français | Player Time",
    "titre_notes": "À propos de l'émulateur en ligne",
    "texte_don": "L'émulateur est gratuit. Si tu veux m'aider à le continuer, tu peux faire un don.",
    "id": "emulateur-en-ligne",
@@ -514,7 +515,7 @@
      "titre": "",
      "blocs": [
       {
-       "texte": "Un émulateur Mega Drive qui tourne directement dans le navigateur, pensé d'abord pour le téléphone. Il utilise le cœur de BlastEm, l'un des émulateurs Mega Drive les plus précis, et il est entièrement en français."
+       "texte": "Un émulateur rétro qui tourne directement dans le navigateur, pensé d'abord pour le téléphone et entièrement en français. Il joue à la Mega Drive, à la 32X, à la Master System, à la Game Gear, à la Game Boy et Game Boy Color, à la PC Engine et à la Super Nintendo. Il choisit tout seul la bonne console d'après le fichier."
       }
      ]
     },
@@ -522,7 +523,7 @@
      "titre": "Les traductions du site en un geste",
      "blocs": [
       {
-       "puce": "Choisis la ROM officielle d'un jeu que j'ai traduit : l'émulateur la reconnaît tout seul et te propose la version française."
+       "puce": "Choisis la ROM officielle d'un jeu traduit sur le site : l'émulateur la reconnaît tout seul et te propose la version française, sur toutes les consoles."
       },
       {
        "puce": "La traduction est téléchargée depuis le site et appliquée sur ton appareil, puis le jeu se lance en français."
@@ -531,7 +532,32 @@
        "puce": "Quand je publie une nouvelle version d'une traduction, l'émulateur la récupère tout seul."
       },
       {
-       "puce": "Depuis la page d'une traduction ou d'un de mes jeux, le bouton « ▶ Jouer » ouvre directement le bon jeu."
+       "puce": "Depuis la page d'une traduction, le bouton « ▶ Jouer en français dans l’émulateur » ouvre directement le bon jeu."
+      }
+     ]
+    },
+    {
+     "titre": "Jouer à deux en ligne",
+     "blocs": [
+      {
+       "puce": "Lance ta partie, touche « Jouer en ligne » et envoie le code (ou le lien) à ton ami : il le tape, et vous jouez ensemble."
+      },
+      {
+       "puce": "Sans compte ni inscription. Seul celui qui invite a besoin de la ROM, elle est envoyée à son ami pour la partie."
+      },
+      {
+       "puce": "Les deux téléphones se parlent en direct, avec une technique (le « rollback ») qui efface le décalage de la connexion."
+      }
+     ]
+    },
+    {
+     "titre": "Game Boy Camera avec ton téléphone",
+     "blocs": [
+      {
+       "puce": "La Game Boy Camera utilise l'appareil photo de ton téléphone, devant ou derrière, avec un bouton pour changer de caméra pendant le jeu."
+      },
+      {
+       "puce": "« Enregistrer mes photos » range tes photos de l'album dans la galerie du téléphone, en grand format PNG."
       }
      ]
     },
@@ -539,13 +565,13 @@
      "titre": "Une vraie manette sur l'écran",
      "blocs": [
       {
-       "puce": "Croix, boutons A, B, C et START, et la manette 6 boutons (X, Y, Z) si tu veux."
+       "puce": "Une manette adaptée à chaque console : croix, boutons, START et SELECT, et la manette 6 boutons Mega Drive si tu veux."
       },
       {
        "puce": "Tu peux déplacer chaque touche, changer leur taille et leur transparence. Le placement est gardé à part pour le portrait et le paysage."
       },
       {
-       "puce": "Vibration au toucher et test des touches pour vérifier ta manette."
+       "puce": "Les manettes Bluetooth et USB marchent aussi."
       }
      ]
     },
@@ -553,16 +579,13 @@
      "titre": "Pour jouer",
      "blocs": [
       {
-       "puce": "Sauvegardes d'état à tout moment, sur 4 emplacements, pause, plein écran et reset."
+       "puce": "Sauvegardes d'état à tout moment, sur 4 emplacements, pause, plein écran et reset. Les sauvegardes des jeux sont gardées sur ton appareil."
       },
       {
-       "puce": "Région automatique, ou au choix Europe (50 Hz), USA ou Japon (60 Hz)."
+       "puce": "Filtres d'image : net, CRT, NTSC composite ou lissé, lignes de balayage."
       },
       {
-       "puce": "Filtres d'image : net, CRT, NTSC composite ou xBRZ (lissé), lignes de balayage."
-      },
-      {
-       "puce": "Fichiers .bin, .gen, .md, .smd et .zip."
+       "puce": "Mega Drive : cœur PicoDrive, léger et rapide sur téléphone, ou BlastEm, plus précis, au choix dans les réglages."
       }
      ]
     },
@@ -573,10 +596,10 @@
        "puce": "Ajoute-le à l'écran d'accueil de ton téléphone : il s'ouvre ensuite comme une appli."
       },
       {
-       "puce": "Une fois ouvert une première fois, il fonctionne aussi hors ligne."
+       "puce": "Une fois ouvert une première fois, il fonctionne aussi hors ligne (sauf le jeu en ligne)."
       },
       {
-       "puce": "Ta ROM reste sur ton appareil : rien n'est envoyé sur internet."
+       "puce": "Ta ROM reste sur ton appareil : rien n'est envoyé sur internet, sauf à ton ami pendant une partie en ligne."
       }
      ]
     },
@@ -584,7 +607,7 @@
      "titre": "À savoir",
      "blocs": [
       {
-       "puce": "C'est une version de test : si un jeu ne marche pas bien, dis-le-moi sur le Discord."
+       "puce": "Si un jeu ne marche pas bien, dis-le-moi sur le Discord."
       },
       {
        "puce": "Il faut un navigateur récent (Chrome 80, Safari 16.4 ou Firefox 113, ou plus récent)."
@@ -593,7 +616,7 @@
        "puce": "Aucun jeu ni BIOS n'est fourni : utilise tes propres ROM."
       },
       {
-       "puce": "BlastEm est un logiciel libre de Michael Pavone (licence GPL v3). Les licences et le code source sont indiqués dans l'émulateur."
+       "puce": "Cœurs utilisés : PicoDrive, BlastEm, Gambatte, Beetle PCE Fast et Snes9x. Leurs licences et leur code source sont indiqués dans l'émulateur."
       }
      ]
     }
@@ -616,8 +639,8 @@
     "format": "lien",
     "lien": "emulateur/"
    },
-   "revision": 1,
-   "date_maj": "26/11/2026"
+   "revision": 2,
+   "date_maj": "24/12/2026"
   },
   {
    "ordre": 10,
