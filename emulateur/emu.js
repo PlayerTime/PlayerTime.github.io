@@ -11,7 +11,7 @@ import { Liaison, PiloteRollback, nouveauCode, codePropre, lienInvitation } from
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '2.1';
+export const VERSION_APPLI = '2.1.1';
 const DATE_APPLI = '24/12/2026';
 const OWNER = 'menu';
 
@@ -1662,14 +1662,15 @@ async function montrerPhotosGB() {
   }));
   $('#photos-vide').hidden = photos.length > 0;
   $('#photos-tout').hidden = !photos.length;
+  // Enregistrer : téléchargement direct (dossier Téléchargements, visible dans la Galerie)
   $('#photos-tout').onclick = async () => {
-    const fichiers = photos.map((p) => new File([p.blob], p.nom, { type: 'image/png' }));
-    // téléphone : la feuille de partage permet « Enregistrer les images » dans la galerie
-    if (navigator.canShare?.({ files: fichiers })) {
-      try { await navigator.share({ files: fichiers, title: 'Mes photos Game Boy Camera' }); return; } catch (e) { if (e.name === 'AbortError') return; }
-    }
-    for (const a of grille.querySelectorAll('a')) { a.click(); await new Promise((r) => setTimeout(r, 300)); }
+    for (const a of grille.querySelectorAll('a')) { a.click(); await new Promise((r) => setTimeout(r, 400)); }
+    bulle(photos.length > 1 ? photos.length + ' photos enregistrées dans Téléchargements' : 'Photo enregistrée dans Téléchargements');
   };
+  // Partager : Messenger, Discord… (bouton à part)
+  const fichiers = photos.map((p) => new File([p.blob], p.nom, { type: 'image/png' }));
+  $('#photos-partager').hidden = !photos.length || !navigator.canShare?.({ files: fichiers });
+  $('#photos-partager').onclick = () => navigator.share({ files: fichiers, title: 'Mes photos Game Boy Camera' }).catch(() => {});
   $('#photos-sav').onclick = () => exporterPhotosGB();
   fermerMenu();
   partie.pause('photos');

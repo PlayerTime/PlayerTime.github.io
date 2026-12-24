@@ -270,11 +270,12 @@
 
   <dialog id="dialogue-photos">
     <h2>🖼 Mes photos Game Boy Camera</h2>
-    <p class="aide">Les photos enregistrées dans l'album du jeu. Touche une photo pour l'enregistrer, ou garde le doigt dessus.</p>
+    <p class="aide">Les photos enregistrées dans l'album du jeu. Touche une photo pour l'enregistrer. Les photos vont dans le dossier Téléchargements (visibles dans la Galerie).</p>
     <div id="photos-grille" class="photos-grille"></div>
     <p id="photos-vide" class="aide">L'album est vide : prends une photo dans le jeu (SHOOT), puis enregistre-la avec A.</p>
     <div class="grille">
       <button type="button" class="bouton bouton-or" id="photos-tout">📥 Enregistrer toutes les photos sur mon téléphone</button>
+      <button type="button" class="bouton" id="photos-partager">📤 Partager les photos…</button>
       <button type="button" class="bouton petit" id="photos-sav">Télécharger la sauvegarde du jeu (.sav)</button>
       <button type="button" class="bouton petit" id="photos-fermer">Fermer</button>
     </div>
@@ -301,6 +302,6 @@
   </div>
 </section>
 
-<script type="module" src="emu.js?v=2.1"></script>
+<script type="module" src="emu.js?v=2.1.1"></script>
 </body>
 </html>
