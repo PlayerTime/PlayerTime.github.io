@@ -631,12 +631,10 @@
    "rom_attendue": "Alien Soldier (Japan)",
    "nom_sortie": "Alien Soldier (FR).bin",
    "format": "bps",
-   "version": "ASv27",
+   "version": "ASv28",
    "date_version": "24/12/2026",
    "nouveautes": [
-    "Nouveau réglage VOIX dans les options : ANGLAIS (voix d'origine, par défaut) ou FRANÇAIS.",
-    "7 voix en français (voix de synthèse) : Prêt ?, Combat !, On y va !, Je l'ai !, Puissance max !, Alerte ! et À l'aide !",
-    "Chaque voix est adaptée au personnage : une femme pour l'alerte avant un boss, une petite voix aiguë pour l'ourson."
+    "Nouvelle ligne SITE dans les options : elle affiche un QR code vers la page du jeu, pour vérifier si une version plus récente existe."
    ],
    "id": "alien-soldier",
    "notes": [
@@ -678,6 +676,9 @@
        "puce": "Voix au choix dans les options : anglais (d'origine, par défaut) ou français. Les voix françaises sont des voix de synthèse."
       },
       {
+       "puce": "Ligne SITE dans les options : un QR code mène à la page du jeu, pour trouver la dernière version."
+      },
+      {
        "puce": "ROM « world » : le verrou de région est retiré, le jeu démarre sur toutes les Mega Drive (japonaise, américaine, européenne)."
       },
       {
@@ -699,6 +700,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "ASv28 (24/12/2026) : Nouvelle ligne SITE dans les options : elle affiche un QR code vers la page du jeu, pour vérifier si une version plus récente existe"
+      },
       {
        "puce": "ASv27 (24/12/2026) : Nouveau réglage VOIX dans les options : ANGLAIS (voix d'origine, par défaut) ou FRANÇAIS ; 7 voix en français (voix de synthèse) : Prêt ?, Combat !, On y va !, Je l'ai !, Puissance max !, Alerte ! et À l'aide ! ; Chaque voix est adaptée au personnage : une femme pour l'alerte avant un boss, une petite voix aiguë pour l'ourson"
       },
@@ -781,8 +785,8 @@
      "legende": "Choix des armes"
     },
     {
-     "src": "images/alien-soldier/05_final_06_options_voix.png",
-     "legende": "Les options, avec le choix des voix : anglais ou français"
+     "src": "images/alien-soldier/05_final_07_options.png",
+     "legende": "Les options, avec le choix des voix et la ligne SITE"
     }
    ],
    "patch": {
@@ -790,15 +794,16 @@
     "format": "bps",
     "crc_source": "90FA1539",
     "taille_source": 2097152,
-    "crc_sortie": "151142C7",
+    "crc_sortie": "D3C962D5",
     "taille_sortie": 2097152,
-    "taille_patch": 38783,
+    "taille_patch": 43729,
     "crc_anciens": [
      "FEC9DBDA",
-     "4F2DEF9E"
+     "4F2DEF9E",
+     "151142C7"
     ]
    },
-   "revision": 6,
+   "revision": 7,
    "date_maj": "24/12/2026"
   },
   {
@@ -1522,10 +1527,10 @@
    "rom_attendue": "Kid Chameleon (USA, Europe)",
    "nom_sortie": "Kid Chameleon (FR).bin",
    "format": "bps",
-   "version": "KCv131",
-   "date_version": "13/12/2026",
+   "version": "KCv133",
+   "date_version": "24/12/2026",
    "nouveautes": [
-    "Player Time Secret II : le drapeau de fin est un peu plus bas."
+    "Options : l'entrée SITE est maintenant juste au-dessus de RETOUR, et les lignes du menu sont espacées régulièrement."
    ],
    "id": "kid-chameleon",
    "video": "ilgfE9KxCE8",
@@ -1604,6 +1609,12 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "KCv133 (24/12/2026) : Options : l'entrée SITE est maintenant juste au-dessus de RETOUR, et les lignes du menu sont espacées régulièrement"
+      },
+      {
+       "puce": "KCv132 (24/12/2026) : Options : nouvelle entrée SITE, avec un QR code à scanner pour retrouver la page du jeu et la dernière version du patch"
+      },
       {
        "puce": "KCv131 (13/12/2026) : Player Time Secret II : le drapeau de fin est un peu plus bas"
       },
@@ -2040,12 +2051,15 @@
     "format": "bps",
     "crc_source": "CE36E6CC",
     "taille_source": 1048576,
-    "crc_sortie": "59C48F0F",
+    "crc_sortie": "FED7838E",
     "taille_sortie": 2097152,
-    "taille_patch": 124065
+    "taille_patch": 128920,
+    "crc_anciens": [
+     "59C48F0F"
+    ]
    },
-   "revision": 11,
-   "date_maj": "13/12/2026"
+   "revision": 12,
+   "date_maj": "24/12/2026"
   },
   {
    "ordre": 10,
@@ -7946,11 +7960,10 @@
    "rom_attendue": "Alisia Dragoon (Japan)",
    "nom_sortie": "Alisia Dragoon (FR).bin",
    "format": "bps",
-   "version": "ADv04",
-   "date_version": "22/11/2026",
+   "version": "ADv06",
+   "date_version": "24/12/2026",
    "nouveautes": [
-    "Fin de niveau : « NIVEAU 1 FINI ! » et « VERS LE SUIVANT !! » ne se chevauchent plus",
-    "Choix du familier : « SELECT » devient « CHOIX »"
+    "Options : le menu est remonté d'une ligne, « START POUR QUITTER » ne dépasse plus du cadre"
    ],
    "id": "alisia-dragoon",
    "teste_par": "Alucard73",
@@ -7983,6 +7996,9 @@
        "puce": "ROM « world » : Mega Drive japonaise, américaine, européenne, Mini et Mega SG"
       },
       {
+       "puce": "Options > SITE : QR code vers la page du jeu, pour trouver la dernière version"
+      },
+      {
        "puce": "Bonus : mode debug caché (A + START sur le menu du titre) : invincibilité, choix du niveau et passage de zone avec la manette 2"
       }
      ]
@@ -7990,6 +8006,12 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "ADv06 (24/12/2026) : Options : le menu est remonté d'une ligne, « START POUR QUITTER » ne dépasse plus du cadre"
+      },
+      {
+       "puce": "ADv05 (24/12/2026) : Options : nouvelle ligne SITE qui affiche un QR code vers la page du jeu sur le site Player Time ; Retour aux options avec A, B, C ou START, la musique continue ; Patch au format .bps"
+      },
       {
        "puce": "ADv04 (22/11/2026) : Fin de niveau : « NIVEAU 1 FINI ! » et « VERS LE SUIVANT !! » ne se chevauchent plus ; Choix du familier : « SELECT » devient « CHOIX »"
       },
@@ -8021,26 +8043,30 @@
     },
     {
      "src": "images/alisia-dragoon/04_options.png",
-     "legende": "L'écran des options en français"
+     "legende": "L'écran des options en français, avec la ligne SITE"
     },
     {
-     "src": "images/alisia-dragoon/05_niveau.png",
+     "src": "images/alisia-dragoon/05_site.png",
+     "legende": "Options > SITE : le QR code vers la page du jeu"
+    },
+    {
+     "src": "images/alisia-dragoon/06_niveau.png",
      "legende": "La carte « NIVEAU 1 »"
     },
     {
-     "src": "images/alisia-dragoon/06_jeu.png",
+     "src": "images/alisia-dragoon/07_jeu.png",
      "legende": "La barre d'état : PV et NIV."
     },
     {
-     "src": "images/alisia-dragoon/07_classement.png",
+     "src": "images/alisia-dragoon/08_classement.png",
      "legende": "Le classement final et ses rangs en français"
     },
     {
-     "src": "images/alisia-dragoon/08_generique.png",
+     "src": "images/alisia-dragoon/09_generique.png",
      "legende": "Le générique de fin, avec le crédit de la traduction"
     },
     {
-     "src": "images/alisia-dragoon/09_fin.png",
+     "src": "images/alisia-dragoon/10_fin.png",
      "legende": "FIN"
     }
    ],
@@ -8049,12 +8075,15 @@
     "format": "bps",
     "crc_source": "4D476722",
     "taille_source": 1048576,
-    "crc_sortie": "931F659A",
+    "crc_sortie": "748B326C",
     "taille_sortie": 2097152,
-    "taille_patch": 24348
+    "taille_patch": 29289,
+    "crc_anciens": [
+     "931F659A"
+    ]
    },
-   "revision": 2,
-   "date_maj": "23/11/2026"
+   "revision": 3,
+   "date_maj": "24/12/2026"
   },
   {
    "ordre": 30,

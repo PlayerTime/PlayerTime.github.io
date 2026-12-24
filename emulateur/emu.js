@@ -5,16 +5,17 @@
 
 import BlastemSDK, { BLASTEM_CONTROLS } from './blastem/blastem.sdk.js';
 import * as PSTA from './kit-psta.js';
+import { PartieRetro, CONSOLES, COEURS, ETIQUETTES, consoleDe, prechargerCoeur, Camera } from './retro/retro.js';
 
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '1.6';
-const DATE_APPLI = '07/12/2026';
+export const VERSION_APPLI = '2.0';
+const DATE_APPLI = '24/12/2026';
 const OWNER = 'menu';
 
 // ------------------------------------------------------------------ réglages
-const DEFAUTS = { v: 2, region: 'auto', shader: 'standard', lisse: false, scan: false, six: false, vibre: false, diag: false, taille: 100, opacite: 75, disp: {}, clavier: {} };
+const DEFAUTS = { v: 2, coeurMD: 'picodrive', camFace: 'user', camOk: false, region: 'auto', shader: 'standard', lisse: false, scan: false, six: false, vibre: false, diag: false, taille: 100, opacite: 75, disp: {}, clavier: {} };
 function lireReglages() {
   try {
     const lu = JSON.parse(localStorage.getItem('pt-emu-reglages') || '{}');
@@ -37,7 +38,7 @@ function appliquerReglagesVisuels() {
 }
 function brancherReglages() {
   const lien = [
-    ['#r-region', 'region', 'value'], ['#r-shader', 'shader', 'value'],
+    ['#r-region', 'region', 'value'], ['#r-shader', 'shader', 'value'], ['#r-coeur-md', 'coeurMD', 'value'],
     ['#r-lisse', 'lisse', 'checked'], ['#r-scan', 'scan', 'checked'],
     ['#r-six', 'six', 'checked'], ['#r-vibre', 'vibre', 'checked'], ['#r-diag', 'diag', 'checked'],
     ['#r-taille', 'taille', 'value'], ['#r-opacite', 'opacite', 'value'],
@@ -116,6 +117,8 @@ function espace(nom) { // dossier des sauvegardes de ce jeu
   return nomPropre(nom).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'jeu';
 }
 
+// ROM de cartouche reconnues (Mega Drive et les autres consoles de retro/retro.js)
+const EXT_ROM = /\.(bin|gen|md|smd|gb|gbc|cgb|sms|gg|32x|pce|sgx|sfc|smc|swc|fig)$/i;
 // .zip : on prend la première ROM du fichier (stockée ou « deflate »)
 async function dezipper(octets) {
   const v = new DataView(octets.buffer, octets.byteOffset, octets.byteLength);
@@ -136,7 +139,7 @@ async function dezipper(octets) {
     const local = v.getUint32(p + 42, true);
     const nom = dec.decode(octets.subarray(p + 46, p + 46 + lnom));
     p += 46 + lnom + lext + lcom;
-    if (!/\.(bin|gen|md|smd)$/i.test(nom)) continue;
+    if (!EXT_ROM.test(nom)) continue;
     const debut = local + 30 + v.getUint16(local + 26, true) + v.getUint16(local + 28, true);
     const brut = octets.subarray(debut, debut + csize);
     if (methode === 0) return { octets: brut.slice(), nom: nom.split('/').pop() };
@@ -148,7 +151,7 @@ async function dezipper(octets) {
     }
     throw new Error('Compression .zip non gérée : décompresse la ROM d\'abord.');
   }
-  throw new Error('Aucune ROM Mega Drive (.bin, .gen, .md, .smd) dans ce .zip.');
+  throw new Error('Aucune ROM de cartouche dans ce .zip.');
 }
 
 async function preparerRom(octets, nom) {
@@ -156,7 +159,7 @@ async function preparerRom(octets, nom) {
     ({ octets, nom } = await dezipper(octets));
   }
   if (octets.length < 0x200) throw new Error('Ce fichier est trop petit pour être une ROM.');
-  if (octets.length > 10 * 1048576) throw new Error('Fichier trop gros pour une cartouche Mega Drive.');
+  if (octets.length > 12 * 1048576) throw new Error('Fichier trop gros pour une cartouche.');
   return { octets, nom };
 }
 
@@ -529,6 +532,40 @@ function crc32(u8) {
   for (let i = 0; i < u8.length; i++) c = TABLE_CRC[(c ^ u8[i]) & 0xFF] ^ (c >>> 8);
   return (~c >>> 0).toString(16).toUpperCase().padStart(8, '0');
 }
+// Consoles du site que l'émulateur sait lancer -> extension de la ROM
+function extDe(plateforme) {
+  const p = (plateforme || '').toLowerCase();
+  if (/mega ?drive|genesis/.test(p)) return '.bin';
+  if (/master ?system/.test(p)) return '.sms';
+  if (/game ?gear/.test(p)) return '.gg';
+  if (/game ?boy ?color/.test(p)) return '.gbc';
+  if (/game ?boy/.test(p)) return '.gb';
+  if (/pc ?engine|turbografx/.test(p)) return '.pce';
+  if (/super ?nintendo|super ?famicom|snes/.test(p)) return '.sfc';
+  if (/32x/.test(p)) return '.32x';
+  return '';
+}
+function nomSortie(p) {
+  const ext = extDe(p.plateforme);
+  const nom = p.nom_sortie || p.id + ext;
+  return ext && ext !== '.bin' && !nom.toLowerCase().endsWith(ext) ? nom.replace(/\.[^.]*$/, '') + ext : nom;
+}
+function appliquerIPS(src, patch) {
+  if (String.fromCharCode(...patch.subarray(0, 5)) !== 'PATCH') throw new Error('Patch invalide.');
+  let dst = src.slice(), o = 5;
+  const agrandir = (n) => { if (n > dst.length) { const d = new Uint8Array(n); d.set(dst); dst = d; } };
+  while (o + 3 <= patch.length) {
+    const adr = (patch[o] << 16) | (patch[o + 1] << 8) | patch[o + 2]; o += 3;
+    if (adr === 0x454F46) { // « EOF », éventuellement suivi de la taille finale
+      if (o + 3 <= patch.length) dst = dst.slice(0, (patch[o] << 16) | (patch[o + 1] << 8) | patch[o + 2]);
+      break;
+    }
+    const n = (patch[o] << 8) | patch[o + 1]; o += 2;
+    if (n) { agrandir(adr + n); dst.set(patch.subarray(o, o + n), adr); o += n; }
+    else { const r = (patch[o] << 8) | patch[o + 1], v = patch[o + 2]; o += 3; agrandir(adr + r); dst.fill(v, adr, adr + r); }
+  }
+  return dst;
+}
 function appliquerBPS(src, patch) {
   if (patch[0] !== 0x42 || patch[1] !== 0x50 || patch[2] !== 0x53 || patch[3] !== 0x31) throw new Error('Patch invalide.');
   let o = 4;
@@ -570,8 +607,8 @@ async function chargerCatalogue() {
     const r = await fetch('../data/projets.json', { cache: 'no-cache' });
     if (!r.ok) throw new Error();
     const d = await r.json();
-    catalogue = (d.projets || []).filter((p) => p.patch && p.patch.format === 'bps'
-      && /mega ?drive|genesis/i.test(p.plateforme || '') && p.patch.crc_source);
+    catalogue = (d.projets || []).filter((p) => p.patch && ['bps', 'ips'].includes(p.patch.format)
+      && extDe(p.plateforme) && p.patch.crc_source);
   } catch {
     catalogue = []; // hors ligne et jamais chargé : on joue sans proposer de traduction
   }
@@ -666,15 +703,16 @@ async function versionParEmpreinte(octets) {
 async function patcher(p, source) {
   const r = await fetch('../' + p.patch.fichier + (p.revision ? '?r=' + p.revision : ''), { cache: 'no-cache' });
   if (!r.ok) throw new Error('patch introuvable sur le site (connexion internet ?)');
-  const out = appliquerBPS(source, new Uint8Array(await r.arrayBuffer()));
-  if (crc32(out) !== p.patch.crc_sortie) throw new Error('la vérification après le patch a échoué');
+  const brut = new Uint8Array(await r.arrayBuffer());
+  const out = p.patch.format === 'ips' ? appliquerIPS(source, brut) : appliquerBPS(source, brut);
+  if (p.patch.crc_sortie && crc32(out) !== p.patch.crc_sortie) throw new Error('la vérification après le patch a échoué');
   return out;
 }
 async function jouerTraduction(p, source) {
   try {
     message('Téléchargement de la traduction « ' + p.titre + ' »…');
     const fr = await patcher(p, source);
-    await lancer(fr, p.nom_sortie || p.id + '.bin', p.titre + ' (FR)', { pid: p.id, rev: p.revision || 0, origine: source, version: p.version || '' });
+    await lancer(fr, nomSortie(p), p.titre + ' (FR)', { pid: p.id, rev: p.revision || 0, origine: source, version: p.version || '' });
   } catch (e) {
     message('Impossible d\'appliquer la traduction : ' + e.message, 'erreur');
   }
@@ -733,7 +771,7 @@ async function reprendre(derniere) {
         const origine = new Uint8Array(await f.arrayBuffer());
         message('Nouvelle version de la traduction : mise à jour…');
         const fr = await patcher(p, origine);
-        await lancer(fr, p.nom_sortie || derniere.nom, p.titre + ' (FR)', { pid: p.id, rev: p.revision || 0, origine, version: p.version || '' });
+        await lancer(fr, nomSortie(p), p.titre + ' (FR)', { pid: p.id, rev: p.revision || 0, origine, version: p.version || '' });
         bulle('Traduction mise à jour ✔');
         return;
       } catch { /* pas possible maintenant : on joue l'ancienne version */ }
@@ -770,6 +808,9 @@ async function lancer(octets, nom, titre, trad, estDisque = false) {
   $('#jeu').hidden = false;
   document.title = (titre || nomPropre(nom)) + ' – Émulateur Player Time';
   pleinEcran(true);
+  const cons = estDisque ? null : (consoleDe(nom, octets) || (R.coeurMD === 'picodrive' ? 'md' : null));
+  if (cons) return lancerRetro(cons, octets, nom, titre);
+  montrerManette('md-blastem');
   try {
     const wasmUrl = await chargerCoeur();
     partie = await new BlastemSDK()
@@ -797,6 +838,71 @@ async function lancer(octets, nom, titre, trad, estDisque = false) {
     $('#accueil').hidden = false;
     message('Impossible de lancer le jeu : ' + e.message, 'erreur');
   }
+}
+
+// Les autres consoles (et la Mega Drive avec PicoDrive) : retro/retro.js
+async function lancerRetro(cons, octets, nom, titre) {
+  montrerManette(CONSOLES[cons].manette);
+  const info = CONSOLES[cons];
+  try {
+    // Game Boy Camera : la caméra du téléphone, seulement si le joueur dit oui
+    const estCamera = (cons === 'gb' || cons === 'gbc') && octets[0x147] === 0xFC;
+    let camera = null;
+    if (estCamera) camera = await demanderCamera();
+    message('');
+    const p = new PartieRetro();
+    $('#ecran').replaceChildren(Object.assign(document.createElement('p'), { className: 'chargement-coeur', textContent: 'Chargement du cœur ' + COEURS[info.coeur].nom + '…' }));
+    await p.demarrer({
+      console: cons, octets, nom, ecran: $('#ecran'), espace: espace(nom), reglages: R,
+      camera: !!camera,
+      progres: (r, t) => { const e = $('#ecran .chargement-coeur'); if (e) e.textContent = `Chargement du cœur ${COEURS[info.coeur].nom}… ${(r / 1048576).toFixed(1)}${t ? ' / ' + (t / 1048576).toFixed(1) : ''} Mo`; },
+    });
+    p.camera = camera;
+    partie = p;
+    $('#ecran canvas').tabIndex = 0;
+    document.body.classList.toggle('jeu-camera', !!camera);
+    garderEcranAllume();
+    bulle((titre || nomPropre(nom)) + ' · ' + info.nom);
+  } catch (e) {
+    console.error(e);
+    $('#jeu').hidden = true;
+    $('#accueil').hidden = false;
+    message('Impossible de lancer le jeu : ' + e.message, 'erreur');
+  }
+}
+
+// Manette tactile : les boutons et leurs noms suivent la console
+function montrerManette(type) {
+  const et = ETIQUETTES[type] || null;
+  document.body.dataset.manette = type;
+  for (const b of document.querySelectorAll('#manette [data-k]')) {
+    b.dataset.nom ??= b.textContent;
+    b.textContent = et?.[b.dataset.k] || b.dataset.nom;
+    b.classList.toggle('cache', !!et?.cacher?.includes(b.dataset.k));
+  }
+  // Super Nintendo : 6 boutons et Select toujours là ; Game Boy / PC Engine : Select toujours là
+  document.body.classList.toggle('six-force', type === 'snes');
+  document.body.classList.toggle('mode-force', ['gb', 'pce', 'snes'].includes(type));
+}
+
+// Caméra du téléphone pour la Game Boy Camera : on demande d'abord (une fois, réponse gardée)
+function demanderCamera() {
+  return new Promise((ok) => {
+    if (!navigator.mediaDevices?.getUserMedia) { bulle('Pas de caméra disponible ici : l\'objectif sera « couvert ».'); ok(null); return; }
+    const d = $('#dialogue-camera');
+    const ouvrir = async (face) => {
+      d.close();
+      R.camOk = true; R.camFace = face; ecrireReglages();
+      const c = new Camera();
+      try { await c.ouvrir(face); ok(c); }
+      catch (e) { bulle('Caméra refusée ou absente : l\'objectif sera « couvert ».'); ok(null); }
+    };
+    if (R.camOk) { ouvrir(R.camFace); return; }
+    $('#cam-avant').onclick = () => ouvrir('user');
+    $('#cam-arriere').onclick = () => ouvrir('environment');
+    $('#cam-non').onclick = () => { d.close(); ok(null); };
+    d.showModal();
+  });
 }
 
 let patchDemande = null; // emulateur/?patch=ristar : le joueur vient de la page d'une traduction
@@ -1070,6 +1176,7 @@ const enfonce = new Set();
 
 function envoyerTouche(id, bas) {
   Diag.touche(id, bas);
+  if (partie?.estRetro) { partie.toucher(id, bas); return; }
   const c = TOUCHES[id];
   const canvas = $('#ecran canvas');
   if (!c || !canvas) return;
@@ -1357,12 +1464,23 @@ async function action(nom) {
         fermerMenu(); bulle('État sauvé (emplacement ' + (slot + 1) + ')');
         break;
       case 'charger':
-        if (partie.states.load(slot)) { fermerMenu(); bulle('État chargé (emplacement ' + (slot + 1) + ')'); }
+        if (await partie.states.load(slot)) { fermerMenu(); bulle('État chargé (emplacement ' + (slot + 1) + ')'); }
         else $('#menu-info').textContent = 'Rien dans cet emplacement.';
         break;
       case 'reset': fermerMenu(); await partie.restart(); bulle('Reset'); break;
       case 'plein': fermerMenu(); pleinEcran(!document.fullscreenElement); break;
       case 'placer': ouvrirPlacement(); $('#menu').close(); break;
+      case 'camera':
+        if (partie?.camera) {
+          const face = partie.camera.face === 'user' ? 'environment' : 'user';
+          await partie.camera.ouvrir(face);
+          R.camFace = face; ecrireReglages();
+          fermerMenu(); bulle(face === 'user' ? 'Caméra avant (selfie)' : 'Caméra arrière');
+        }
+        break;
+      case 'photos':
+        await exporterPhotosGB();
+        break;
       case 'test':
         R.diag = !R.diag; ecrireReglages(); appliquerReglagesVisuels();
         $('#r-diag').checked = R.diag;
@@ -1377,6 +1495,20 @@ async function action(nom) {
   } catch (e) {
     $('#menu-info').textContent = e.message;
   }
+}
+
+// Game Boy Camera : la sauvegarde de la cartouche (photos comprises) téléchargée en .sav,
+// à ouvrir dans l'émulateur PC ou un outil d'export de photos
+async function exporterPhotosGB() {
+  await partie?.flushSaves?.();
+  const o = partie?.sramActuelle?.();
+  if (!o) { $('#menu-info').textContent = 'Pas de sauvegarde dans ce jeu.'; return; }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([o], { type: 'application/octet-stream' }));
+  a.download = (romCourante ? nomPropre(romCourante.nom) : 'game-boy-camera') + '.sav';
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  fermerMenu(); bulle('Sauvegarde et photos téléchargées (.sav)');
 }
 
 // ------------------------------------------------------------------ confort téléphone
@@ -1460,7 +1592,16 @@ async function demarrer() {
     navigator.serviceWorker.register('sw.js').then((r) => r.update()).catch(() => {});
   }
   // On prépare le cœur tout de suite : le jeu démarrera sans attente.
-  chargerCoeur().catch(() => {});
+  if (R.coeurMD === 'picodrive') {
+    prechargerCoeur('picodrive', (r, t) => {
+      $('#coeur-barre').style.width = (t ? Math.min(100, (r / t) * 100) : 50) + '%';
+      $('#coeur-texte').textContent = `Téléchargement du cœur PicoDrive… ${(r / 1048576).toFixed(1)}${t ? ' / ' + (t / 1048576).toFixed(1) : ''} Mo`;
+    }).then(() => {
+      $('#coeur').classList.add('pret');
+      $('#coeur-texte').textContent = 'Cœur PicoDrive prêt ✔ (les autres consoles se chargent à la demande)';
+    }).catch((e) => { $('#coeur-texte').textContent = e.message; });
+  }
+  else chargerCoeur().catch(() => {});
 
   $('#fichier').addEventListener('change', (e) => {
     const f = [...e.target.files];
@@ -1483,6 +1624,18 @@ async function demarrer() {
   $('#menu').addEventListener('close', () => { if (!document.body.classList.contains('placement')) partie?.resume(OWNER); });
   $('#menu').addEventListener('click', (e) => { if (e.target === $('#menu')) fermerMenu(); });
 
+  // Clavier pour les cœurs libretro : la touche choisie dans les réglages -> la commande
+  const commandeDe = (code) => ORDRE_CLAVIER.find((id) => toucheDe(id) === code);
+  for (const t of ['keydown', 'keyup']) {
+    addEventListener(t, (e) => {
+      if (!partie?.estRetro || $('#menu').open || commandeEnAttente) return;
+      const id = commandeDe(e.code);
+      if (!id) return;
+      e.preventDefault();
+      if (e.repeat) return;
+      envoyerTouche(id, t === 'keydown');
+    });
+  }
   // Touche Échap / bouton retour de la manette : menu (au clavier BlastEm garde ses touches)
   addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && partie && !$('#menu').open) { e.preventDefault(); e.stopImmediatePropagation(); ouvrirMenu(); }

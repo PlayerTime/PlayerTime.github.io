@@ -311,3 +311,25 @@ body.placement #barre-jeu, body.placement #diag { display: none; }
 #kit-psta .message { margin: 0; }
 .carte-kit { grid-template-columns: 1fr; }
 .fermer-kit { float: right; font: inherit; background: none; border: 0; color: var(--cadre); cursor: pointer; padding: 0 4px; }
+
+/* ---- 2.0 : les autres consoles (retro/retro.js) ---- */
+#manette .cache { display: none !important; }
+body.six-force .rang-xyz { display: flex !important; }
+body.mode-force #b-mode { display: inline-block !important; }
+.ecran-retro { display: block; outline: none; image-rendering: pixelated; }
+#ecran.scan-retro::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(to bottom, transparent 0 2px, rgba(0,0,0,.28) 2px 3px);
+}
+.chargement-coeur { color: #ccc; text-align: center; padding: 1em; }
+body:not(.jeu-camera) .seulement-camera { display: none; }
+dialog#dialogue-camera {
+  width: min(92vw, 420px);
+  background: linear-gradient(180deg, var(--fenetre-haut), var(--fenetre-bas));
+  color: inherit; border: 2px solid var(--cadre); border-radius: 14px; padding: 1.2em;
+}
+dialog#dialogue-camera::backdrop { background: #000b; }
+dialog#dialogue-camera .grille { display: grid; gap: .5em; margin: .8em 0; }
+/* Manette Game Boy, PC Engine, Master System : 2 boutons ; on les écarte un peu */
+body[data-manette="gb"] .rang-abc, body[data-manette="pce"] .rang-abc,
+body[data-manette="sms"] .rang-abc, body[data-manette="gg"] .rang-abc { gap: calc(18px * var(--t)); }

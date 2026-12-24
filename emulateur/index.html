@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
-<title>Émulateur Mega Drive (BlastEm) – Player Time</title>
-<meta name="description" content="Émulateur Mega Drive / Genesis en ligne basé sur BlastEm, jouable sur téléphone avec manette tactile. Fonctionne hors ligne, sauvegardes conservées.">
+<title>Émulateur rétro Player Time – Mega Drive, Game Boy, Super Nintendo…</title>
+<meta name="description" content="Émulateur rétro en ligne jouable sur téléphone avec manette tactile : Mega Drive, Mega CD, 32X, Master System, Game Gear, Game Boy (avec la Game Boy Camera), PC Engine, Super Nintendo. Fonctionne hors ligne, sauvegardes conservées.">
 <meta name="theme-color" content="#0d1233">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -21,8 +21,8 @@
 <!-- ============ ACCUEIL ============ -->
 <section id="accueil" class="vue">
   <div class="fenetre">
-    <h1>Émulateur Mega Drive</h1>
-    <p class="sous-titre">Cœur <strong>BlastEm 1.0</strong> · pensé pour le téléphone</p>
+    <h1>Émulateur Player Time</h1>
+    <p class="sous-titre">Mega Drive · Mega CD · 32X · Master System · Game Gear · Game Boy · PC Engine · Super Nintendo<br>pensé pour le téléphone</p>
 
     <nav class="onglets" role="tablist">
       <button type="button" role="tab" class="onglet actif" data-onglet="jouer">🎮 Jouer</button>
@@ -100,9 +100,11 @@
     <div class="bloc">
       <label class="bouton" id="btn-rom">
         Choisir une ROM…
-        <input type="file" id="fichier" multiple accept=".bin,.gen,.md,.smd,.zip,.cue,.iso,.chd,application/octet-stream,application/zip">
+        <input type="file" id="fichier" multiple accept=".bin,.gen,.md,.smd,.zip,.cue,.iso,.chd,.32x,.sms,.gg,.gb,.gbc,.pce,.sfc,.smc,application/octet-stream,application/zip">
       </label>
-      <p class="aide">Mega Drive : .bin, .gen, .md, .smd ou .zip.<br>
+      <p class="aide">Mega Drive : .bin, .gen, .md, .smd · 32X : .32x · Master System : .sms · Game Gear : .gg<br>
+      Game Boy : .gb, .gbc (la Game Boy Camera utilise la caméra du téléphone) · PC Engine : .pce · Super Nintendo : .sfc, .smc<br>
+      Toutes ces ROM marchent aussi dans un .zip.<br>
       Mega CD : le .cue avec tous ses .bin (choisis-les ensemble), un .chd, un .iso, ou un .zip qui les contient.<br>
       Tes fichiers restent sur ton appareil, rien n'est envoyé.<br>
       Si une traduction française Player Time existe pour ce jeu, l'émulateur la propose tout seul.</p>
@@ -110,6 +112,12 @@
 
     <details class="bloc reglages" id="reglages">
       <summary>Réglages</summary>
+      <label>Cœur Mega Drive
+        <select id="r-coeur-md">
+          <option value="picodrive">PicoDrive (léger, conseillé sur téléphone)</option>
+          <option value="blastem">BlastEm (plus précis, plus lourd)</option>
+        </select>
+      </label>
       <label>Région
         <select id="r-region">
           <option value="auto">Automatique</option>
@@ -167,7 +175,7 @@
     <p class="pied">
       <a href="../">← Retour au site Player Time</a><br>
       <span class="version-appli"></span><br>
-      BlastEm © Michael Pavone (GPL v3) · <a href="licences.html">Licences et code source</a>
+      Cœurs : BlastEm (GPL v3), PicoDrive, Gambatte (GPL v2), Beetle PCE Fast (GPL v2), Snes9x · <a href="licences.html">Licences et code source</a>
     </p>
   </div>
 </section>
@@ -225,6 +233,8 @@
       <button type="button" class="bouton" data-action="changer">🎮 Changer de jeu</button>
       <button type="button" class="bouton" data-action="test">🔧 Test des touches</button>
       <button type="button" class="bouton" data-action="placer">✥ Placer les touches</button>
+      <button type="button" class="bouton seulement-camera" data-action="camera">📷 Changer de caméra</button>
+      <button type="button" class="bouton seulement-camera" data-action="photos">🖼 Télécharger mes photos</button>
     </div>
     <label class="emplacement">Emplacement
       <select id="slot">
@@ -233,6 +243,18 @@
     </label>
     <p id="menu-info" class="aide"></p>
     <p class="aide version-appli"></p>
+  </dialog>
+
+  <dialog id="dialogue-camera">
+    <h2>📷 Game Boy Camera</h2>
+    <p>Ce jeu veut utiliser la caméra de ton téléphone pour prendre des photos, comme la vraie caméra de la Game Boy.
+    Les images restent sur ton appareil : rien n'est envoyé.</p>
+    <div class="grille">
+      <button type="button" class="bouton bouton-or" id="cam-avant">🤳 Caméra avant (selfie)</button>
+      <button type="button" class="bouton bouton-or" id="cam-arriere">📷 Caméra arrière</button>
+    </div>
+    <button type="button" class="bouton petit" id="cam-non">Non merci (objectif « couvert »)</button>
+    <p class="aide">Ton navigateur va aussi demander la permission. Tu pourras changer de caméra dans le menu ☰.</p>
   </dialog>
 
   <p id="bulle" class="bulle" hidden></p>
@@ -244,6 +266,6 @@
   </div>
 </section>
 
-<script type="module" src="emu.js?v=1.6"></script>
+<script type="module" src="emu.js?v=2.0"></script>
 </body>
 </html>

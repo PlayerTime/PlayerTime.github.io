@@ -2109,24 +2109,34 @@
    "annee": "1993",
    "page": "https://traf.romhack.org/?p=patchs&pid=1248",
    "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1248",
-   "archive": "non lu (CD)",
-   "fichiers": [],
-   "roms": [
+   "archive": "zip",
+   "fichiers": [
     {
-     "nom": "Robo Aleste (USA)",
-     "crc": "82C1A032",
-     "taille": 14932848
+     "nom": "RoboAlesteFr.bps",
+     "chemin": "RoboAlesteFr.bps",
+     "format": "bps",
+     "crc_source": "31D53199",
+     "taille_source": 554573376,
+     "crc_cible": "C70ACAD2",
+     "variante": "RoboAlesteFr"
     }
    ],
-   "sur": false,
+   "roms": [
+    {
+     "nom": "RoboAleste (image du CD en un seul fichier)",
+     "crc": "31D53199",
+     "taille": 554573376,
+     "image": true
+    }
+   ],
+   "sur": true,
    "regions": [
     "USA"
    ],
    "notes": "Pour utiliser cette traduction, il faut utiliser un PATCHEUR supportant le format .bps (BEAT par exemple)\n\nCe patch est à utiliser avec la dump REDUMP (format CloneCD) Robot Aleste (US).img\n\nAttention à ne pas modifier les noms des fichiers (cue,img...) ou le jeu ne bootera pas.",
    "cd": true,
-   "mode": "page",
-   "utilisable": true,
-   "raison": "patcher à lancer soi-même : bouton vers la fiche TRAF"
+   "mode": "patch",
+   "utilisable": true
   },
   {
    "id": "traf-1853",
@@ -6049,24 +6059,27 @@
    "page": "https://traf.romhack.org/?p=patchs&pid=1924",
    "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1924",
    "archive": "rar",
-   "fichiers": [],
-   "roms": [
+   "fichiers": [
     {
-     "nom": "Road Rash (Japan)",
-     "crc": "256A21D2",
-     "taille": 1048576
-    },
+     "nom": "Road Rash (FR)/Road Rash (FR).bps",
+     "chemin": "Road Rash (FR)/Road Rash (FR).bps",
+     "format": "bps",
+     "crc_source": "DEA53D19",
+     "taille_source": 786432,
+     "crc_cible": "0057C0C6"
+    }
+   ],
+   "roms": [
     {
      "nom": "Road Rash (USA, Europe)",
      "crc": "DEA53D19",
      "taille": 786432
     }
    ],
-   "sur": false,
+   "sur": true,
    "regions": [],
    "notes": "Bien lire le LisezMoi.",
-   "utilisable": false,
-   "raison": "archive .rar"
+   "utilisable": true
   },
   {
    "id": "traf-199",
@@ -7476,29 +7489,27 @@
    "page": "https://traf.romhack.org/?p=patchs&pid=1925",
    "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1925",
    "archive": "rar",
-   "fichiers": [],
+   "fichiers": [
+    {
+     "nom": "The Immortal (FR)/The Immortal (FR).bps",
+     "chemin": "The Immortal (FR)/The Immortal (FR).bps",
+     "format": "bps",
+     "crc_source": "F653C508",
+     "taille_source": 1048576,
+     "crc_cible": "0550AAE8"
+    }
+   ],
    "roms": [
     {
      "nom": "Immortal, The (USA, Europe)",
      "crc": "F653C508",
      "taille": 1048576
-    },
-    {
-     "nom": "Immortal, The (World) (Evercade)",
-     "crc": "28A0611B",
-     "taille": 1048576
-    },
-    {
-     "nom": "Immortal, The (World) (QUByte Classics)",
-     "crc": "EF19494B",
-     "taille": 1048576
     }
    ],
-   "sur": false,
+   "sur": true,
    "regions": [],
    "notes": "Bien lire le LisezMoi.",
-   "utilisable": false,
-   "raison": "archive .rar"
+   "utilisable": true
   },
   {
    "id": "traf-228",
@@ -15128,5 +15139,5 @@
    "utilisable": true
   }
  ],
- "date": "23/12/2026"
+ "date": "24/12/2026"
 }
