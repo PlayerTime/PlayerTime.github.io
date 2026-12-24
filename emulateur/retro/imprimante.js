@@ -5,7 +5,7 @@
 // Les trois papiers thermiques vendus par Nintendo (paquet de 3 rouleaux : un blanc, un jaune, un bleu).
 // Teintes relevées sur des scans de vrais tickets par Raphaël Boichot (GameboyPrinterPaperSimulation) :
 // blanc pur, jaune très pâle 247,250,220 et bleu pâle tirant sur le vert d'eau 220,250,242.
-// Rouleau de 38 mm de large, image imprimée de 22 mm (160 pixels) au milieu.
+// Rouleau de 38 mm de large, image imprimée de 27,1 mm (160 pixels) au milieu (mesures de Raphaël Boichot sur de vrais tickets).
 export const PAPIERS = {
   blanc: { nom: 'Blanc', fond: '#ffffff' },
   jaune: { nom: 'Jaune', fond: '#f7fadc' },
@@ -20,8 +20,8 @@ function rvb(hex) { const n = parseInt(hex.slice(1), 16); return [n >> 16, (n >>
 // Dessine le ticket : papier aux bords dentelés en haut et en bas, marges blanches, image agrandie.
 export function dessinerTicket(px, lignes, papier = 'blanc', echelle = 3) {
   const fond = rvb((PAPIERS[papier] || PAPIERS.blanc).fond);
-  // 38 mm de papier pour 22 mm d'image : 160 px d'image -> 276 px de papier, 58 px de chaque côté
-  const marge = 58, margeH = 10, dent = 4, ombre = 3;
+  // 38 mm de papier pour 27,1 mm d'image : 160 px d'image -> 224 px de papier, 32 px de chaque côté
+  const marge = 32, margeH = 8, dent = 4, ombre = 3;
   const L = (160 + marge * 2) * echelle, Hpapier = (lignes + margeH * 2) * echelle;
   const D = dent * echelle;
   const toile = document.createElement('canvas');

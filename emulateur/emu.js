@@ -12,12 +12,12 @@ import { dessinerTicket, bruitImprimante, PAPIERS } from './retro/imprimante.js'
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '2.3.3';
+export const VERSION_APPLI = '2.3.4';
 const DATE_APPLI = '24/12/2026';
 const OWNER = 'menu';
 
 // ------------------------------------------------------------------ réglages
-const DEFAUTS = { v: 2, coeurMD: 'picodrive', camFace: 'user', camOk: false, region: 'auto', shader: 'standard', lisse: false, scan: false, six: false, vibre: false, diag: false, taille: 100, opacite: 75, disp: {}, clavier: {}, papier: 'blanc', animPapier: true };
+const DEFAUTS = { v: 2, coeurMD: 'picodrive', camFace: 'user', camOk: false, region: 'auto', shader: 'standard', lisse: false, scan: false, six: false, vibre: false, diag: false, taille: 100, opacite: 75, disp: {}, clavier: {}, papier: 'blanc' };
 function lireReglages() {
   try {
     const lu = JSON.parse(localStorage.getItem('pt-emu-reglages') || '{}');
@@ -1618,6 +1618,7 @@ async function action(nom) {
       case 'changer':
         globalThis.ptForcerSauvegarde = true;
         await partie.flushSaves?.();
+        partie.camera?.fermer();
         location.href = location.pathname; // retour à l'accueil (page neuve)
         break;
     }
@@ -1662,14 +1663,14 @@ async function photosGB() {
 // Bouton de l'écran de jeu : enregistre sur le téléphone les photos pas encore enregistrées
 // ------------------------------------------------------------------ imprimante Game Boy
 // Le jeu imprime (Game Boy Camera, Pokémon, Zelda DX…) : le ticket sort de l'imprimante à l'écran,
-// sur le papier choisi, avec l'animation et le bruit (au choix), puis on l'enregistre ou on le partage.
+// sur le papier choisi, avec l'animation et le bruit, puis on l'enregistre ou on le partage.
 let ticket = null, arretBruit = null, numTicket = 0;
 function recevoirTicket(px, lignes) {
   ticket = { px, lignes, n: ++numTicket };
   if (!PAPIERS[R.papier]) R.papier = 'blanc';
   const d = $('#dialogue-imprimante');
   if (!d.open) { partie?.pause('imprimante'); d.showModal(); }
-  montrerTicket(R.animPapier);
+  montrerTicket(true); // le papier sort toujours avec son bruit, comme la vraie imprimante
 }
 function montrerTicket(anime) {
   if (!ticket) return;
@@ -1679,7 +1680,6 @@ function montrerTicket(anime) {
   zone.replaceChildren(toile);
   arretBruit?.(); arretBruit = null;
   for (const b of document.querySelectorAll('#ticket-couleurs button')) b.classList.toggle('choisi', b.dataset.papier === R.papier);
-  $('#ticket-anim').checked = !!R.animPapier;
   if (anime && toile.animate) {
     const duree = Math.min(6, Math.max(1.4, ticket.lignes / 36));
     toile.animate([{ transform: 'translateY(-100%)' }, { transform: 'translateY(0)' }],
@@ -1700,7 +1700,6 @@ function brancherImprimante() {
     b.onclick = () => { R.papier = k; ecrireReglages(); montrerTicket(false); };
     return b;
   }));
-  $('#ticket-anim').onchange = (e) => { R.animPapier = e.target.checked; ecrireReglages(); };
   $('#ticket-enregistrer').onclick = () => {
     $('#ticket-papier canvas')?.toBlob((blob) => {
       const a = document.createElement('a');
@@ -1833,7 +1832,10 @@ function mettreEnFond() {
   if (!partie) return;
   partie.pause(FOND); // sans effet si le menu tient déjà la pause
   partie.flushSaves?.();
+  partie.camera?.fermer(); // on quitte le jeu : la caméra s'éteint (rallumée au retour)
 }
+// Page quittée (accueil, onglet fermé) : la caméra s'éteint tout de suite.
+addEventListener('pagehide', () => partie?.camera?.fermer());
 function revenir() {
   if (!partie || document.hidden) return;
   partie.resume(FOND); // sans effet si c'est le menu qui tient la pause
