@@ -12,7 +12,7 @@ import { dessinerTicket, bruitImprimante, PAPIERS } from './retro/imprimante.js'
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '2.3.1';
+export const VERSION_APPLI = '2.3.2';
 const DATE_APPLI = '24/12/2026';
 const OWNER = 'menu';
 
@@ -1814,7 +1814,8 @@ function pleinEcran(oui) {
   try {
     if (oui && !document.fullscreenElement) {
       const p = document.documentElement.requestFullscreen?.({ navigationUI: 'hide' });
-      p?.then(() => screen.orientation?.lock?.('landscape').catch(() => {})).catch(() => {});
+      // pas de verrou de sens : l'affichage suit le téléphone, debout comme couché
+      p?.then(() => { try { screen.orientation?.unlock?.(); } catch { /* */ } }).catch(() => {});
     } else if (!oui && document.fullscreenElement) {
       document.exitFullscreen?.();
     }
