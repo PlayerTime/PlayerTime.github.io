@@ -12,7 +12,7 @@ import { dessinerTicket, bruitImprimante, PAPIERS } from './retro/imprimante.js'
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '2.3.2';
+export const VERSION_APPLI = '2.3.3';
 const DATE_APPLI = '24/12/2026';
 const OWNER = 'menu';
 

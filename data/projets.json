@@ -491,7 +491,7 @@
    "sous_titre": "Mega Drive, Master System, Game Gear, Game Boy, PC Engine, Super Nintendo… sur téléphone, sans rien installer",
    "plateforme": "Navigateur (Android, iPhone, PC)",
    "statut": "Version de test",
-   "version": "2.3.2",
+   "version": "2.3.3",
    "date_version": "24/12/2026",
    "resume": "Un émulateur rétro qui tourne directement dans le navigateur du téléphone, avec manette tactile : Mega Drive, 32X, Master System, Game Gear, Game Boy (et Game Boy Camera avec l'appareil photo du téléphone), PC Engine et Super Nintendo. Il reconnaît tout seul les jeux traduits et lance la version française, et on peut jouer à deux en ligne avec un simple code.",
    "format": "lien",
@@ -670,7 +670,7 @@
     "format": "lien",
     "lien": "emulateur/"
    },
-   "revision": 6,
+   "revision": 7,
    "date_maj": "24/12/2026"
   },
   {

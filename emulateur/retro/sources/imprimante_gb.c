@@ -137,10 +137,15 @@ unsigned char imprimante_octet(unsigned char o)
    case DONNEES: paquet[recus++] = o; somme += o; if (recus >= longueur) etape = SOMME1; break;
    case SOMME1: somme_recue = o; etape = SOMME2; break;
    case SOMME2: somme_recue |= o << 8; etape = VIVANT; break;
-   case VIVANT: r = 0x81; etape = ETAT;
-                if ((somme & 0xFFFF) == somme_recue) traiter_paquet(); else etat |= 0x01;
+   case VIVANT: r = 0x81; etape = ETAT;   /* 0x81 : « je suis là » */
                 break;
-   case ETAT:   r = etat; etape = MAGIE1; etat &= ~0x01; break;
+   case ETAT:   /* l'imprimante répond son état d'AVANT la commande (une impression répond 0x08 :
+                 * données en attente), puis la traite : sinon la Game Boy Camera recommence
+                 * l'impression sans fin (corrigé en 0.85, comme SameBoy) */
+                if ((somme & 0xFFFF) != somme_recue) { etat |= 0x01; r = etat; }
+                else { etat &= ~0x01; r = (cmd == 0x01) ? 0x00 : etat; traiter_paquet(); }
+                etape = MAGIE1;
+                break;
    }
    return r;
 }
