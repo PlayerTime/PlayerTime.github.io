@@ -175,13 +175,41 @@ async function dateDe(d, nom) {
 
 // ------------------------------------------------------------------ caméra du téléphone (Game Boy Camera)
 export class Camera {
-  constructor() { this.flux = null; this.video = null; this.face = 'user'; this.toile = null; }
+  constructor() {
+    this.flux = null; this.video = null; this.face = 'user'; this.toile = null; this.veut = false;
+    this.choix = null;      // objectif choisi : { id, face, zoom, nom } (null = avant ou arrière par défaut)
+    this.zooms = {};        // zoom possible de chaque objectif déjà ouvert (grand-angle, ×2…)
+    this.idOuvert = null;
+  }
+  // le jeu ne prend des photos que dans le viseur : la caméra n'est allumée que pendant ce temps
+  // (le cœur la demande à la 1re prise de vue et la rend 2 s après la dernière), pour la batterie
+  vouloir(oui) {
+    this.veut = oui;
+    if (!oui) { this.fermer(); return; }
+    if (this.flux || this.ouverture) return;
+    this.ouverture = this.ouvrir(this.face).catch((e) => console.warn('caméra', e)).finally(() => {
+      this.ouverture = null;
+      if (!this.veut) this.fermer();
+    });
+  }
   async ouvrir(face = this.face) {
     this.fermer();
     this.face = face;
-    this.flux = await navigator.mediaDevices.getUserMedia({
-      audio: false, video: { facingMode: face, width: { ideal: 640 }, height: { ideal: 480 } },
-    });
+    const c = this.choix, taille = { width: { ideal: 640 }, height: { ideal: 480 } };
+    try {
+      this.flux = await navigator.mediaDevices.getUserMedia({
+        audio: false, video: c?.id ? { deviceId: { exact: c.id }, ...taille } : { facingMode: face, ...taille },
+      });
+    } catch (e) {
+      if (!c?.id) throw e;
+      this.choix = null; // objectif disparu (autre téléphone, autre navigateur) : avant / arrière par défaut
+      this.flux = await navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: face, ...taille } });
+    }
+    const piste = this.flux.getVideoTracks()[0];
+    this.idOuvert = piste?.getSettings?.().deviceId || null;
+    const zoom = piste?.getCapabilities?.().zoom;
+    if (this.idOuvert && zoom && zoom.max > zoom.min) this.zooms[this.idOuvert] = zoom;
+    if (c?.zoom && zoom) await piste.applyConstraints({ advanced: [{ zoom: c.zoom }] }).catch(() => {});
     this.video = document.createElement('video');
     this.video.playsInline = true; this.video.muted = true;
     this.video.srcObject = this.flux;
@@ -191,9 +219,55 @@ export class Camera {
   }
   // retour dans l'émulateur après une autre appli : Android coupe la caméra, on la rallume
   async relancer() {
+    if (!this.veut) return;
     const piste = this.flux?.getVideoTracks()[0];
     if (piste && piste.readyState === 'live' && !piste.muted && this.video && !this.video.paused) return;
     try { await this.ouvrir(this.face); } catch (e) { console.warn('caméra', e); }
+  }
+  // les objectifs du téléphone : avant, arrière (et les autres objectifs arrière quand le navigateur
+  // les montre à part), plus grand-angle / zoom ×2 quand le téléphone les regroupe en une caméra à zoom
+  async objectifs() {
+    let appareils = [];
+    try { appareils = (await navigator.mediaDevices.enumerateDevices()).filter((d) => d.kind === 'videoinput' && d.deviceId); } catch {}
+    const liste = [], compte = { user: 0, environment: 0 };
+    for (const d of appareils) {
+      const nom = d.label || '';
+      const face = /front|avant|user|facetime|selfie/i.test(nom) ? 'user'
+        : /back|rear|arri|environment/i.test(nom) ? 'environment'
+        : (appareils.length === 1 ? 'user' : (compte.user ? 'environment' : 'user'));
+      compte[face]++;
+      liste.push({ id: d.deviceId, face, zoom: 0, rang: compte[face] });
+    }
+    const tout = [];
+    for (const o of liste) {
+      const base = o.face === 'user' ? 'Caméra avant' : 'Caméra arrière';
+      o.nom = compte[o.face] > 1 ? `${base} ${o.rang}` : base;
+      const z = this.zooms[o.id];
+      if (z && z.min < 1) tout.push({ ...o, zoom: z.min, nom: o.nom + ' grand-angle' });
+      tout.push(o);
+      if (z && z.max >= 2) tout.push({ ...o, zoom: 2, nom: o.nom + ' zoom ×2' });
+      if (z && z.max >= 5) tout.push({ ...o, zoom: 5, nom: o.nom + ' zoom ×5' });
+    }
+    if (!tout.length) { // navigateur sans liste : on alterne avant / arrière comme avant
+      tout.push({ id: null, face: 'user', zoom: 0, nom: 'Caméra avant (selfie)' }, { id: null, face: 'environment', zoom: 0, nom: 'Caméra arrière' });
+    }
+    return tout;
+  }
+  // bouton « Changer de caméra » : objectif suivant (la caméra éteinte s'allumera directement dessus)
+  async suivant() {
+    const l = await this.objectifs();
+    const id = this.choix?.id || this.idOuvert, zoom = this.choix?.zoom || 0;
+    let i = l.findIndex((o) => o.id === id && (o.zoom || 0) === zoom);
+    if (i < 0) i = l.findIndex((o) => o.face === this.face && !o.zoom);
+    const o = l[(i + 1) % l.length];
+    this.choix = o.id ? o : null; this.face = o.face;
+    const piste = this.flux?.getVideoTracks()[0];
+    if (piste && o.id && o.id === this.idOuvert && this.zooms[o.id]) {
+      // même objectif, autre zoom : pas besoin de rallumer la caméra
+      await piste.applyConstraints({ advanced: [{ zoom: o.zoom || 1 }] }).catch(() => {});
+    } else if (this.veut) await this.ouvrir(o.face);
+    // l'objectif ouvert peut révéler son zoom : la liste suivante en tiendra compte
+    return o;
   }
   fermer() {
     this.flux?.getTracks().forEach((t) => t.stop());
@@ -404,7 +478,10 @@ export class PartieRetro {
     if (n) this.son.envoyer(M.HEAP16.subarray(M._pt_son() >> 1, (M._pt_son() >> 1) + n * 2), n, this.frequence);
   }
   envoyerCamera() {
-    if (!this.camera || !this.M._pt_camera_allumee()) return;
+    if (!this.camera) return;
+    const veut = !!this.M._pt_camera_allumee();
+    if (veut !== this.cameraVoulue) { this.cameraVoulue = veut; this.camera.vouloir(veut); }
+    if (!veut) return;
     if ((this.numero & 1) === 0) this.imageCamera = this.camera.image();
     const im = this.imageCamera;
     if (!im) return;

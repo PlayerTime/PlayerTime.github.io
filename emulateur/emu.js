@@ -12,7 +12,7 @@ import { dessinerTicket, bruitImprimante, PAPIERS } from './retro/imprimante.js'
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '2.4.0';
+export const VERSION_APPLI = '2.4.1';
 const DATE_APPLI = '25/12/2026';
 const OWNER = 'menu';
 
@@ -1015,6 +1015,7 @@ function demanderCamera() {
       d.close();
       R.camOk = true; R.camFace = face; ecrireReglages();
       const c = new Camera();
+      if (R.camObjectif?.id && R.camObjectif.face === face) c.choix = R.camObjectif;
       try { await c.ouvrir(face); ok(c); }
       catch (e) { bulle('Caméra refusée ou absente : l\'objectif sera « couvert ».'); ok(null); }
     };
@@ -1624,10 +1625,10 @@ async function action(nom) {
       case 'placer': ouvrirPlacement(); $('#menu').close(); break;
       case 'camera':
         if (partie?.camera) {
-          const face = partie.camera.face === 'user' ? 'environment' : 'user';
-          await partie.camera.ouvrir(face);
-          R.camFace = face; ecrireReglages();
-          fermerMenu(); bulle(face === 'user' ? 'Caméra avant (selfie)' : 'Caméra arrière');
+          const o = await partie.camera.suivant(); // objectif suivant (caméra éteinte : gardé pour le viseur)
+          R.camFace = o.face; R.camObjectif = o.id ? { id: o.id, face: o.face, zoom: o.zoom || 0, nom: o.nom } : null;
+          ecrireReglages();
+          fermerMenu(); bulle(o.nom);
         }
         break;
       case 'en-ligne':

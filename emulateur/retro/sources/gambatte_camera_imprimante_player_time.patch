@@ -11,7 +11,7 @@ index 67cae25..3aa2c6c 100644
  	$(CORE_DIR)/mem/rtc.cpp \
  	$(CORE_DIR)/sound/channel1.cpp \
 diff --git a/libgambatte/libretro/libretro.cpp b/libgambatte/libretro/libretro.cpp
-index b82c6e9..ad0116a 100644
+index b82c6e9..4800fe4 100644
 --- a/libgambatte/libretro/libretro.cpp
 +++ b/libgambatte/libretro/libretro.cpp
 @@ -8,6 +8,7 @@
@@ -22,7 +22,7 @@ index b82c6e9..ad0116a 100644
  #ifdef HAVE_NETWORK
  #include "net_serial.h"
  #include "link_serial.h"
-@@ -3005,6 +3006,44 @@ static void check_variables(bool startup)
+@@ -3005,6 +3006,64 @@ static void check_variables(bool startup)
     }
  }
  
@@ -37,10 +37,30 @@ index b82c6e9..ad0116a 100644
 +   gambatte::pocketCamera().setPicture(buffer, width, height, pitch);
 +}
 +
++/* Player Time: the webcam / phone camera is only switched on while the game takes pictures
++ * (viewfinder, shots), and switched off after CAMERA_IDLE_FRAMES without a capture
++ * (menus, album, editing), like the real cartridge, to save battery. */
++#define CAMERA_IDLE_FRAMES 120
++static unsigned long camera_last_captures = 0;
++static int camera_idle = 0;
++
 +static void RETRO_CALLCONV camera_initialized(void)
 +{
-+   if (camera_ok && camera_cb.start && !camera_running)
-+      camera_running = camera_cb.start();
++}
++
++static void camera_update(void)
++{
++   unsigned long const n = gambatte::pocketCamera().captures();
++   if (n != camera_last_captures) {
++      camera_last_captures = n;
++      camera_idle = 0;
++      if (!camera_running && camera_cb.start)
++         camera_running = camera_cb.start();   /* libretro: start() is only allowed in retro_run */
++   } else if (camera_running && ++camera_idle >= CAMERA_IDLE_FRAMES) {
++      if (camera_cb.stop)
++         camera_cb.stop();
++      camera_running = false;
++   }
 +}
 +
 +static void camera_open(void)
@@ -67,7 +87,7 @@ index b82c6e9..ad0116a 100644
  bool retro_load_game(const struct retro_game_info *info)
  {
     bool can_dupe = false;
-@@ -3244,6 +3283,9 @@ bool retro_load_game(const struct retro_game_info *info)
+@@ -3244,6 +3303,9 @@ bool retro_load_game(const struct retro_game_info *info)
     bool yes = true;
     environ_cb(RETRO_ENVIRONMENT_SET_SUPPORT_ACHIEVEMENTS, &yes);
  
@@ -77,7 +97,7 @@ index b82c6e9..ad0116a 100644
     rom_loaded = true;
     return true;
  }
-@@ -3254,6 +3296,8 @@ bool retro_load_game_special(unsigned, const struct retro_game_info*, size_t) {
+@@ -3254,6 +3316,8 @@ bool retro_load_game_special(unsigned, const struct retro_game_info*, size_t) {
  void retro_unload_game()
  {
     rom_loaded = false;
@@ -86,13 +106,13 @@ index b82c6e9..ad0116a 100644
  #ifdef HAVE_NETWORK
     /* Off the bus before the machine goes away. */
     gb_link_serial.stop();
-@@ -3386,6 +3430,11 @@ void retro_run()
+@@ -3386,6 +3450,11 @@ void retro_run()
     input_poll_cb();
     update_input_state();
  
 +   /* Game Boy Camera: time of the capture, counted in video frames */
-+   if (camera_ok && !camera_running && camera_cb.start)
-+      camera_running = camera_cb.start();   /* libretro: start() is only allowed in retro_run */
++   if (camera_ok)
++      camera_update();
 +   gambatte::pocketCamera().frameTick();
 +
  #if defined(HAVE_NETWORK) && !defined(DUAL_MODE)
@@ -172,6 +192,262 @@ index 60dde8d..b68b824 100644
  			else
  				cart_.rtcWrite(data);
  		} else
+diff --git a/libgambatte/src/mem/camera.cpp b/libgambatte/src/mem/camera.cpp
+new file mode 100644
+index 0000000..392afb5
+--- /dev/null
++++ b/libgambatte/src/mem/camera.cpp
+@@ -0,0 +1,187 @@
++/***************************************************************************
++ *   Pocket Camera / Game Boy Camera for Gambatte (see camera.h).          *
++ *   GPL v2.                                                                *
++ ***************************************************************************/
++#include "camera.h"
++#include <cstring>
++
++namespace gambatte
++{
++   static PocketCamera camera_instance;
++   PocketCamera &pocketCamera() { return camera_instance; }
++
++   /* M64282FP gain table and edge ratios (SameBoy, MIT licence) */
++   static const double gain_values[32] = {
++      0.8809390, 0.9149149, 0.9457498, 0.9739758,
++      1.0000000, 1.0241412, 1.0466537, 1.0677433,
++      1.0875793, 1.1240310, 1.1568911, 1.1868043,
++      1.2142561, 1.2396208, 1.2743837, 1.3157323,
++      1.3525190, 1.3856512, 1.4157897, 1.4434309,
++      1.4689574, 1.4926697, 1.5148087, 1.5355703,
++      1.5551159, 1.5735801, 1.5910762, 1.6077008,
++      1.6235366, 1.6386550, 1.6531183, 1.6669808 };
++   static const double edge_ratios[8] = { 0.5, 0.75, 1, 1.25, 2, 3, 4, 5 };
++
++   PocketCamera::PocketCamera()
++   : isCamera_(false), hasPicture_(false), sram_(0), sramSize_(0), countdown_(0), captures_(0), noiseSeed_(0x1234567)
++   {
++      std::memset(regs_, 0, sizeof regs_);
++      std::memset(picture_, 0x80, sizeof picture_);
++   }
++
++   void PocketCamera::reset(bool isCamera, unsigned char *sram, unsigned sramSize)
++   {
++      isCamera_ = isCamera;
++      sram_ = sram;
++      sramSize_ = sramSize;
++      countdown_ = 0;
++      std::memset(regs_, 0, sizeof regs_);
++   }
++
++   unsigned char PocketCamera::read(unsigned p) const
++   {
++      /* only A000 can be read (3 low bits), the other registers read 0 */
++      return (p & 0x7F) == 0 ? regs_[0] : 0x00;
++   }
++
++   void PocketCamera::write(unsigned p, unsigned data)
++   {
++      p &= 0x7F;
++      if (p == 0) {
++         data &= 7;
++         if ((data & 1) && !(regs_[0] & 1)) {
++            /* M-cycles of the real cartridge (Pan Docs), turned into video frames */
++            unsigned long const exposure = (unsigned long)regs_[2] << 8 | regs_[3];
++            unsigned long const cycles = 32446 + ((regs_[1] & 0x80) ? 0 : 512) + 16 * exposure;
++            countdown_ = (int)((cycles + 17555) / 17556);
++            ++captures_;
++            if (countdown_ < 1)
++               countdown_ = 1;
++         }
++         if (!(data & 1) && (regs_[0] & 1))
++            countdown_ = 0;   /* capture stopped by the game */
++         regs_[0] = data;
++      } else if (p < 0x36) {
++         regs_[p] = data;
++      }
++   }
++
++   void PocketCamera::frameTick()
++   {
++      if (!isCamera_ || !(regs_[0] & 1) || countdown_ <= 0)
++         return;
++      if (--countdown_ == 0) {
++         capture();
++         regs_[0] &= ~1;
++      }
++   }
++
++   void PocketCamera::setPicture(const uint32_t *data, unsigned width, unsigned height, size_t pitch)
++   {
++      if (!data || width == 0 || height == 0)
++         return;
++      /* center crop to the 128x112 (8:7) shape, then average every block of source pixels */
++      unsigned cw = width, ch = height;
++      if ((unsigned long)width * HEIGHT > (unsigned long)height * WIDTH)
++         cw = (unsigned)((unsigned long)height * WIDTH / HEIGHT);
++      else
++         ch = (unsigned)((unsigned long)width * HEIGHT / WIDTH);
++      if (cw == 0) cw = 1;
++      if (ch == 0) ch = 1;
++      unsigned const x0 = (width - cw) / 2, y0 = (height - ch) / 2;
++      for (unsigned y = 0; y < HEIGHT; ++y) {
++         unsigned sy0 = y0 + y * ch / HEIGHT, sy1 = y0 + (y + 1) * ch / HEIGHT;
++         if (sy1 <= sy0) sy1 = sy0 + 1;
++         for (unsigned x = 0; x < WIDTH; ++x) {
++            unsigned sx0 = x0 + x * cw / WIDTH, sx1 = x0 + (x + 1) * cw / WIDTH;
++            if (sx1 <= sx0) sx1 = sx0 + 1;
++            unsigned long sum = 0, n = 0;
++            for (unsigned sy = sy0; sy < sy1; ++sy) {
++               const uint32_t *row = (const uint32_t *)((const unsigned char *)data + sy * pitch);
++               for (unsigned sx = sx0; sx < sx1; ++sx) {
++                  uint32_t const c = row[sx];
++                  sum += ((c >> 16 & 0xFF) * 77 + (c >> 8 & 0xFF) * 150 + (c & 0xFF) * 29) >> 8;
++                  ++n;
++               }
++            }
++            picture_[y * WIDTH + x] = (unsigned char)(sum / n);
++         }
++      }
++      hasPicture_ = true;
++   }
++
++   long PocketCamera::sensorPixel(int x, int y) const
++   {
++      if (x >= WIDTH) x = WIDTH - 1;
++      if (x < 0) x = 0;
++      if (y >= HEIGHT) y = HEIGHT - 1;
++      if (y < 0) y = 0;
++      if (hasPicture_)
++         return picture_[y * WIDTH + x];
++      /* no webcam: noise, like a camera with its lens covered */
++      uint32_t value = (uint32_t)(x * 151 + y * 149) ^ noiseSeed_;
++      uint32_t hash = 0;
++      while (value) {
++         hash <<= 1;
++         if (hash & 0x100)
++            hash ^= 0x101;
++         if (value & 0x80000000u)
++            hash ^= 0xA1;
++         value <<= 1;
++      }
++      return hash & 0xFF;
++   }
++
++   long PocketCamera::processedPixel(int x, int y) const
++   {
++      double color = (double)sensorPixel(x, y);
++      color *= gain_values[regs_[1] & 0x1F];
++      color = color * (((unsigned)regs_[2] << 8) + regs_[3]) / 0x1000;
++      return (long)color;
++   }
++
++   void PocketCamera::capture()
++   {
++      if (!sram_ || sramSize_ < 0x100 + 0xE00)
++         return;
++      noiseSeed_ = noiseSeed_ * 1103515245u + 12345u;
++      double const ratio = edge_ratios[(regs_[4] >> 4) & 7];
++      bool const edge = (regs_[1] & 0xE0) == 0xE0;
++      unsigned char *const out = sram_ + 0x100;   /* RAM bank 0, A100-AEFF : 16 x 14 tiles */
++      for (int ty = 0; ty < HEIGHT / 8; ++ty) {
++         for (int tx = 0; tx < WIDTH / 8; ++tx) {
++            for (int line = 0; line < 8; ++line) {
++               int const y = ty * 8 + line;
++               unsigned char lo = 0, hi = 0;
++               for (int x = tx * 8; x < tx * 8 + 8; ++x) {
++                  long color = processedPixel(x, y);
++                  if (edge) {
++                     long c = color;
++                     c += (long)((color * 4) * ratio);
++                     c -= (long)(processedPixel(x - 1, y) * ratio);
++                     c -= (long)(processedPixel(x + 1, y) * ratio);
++                     c -= (long)(processedPixel(x, y - 1) * ratio);
++                     c -= (long)(processedPixel(x, y + 1) * ratio);
++                     color = c;
++                  }
++                  unsigned const base = 6 + ((x & 3) + (y & 3) * 4) * 3;
++                  unsigned shade;
++                  if (color < regs_[base])
++                     shade = 3;
++                  else if (color < regs_[base + 1])
++                     shade = 2;
++                  else if (color < regs_[base + 2])
++                     shade = 1;
++                  else
++                     shade = 0;
++                  lo = (unsigned char)(lo << 1 | (shade & 1));
++                  hi = (unsigned char)(hi << 1 | (shade >> 1));
++               }
++               unsigned const off = (ty * 16 + tx) * 16 + line * 2;
++               out[off] = lo;
++               out[off + 1] = hi;
++            }
++         }
++      }
++   }
++}
+diff --git a/libgambatte/src/mem/camera.h b/libgambatte/src/mem/camera.h
+new file mode 100644
+index 0000000..46287b7
+--- /dev/null
++++ b/libgambatte/src/mem/camera.h
+@@ -0,0 +1,57 @@
++/***************************************************************************
++ *   Pocket Camera / Game Boy Camera (MAC-GBD + M64282FP) for Gambatte.     *
++ *   Added for the Player Time emulator (Interface SGDK), 2026.             *
++ *   GPL v2, like the rest of Gambatte.                                     *
++ *                                                                          *
++ *   The sensor image comes from the frontend (libretro camera interface,   *
++ *   raw framebuffer). Processing (gain, exposure, edge enhancement,        *
++ *   4x4 threshold matrix) follows SameBoy's camera.c (MIT, LIJI32) and     *
++ *   the Pan Docs (Antonio Nino Diaz's reverse engineering).               *
++ ***************************************************************************/
++#ifndef GAMBATTE_CAMERA_H
++#define GAMBATTE_CAMERA_H
++
++#include <stdint.h>
++#include <stddef.h>
++
++namespace gambatte
++{
++   class PocketCamera
++   {
++      public:
++         enum { WIDTH = 128, HEIGHT = 112 };
++         PocketCamera();
++         void reset(bool isCamera, unsigned char *sram, unsigned sramSize);
++         bool isCamera() const { return isCamera_; }
++         /* A000-BFFF while a bank with bit 4 set is selected */
++         unsigned char read(unsigned p) const;
++         void write(unsigned p, unsigned data);
++         /* once per emulated video frame: ends the capture when its time is over */
++         void frameTick();
++         /* XRGB8888 picture of any size from the webcam (center-cropped to 8:7) */
++         void setPicture(const uint32_t *data, unsigned width, unsigned height, size_t pitch);
++         bool hasPicture() const { return hasPicture_; }
++         bool busy() const { return regs_[0] & 1; }
++         /* number of captures asked by the game: the frontend camera only runs while it grows */
++         unsigned long captures() const { return captures_; }
++
++      private:
++         bool isCamera_;
++         bool hasPicture_;
++         unsigned char *sram_;
++         unsigned sramSize_;
++         unsigned char regs_[0x36];
++         int countdown_;
++         unsigned long captures_;
++         uint32_t noiseSeed_;
++         unsigned char picture_[WIDTH * HEIGHT];
++
++         long sensorPixel(int x, int y) const;
++         long processedPixel(int x, int y) const;
++         void capture();
++   };
++
++   PocketCamera &pocketCamera();
++}
++
++#endif
 diff --git a/libgambatte/src/mem/cartridge.cpp b/libgambatte/src/mem/cartridge.cpp
 index 29717b5..e1cc06b 100644
 --- a/libgambatte/src/mem/cartridge.cpp
@@ -313,255 +589,3 @@ index 82075a5..898a8f2 100644
           case 0x1E:
           case 0xFE:
           case 0xFF:
-diff --git a/libgambatte/src/mem/camera.cpp b/libgambatte/src/mem/camera.cpp
-new file mode 100644
-index 0000000..45f95bf
---- /dev/null
-+++ b/libgambatte/src/mem/camera.cpp
-@@ -0,0 +1,186 @@
-+/***************************************************************************
-+ *   Pocket Camera / Game Boy Camera for Gambatte (see camera.h).          *
-+ *   GPL v2.                                                                *
-+ ***************************************************************************/
-+#include "camera.h"
-+#include <cstring>
-+
-+namespace gambatte
-+{
-+   static PocketCamera camera_instance;
-+   PocketCamera &pocketCamera() { return camera_instance; }
-+
-+   /* M64282FP gain table and edge ratios (SameBoy, MIT licence) */
-+   static const double gain_values[32] = {
-+      0.8809390, 0.9149149, 0.9457498, 0.9739758,
-+      1.0000000, 1.0241412, 1.0466537, 1.0677433,
-+      1.0875793, 1.1240310, 1.1568911, 1.1868043,
-+      1.2142561, 1.2396208, 1.2743837, 1.3157323,
-+      1.3525190, 1.3856512, 1.4157897, 1.4434309,
-+      1.4689574, 1.4926697, 1.5148087, 1.5355703,
-+      1.5551159, 1.5735801, 1.5910762, 1.6077008,
-+      1.6235366, 1.6386550, 1.6531183, 1.6669808 };
-+   static const double edge_ratios[8] = { 0.5, 0.75, 1, 1.25, 2, 3, 4, 5 };
-+
-+   PocketCamera::PocketCamera()
-+   : isCamera_(false), hasPicture_(false), sram_(0), sramSize_(0), countdown_(0), noiseSeed_(0x1234567)
-+   {
-+      std::memset(regs_, 0, sizeof regs_);
-+      std::memset(picture_, 0x80, sizeof picture_);
-+   }
-+
-+   void PocketCamera::reset(bool isCamera, unsigned char *sram, unsigned sramSize)
-+   {
-+      isCamera_ = isCamera;
-+      sram_ = sram;
-+      sramSize_ = sramSize;
-+      countdown_ = 0;
-+      std::memset(regs_, 0, sizeof regs_);
-+   }
-+
-+   unsigned char PocketCamera::read(unsigned p) const
-+   {
-+      /* only A000 can be read (3 low bits), the other registers read 0 */
-+      return (p & 0x7F) == 0 ? regs_[0] : 0x00;
-+   }
-+
-+   void PocketCamera::write(unsigned p, unsigned data)
-+   {
-+      p &= 0x7F;
-+      if (p == 0) {
-+         data &= 7;
-+         if ((data & 1) && !(regs_[0] & 1)) {
-+            /* M-cycles of the real cartridge (Pan Docs), turned into video frames */
-+            unsigned long const exposure = (unsigned long)regs_[2] << 8 | regs_[3];
-+            unsigned long const cycles = 32446 + ((regs_[1] & 0x80) ? 0 : 512) + 16 * exposure;
-+            countdown_ = (int)((cycles + 17555) / 17556);
-+            if (countdown_ < 1)
-+               countdown_ = 1;
-+         }
-+         if (!(data & 1) && (regs_[0] & 1))
-+            countdown_ = 0;   /* capture stopped by the game */
-+         regs_[0] = data;
-+      } else if (p < 0x36) {
-+         regs_[p] = data;
-+      }
-+   }
-+
-+   void PocketCamera::frameTick()
-+   {
-+      if (!isCamera_ || !(regs_[0] & 1) || countdown_ <= 0)
-+         return;
-+      if (--countdown_ == 0) {
-+         capture();
-+         regs_[0] &= ~1;
-+      }
-+   }
-+
-+   void PocketCamera::setPicture(const uint32_t *data, unsigned width, unsigned height, size_t pitch)
-+   {
-+      if (!data || width == 0 || height == 0)
-+         return;
-+      /* center crop to the 128x112 (8:7) shape, then average every block of source pixels */
-+      unsigned cw = width, ch = height;
-+      if ((unsigned long)width * HEIGHT > (unsigned long)height * WIDTH)
-+         cw = (unsigned)((unsigned long)height * WIDTH / HEIGHT);
-+      else
-+         ch = (unsigned)((unsigned long)width * HEIGHT / WIDTH);
-+      if (cw == 0) cw = 1;
-+      if (ch == 0) ch = 1;
-+      unsigned const x0 = (width - cw) / 2, y0 = (height - ch) / 2;
-+      for (unsigned y = 0; y < HEIGHT; ++y) {
-+         unsigned sy0 = y0 + y * ch / HEIGHT, sy1 = y0 + (y + 1) * ch / HEIGHT;
-+         if (sy1 <= sy0) sy1 = sy0 + 1;
-+         for (unsigned x = 0; x < WIDTH; ++x) {
-+            unsigned sx0 = x0 + x * cw / WIDTH, sx1 = x0 + (x + 1) * cw / WIDTH;
-+            if (sx1 <= sx0) sx1 = sx0 + 1;
-+            unsigned long sum = 0, n = 0;
-+            for (unsigned sy = sy0; sy < sy1; ++sy) {
-+               const uint32_t *row = (const uint32_t *)((const unsigned char *)data + sy * pitch);
-+               for (unsigned sx = sx0; sx < sx1; ++sx) {
-+                  uint32_t const c = row[sx];
-+                  sum += ((c >> 16 & 0xFF) * 77 + (c >> 8 & 0xFF) * 150 + (c & 0xFF) * 29) >> 8;
-+                  ++n;
-+               }
-+            }
-+            picture_[y * WIDTH + x] = (unsigned char)(sum / n);
-+         }
-+      }
-+      hasPicture_ = true;
-+   }
-+
-+   long PocketCamera::sensorPixel(int x, int y) const
-+   {
-+      if (x >= WIDTH) x = WIDTH - 1;
-+      if (x < 0) x = 0;
-+      if (y >= HEIGHT) y = HEIGHT - 1;
-+      if (y < 0) y = 0;
-+      if (hasPicture_)
-+         return picture_[y * WIDTH + x];
-+      /* no webcam: noise, like a camera with its lens covered */
-+      uint32_t value = (uint32_t)(x * 151 + y * 149) ^ noiseSeed_;
-+      uint32_t hash = 0;
-+      while (value) {
-+         hash <<= 1;
-+         if (hash & 0x100)
-+            hash ^= 0x101;
-+         if (value & 0x80000000u)
-+            hash ^= 0xA1;
-+         value <<= 1;
-+      }
-+      return hash & 0xFF;
-+   }
-+
-+   long PocketCamera::processedPixel(int x, int y) const
-+   {
-+      double color = (double)sensorPixel(x, y);
-+      color *= gain_values[regs_[1] & 0x1F];
-+      color = color * (((unsigned)regs_[2] << 8) + regs_[3]) / 0x1000;
-+      return (long)color;
-+   }
-+
-+   void PocketCamera::capture()
-+   {
-+      if (!sram_ || sramSize_ < 0x100 + 0xE00)
-+         return;
-+      noiseSeed_ = noiseSeed_ * 1103515245u + 12345u;
-+      double const ratio = edge_ratios[(regs_[4] >> 4) & 7];
-+      bool const edge = (regs_[1] & 0xE0) == 0xE0;
-+      unsigned char *const out = sram_ + 0x100;   /* RAM bank 0, A100-AEFF : 16 x 14 tiles */
-+      for (int ty = 0; ty < HEIGHT / 8; ++ty) {
-+         for (int tx = 0; tx < WIDTH / 8; ++tx) {
-+            for (int line = 0; line < 8; ++line) {
-+               int const y = ty * 8 + line;
-+               unsigned char lo = 0, hi = 0;
-+               for (int x = tx * 8; x < tx * 8 + 8; ++x) {
-+                  long color = processedPixel(x, y);
-+                  if (edge) {
-+                     long c = color;
-+                     c += (long)((color * 4) * ratio);
-+                     c -= (long)(processedPixel(x - 1, y) * ratio);
-+                     c -= (long)(processedPixel(x + 1, y) * ratio);
-+                     c -= (long)(processedPixel(x, y - 1) * ratio);
-+                     c -= (long)(processedPixel(x, y + 1) * ratio);
-+                     color = c;
-+                  }
-+                  unsigned const base = 6 + ((x & 3) + (y & 3) * 4) * 3;
-+                  unsigned shade;
-+                  if (color < regs_[base])
-+                     shade = 3;
-+                  else if (color < regs_[base + 1])
-+                     shade = 2;
-+                  else if (color < regs_[base + 2])
-+                     shade = 1;
-+                  else
-+                     shade = 0;
-+                  lo = (unsigned char)(lo << 1 | (shade & 1));
-+                  hi = (unsigned char)(hi << 1 | (shade >> 1));
-+               }
-+               unsigned const off = (ty * 16 + tx) * 16 + line * 2;
-+               out[off] = lo;
-+               out[off + 1] = hi;
-+            }
-+         }
-+      }
-+   }
-+}
-diff --git a/libgambatte/src/mem/camera.h b/libgambatte/src/mem/camera.h
-new file mode 100644
-index 0000000..7cbe967
---- /dev/null
-+++ b/libgambatte/src/mem/camera.h
-@@ -0,0 +1,54 @@
-+/***************************************************************************
-+ *   Pocket Camera / Game Boy Camera (MAC-GBD + M64282FP) for Gambatte.     *
-+ *   Added for the Player Time emulator (Interface SGDK), 2026.             *
-+ *   GPL v2, like the rest of Gambatte.                                     *
-+ *                                                                          *
-+ *   The sensor image comes from the frontend (libretro camera interface,   *
-+ *   raw framebuffer). Processing (gain, exposure, edge enhancement,        *
-+ *   4x4 threshold matrix) follows SameBoy's camera.c (MIT, LIJI32) and     *
-+ *   the Pan Docs (Antonio Nino Diaz's reverse engineering).               *
-+ ***************************************************************************/
-+#ifndef GAMBATTE_CAMERA_H
-+#define GAMBATTE_CAMERA_H
-+
-+#include <stdint.h>
-+#include <stddef.h>
-+
-+namespace gambatte
-+{
-+   class PocketCamera
-+   {
-+      public:
-+         enum { WIDTH = 128, HEIGHT = 112 };
-+         PocketCamera();
-+         void reset(bool isCamera, unsigned char *sram, unsigned sramSize);
-+         bool isCamera() const { return isCamera_; }
-+         /* A000-BFFF while a bank with bit 4 set is selected */
-+         unsigned char read(unsigned p) const;
-+         void write(unsigned p, unsigned data);
-+         /* once per emulated video frame: ends the capture when its time is over */
-+         void frameTick();
-+         /* XRGB8888 picture of any size from the webcam (center-cropped to 8:7) */
-+         void setPicture(const uint32_t *data, unsigned width, unsigned height, size_t pitch);
-+         bool hasPicture() const { return hasPicture_; }
-+         bool busy() const { return regs_[0] & 1; }
-+
-+      private:
-+         bool isCamera_;
-+         bool hasPicture_;
-+         unsigned char *sram_;
-+         unsigned sramSize_;
-+         unsigned char regs_[0x36];
-+         int countdown_;
-+         uint32_t noiseSeed_;
-+         unsigned char picture_[WIDTH * HEIGHT];
-+
-+         long sensorPixel(int x, int y) const;
-+         long processedPixel(int x, int y) const;
-+         void capture();
-+   };
-+
-+   PocketCamera &pocketCamera();
-+}
-+
-+#endif
