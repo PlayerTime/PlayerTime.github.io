@@ -1,7 +1,7 @@
 // Émulateur web Player Time : les consoles en plus de BlastEm.
 // Un cœur libretro compilé en WebAssembly (avec notre petit frontal pt_retro.c) par console :
 //   Game Boy / Game Boy Color (+ Game Boy Camera) : Gambatte, avec la caméra du téléphone
-//   Mega Drive, Master System, Game Gear, 32X : PicoDrive (léger, fait pour les petites machines)
+//   Mega Drive, Master System, Game Gear, 32X, Mega CD : PicoDrive (léger, fait pour les petites machines)
 //   PC Engine / TurboGrafx-16 : Beetle PCE Fast
 //   Super Nintendo : Snes9x
 // La page avance l'émulation image par image (pt_run), ce qui permet aussi de sauver l'état en
@@ -14,6 +14,7 @@ export const CONSOLES = {
   sms:  { nom: 'Master System', coeur: 'picodrive', manette: 'sms' },
   gg:   { nom: 'Game Gear', coeur: 'picodrive', manette: 'gg' },
   '32x': { nom: '32X', coeur: 'picodrive', manette: 'md' },
+  mcd:  { nom: 'Mega CD', coeur: 'picodrive', manette: 'md' },
   pce:  { nom: 'PC Engine', coeur: 'pce', manette: 'pce' },
   snes: { nom: 'Super Nintendo', coeur: 'snes9x', manette: 'snes' },
 };
@@ -276,13 +277,26 @@ export class PartieRetro {
     const options = M.stringToNewUTF8(optionsDe(o.console, o.reglages || {}));
     M._pt_options(options); M._pt_free(options);
     M._pt_camera_permise(o.camera ? 1 : 0);
-    const nomFichier = o.nom.replace(/[^\w.\-() ]/g, '_') || 'jeu.bin';
-    const chemin = '/jeux/' + nomFichier;
-    M.FS.writeFile(chemin, o.octets);
+    const propre = (n) => n.replace(/[^\w.\-() ]/g, '_');
+    let chemin, pDonnees = 0, taille = 0;
+    if (o.fichiers) {
+      // Mega CD : le disque (.cue + pistes) rangé tel quel ; le cœur le lit par son chemin.
+      // canOwn : pas de copie en plus (un disque pèse des centaines de Mo)
+      for (const f of o.fichiers) {
+        const flux = M.FS.open('/jeux/' + propre(f.nom), 'w');
+        M.FS.write(flux, f.octets, 0, f.octets.length, 0, true);
+        M.FS.close(flux);
+      }
+      chemin = '/jeux/' + propre(o.principal);
+    } else {
+      chemin = '/jeux/' + (propre(o.nom) || 'jeu.bin');
+      M.FS.writeFile(chemin, o.octets);
+      taille = o.octets.length;
+      pDonnees = M._pt_malloc(taille);
+      M.HEAPU8.set(o.octets, pDonnees);
+    }
     const pChemin = M.stringToNewUTF8(chemin);
-    const pDonnees = M._pt_malloc(o.octets.length);
-    M.HEAPU8.set(o.octets, pDonnees);
-    if (!M._pt_charger(pChemin, pDonnees, o.octets.length)) throw new Error('Le cœur ' + COEURS[this.info.coeur].nom + ' refuse ce jeu.');
+    if (!M._pt_charger(pChemin, pDonnees, taille)) throw new Error('Le cœur ' + COEURS[this.info.coeur].nom + ' refuse ce jeu.');
     // Imprimante Game Boy branchée sur le port série (cœur Gambatte seulement, jamais en ligne)
     this.imprimante = null;
     if (o.imprimante && M._pt_imprimante_brancher) { M._pt_imprimante_brancher(1); this.imprimante = { vues: 0 }; }

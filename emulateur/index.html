@@ -97,6 +97,11 @@
       <button type="button" class="bouton bouton-or" id="btn-reprendre"></button>
     </div>
 
+    <div id="installer" class="bloc installer">
+      <button type="button" class="bouton petit" id="btn-installer">📲 Ajouter à l'écran d'accueil</button>
+      <p id="astuce-installer" class="aide" hidden></p>
+    </div>
+
     <div class="bloc">
       <label class="bouton" id="btn-rom">
         Choisir une ROM…
@@ -162,20 +167,25 @@
 
       <div id="bloc-bios" class="bios">
         <p class="titre-encart">BIOS Mega CD</p>
-        <p class="aide">Le Mega CD a besoin du BIOS de la console (le programme de démarrage de Sega). Ajoute le tien une fois : il reste sur ce téléphone et n'est jamais envoyé. Europe, USA, Japon : un seul suffit, mais chaque disque préfère le BIOS de sa région.</p>
-        <label class="bouton petit">Ajouter mes BIOS Mega CD…
-          <input type="file" id="fichier-bios" multiple accept=".bin,.md,.zip,application/octet-stream" hidden>
+        <p class="aide">Les jeux Mega CD marchent tout de suite avec notre BIOS Player Time, déjà dans l'émulateur : le jeu démarre directement, sans écran du Mega CD, quelle que soit la région du disque. Rien à ajouter.</p>
+        <label>BIOS utilisé
+          <select id="r-bios-mcd">
+            <option value="playertime">BIOS Player Time (conseillé)</option>
+            <option value="origine">BIOS d'origine de Sega</option>
+          </select>
         </label>
-        <p id="bios-etat" class="aide"></p>
+        <div id="bios-origine" class="bios-origine">
+          <p class="aide">Pour le BIOS d'origine, ajoute le tien une fois : il reste sur ce téléphone et n'est jamais envoyé. Europe, USA, Japon : un seul suffit, mais chaque disque préfère celui de sa région.</p>
+          <label class="bouton petit">Ajouter mes BIOS Mega CD…
+            <input type="file" id="fichier-bios" multiple accept=".bin,.md,.zip,application/octet-stream" hidden>
+          </label>
+          <p id="bios-etat" class="aide"></p>
+        </div>
       </div>
     </details>
 
     </div><!-- fin onglet-jouer -->
 
-    <p id="installer" class="aide" hidden>
-      <button type="button" class="bouton petit" id="btn-installer">Installer sur l'écran d'accueil</button>
-    </p>
-    <p id="astuce-ios" class="aide" hidden>Sur iPhone : bouton Partager → « Sur l'écran d'accueil » pour l'avoir comme une appli.</p>
 
     <p id="message" class="message" role="status"></p>
 
@@ -323,6 +333,6 @@
   </div>
 </section>
 
-<script type="module" src="emu.js?v=2.3.4"></script>
+<script type="module" src="emu.js?v=2.4.0"></script>
 </body>
 </html>

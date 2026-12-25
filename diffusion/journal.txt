@@ -1,5 +1,8 @@
 ﻿Journal du pack de patchs Player Time (le plus récent en haut)
 
+25/12/2026 : correctif pour Kid Chameleon (KCv134, remplace KCv133)
+25/12/2026 : correctif pour Alisia Dragoon (ADv07, remplace ADv06)
+25/12/2026 : correctif pour Alien Soldier (ASv29, remplace ASv28)
 24/12/2026 : correctif pour Kid Chameleon (KCv133, remplace KCv131)
 24/12/2026 : correctif pour Alisia Dragoon (ADv06, remplace ADv04)
 24/12/2026 : correctif pour Alien Soldier (ASv28, remplace ASv27)

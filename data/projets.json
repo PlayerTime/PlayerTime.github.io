@@ -575,8 +575,8 @@
    "sous_titre": "Mega Drive, Master System, Game Gear, Game Boy, PC Engine, Super Nintendo… sur téléphone, sans rien installer",
    "plateforme": "Navigateur (Android, iPhone, PC)",
    "statut": "Version de test",
-   "version": "2.3.4",
-   "date_version": "24/12/2026",
+   "version": "2.4.0",
+   "date_version": "25/12/2026",
    "resume": "Un émulateur rétro qui tourne directement dans le navigateur du téléphone, avec manette tactile : Mega Drive, 32X, Master System, Game Gear, Game Boy (et Game Boy Camera avec l'appareil photo du téléphone), PC Engine et Super Nintendo. Il reconnaît tout seul les jeux traduits et lance la version française, et on peut jouer à deux en ligne avec un simple code.",
    "format": "lien",
    "lien": "emulateur/",
@@ -599,7 +599,7 @@
      "titre": "",
      "blocs": [
       {
-       "texte": "Un émulateur rétro qui tourne directement dans le navigateur, pensé d'abord pour le téléphone et entièrement en français. Il joue à la Mega Drive, à la 32X, à la Master System, à la Game Gear, à la Game Boy et Game Boy Color, à la PC Engine et à la Super Nintendo. Il choisit tout seul la bonne console d'après le fichier."
+       "texte": "Un émulateur rétro qui tourne directement dans le navigateur, pensé d'abord pour le téléphone et entièrement en français. Il joue à la Mega Drive, au Mega CD, à la 32X, à la Master System, à la Game Gear, à la Game Boy et Game Boy Color, à la PC Engine et à la Super Nintendo. Il choisit tout seul la bonne console d'après le fichier."
       }
      ]
     },
@@ -673,6 +673,9 @@
       },
       {
        "puce": "Mega Drive : cœur PicoDrive, léger et rapide sur téléphone, ou BlastEm, plus précis, au choix dans les réglages."
+      },
+      {
+       "puce": "Mega CD : avec notre BIOS Player Time déjà dans l'émulateur, le jeu démarre directement, sans rien à ajouter. Le BIOS d'origine de Sega reste possible dans les réglages."
       }
      ]
     },
@@ -680,7 +683,7 @@
      "titre": "Comme une appli",
      "blocs": [
       {
-       "puce": "Ajoute-le à l'écran d'accueil de ton téléphone : il s'ouvre ensuite comme une appli."
+       "puce": "Le bouton « 📲 Ajouter à l'écran d'accueil » l'installe sur ton téléphone : il s'ouvre ensuite comme une appli."
       },
       {
        "puce": "Une fois ouvert une première fois, il fonctionne aussi hors ligne (sauf le jeu en ligne)."
@@ -700,7 +703,7 @@
        "puce": "Il faut un navigateur récent (Chrome 80, Safari 16.4 ou Firefox 113, ou plus récent)."
       },
       {
-       "puce": "Aucun jeu ni BIOS n'est fourni : utilise tes propres ROM."
+       "puce": "Aucun jeu n'est fourni : utilise tes propres ROM. Le seul BIOS fourni est le nôtre, pour le Mega CD."
       },
       {
        "puce": "Cœurs utilisés : PicoDrive, BlastEm, Gambatte, Beetle PCE Fast et Snes9x. Leurs licences et leur code source sont indiqués dans l'émulateur."
@@ -754,8 +757,8 @@
     "format": "lien",
     "lien": "emulateur/"
    },
-   "revision": 8,
-   "date_maj": "24/12/2026"
+   "revision": 9,
+   "date_maj": "25/12/2026"
   },
   {
    "ordre": 10,
@@ -769,10 +772,10 @@
    "rom_attendue": "Alien Soldier (Japan)",
    "nom_sortie": "Alien Soldier (FR).bin",
    "format": "bps",
-   "version": "ASv28",
-   "date_version": "24/12/2026",
+   "version": "ASv29",
+   "date_version": "25/12/2026",
    "nouveautes": [
-    "Nouvelle ligne SITE dans les options : elle affiche un QR code vers la page du jeu, pour vérifier si une version plus récente existe."
+    "Options > SITE : le QR code ouvre maintenant l'accueil du site Player Time."
    ],
    "id": "alien-soldier",
    "notes": [
@@ -814,7 +817,7 @@
        "puce": "Voix au choix dans les options : anglais (d'origine, par défaut) ou français. Les voix françaises sont des voix de synthèse."
       },
       {
-       "puce": "Ligne SITE dans les options : un QR code mène à la page du jeu, pour trouver la dernière version."
+       "puce": "Ligne SITE dans les options : QR code vers le site Player Time, pour trouver la dernière version."
       },
       {
        "puce": "ROM « world » : le verrou de région est retiré, le jeu démarre sur toutes les Mega Drive (japonaise, américaine, européenne)."
@@ -838,6 +841,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "ASv29 (25/12/2026) : Options > SITE : le QR code ouvre maintenant l'accueil du site Player Time"
+      },
       {
        "puce": "ASv28 (24/12/2026) : Nouvelle ligne SITE dans les options : elle affiche un QR code vers la page du jeu, pour vérifier si une version plus récente existe"
       },
@@ -932,17 +938,18 @@
     "format": "bps",
     "crc_source": "90FA1539",
     "taille_source": 2097152,
-    "crc_sortie": "D3C962D5",
+    "crc_sortie": "2B368A82",
     "taille_sortie": 2097152,
-    "taille_patch": 43729,
+    "taille_patch": 43720,
     "crc_anciens": [
      "FEC9DBDA",
      "4F2DEF9E",
-     "151142C7"
+     "151142C7",
+     "D3C962D5"
     ]
    },
-   "revision": 7,
-   "date_maj": "24/12/2026"
+   "revision": 8,
+   "date_maj": "25/12/2026"
   },
   {
    "ordre": 10,
@@ -1447,10 +1454,10 @@
    "rom_attendue": "Dynamite Headdy (Japan)",
    "nom_sortie": "Dynamite Headdy (FR).bin",
    "format": "bps",
-   "version": "DHv23",
-   "date_version": "24/12/2026",
+   "version": "DHv24",
+   "date_version": "25/12/2026",
    "nouveautes": [
-    "Options : ligne SITE avec un QR code vers la page du jeu, pour toujours trouver la dernière version"
+    "Options > SITE : le QR code ouvre maintenant l'accueil du site Player Time."
    ],
    "id": "dynamite-headdy",
    "notes": [
@@ -1514,6 +1521,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "DHv24 (25/12/2026) : Options > SITE : le QR code ouvre maintenant l'accueil du site Player Time"
+      },
       {
        "puce": "DHv23 (24/12/2026) : Options : ligne SITE avec un QR code vers la page du jeu, pour toujours trouver la dernière version"
       },
@@ -1642,7 +1652,7 @@
     },
     {
      "src": "images/dynamite-headdy/14_options_site_qr.png",
-     "legende": "Options > SITE : le QR code vers la page du jeu"
+     "legende": "Options > SITE : QR code vers le site Player Time"
     }
    ],
    "patch": {
@@ -1650,16 +1660,17 @@
     "format": "bps",
     "crc_source": "D03CDB53",
     "taille_source": 2097152,
-    "crc_sortie": "CFEA4F7B",
+    "crc_sortie": "84165323",
     "taille_sortie": 3145728,
-    "taille_patch": 322740,
+    "taille_patch": 322729,
     "crc_anciens": [
      "CF4AE14C",
-     "34C06FC0"
+     "34C06FC0",
+     "CFEA4F7B"
     ]
    },
-   "revision": 7,
-   "date_maj": "24/12/2026"
+   "revision": 8,
+   "date_maj": "25/12/2026"
   },
   {
    "ordre": 10,
@@ -1673,10 +1684,10 @@
    "rom_attendue": "Kid Chameleon (USA, Europe)",
    "nom_sortie": "Kid Chameleon (FR).bin",
    "format": "bps",
-   "version": "KCv133",
-   "date_version": "24/12/2026",
+   "version": "KCv134",
+   "date_version": "25/12/2026",
    "nouveautes": [
-    "Options : l'entrée SITE est maintenant juste au-dessus de RETOUR, et les lignes du menu sont espacées régulièrement."
+    "Options > SITE : le QR code ouvre maintenant l'accueil du site Player Time."
    ],
    "id": "kid-chameleon",
    "video": "ilgfE9KxCE8",
@@ -1755,6 +1766,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "KCv134 (25/12/2026) : Options > SITE : le QR code ouvre maintenant l'accueil du site Player Time"
+      },
       {
        "puce": "KCv133 (24/12/2026) : Options : l'entrée SITE est maintenant juste au-dessus de RETOUR, et les lignes du menu sont espacées régulièrement"
       },
@@ -2197,15 +2211,16 @@
     "format": "bps",
     "crc_source": "CE36E6CC",
     "taille_source": 1048576,
-    "crc_sortie": "FED7838E",
+    "crc_sortie": "491E0455",
     "taille_sortie": 2097152,
-    "taille_patch": 128920,
+    "taille_patch": 128912,
     "crc_anciens": [
-     "59C48F0F"
+     "59C48F0F",
+     "FED7838E"
     ]
    },
-   "revision": 12,
-   "date_maj": "24/12/2026"
+   "revision": 13,
+   "date_maj": "25/12/2026"
   },
   {
    "ordre": 10,
@@ -4260,20 +4275,20 @@
    "rom_attendue": "Game Boy Camera (USA, Europe) (SGB Enhanced)",
    "nom_sortie": "Game Boy Camera (FR).gb",
    "format": "bps",
-   "version": "GBCv04",
-   "date_version": "24/12/2026",
+   "version": "GBCv06",
+   "date_version": "25/12/2026",
    "traduit": [
     "Tous les menus, avec les accents",
     "Album, trucages, dessin, montage, impression et échange",
     "Les jeux et le studio du DJ",
     "Les écrans cachés et le générique"
    ],
+   "bonus": [
+    "Menu photo : SELECT affiche un QR code vers le site Player Time"
+   ],
    "nouveautes": [
-    "Première version publique : la Game Boy Camera entièrement en français.",
-    "Accueil, prise de vue, retardateur, intervalle, trucages, album, dessin, tampons, zones et montage de films traduits.",
-    "Impression, échange de photos et messages d'erreur traduits.",
-    "Les jeux aussi : Space Fever II, Ball, Run! Run! Run! et le studio du DJ.",
-    "Les écrans cachés (identité, bilan, records) et le générique sont en français."
+    "La carte d'identité, oubliée dans la première version, est en français : Nom & sexe, Né(e) le, ID joueur.",
+    "Dans le menu photo, le bouton SELECT affiche un QR code vers le site Player Time, pour retrouver la dernière version."
    ],
    "id": "game-boy-camera",
    "notes": [
@@ -4306,6 +4321,14 @@
      ]
     },
     {
+     "titre": "Ajouté par Player Time",
+     "blocs": [
+      {
+       "puce": "Menu photo : SELECT affiche un QR code vers le site Player Time."
+      }
+     ]
+    },
+    {
      "titre": "Laissé tel quel",
      "blocs": [
       {
@@ -4330,6 +4353,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "GBCv06 (25/12/2026) : La carte d'identité, oubliée dans la première version, est en français : Nom & sexe, Né(e) le, ID joueur ; Dans le menu photo, le bouton SELECT affiche un QR code vers le site Player Time, pour retrouver la dernière version"
+      },
       {
        "puce": "GBCv04 (24/12/2026) : Première version publique : la Game Boy Camera entièrement en français ; Accueil, prise de vue, retardateur, intervalle, trucages, album, dessin, tampons, zones et montage de films traduits ; Impression, échange de photos et messages d'erreur traduits ; Les jeux aussi : Space Fever II, Ball, Run! Run! Run! et le studio du DJ ; Les écrans cachés (identité, bilan, records) et le générique sont en français"
       }
@@ -4375,11 +4401,14 @@
     "format": "bps",
     "crc_source": "4640909F",
     "taille_source": 1048576,
-    "crc_sortie": "9B22DA94",
+    "crc_sortie": "9732A832",
     "taille_sortie": 1048576,
-    "taille_patch": 46724
+    "taille_patch": 48861,
+    "crc_anciens": [
+     "9B22DA94"
+    ]
    },
-   "revision": 1,
+   "revision": 2,
    "date_maj": "25/12/2026"
   },
   {
@@ -8240,10 +8269,10 @@
    "rom_attendue": "Alisia Dragoon (Japan)",
    "nom_sortie": "Alisia Dragoon (FR).bin",
    "format": "bps",
-   "version": "ADv06",
-   "date_version": "24/12/2026",
+   "version": "ADv07",
+   "date_version": "25/12/2026",
    "nouveautes": [
-    "Options : le menu est remonté d'une ligne, « START POUR QUITTER » ne dépasse plus du cadre"
+    "Options > SITE : le QR code ouvre maintenant l'accueil du site Player Time."
    ],
    "id": "alisia-dragoon",
    "teste_par": "Alucard73",
@@ -8276,7 +8305,7 @@
        "puce": "ROM « world » : Mega Drive japonaise, américaine, européenne, Mini et Mega SG"
       },
       {
-       "puce": "Options > SITE : QR code vers la page du jeu, pour trouver la dernière version"
+       "puce": "Options > SITE : QR code vers le site Player Time"
       },
       {
        "puce": "Bonus : mode debug caché (A + START sur le menu du titre) : invincibilité, choix du niveau et passage de zone avec la manette 2"
@@ -8286,6 +8315,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "ADv07 (25/12/2026) : Options > SITE : le QR code ouvre maintenant l'accueil du site Player Time"
+      },
       {
        "puce": "ADv06 (24/12/2026) : Options : le menu est remonté d'une ligne, « START POUR QUITTER » ne dépasse plus du cadre"
       },
@@ -8327,7 +8359,7 @@
     },
     {
      "src": "images/alisia-dragoon/05_site.png",
-     "legende": "Options > SITE : le QR code vers la page du jeu"
+     "legende": "Options > SITE : le QR code vers le site Player Time"
     },
     {
      "src": "images/alisia-dragoon/06_niveau.png",
@@ -8355,15 +8387,16 @@
     "format": "bps",
     "crc_source": "4D476722",
     "taille_source": 1048576,
-    "crc_sortie": "748B326C",
+    "crc_sortie": "B281C24B",
     "taille_sortie": 2097152,
-    "taille_patch": 29289,
+    "taille_patch": 29274,
     "crc_anciens": [
-     "931F659A"
+     "931F659A",
+     "748B326C"
     ]
    },
-   "revision": 3,
-   "date_maj": "24/12/2026"
+   "revision": 4,
+   "date_maj": "25/12/2026"
   },
   {
    "ordre": 30,

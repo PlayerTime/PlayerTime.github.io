@@ -1,0 +1,50 @@
+BIOS MEGA CD PLAYER TIME (0.75, mode 1 en 0.76.1, Lunar et Popful Mail en 0.76.18, 23/12/2026)
+===============================================================================================
+
+Un BIOS Mega CD fait maison pour l'émulateur Player Time : le jeu sur CD démarre tout de suite,
+sans écran SEGA, sans menu du Mega CD et sans écran Player Time. Il n'y a besoin d'aucun BIOS de
+console pour jouer aux CD avec lui.
+
+  bios_CD_E.bin, bios_CD_U.bin, bios_CD_J.bin : le même fichier (128 Ko) sous les trois noms,
+  pour que le cœur Genesis Plus GX le prenne quelle que soit la région du disque.
+
+Choix dans l'émulateur : Console ▸ Mega CD ▸ « BIOS Player Time » ou « BIOS d'origine ».
+Les sauvegardes (scd_E.brm, scd_U.brm, scd_J.brm) restent dans le dossier mega_cd et servent avec les
+deux BIOS. Une mémoire interne jamais formatée est formatée toute seule.
+
+Ce qu'il fait
+  - Mega Drive : démarre la console, charge le programme du 2e 68000, recopie l'IP du disque et lance le
+    jeu ; table des fonctions que les jeux appellent ($280-$3A0, $FFFD00...).
+  - 2e 68000 : lit la table des matières et le programme du disque, pilote le lecteur et le décodeur,
+    fonctions CDBIOS (lecture des données, musique du CD, pause, fondus, état du lecteur) et _BURAM
+    (sauvegardes, format standard du Mega CD).
+  - Mode 1 (cartouche + Mega CD, 0.76.1) : en-tête de version « BR PT-002 » et programme du 2e 68000 rangé
+    aussi compressé (Kosinski) en $16000, là où les cartouches vont le chercher ; le module que la cartouche
+    a mis en $6000 est lancé, avec ou sans CD. Variables en $5500-$588F, contexte des sauvegardes en
+    $5400-$547F : la cartouche protège en écriture tout ce qui est sous $5400.
+  - Pas encore : cartouche de sauvegarde (répond « pas de cartouche »), fonctions rares (CD-G, sous-codes).
+  - Manettes (0.76.18) : _READ_JOYPAD ($298) et lecture à chaque VBLANK du BIOS ($FFFE20-$FFFE23), ports
+    manette prêts au démarrage, interruptions permises au retour de $364 ; état du lecteur avec piste et
+    temps dans la piste (CDSTAT +6 à +$0F).
+  - Essayé avec Shining Force CD (japonais et américain), Lunar The Silver Star (japonais et VF), Popful Mail
+    (japonais, américain et VF ; IP long recopié en entier en 0.76.19) et Pier Solar (cartouche + CD de musique). Si un
+    autre jeu ne démarre pas, choisir « BIOS d'origine » et le signaler.
+
+Origine du code
+  Écrit pour Player Time à partir de la documentation publique du Mega CD (registres, lecteur CDD,
+  décodeur LC8951, appels CDBIOS / BURAM décrits pour les développeurs), sans rien reprendre du BIOS Sega.
+  La gestion des sauvegardes reprend « buram » de Ian Karlsson (github.com/superctr/buram, licence MIT,
+  notice complète dans sources\buram\LICENCE_buram_MIT.txt), adapté au Mega CD (sources\buram\buram_mcd.c).
+
+Reconstruire (Linux, paquets gcc-m68k-linux-gnu et binutils-m68k-linux-gnu)
+  sh sources/bios/build.sh   -> refait bios_CD_E/U/J.bin dans ce dossier (identiques octet pour octet).
+  Il faut aussi python3 (sources/bios/kos.py : compression Kosinski du programme du 2e 68000).
+  Le C des sauvegardes se compile avec -fno-store-merging : sans cette option, gcc écrit des mots à des
+  adresses impaires, ce que le 68000 ne sait pas faire.
+
+Émulateur web (2.4.0, 25/12/2026)
+  Le même BIOS sert dans l'émulateur du site, avec le cœur PicoDrive (bios_mega_cd_playertime.bin, rangé
+  sous les noms bios_CD_E/U/J.bin). Quatre retouches pour PicoDrive, sans changement pour Genesis Plus GX
+  (Shining Force CD démarre pareil) : CTRL1 du décodeur = SYIEN|SYDEN|DSCREN comme un vrai lecteur, en-têtes
+  de secteurs illisibles ignorés, secteurs du pré-gap (LBA négatif) ignorés au lieu de relancer la lecture,
+  et la TOC redemandée seulement toutes les ~0,4 s.

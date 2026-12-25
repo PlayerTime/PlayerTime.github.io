@@ -12,12 +12,12 @@ import { dessinerTicket, bruitImprimante, PAPIERS } from './retro/imprimante.js'
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '2.3.4';
-const DATE_APPLI = '24/12/2026';
+export const VERSION_APPLI = '2.4.0';
+const DATE_APPLI = '25/12/2026';
 const OWNER = 'menu';
 
 // ------------------------------------------------------------------ réglages
-const DEFAUTS = { v: 2, coeurMD: 'picodrive', camFace: 'user', camOk: false, region: 'auto', shader: 'standard', lisse: false, scan: false, six: false, vibre: false, diag: false, taille: 100, opacite: 75, disp: {}, clavier: {}, papier: 'blanc' };
+const DEFAUTS = { v: 2, coeurMD: 'picodrive', camFace: 'user', camOk: false, region: 'auto', shader: 'standard', lisse: false, scan: false, six: false, vibre: false, diag: false, taille: 100, opacite: 75, disp: {}, clavier: {}, papier: 'blanc', biosMCD: 'playertime' };
 function lireReglages() {
   try {
     const lu = JSON.parse(localStorage.getItem('pt-emu-reglages') || '{}');
@@ -40,7 +40,7 @@ function appliquerReglagesVisuels() {
 }
 function brancherReglages() {
   const lien = [
-    ['#r-region', 'region', 'value'], ['#r-shader', 'shader', 'value'], ['#r-coeur-md', 'coeurMD', 'value'],
+    ['#r-region', 'region', 'value'], ['#r-shader', 'shader', 'value'], ['#r-coeur-md', 'coeurMD', 'value'], ['#r-bios-mcd', 'biosMCD', 'value'],
     ['#r-lisse', 'lisse', 'checked'], ['#r-scan', 'scan', 'checked'],
     ['#r-six', 'six', 'checked'], ['#r-vibre', 'vibre', 'checked'], ['#r-diag', 'diag', 'checked'],
     ['#r-taille', 'taille', 'value'], ['#r-opacite', 'opacite', 'value'],
@@ -166,8 +166,9 @@ async function preparerRom(octets, nom) {
 }
 
 // ------------------------------------------------------------------ Mega CD
-// BlastEm 1.0 émule le Mega CD : il lui faut le BIOS de la console (fourni par le joueur, gardé
-// sur son téléphone, jamais sur le site) et l'image du disque : .cue + .bin, .iso, .chd, ou un .zip.
+// BlastEm 1.0 émule le Mega CD avec notre BIOS Player Time (fait maison, distribuable, démarre le jeu
+// tout de suite) ou, au choix, le BIOS de Sega fourni par le joueur (gardé sur son téléphone, jamais
+// sur le site), et l'image du disque : .cue + .bin, .iso, .chd, ou un .zip.
 // Un .iso ne contient que les données : les musiques en pistes audio CD manquent. Le .cue + .bin
 // (ou le .chd) est le disque complet.
 const REGIONS_BIOS = { us: 'USA', eu: 'Europe', jp: 'Japon' };
@@ -843,7 +844,7 @@ async function lancer(octets, nom, titre, trad, estDisque = false) {
 }
 
 // Les autres consoles (et la Mega Drive avec PicoDrive) : retro/retro.js
-async function lancerRetro(cons, octets, nom, titre, enLigne = null) {
+async function lancerRetro(cons, octets, nom, titre, enLigne = null, disque = null) {
   montrerManette(CONSOLES[cons].manette);
   const info = CONSOLES[cons];
   try {
@@ -857,6 +858,7 @@ async function lancerRetro(cons, octets, nom, titre, enLigne = null) {
     await p.demarrer({
       console: cons, octets, nom, ecran: $('#ecran'), espace: espace(nom), reglages: enLigne?.reglages || R,
       camera: !!camera, sansSauvegarde: !!enLigne,
+      fichiers: disque?.fichiers, principal: disque?.principal, bios: disque?.bios,
       imprimante: !enLigne && (cons === 'gb' || cons === 'gbc'),
       progres: (r, t) => { const e = $('#ecran .chargement-coeur'); if (e) e.textContent = `Chargement du cœur ${COEURS[info.coeur].nom}… ${(r / 1048576).toFixed(1)}${t ? ' / ' + (t / 1048576).toFixed(1) : ''} Mo`; },
     });
@@ -898,6 +900,7 @@ function etatEnLigne(texte) { $('#en-ligne-etat').textContent = texte; }
 // L'hôte : la partie tourne déjà sur son téléphone
 async function hebergerEnLigne() {
   if (!partie?.estRetro) return;
+  if (partie.console === 'mcd') { $('#menu-info').textContent = 'Pas de jeu en ligne pour le Mega CD (le disque est trop gros à envoyer).'; return; }
   if (liaison) { $('#dialogue-en-ligne').showModal(); return; }
   const code = nouveauCode();
   $('#en-ligne-code').textContent = code;
@@ -1113,19 +1116,42 @@ function autreVersion(octets, nom, e, proches) {
   $('#autre-version').scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
 
+// Notre BIOS Mega CD (le même pour l'Europe, les USA et le Japon)
+async function biosPlayerTime() {
+  const rep = await fetch('bios_playertime/bios_mega_cd_playertime.bin');
+  if (!rep.ok) throw new Error('BIOS Mega CD Player Time introuvable (' + rep.status + ').');
+  const o = new Uint8Array(await rep.arrayBuffer());
+  return { eu: o, us: o, jp: o };
+}
 async function lancerDisque(disque) {
-  let bios = await lireBios();
-  if (!Object.keys(bios).length) {
-    $('#reglages').open = true;
-    $('#bloc-bios').scrollIntoView({ behavior: 'smooth', block: 'center' });
-    throw new Error('Pour le Mega CD, ajoute d\'abord ton BIOS Mega CD (Réglages → BIOS Mega CD). Il reste sur ton téléphone.');
+  let bios;
+  if (R.biosMCD === 'origine') {
+    bios = await lireBios();
+    if (!Object.keys(bios).length) {
+      $('#reglages').open = true;
+      $('#bloc-bios').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      throw new Error('Tu as choisi le BIOS d\'origine de Sega : ajoute-le d\'abord (Réglages → BIOS Mega CD), ou reprends le BIOS Player Time.');
+    }
+  } else {
+    bios = await biosPlayerTime();
   }
   const taille = disque.fichiers.reduce((t, f) => t + f.octets.length, 0);
   message('Démarrage du Mega CD (' + (taille / 1048576).toFixed(0) + ' Mo)…');
-  globalThis.ptDisque = { ...disque, bios };
   const titre = nomPropre(disque.titre);
-  // le kit attend une « ROM » : on lui passe le début du disque, c'est l'enveloppe qui donne le vrai disque à BlastEm
-  await lancer(disque.fichiers[disque.fichiers.length > 1 ? 1 : 0].octets.subarray(0, 0x1000), titre + '.cd', titre, null, true);
+  if (partie) { message('Pour changer de jeu, passe par le menu ☰ → Changer de jeu.', 'erreur'); return; }
+  // Le Mega CD passe par PicoDrive (son lecteur CD vient de Genesis Plus GX, comme l'émulateur PC) :
+  // le BIOS est rangé sous les noms que le cœur cherche, un par région.
+  const parRegion = { bios_CD_E: bios.eu, bios_CD_U: bios.us, bios_CD_J: bios.jp };
+  const unBios = bios.eu || bios.us || bios.jp;
+  const fichiersBios = {};
+  for (const [nom, o] of Object.entries(parRegion)) fichiersBios[nom + '.bin'] = o || unBios;
+  romCourante = { octets: new Uint8Array(0), nom: titre + '.cd', titre, version: '' };
+  $('#accueil').hidden = true;
+  $('#jeu').hidden = false;
+  document.title = titre + ' – Émulateur Player Time';
+  pleinEcran(true);
+  const premier = disque.fichiers[disque.fichiers.length > 1 ? 1 : 0].octets.subarray(0, 0x200);
+  return lancerRetro('mcd', premier, titre + '.cd', titre, null, { fichiers: disque.fichiers, principal: disque.principal, bios: fichiersBios });
 }
 
 async function depuisAdresse(url, titre) {
@@ -1851,24 +1877,36 @@ document.addEventListener('freeze', mettreEnFond); // Chrome Android gèle la pa
 addEventListener('blur', mettreEnFond);   // volet des notifications, appel entrant…
 addEventListener('focus', revenir);
 
-// Installation en appli (Android / Chrome) et astuce iPhone
+// « Ajouter à l'écran d'accueil » : l'émulateur devient une appli (icône, plein écran, hors ligne).
+// Chrome / Edge / Samsung Internet sur Android ouvrent leur fenêtre d'installation ; ailleurs
+// (iPhone, Firefox, navigateur Xiaomi…), le bouton explique où toucher. Caché une fois installé.
 let invite = null;
-addEventListener('beforeinstallprompt', (e) => {
-  e.preventDefault();
-  invite = e;
-  $('#installer').hidden = false;
-});
+addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); invite = e; });
+addEventListener('appinstalled', () => { $('#installer').hidden = true; bulle('Émulateur ajouté à l\'écran d\'accueil'); });
+function astuceInstallation() {
+  const ua = navigator.userAgent;
+  if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1))
+    return 'Sur iPhone et iPad : touche le bouton Partager (le carré avec une flèche vers le haut), puis « Sur l\'écran d\'accueil ».';
+  if (/firefox/i.test(ua)) return 'Dans Firefox : menu ⋮ → « Installer » (ou « Ajouter à l\'écran d\'accueil »).';
+  if (/miuibrowser|xiaomi/i.test(ua)) return 'Dans le navigateur Xiaomi : menu ☰ en bas → « Ajouter à l\'écran d\'accueil ». Avec Chrome, le bouton marche directement.';
+  if (/samsungbrowser/i.test(ua)) return 'Dans Samsung Internet : menu ☰ en bas → « Ajouter la page à » → « Écran d\'accueil ».';
+  if (/android/i.test(ua)) return 'Dans le menu ⋮ du navigateur (en haut à droite) → « Ajouter à l\'écran d\'accueil » ou « Installer l\'appli ».';
+  return 'Dans le menu du navigateur → « Installer Émulateur Player Time » (ou l\'icône d\'installation dans la barre d\'adresse).';
+}
 function brancherInstallation() {
-  $('#btn-installer').addEventListener('click', async () => {
-    if (!invite) return;
-    invite.prompt();
-    await invite.userChoice;
-    invite = null;
-    $('#installer').hidden = true;
-  });
-  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   const installee = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-  if (ios && !installee) $('#astuce-ios').hidden = false;
+  $('#installer').hidden = !!installee;
+  $('#btn-installer').addEventListener('click', async () => {
+    if (invite) {
+      invite.prompt();
+      const { outcome } = await invite.userChoice;
+      invite = null;
+      if (outcome === 'accepted') { $('#installer').hidden = true; return; }
+    }
+    const a = $('#astuce-installer');
+    a.textContent = astuceInstallation();
+    a.hidden = false;
+  });
 }
 
 // ------------------------------------------------------------------ démarrage de la page
@@ -1926,6 +1964,9 @@ async function demarrer() {
     if (f.length) { try { await ajouterBios(f); } catch (err) { message(err.message, 'erreur'); } }
   });
   afficherBios();
+  const montrerOrigine = () => { $('#bios-origine').hidden = R.biosMCD !== 'origine'; };
+  $('#r-bios-mcd').addEventListener('change', () => setTimeout(montrerOrigine));
+  montrerOrigine();
 
   for (const b of document.querySelectorAll('.onglet')) b.addEventListener('click', () => choisirOnglet(b.dataset.onglet));
   if (new URLSearchParams(location.search).get('onglet') === 'gratuits') choisirOnglet('gratuits');
