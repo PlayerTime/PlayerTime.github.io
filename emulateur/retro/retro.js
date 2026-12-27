@@ -17,6 +17,15 @@ export const CONSOLES = {
   mcd:  { nom: 'Mega CD', coeur: 'picodrive', manette: 'md' },
   pce:  { nom: 'PC Engine', coeur: 'pce', manette: 'pce' },
   snes: { nom: 'Super Nintendo', coeur: 'snes9x', manette: 'snes' },
+  nes:  { nom: 'NES', coeur: 'fceumm', manette: 'nes' },
+  gba:  { nom: 'Game Boy Advance', coeur: 'mgba', manette: 'gba' },
+  sg:   { nom: 'SG-1000', coeur: 'gpgx', manette: 'sms' }, // comme l'émulateur PC (PicoDrive affiche un écran noir)
+  ngp:  { nom: 'Neo Geo Pocket', coeur: 'ngp', manette: 'ngp' },
+  ngc:  { nom: 'Neo Geo Pocket Color', coeur: 'ngp', manette: 'ngp' },
+  ws:   { nom: 'WonderSwan', coeur: 'wswan', manette: 'ws' },
+  wsc:  { nom: 'WonderSwan Color', coeur: 'wswan', manette: 'ws' },
+  a26:  { nom: 'Atari 2600', coeur: 'stella2014', manette: 'a26' },
+  lynx: { nom: 'Lynx', coeur: 'handy', manette: 'lynx' },
 };
 
 export const COEURS = {
@@ -24,7 +33,26 @@ export const COEURS = {
   picodrive: { nom: 'PicoDrive', licence: 'non commerciale (MAME)' },
   pce:       { nom: 'Beetle PCE Fast', licence: 'GPL v2' },
   snes9x:    { nom: 'Snes9x', licence: 'non commerciale' },
+  fceumm:    { nom: 'FCEUmm', licence: 'GPL v2' },
+  mgba:      { nom: 'mGBA', licence: 'MPL 2.0' },
+  ngp:       { nom: 'Beetle NeoPop', licence: 'GPL v2' },
+  wswan:     { nom: 'Beetle Cygne', licence: 'GPL v2' },
+  stella2014: { nom: 'Stella 2014', licence: 'GPL v2' },
+  handy:     { nom: 'Handy', licence: 'zlib' },
+  gpgx:      { nom: 'Genesis Plus GX', licence: 'non commerciale' },
 };
+
+// FLASH TIME (Game Gear, Player Time) : cartouche caméra imaginaire, reconnue par « PTCAMERA » en $0040 de la ROM.
+// Seul le cœur Genesis Plus GX de Player Time la connaît (core/cart_hw/ptcam.c), comme sur l'émulateur PC.
+export function estFlashTime(octets) {
+  if (!octets || octets.length < 0x8000) return false;
+  for (let i = 0; i < 8; i++) if (octets[0x40 + i] !== 'PTCAMERA'.charCodeAt(i)) return false;
+  return true;
+}
+// Cœur d'une console pour ce jeu (Flash Time : Genesis Plus GX à la place de PicoDrive)
+export function coeurDe(console, octets) {
+  return console === 'gg' && estFlashTime(octets) ? 'gpgx' : CONSOLES[console].coeur;
+}
 
 // Console d'après l'extension (et le contenu pour .bin)
 export function consoleDe(nom, octets) {
@@ -36,18 +64,27 @@ export function consoleDe(nom, octets) {
   if (ext === '32x') return '32x';
   if (ext === 'pce' || ext === 'sgx') return 'pce';
   if (['sfc', 'smc', 'swc', 'fig'].includes(ext)) return 'snes';
+  if (ext === 'nes' || ext === 'fds' || ext === 'unf' || ext === 'unif') return 'nes';
+  if (ext === 'gba') return 'gba';
+  if (ext === 'sg' || ext === 'sc') return 'sg';
+  if (ext === 'ngp') return 'ngp';
+  if (ext === 'ngc') return 'ngc';
+  if (ext === 'ws') return 'ws';
+  if (ext === 'wsc') return 'wsc';
+  if (ext === 'a26') return 'a26';
+  if (ext === 'lnx' || ext === 'lyx') return 'lynx';
   return null;
 }
 
 // Options données aux cœurs (mêmes choix que l'émulateur PC quand il y en a)
-function optionsDe(console, reglages) {
+function optionsDe(console, reglages, coeur = CONSOLES[console]?.coeur) {
   const o = {};
   if (console === 'gb' || console === 'gbc') {
     o.gambatte_gb_colorization = 'GBC'; // jeux noir et blanc colorés comme sur Game Boy Color
     o.gambatte_gb_internal_palette = 'GBC - Grayscale';
     o.gambatte_gbc_color_correction = 'GBC only';
   }
-  if (CONSOLES[console]?.coeur === 'picodrive') {
+  if (coeur === 'picodrive') {
     o.picodrive_input1 = reglages.six ? '6 button pad' : '3 button pad';
     o.picodrive_input2 = reglages.six ? '6 button pad' : '3 button pad';
     o.picodrive_region = { eu: 'Europe', us: 'US', jp: 'Japan NTSC' }[reglages.region] || 'Auto';
@@ -72,6 +109,12 @@ const CARTES = {
   gb:   { a: B, b: A, start: START, mode: SELECT },
   pce:  { a: B, b: A, start: START, mode: SELECT },
   snes: { a: Y, b: B, c: A, x: L, y: X, z: R, start: START, mode: SELECT },
+  nes:  { a: B, b: A, start: START, mode: SELECT },
+  gba:  { a: B, b: A, x: L, z: R, start: START, mode: SELECT },
+  ngp:  { a: B, b: A, start: START },               // Beetle NeoPop : bouton A = B libretro, B = A, OPTION = START
+  ws:   { a: B, b: A, start: START },               // WonderSwan : B à gauche, A à droite
+  a26:  { b: B, start: START, mode: SELECT },       // Atari 2600 : bouton feu ; RESET et SELECT de la console
+  lynx: { a: B, b: A, x: L, z: R, start: START },   // Lynx : OPTION 1 / 2 = L / R, PAUSE = START
 };
 const CROIX = { up: UP, down: DOWN, left: LEFT, right: RIGHT };
 // Ce qui est écrit sur les boutons de la manette tactile
@@ -82,6 +125,12 @@ export const ETIQUETTES = {
   gb:   { a: 'B', b: 'A', start: 'START', mode: 'SELECT', cacher: ['c', 'x', 'y', 'z'] },
   pce:  { a: 'II', b: 'I', start: 'RUN', mode: 'SELECT', cacher: ['c', 'x', 'y', 'z'] },
   snes: { a: 'Y', b: 'B', c: 'A', x: 'L', y: 'X', z: 'R', start: 'START', mode: 'SELECT' },
+  nes:  { a: 'B', b: 'A', start: 'START', mode: 'SELECT', cacher: ['c', 'x', 'y', 'z'] },
+  gba:  { a: 'B', b: 'A', x: 'L', z: 'R', start: 'START', mode: 'SELECT', cacher: ['c', 'y'] },
+  ngp:  { a: 'A', b: 'B', start: 'OPTION', cacher: ['c', 'x', 'y', 'z', 'mode'] },
+  ws:   { a: 'B', b: 'A', start: 'START', cacher: ['c', 'x', 'y', 'z', 'mode'] },
+  a26:  { b: 'FEU', start: 'RESET', mode: 'SELECT', cacher: ['a', 'c', 'x', 'y', 'z'] },
+  lynx: { a: 'B', b: 'A', x: 'OPT 1', z: 'OPT 2', start: 'PAUSE', cacher: ['c', 'y', 'mode'] },
 };
 
 // ------------------------------------------------------------------ son : un petit lecteur en continu
@@ -273,14 +322,16 @@ export class Camera {
     this.flux?.getTracks().forEach((t) => t.stop());
     this.flux = null; this.video = null;
   }
-  // image XRGB8888 (Uint32, petit-boutiste) recadrée au format de la caméra Game Boy
-  image() {
+  // image XRGB8888 (Uint32, petit-boutiste) recadrée au format de la caméra Game Boy (256 x 224, 8:7)
+  // ou de l'écran de la Game Gear pour Flash Time (512 x 384, 4:3 : le cœur PTCAM2 garde l'image entière)
+  image(H = 224, L = 256) {
     const v = this.video;
     if (v && v.currentTime === this.dernierTemps && performance.now() - (this.depuis || 0) > 1500 && !this.relance) {
       this.relance = this.relancer().finally(() => { this.relance = null; this.depuis = performance.now(); });
     } else if (v && v.currentTime !== this.dernierTemps) { this.dernierTemps = v.currentTime; this.depuis = performance.now(); }
     if (!v || v.readyState < 2 || !v.videoWidth) return null;
-    const L = 256, H = 224, c = this.ctx2d;
+    if (this.toile.height !== H || this.toile.width !== L) { this.toile = new OffscreenCanvas(L, H); this.ctx2d = this.toile.getContext('2d', { willReadFrequently: true }); }
+    const c = this.ctx2d;
     const vw = v.videoWidth, vh = v.videoHeight;
     let sw = vw, sh = vw * H / L;
     if (sh > vh) { sh = vh; sw = vh * L / H; }
@@ -340,7 +391,7 @@ export class PartieRetro {
   // options : { console, octets, nom, ecran, espace, reglages, bios: {nom: octets}, camera: bool, progres }
   async demarrer(o) {
     this.console = o.console;
-    this.info = CONSOLES[o.console];
+    this.info = { ...CONSOLES[o.console], coeur: coeurDe(o.console, o.octets) };
     this.carte = CARTES[this.info.manette];
     this.espace = o.espace;
     this.entete = o.octets.slice(0, 0x200);
@@ -348,7 +399,7 @@ export class PartieRetro {
     const M = this.M = await fabrique({ wasmBinary, print: (t) => console.log('[cœur]', t), printErr: (t) => console.warn('[cœur]', t) });
     for (const d of ['/systeme', '/sauvegardes', '/jeux']) { try { M.FS.mkdir(d); } catch { /* */ } }
     for (const [nom, octets] of Object.entries(o.bios || {})) M.FS.writeFile('/systeme/' + nom, octets);
-    const options = M.stringToNewUTF8(optionsDe(o.console, o.reglages || {}));
+    const options = M.stringToNewUTF8(optionsDe(o.console, o.reglages || {}, this.info.coeur));
     M._pt_options(options); M._pt_free(options);
     M._pt_camera_permise(o.camera ? 1 : 0);
     const propre = (n) => n.replace(/[^\w.\-() ]/g, '_');
@@ -482,7 +533,7 @@ export class PartieRetro {
     const veut = !!this.M._pt_camera_allumee();
     if (veut !== this.cameraVoulue) { this.cameraVoulue = veut; this.camera.vouloir(veut); }
     if (!veut) return;
-    if ((this.numero & 1) === 0) this.imageCamera = this.camera.image();
+    if ((this.numero & 1) === 0) this.imageCamera = (this.console === 'gg' ? this.camera.image(384, 512) : this.camera.image());
     const im = this.imageCamera;
     if (!im) return;
     const M = this.M;

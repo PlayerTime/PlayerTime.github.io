@@ -12,6 +12,17 @@ picodrive    Mega Drive, Master System, Game Gear,  github.com/libretro/picodriv
              32X
 pce          PC Engine / TurboGrafx-16              github.com/libretro/beetle-pce-fast-libretro 2e08e70  GPL v2
 snes9x       Super Nintendo                         github.com/libretro/snes9x af870e0e              non commerciale (LICENSE_Snes9x.txt)
+fceumm       NES / Famicom                          github.com/libretro/libretro-fceumm ea78c54      GPL v2 (COPYING_FCEUmm.txt)
+mgba         Game Boy Advance (BIOS interne)        github.com/libretro/mgba 0756cfb                 MPL 2.0 (LICENSE_mGBA_MPL2.txt)
+ngp          Neo Geo Pocket / Color (BIOS interne)  github.com/libretro/beetle-ngp-libretro a50d5ac  GPL v2 (COPYING_Beetle_NeoPop.txt)
+wswan        WonderSwan / Color                     github.com/libretro/beetle-wswan-libretro 77d2650 GPL v2 (COPYING_Beetle_Cygne.txt)
+stella2014   Atari 2600                             github.com/libretro/stella2014-libretro 7d1361e  GPL v2 (LICENCE_Stella2014.txt)
+handy        Lynx (démarrage intégré, sans BIOS)    github.com/libretro/libretro-handy bc55d46       zlib (LICENCE_Handy_zlib.txt)
+gpgx         SG-1000                                github.com/libretro/Genesis-Plus-GX 51348f6      non commerciale (LICENSE_Genesis_Plus_GX.txt)
+             + Game Gear FLASH TIME (cartouche caméra Player Time, « PTCAMERA » en $0040 de la ROM) : genesis_plus_gx_camera.diff
+               (core/cart_hw/ptcam.c, image de la caméra par l'interface caméra libretro ; contient aussi la correction
+               d'image noire après un chargement d'état en Game Gear, comme le cœur 0.84 de l'émulateur PC)
+(mêmes cœurs et mêmes commits que l'émulateur PC)
 
 Recompiler (Linux) :
   source emsdk/emsdk_env.sh
@@ -20,6 +31,11 @@ Recompiler (Linux) :
   picodrive : emmake make -f Makefile.libretro platform=emscripten STATIC_LINKING=0
   pce : emmake make platform=emscripten STATIC_LINKING=0
   snes9x : cd libretro ; emmake make platform=emscripten STATIC_LINKING=0
+  fceumm, ngp, wswan, stella2014, handy : emmake make platform=emscripten STATIC_LINKING=0
+  gpgx : git apply genesis_plus_gx_camera.diff ; emmake make -f Makefile.libretro platform=emscripten STATIC_LINKING=0
+  mgba : emcmake cmake .. -DBUILD_LIBRETRO=ON -DBUILD_QT=OFF -DBUILD_SDL=OFF -DUSE_FFMPEG=OFF -DUSE_ZLIB=OFF -DUSE_PNG=OFF
+         -DUSE_LIBZIP=OFF -DUSE_SQLITE3=OFF -DUSE_ELF=OFF -DUSE_LZMA=OFF -DUSE_EPOXY=OFF -DENABLE_SCRIPTING=OFF -DBUILD_GL=OFF ;
+         emmake make mgba_libretro ; emar rcs des .o de CMakeFiles/mgba_libretro.dir
   puis : emar rcs coeur.a $(find . -name "*.o") ; ./lier.sh coeur.a <nom>
 
 Le site est gratuit et sans publicité : les cœurs à licence non commerciale y sont permis.

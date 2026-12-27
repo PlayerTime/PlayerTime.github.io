@@ -1,7 +1,7 @@
 {
-  "name": "Émulateur Mega Drive – Player Time",
-  "short_name": "MD Player Time",
-  "description": "Émulateur Mega Drive basé sur BlastEm, avec manette tactile.",
+  "name": "Émulateur Player Time",
+  "short_name": "Émulateur PT",
+  "description": "Émulateur rétro Player Time pour téléphone : Mega Drive, Mega CD, 32X, Master System, SG-1000, Game Gear, Game Boy, Game Boy Advance, NES, Super Nintendo, PC Engine, Neo Geo Pocket, WonderSwan, Lynx, Atari 2600.",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",

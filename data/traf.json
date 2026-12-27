@@ -1265,6 +1265,37 @@
    "utilisable": true
   },
   {
+   "id": "traf-1938",
+   "pid": 1938,
+   "console": "mcd",
+   "titre": "Daihoushinden",
+   "equipe": "LG30",
+   "auteurs": "LG30",
+   "version": "0.9",
+   "progression": "100%",
+   "date": "25/12/2026",
+   "genre": "RPG",
+   "annee": "1995",
+   "page": "https://traf.romhack.org/?p=patchs&pid=1938",
+   "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1938",
+   "archive": "zip",
+   "fichiers": [],
+   "roms": [
+    {
+     "nom": "Daihoushinden (Japan)",
+     "crc": "5DD7BBA0",
+     "taille": 386308944
+    }
+   ],
+   "sur": false,
+   "regions": [],
+   "notes": "Bien lire le Readme.",
+   "cd": true,
+   "mode": "page",
+   "utilisable": true,
+   "raison": "patcher à lancer soi-même : bouton vers la fiche TRAF"
+  },
+  {
    "id": "traf-1509",
    "pid": 1509,
    "console": "mcd",
@@ -5213,6 +5244,43 @@
    "utilisable": true
   },
   {
+   "id": "traf-1936",
+   "pid": 1936,
+   "console": "md",
+   "titre": "Mickey Ultimate Challenge",
+   "equipe": "Marcoz",
+   "auteurs": "Marcoz",
+   "version": "1.0",
+   "progression": "100%",
+   "date": "25/12/2026",
+   "genre": "Plates-formes",
+   "annee": "1994",
+   "page": "https://traf.romhack.org/?p=patchs&pid=1936",
+   "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1936",
+   "archive": "rar",
+   "fichiers": [
+    {
+     "nom": "Mickey's Ultimate Challenge (FR)/Mickey's Ultimate Challenge (FR).bps",
+     "chemin": "Mickey's Ultimate Challenge (FR)/Mickey's Ultimate Challenge (FR).bps",
+     "format": "bps",
+     "crc_source": "30B512EE",
+     "taille_source": 1048576,
+     "crc_cible": "FE0343F9"
+    }
+   ],
+   "roms": [
+    {
+     "nom": "Mickey's Ultimate Challenge (USA)",
+     "crc": "30B512EE",
+     "taille": 1048576
+    }
+   ],
+   "sur": true,
+   "regions": [],
+   "notes": "Bien lire le LisezMoi.",
+   "utilisable": true
+  },
+  {
    "id": "traf-1013",
    "pid": 1013,
    "console": "md",
@@ -8808,6 +8876,74 @@
    "utilisable": true
   },
   {
+   "id": "traf-1933",
+   "pid": 1933,
+   "console": "pce",
+   "titre": "Beyond Shadowgate",
+   "equipe": "Miloolim",
+   "auteurs": "Miloolim",
+   "version": "1.3",
+   "progression": "100%",
+   "date": "25/12/2026",
+   "genre": "Aventure",
+   "annee": "1993",
+   "page": "https://traf.romhack.org/?p=patchs&pid=1933",
+   "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1933",
+   "archive": "zip",
+   "fichiers": [],
+   "roms": [
+    {
+     "nom": "Beyond Shadowgate (USA)",
+     "crc": "E50FD945",
+     "taille": 80857056
+    }
+   ],
+   "sur": false,
+   "regions": [],
+   "notes": "Bien lire le Readme.",
+   "cd": true,
+   "mode": "page",
+   "utilisable": true,
+   "raison": "patcher à lancer soi-même : bouton vers la fiche TRAF"
+  },
+  {
+   "id": "traf-1929",
+   "pid": 1929,
+   "console": "pce",
+   "titre": "Cadash",
+   "equipe": "Alucard73",
+   "auteurs": "Alucard73",
+   "version": "1.1",
+   "progression": "100%",
+   "date": "25/12/2026",
+   "genre": "Action",
+   "annee": "1991",
+   "page": "https://traf.romhack.org/?p=patchs&pid=1929",
+   "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1929",
+   "archive": "zip",
+   "fichiers": [
+    {
+     "nom": "Cadash (Trad French) (v1.1).bps",
+     "chemin": "Cadash (Trad French) (v1.1).bps",
+     "format": "bps",
+     "crc_source": "8DC0D85F",
+     "taille_source": 393216,
+     "crc_cible": "99099480"
+    }
+   ],
+   "roms": [
+    {
+     "nom": "Cadash (Japan)",
+     "crc": "8DC0D85F",
+     "taille": 393216
+    }
+   ],
+   "sur": true,
+   "regions": [],
+   "notes": "Bien lire le Readme.",
+   "utilisable": true
+  },
+  {
    "id": "traf-586",
    "pid": 586,
    "console": "pce",
@@ -9547,6 +9683,43 @@
     "USA"
    ],
    "notes": "Ce patch IPS est à utilisé avec la rom Neutopia (U).pce",
+   "utilisable": true
+  },
+  {
+   "id": "traf-1930",
+   "pid": 1930,
+   "console": "pce",
+   "titre": "Neutopia",
+   "equipe": "Alucard73",
+   "auteurs": "Alucard73",
+   "version": "1.0",
+   "progression": "100%",
+   "date": "25/12/2026",
+   "genre": "Aventure",
+   "annee": "1989",
+   "page": "https://traf.romhack.org/?p=patchs&pid=1930",
+   "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1930",
+   "archive": "zip",
+   "fichiers": [
+    {
+     "nom": "Neutopia (Trad French) (v1.0).bps",
+     "chemin": "Neutopia (Trad French) (v1.0).bps",
+     "format": "bps",
+     "crc_source": "A9A94E1B",
+     "taille_source": 393216,
+     "crc_cible": "D9304F9A"
+    }
+   ],
+   "roms": [
+    {
+     "nom": "Neutopia (USA)",
+     "crc": "A9A94E1B",
+     "taille": 393216
+    }
+   ],
+   "sur": true,
+   "regions": [],
+   "notes": "Bien lire le Readme.",
    "utilisable": true
   },
   {
@@ -13737,7 +13910,7 @@
    "titre": "Phantasy Star",
    "equipe": "Cleeem",
    "auteurs": "Cleeem",
-   "version": "2.6.1",
+   "version": "2.7",
    "progression": "100%",
    "date": "31/12/2025",
    "genre": "RPG",
@@ -13747,8 +13920,8 @@
    "archive": "zip",
    "fichiers": [
     {
-     "nom": "Phantasy Star (J)_Fr-Maxim-Cleeem-2.6.1.ips",
-     "chemin": "Phantasy Star (J)_Fr-Maxim-Cleeem-2.6.1.ips",
+     "nom": "Phantasy Star (J)_Fr-Maxim-Clem-2.7.ips",
+     "chemin": "Phantasy Star (J)_Fr-Maxim-Clem-2.7.ips",
      "format": "ips"
     }
    ],
@@ -15139,5 +15312,5 @@
    "utilisable": true
   }
  ],
- "date": "24/12/2026"
+ "date": "27/12/2026"
 }

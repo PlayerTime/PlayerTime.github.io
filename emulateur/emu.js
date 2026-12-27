@@ -5,14 +5,14 @@
 
 import BlastemSDK, { BLASTEM_CONTROLS } from './blastem/blastem.sdk.js';
 import * as PSTA from './kit-psta.js';
-import { PartieRetro, CONSOLES, COEURS, ETIQUETTES, consoleDe, prechargerCoeur, Camera } from './retro/retro.js';
+import { PartieRetro, CONSOLES, COEURS, ETIQUETTES, consoleDe, prechargerCoeur, Camera, estFlashTime, coeurDe } from './retro/retro.js';
 import { Liaison, PiloteRollback, nouveauCode, codePropre, lienInvitation } from './retro/en_ligne.js';
 import { dessinerTicket, bruitImprimante, PAPIERS } from './retro/imprimante.js';
 
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '2.4.1';
+export const VERSION_APPLI = '2.5.0';
 const DATE_APPLI = '25/12/2026';
 const OWNER = 'menu';
 
@@ -118,9 +118,37 @@ function nomPropre(nom) {
 function espace(nom) { // dossier des sauvegardes de ce jeu
   return nomPropre(nom).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'jeu';
 }
+// Copie les sauvegardes d'un ancien dossier vers le nouveau, seulement là où le nouveau est vide
+// (rien n'est effacé : l'ancien dossier reste tel quel). Toutes les consoles + BlastEm.
+async function reprendreAnciennesSauvegardes(ancien, nouveau) {
+  if (!ancien || ancien === nouveau) return;
+  try {
+    const racine = await navigator.storage.getDirectory();
+    const sous = async (d, nom) => { try { return await d.getDirectoryHandle(nom); } catch { return null; } };
+    const paires = [];
+    const be = await sous(racine, 'blastem');
+    if (be) paires.push([be, 'blastem']);
+    const retro = await sous(await sous(racine, 'playertime-emu') || racine, 'retro');
+    if (retro) for await (const [nom, h] of retro.entries()) if (h.kind === 'directory') paires.push([h, nom]);
+    for (const [parent] of paires) {
+      const vieux = await sous(parent, ancien);
+      if (!vieux) continue;
+      const neuf = await parent.getDirectoryHandle(nouveau, { create: true });
+      let vide = true;
+      for await (const _ of neuf.keys()) { vide = false; break; }
+      if (!vide) continue; // le jeu d'origine a déjà ses sauvegardes : on n'y touche pas
+      for await (const [nom, h] of vieux.entries()) {
+        if (h.kind !== 'file') continue;
+        const f = await h.getFile();
+        const w = await (await neuf.getFileHandle(nom, { create: true })).createWritable();
+        await w.write(await f.arrayBuffer()); await w.close();
+      }
+    }
+  } catch (e) { console.warn('sauvegardes', e); }
+}
 
 // ROM de cartouche reconnues (Mega Drive et les autres consoles de retro/retro.js)
-const EXT_ROM = /\.(bin|gen|md|smd|gb|gbc|cgb|sms|gg|32x|pce|sgx|sfc|smc|swc|fig)$/i;
+const EXT_ROM = /\.(bin|gen|md|smd|gb|gbc|cgb|sms|gg|32x|pce|sgx|sfc|smc|swc|fig|nes|fds|unf|unif|gba|sg|sc|ngp|ngc|ws|wsc|a26|lnx|lyx)$/i;
 // .zip : on prend la première ROM du fichier (stockée ou « deflate »)
 async function dezipper(octets) {
   const v = new DataView(octets.buffer, octets.byteOffset, octets.byteLength);
@@ -541,11 +569,20 @@ function extDe(plateforme) {
   if (/mega ?drive|genesis/.test(p)) return '.bin';
   if (/master ?system/.test(p)) return '.sms';
   if (/game ?gear/.test(p)) return '.gg';
+  if (/game ?boy ?advance|\bgba\b/.test(p)) return '.gba';
   if (/game ?boy ?color/.test(p)) return '.gbc';
   if (/game ?boy/.test(p)) return '.gb';
   if (/pc ?engine|turbografx/.test(p)) return '.pce';
   if (/super ?nintendo|super ?famicom|snes/.test(p)) return '.sfc';
   if (/32x/.test(p)) return '.32x';
+  if (/\bnes\b|famicom|nintendo entertainment/.test(p)) return '.nes';
+  if (/sg-?1000/.test(p)) return '.sg';
+  if (/neo ?geo ?pocket ?colou?r/.test(p)) return '.ngc';
+  if (/neo ?geo ?pocket/.test(p)) return '.ngp';
+  if (/wonder ?swan ?colou?r/.test(p)) return '.wsc';
+  if (/wonder ?swan/.test(p)) return '.ws';
+  if (/atari ?2600/.test(p)) return '.a26';
+  if (/lynx/.test(p)) return '.lnx';
   return '';
 }
 function nomSortie(p) {
@@ -711,11 +748,13 @@ async function patcher(p, source) {
   if (p.patch.crc_sortie && crc32(out) !== p.patch.crc_sortie) throw new Error('la vérification après le patch a échoué');
   return out;
 }
-async function jouerTraduction(p, source) {
+// La sauvegarde d'une traduction suit la ROM d'origine (comme l'émulateur PC) : elle reste
+// la même quand la traduction change de version, et c'est celle du jeu d'origine.
+async function jouerTraduction(p, source, nomOrigine = '') {
   try {
     message('Téléchargement de la traduction « ' + p.titre + ' »…');
     const fr = await patcher(p, source);
-    await lancer(fr, nomSortie(p), p.titre + ' (FR)', { pid: p.id, rev: p.revision || 0, origine: source, version: p.version || '' });
+    await lancer(fr, nomSortie(p), p.titre + ' (FR)', { pid: p.id, rev: p.revision || 0, origine: source, version: p.version || '', nomSauve: nomOrigine || p.rom_attendue || '' });
   } catch (e) {
     message('Impossible d\'appliquer la traduction : ' + e.message, 'erreur');
   }
@@ -749,7 +788,7 @@ async function memoriserRom(octets, nom, titre, trad) {
     // sur le site, l'émulateur refait le patch tout seul au prochain lancement
     if (trad?.origine) await ecrireFichier(d, 'origine.rom', trad.origine);
     localStorage.setItem('pt-emu-derniere', nom);
-    localStorage.setItem('pt-emu-derniere-info', JSON.stringify({ titre: titre || '', pid: trad?.pid || '', rev: trad?.rev || 0, version: trad?.version || '' }));
+    localStorage.setItem('pt-emu-derniere-info', JSON.stringify({ titre: titre || '', pid: trad?.pid || '', rev: trad?.rev || 0, version: trad?.version || '', nomSauve: trad?.nomSauve || '' }));
   } catch { /* stockage indisponible : tant pis, on joue quand même */ }
 }
 async function relireRom() {
@@ -774,13 +813,13 @@ async function reprendre(derniere) {
         const origine = new Uint8Array(await f.arrayBuffer());
         message('Nouvelle version de la traduction : mise à jour…');
         const fr = await patcher(p, origine);
-        await lancer(fr, nomSortie(p), p.titre + ' (FR)', { pid: p.id, rev: p.revision || 0, origine, version: p.version || '' });
+        await lancer(fr, nomSortie(p), p.titre + ' (FR)', { pid: p.id, rev: p.revision || 0, origine, version: p.version || '', nomSauve: info.nomSauve || p.rom_attendue || '' });
         bulle('Traduction mise à jour ✔');
         return;
       } catch { /* pas possible maintenant : on joue l'ancienne version */ }
     }
   }
-  lancer(derniere.octets, derniere.nom, info.titre || '', info.version ? { version: info.version } : null);
+  lancer(derniere.octets, derniere.nom, info.titre || '', (info.version || info.nomSauve) ? { version: info.version || '', nomSauve: info.nomSauve || '' } : null);
 }
 
 // ------------------------------------------------------------------ lancement
@@ -800,7 +839,9 @@ async function lancer(octets, nom, titre, trad, estDisque = false) {
     location.reload();
     return;
   }
-  romCourante = { octets, nom, titre, version: trad?.version || '' };
+  romCourante = { octets, nom, titre, version: trad?.version || '', espace: espace(trad?.nomSauve || nom) };
+  // sauvegardes faites avant la 2.5.0 au nom de la traduction : reprises sous le nom de la ROM d'origine
+  if (trad?.nomSauve && !estDisque) await reprendreAnciennesSauvegardes(espace(nom), romCourante.espace);
   if (!estDisque && !romCourante.version) {
     // ROM chargée directement (déjà traduite) : on la reconnaît par son CRC32
     const v = await versionParEmpreinte(octets);
@@ -828,7 +869,7 @@ async function lancer(octets, nom, titre, trad, estDisque = false) {
         jsUrl: new URL('blastem/blastem-pt.js', location.href).href,
       })
       .assets({ rom: octets })
-      .storage({ namespace: espace(nom) })
+      .storage({ namespace: romCourante.espace })
       .on('error', ({ detail }) => bulle('Erreur : ' + (detail?.message || detail)))
       .mount($('#ecran'))
       .start();
@@ -846,17 +887,18 @@ async function lancer(octets, nom, titre, trad, estDisque = false) {
 // Les autres consoles (et la Mega Drive avec PicoDrive) : retro/retro.js
 async function lancerRetro(cons, octets, nom, titre, enLigne = null, disque = null) {
   montrerManette(CONSOLES[cons].manette);
-  const info = CONSOLES[cons];
+  const info = { ...CONSOLES[cons], coeur: coeurDe(cons, octets) }; // Flash Time : Genesis Plus GX
   try {
-    // Game Boy Camera : la caméra du téléphone, seulement si le joueur dit oui
-    const estCamera = !enLigne && (cons === 'gb' || cons === 'gbc') && octets[0x147] === 0xFC;
+    // Game Boy Camera (et Flash Time, la caméra Game Gear Player Time) : la caméra du téléphone, seulement si le joueur dit oui
+    const flashTime = cons === 'gg' && estFlashTime(octets);
+    const estCamera = !enLigne && (((cons === 'gb' || cons === 'gbc') && octets[0x147] === 0xFC) || flashTime);
     let camera = null;
-    if (estCamera) camera = await demanderCamera();
+    if (estCamera) camera = await demanderCamera(flashTime);
     message('');
     const p = new PartieRetro();
     $('#ecran').replaceChildren(Object.assign(document.createElement('p'), { className: 'chargement-coeur', textContent: 'Chargement du cœur ' + COEURS[info.coeur].nom + '…' }));
     await p.demarrer({
-      console: cons, octets, nom, ecran: $('#ecran'), espace: espace(nom), reglages: enLigne?.reglages || R,
+      console: cons, octets, nom, ecran: $('#ecran'), espace: (romCourante?.nom === nom && romCourante.espace) || espace(nom), reglages: enLigne?.reglages || R,
       camera: !!camera, sansSauvegarde: !!enLigne,
       fichiers: disque?.fichiers, principal: disque?.principal, bios: disque?.bios,
       imprimante: !enLigne && (cons === 'gb' || cons === 'gbc'),
@@ -991,10 +1033,15 @@ function brancherEnLigne() {
   }
 }
 
+// Les nouvelles manettes reprennent la forme d'une manette déjà dessinée :
+// boutons droits (comme la PC Engine) ou penchés (comme la Game Boy)
+const STYLE_MANETTE = { nes: 'pce', ngp: 'pce', ws: 'pce', a26: 'pce', lynx: 'pce', gba: 'gb' };
 // Manette tactile : les boutons et leurs noms suivent la console
 function montrerManette(type) {
   const et = ETIQUETTES[type] || null;
-  document.body.dataset.manette = type;
+  document.body.dataset.manette = type;               // placement gardé par console
+  document.body.dataset.style = STYLE_MANETTE[type] || type; // forme de la manette (CSS)
+  document.body.classList.toggle('epaules', ['snes', 'gba', 'lynx'].includes(type));
   for (const b of document.querySelectorAll('#manette [data-k]')) {
     b.dataset.nom ??= b.textContent;
     b.textContent = et?.[b.dataset.k] || b.dataset.nom;
@@ -1002,12 +1049,14 @@ function montrerManette(type) {
   }
   // Super Nintendo : 6 boutons et Select toujours là ; Game Boy / PC Engine : Select toujours là
   document.body.classList.toggle('six-force', type === 'snes');
-  document.body.classList.toggle('mode-force', ['gb', 'pce', 'snes'].includes(type));
+  document.body.classList.toggle('mode-force', ['gb', 'pce', 'snes', 'nes', 'gba', 'a26'].includes(type));
   appliquerDisposition(); // chaque console a sa disposition (celle de sa vraie manette, ou celle choisie)
 }
 
-// Caméra du téléphone pour la Game Boy Camera : on demande d'abord (une fois, réponse gardée)
-function demanderCamera() {
+// Caméra du téléphone pour la Game Boy Camera et Flash Time : on demande d'abord (une fois, réponse gardée, la même pour les deux)
+function demanderCamera(flashTime = false) {
+  $('#cam-titre').textContent = flashTime ? '📷 Flash Time (caméra Game Gear)' : '📷 Game Boy Camera';
+  $('#cam-comme').textContent = flashTime ? 'comme une caméra branchée sur la Game Gear' : 'comme la vraie caméra de la Game Boy';
   return new Promise((ok) => {
     if (!navigator.mediaDevices?.getUserMedia) { bulle('Pas de caméra disponible ici : l\'objectif sera « couvert ».'); ok(null); return; }
     const d = $('#dialogue-camera');
@@ -1068,8 +1117,8 @@ async function depuisFichiers(fichiers) {
     message('');
     if (patchDemande) {
       const bon = res.find((t) => t.p.id === patchDemande.id);
-      if (bon) return jouerTraduction(bon.p, bon.source);
-      if (dejaFr?.id === patchDemande.id) return lancer(octets, nom, patchDemande.titre + ' (FR)');
+      if (bon) return jouerTraduction(bon.p, bon.source, nom);
+      if (dejaFr?.id === patchDemande.id) return lancer(octets, nom, patchDemande.titre + ' (FR)', { nomSauve: dejaFr.rom_attendue || '' });
       const e = lireEntete(octets);
       return message('Ce n\'est pas la bonne ROM pour « ' + patchDemande.titre + ' » : il faut ' +
         (patchDemande.rom_attendue || 'la ROM officielle') + ' (CRC32 ' + patchDemande.patch.crc_source + ').' +
@@ -1080,12 +1129,12 @@ async function depuisFichiers(fichiers) {
       const { e, proches } = await versionsProches(octets);
       if (e && proches.length) return autreVersion(octets, nom, e, proches);
     }
-    if (!res.length) return lancer(octets, nom, dejaFr ? dejaFr.titre + ' (FR)' : '');
+    if (!res.length) return lancer(octets, nom, dejaFr ? dejaFr.titre + ' (FR)' : '', dejaFr?.rom_attendue ? { nomSauve: dejaFr.rom_attendue } : null);
     // une ou plusieurs traductions pour ce jeu : on laisse choisir
     const liste = $('#choix-liste');
     liste.replaceChildren(...res.map(({ p, source }) => {
       const b = libelleTrad(p);
-      b.addEventListener('click', () => jouerTraduction(p, source));
+      b.addEventListener('click', () => jouerTraduction(p, source, nom));
       return b;
     }));
     $('#choix-titre').textContent = res.length > 1
@@ -1496,7 +1545,7 @@ const Diag = (() => {
 // Position gardée en fraction de la zone de la manette, à part pour le portrait et le paysage.
 // Boutons en biais seulement pour les manettes qui les ont en biais (Mega Drive, Game Boy)
 const EN_BIAIS = ['md', 'md-blastem', 'gb'];
-const TRANSFORMS = { get boutons() { return EN_BIAIS.includes(document.body.dataset.manette || 'md') ? ' rotate(-18deg)' : ''; } };
+const TRANSFORMS = { get boutons() { return EN_BIAIS.includes(document.body.dataset.style || 'md') ? ' rotate(-18deg)' : ''; } };
 const orientation = () => (matchMedia('(orientation: landscape)').matches ? 'paysage' : 'portrait');
 // Placement gardé à part pour chaque console (la Mega Drive garde ses anciennes clés portrait / paysage)
 const cleDisp = () => {
@@ -1516,7 +1565,24 @@ function placer(el, pos) {
 }
 function appliquerDisposition() {
   const d = (R.disp || {})[cleDisp()] || {};
-  for (const el of document.querySelectorAll('#manette [data-place]')) placer(el, d[el.dataset.place]);
+  const t = (R.tailles || {})[cleDisp()] || {};
+  for (const el of document.querySelectorAll('#manette [data-place]')) {
+    placer(el, d[el.dataset.place]);
+    el.style.scale = t[el.dataset.place] ? String(t[el.dataset.place] / 100) : ''; // taille de cette touche
+  }
+}
+// nom lisible d'une touche dans l'écran de placement
+const NOMS_PLACE = { croix: 'Croix', boutons: 'Boutons', start: 'START', mode: 'SELECT / MODE', l: 'L', r: 'R', camera: 'Changer de caméra', photos: 'Enregistrer mes photos' };
+let placeChoisie = null;
+function choisirPlace(el) {
+  for (const x of document.querySelectorAll('#manette .choisi')) x.classList.remove('choisi');
+  placeChoisie = el?.dataset.place || null;
+  $('#p-une').hidden = !placeChoisie;
+  if (!placeChoisie) return;
+  el.classList.add('choisi');
+  const nom = NOMS_PLACE[placeChoisie] || (el.textContent.trim().split(/\s+/).join(' ') || placeChoisie);
+  $('#p-une-nom').textContent = (placeChoisie === 'mode' && el.textContent.trim()) ? el.textContent.trim() : nom;
+  $('#p-taille-une').value = ((R.tailles || {})[cleDisp()] || {})[placeChoisie] || 100;
 }
 addEventListener('resize', appliquerDisposition);
 matchMedia('(orientation: landscape)').addEventListener?.('change', appliquerDisposition);
@@ -1530,6 +1596,7 @@ function brancherPlacement() {
     if (!el) return;
     e.preventDefault(); e.stopPropagation();
     const r = el.getBoundingClientRect();
+    choisirPlace(el);
     tenu = { el, id: el.dataset.place, pid: e.pointerId, dx: e.clientX - (r.left + r.width / 2), dy: e.clientY - (r.top + r.height / 2) };
     el.classList.add('tenu');
   }, true);
@@ -1561,12 +1628,23 @@ function brancherPlacement() {
     R.taille = Number(e.target.value); $('#r-taille').value = R.taille;
     ecrireReglages(); appliquerReglagesVisuels();
   });
+  $('#p-taille-une').addEventListener('input', (e) => {
+    if (!placeChoisie) return;
+    const o = cleDisp(), v = Number(e.target.value);
+    R.tailles = R.tailles || {};
+    R.tailles[o] = { ...(R.tailles[o] || {}), [placeChoisie]: v === 100 ? undefined : v };
+    ecrireReglages(); appliquerDisposition();
+  });
+  $('#p-bouger').addEventListener('click', () => $('#placement').classList.toggle('bas'));
   $('#p-reset').addEventListener('click', () => {
     if (R.disp) delete R.disp[cleDisp()];
+    if (R.tailles) delete R.tailles[cleDisp()];
+    choisirPlace(null);
     ecrireReglages(); appliquerDisposition();
     bulle('Disposition d\'origine de la console (' + orientation() + ')');
   });
   $('#p-ok').addEventListener('click', () => {
+    choisirPlace(null);
     document.body.classList.remove('placement');
     $('#placement').hidden = true;
     partie?.resume(OWNER);
@@ -1577,6 +1655,7 @@ function ouvrirPlacement() {
   relacherTout();
   partie?.pause(OWNER); // déjà en pause par le menu : le jeu reste figé pendant le placement
   $('#p-taille').value = R.taille;
+  choisirPlace(null);
   document.body.classList.add('placement');
   $('#placement').hidden = false;
 }
@@ -1623,6 +1702,11 @@ async function action(nom) {
       case 'reset': fermerMenu(); await partie.restart(); bulle('Reset'); break;
       case 'plein': fermerMenu(); pleinEcran(!document.fullscreenElement); break;
       case 'placer': ouvrirPlacement(); $('#menu').close(); break;
+      case 'installer': {
+        const astuce = await installer();
+        if (astuce) $('#menu-info').textContent = astuce; else fermerMenu();
+        break;
+      }
       case 'camera':
         if (partie?.camera) {
           const o = await partie.camera.suivant(); // objectif suivant (caméra éteinte : gardé pour le viseur)
@@ -1658,6 +1742,7 @@ async function action(nom) {
 // Album à $11B2 (30 cases : numéro de la photo, $FF = vide), photo n°i à $2000 + i*$1000 :
 // 16×14 tuiles Game Boy de 2 bits (128×112 pixels). Comme l'export de l'émulateur PC.
 async function photosGB() {
+  if (partie?.console === 'gg') return photosFlashTime();
   const o = partie?.sramActuelle?.();
   if (!o || o.length < 0x20000) return [];
   const album = o.subarray(0x11B2, 0x11B2 + 30);
@@ -1684,6 +1769,40 @@ async function photosGB() {
     const x = c.getContext('2d'); x.imageSmoothingEnabled = false; x.drawImage(c1, 0, 0, 512, 448);
     const blob = await new Promise((ok) => c.toBlob(ok, 'image/png'));
     photos.push({ numero: n + 1, blob, nom: `Game Boy Camera - photo ${String(n + 1).padStart(2, '0')}.png` });
+  }
+  return photos;
+}
+// Flash Time (Game Gear) : 30 pages de 16 Ko dans la sauvegarde (512 Ko), « FT » en $3E00 = photo gardée.
+// Chaque page : 360 tuiles mode 4 ($0000), table des noms 20 x 18 ($2D00), 2 palettes Game Gear ($3000).
+// 160 x 144 pixels agrandis en 960 x 720 (4:3, la forme de l'écran). Comme l'export de l'émulateur PC.
+async function photosFlashTime() {
+  const o = partie?.sramActuelle?.();
+  if (!o || o.length < 30 * 0x4000) return [];
+  const photos = [];
+  for (let i = 0; i < 30; i++) {
+    const g = o.subarray(i * 0x4000, (i + 1) * 0x4000);
+    if (g[0x3E00] !== 0x46 || g[0x3E01] !== 0x54) continue; // « FT »
+    const pal = [];
+    for (let a = 0x3000; a < 0x3040; a += 2) pal.push([(g[a] & 15) * 17, (g[a] >> 4) * 17, (g[a + 1] & 15) * 17]);
+    const petit = new ImageData(160, 144);
+    for (let y = 0; y < 144; y++) {
+      for (let x = 0; x < 20; x++) {
+        const m = 0x2D00 + ((y >> 3) * 20 + x) * 2;
+        const t = (g[m] | ((g[m + 1] & 1) << 8)) * 32 + (y & 7) * 4, p = g[m + 1] & 8 ? 16 : 0;
+        for (let b = 7; b >= 0; b--) {
+          let v = 0;
+          for (let k = 0; k < 4; k++) v |= ((g[t + k] >> b) & 1) << k;
+          const c = pal[p + v], d = (y * 160 + x * 8 + 7 - b) * 4;
+          petit.data[d] = c[0]; petit.data[d + 1] = c[1]; petit.data[d + 2] = c[2]; petit.data[d + 3] = 255;
+        }
+      }
+    }
+    const c1 = document.createElement('canvas'); c1.width = 160; c1.height = 144;
+    c1.getContext('2d').putImageData(petit, 0, 0);
+    const c = document.createElement('canvas'); c.width = 960; c.height = 720;
+    const x = c.getContext('2d'); x.imageSmoothingEnabled = false; x.drawImage(c1, 0, 0, 960, 720);
+    const blob = await new Promise((ok) => c.toBlob(ok, 'image/png'));
+    photos.push({ numero: i + 1, blob, nom: `Flash Time - photo ${String(i + 1).padStart(2, '0')}.png` });
   }
   return photos;
 }
@@ -1757,7 +1876,8 @@ async function enregistrerNouvellesPhotos() {
     if (!deja.includes(h)) nouvelles.push({ ...p, h });
   }
   if (!nouvelles.length) {
-    bulle(photos.length ? 'Toutes tes photos sont déjà enregistrées' : 'Pas encore de photo : prends-en une, puis A pour la garder dans le jeu');
+    bulle(photos.length ? 'Toutes tes photos sont déjà enregistrées' : partie?.console === 'gg'
+      ? 'Pas encore de photo : prends-en une (bouton 1), puis GARDER LA PHOTO' : 'Pas encore de photo : prends-en une, puis A pour la garder dans le jeu');
     return;
   }
   for (const p of nouvelles) {
@@ -1774,6 +1894,10 @@ async function enregistrerNouvellesPhotos() {
 async function montrerPhotosGB() {
   await partie?.flushSaves?.();
   const photos = await photosGB();
+  const ft = partie?.console === 'gg';
+  $('#photos-titre').textContent = ft ? '🖼 Mes photos Flash Time' : '🖼 Mes photos Game Boy Camera';
+  $('#photos-vide-texte').textContent = ft ? 'L\'album est vide : prends une photo dans le jeu (bouton 1), puis choisis GARDER LA PHOTO.'
+    : 'L\'album est vide : prends une photo dans le jeu (SHOOT), puis enregistre-la avec A.';
   const grille = $('#photos-grille');
   for (const im of grille.querySelectorAll('img')) URL.revokeObjectURL(im.src);
   grille.replaceChildren(...photos.map((p) => {
@@ -1793,7 +1917,7 @@ async function montrerPhotosGB() {
   // Partager : Messenger, Discord… (bouton à part)
   const fichiers = photos.map((p) => new File([p.blob], p.nom, { type: 'image/png' }));
   $('#photos-partager').hidden = !photos.length || !navigator.canShare?.({ files: fichiers });
-  $('#photos-partager').onclick = () => navigator.share({ files: fichiers, title: 'Mes photos Game Boy Camera' }).catch(() => {});
+  $('#photos-partager').onclick = () => navigator.share({ files: fichiers, title: ft ? 'Mes photos Flash Time' : 'Mes photos Game Boy Camera' }).catch(() => {});
   $('#photos-sav').onclick = () => exporterPhotosGB();
   fermerMenu();
   partie.pause('photos');
@@ -1883,7 +2007,7 @@ addEventListener('focus', revenir);
 // (iPhone, Firefox, navigateur Xiaomi…), le bouton explique où toucher. Caché une fois installé.
 let invite = null;
 addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); invite = e; });
-addEventListener('appinstalled', () => { $('#installer').hidden = true; bulle('Émulateur ajouté à l\'écran d\'accueil'); });
+addEventListener('appinstalled', () => { cacherInstallation(); bulle('Émulateur ajouté à l\'écran d\'accueil'); });
 function astuceInstallation() {
   const ua = navigator.userAgent;
   if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1))
@@ -1894,19 +2018,34 @@ function astuceInstallation() {
   if (/android/i.test(ua)) return 'Dans le menu ⋮ du navigateur (en haut à droite) → « Ajouter à l\'écran d\'accueil » ou « Installer l\'appli ».';
   return 'Dans le menu du navigateur → « Installer Émulateur Player Time » (ou l\'icône d\'installation dans la barre d\'adresse).';
 }
+// ouvre la fenêtre d'installation du navigateur ; rend l'explication à afficher quand il n'en a pas
+async function installer() {
+  if (invite) {
+    const i = invite; invite = null;
+    i.prompt();
+    const choix = await Promise.race([i.userChoice, new Promise((ok) => setTimeout(() => ok(null), 30000))]);
+    if (choix?.outcome === 'accepted') { cacherInstallation(); return ''; }
+    if (choix?.outcome === 'dismissed') return '';
+  }
+  return astuceInstallation();
+}
+// déjà installé : à la place du bouton, une ligne qui le dit (sinon on croit qu'il manque)
+function cacherInstallation() {
+  $('#btn-installer').hidden = true;
+  const a = $('#astuce-installer');
+  a.textContent = '✔ L\'émulateur est installé sur ton téléphone : ouvre-le depuis son icône « Émulateur PT ».';
+  a.hidden = false;
+  $('#menu-installer').hidden = true;
+}
 function brancherInstallation() {
-  const installee = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-  $('#installer').hidden = !!installee;
+  // ouvert depuis l'icône : plein écran (notre manifeste), ou fenêtre d'appli selon le téléphone
+  const installee = ['fullscreen', 'standalone', 'minimal-ui'].some((m) => matchMedia(`(display-mode: ${m})`).matches) || navigator.standalone;
+  if (installee) cacherInstallation();
   $('#btn-installer').addEventListener('click', async () => {
-    if (invite) {
-      invite.prompt();
-      const { outcome } = await invite.userChoice;
-      invite = null;
-      if (outcome === 'accepted') { $('#installer').hidden = true; return; }
-    }
+    const astuce = await installer();
     const a = $('#astuce-installer');
-    a.textContent = astuceInstallation();
-    a.hidden = false;
+    a.textContent = astuce;
+    a.hidden = !astuce;
   });
 }
 

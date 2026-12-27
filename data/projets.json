@@ -575,7 +575,7 @@
    "sous_titre": "Mega Drive, Master System, Game Gear, Game Boy, PC Engine, Super Nintendo… sur téléphone, sans rien installer",
    "plateforme": "Navigateur (Android, iPhone, PC)",
    "statut": "Version de test",
-   "version": "2.4.1",
+   "version": "2.5.0",
    "date_version": "25/12/2026",
    "resume": "Un émulateur rétro qui tourne directement dans le navigateur du téléphone, avec manette tactile : Mega Drive, 32X, Master System, Game Gear, Game Boy (et Game Boy Camera avec l'appareil photo du téléphone), PC Engine et Super Nintendo. Il reconnaît tout seul les jeux traduits et lance la version française, et on peut jouer à deux en ligne avec un simple code.",
    "format": "lien",
@@ -599,7 +599,7 @@
      "titre": "",
      "blocs": [
       {
-       "texte": "Un émulateur rétro qui tourne directement dans le navigateur, pensé d'abord pour le téléphone et entièrement en français. Il joue à la Mega Drive, au Mega CD, à la 32X, à la Master System, à la Game Gear, à la Game Boy et Game Boy Color, à la PC Engine et à la Super Nintendo. Il choisit tout seul la bonne console d'après le fichier."
+       "texte": "Un émulateur rétro qui tourne directement dans le navigateur, pensé d'abord pour le téléphone et entièrement en français. Il joue à la Mega Drive, au Mega CD, à la 32X, à la Master System, à la SG-1000, à la Game Gear, à la Game Boy, Game Boy Color et Game Boy Advance, à la NES, à la Super Nintendo, à la PC Engine, à la Neo Geo Pocket, à la WonderSwan, à la Lynx et à l'Atari 2600. Il choisit tout seul la bonne console d'après le fichier."
       }
      ]
     },
@@ -658,7 +658,7 @@
        "puce": "Une manette adaptée à chaque console : croix, boutons, START et SELECT, et la manette 6 boutons Mega Drive si tu veux."
       },
       {
-       "puce": "Tu peux déplacer chaque touche, changer leur taille et leur transparence. Le placement est gardé à part pour le portrait et le paysage."
+       "puce": "Tu peux déplacer chaque touche, régler la taille de chacune (ou de toutes d'un coup) et leur transparence. Le placement est gardé à part pour le portrait et le paysage."
       },
       {
        "puce": "Les manettes Bluetooth et USB marchent aussi."
@@ -668,6 +668,9 @@
     {
      "titre": "Pour jouer",
      "blocs": [
+      {
+       "puce": "La sauvegarde d'un jeu traduit garde le nom de la ROM d'origine : quand la traduction change de version, tu retrouves ta partie."
+      },
       {
        "puce": "Sauvegardes d'état à tout moment, sur 4 emplacements, pause, plein écran et reset. Les sauvegardes des jeux sont gardées sur ton appareil."
       },
@@ -709,7 +712,7 @@
        "puce": "Aucun jeu n'est fourni : utilise tes propres ROM. Le seul BIOS fourni est le nôtre, pour le Mega CD."
       },
       {
-       "puce": "Cœurs utilisés : PicoDrive, BlastEm, Gambatte, Beetle PCE Fast et Snes9x. Leurs licences et leur code source sont indiqués dans l'émulateur."
+       "puce": "Cœurs utilisés : PicoDrive, BlastEm, Gambatte, mGBA, FCEUmm, Snes9x, Beetle PCE Fast, Genesis Plus GX, Beetle NeoPop, Beetle Cygne, Handy et Stella 2014. Leurs licences et leur code source sont indiqués dans l'émulateur."
       }
      ]
     }
@@ -760,7 +763,7 @@
     "format": "lien",
     "lien": "emulateur/"
    },
-   "revision": 10,
+   "revision": 11,
    "date_maj": "25/12/2026"
   },
   {
@@ -2523,10 +2526,12 @@
    "rom_attendue": "Madou Monogatari I (Japan)",
    "nom_sortie": "Madou Monogatari I (FR).bin",
    "format": "bps",
-   "version": "MMv08",
-   "date_version": "14/12/2026",
+   "version": "MMv09",
+   "date_version": "27/12/2026",
    "nouveautes": [
-    "Écran titre : « PRESSE START » ondule maintenant lettre par lettre, comme l'original"
+    "Nouvelle police à chasse variable : les lettres sont plus rapprochées et il y a beaucoup moins de pages",
+    "Les textes qui défilent seuls restent affichés assez longtemps pour être lus (A, B ou C pour passer)",
+    "Intro : « PAF ! » et « BOUM » dessinés en français, et plus de carré sombre sous la fenêtre"
    ],
    "id": "madou-monogatari-1",
    "notes": [
@@ -2540,7 +2545,7 @@
        "puce": "Les combats, les sorts d'Arle et les objets"
       },
       {
-       "puce": "L'intro et la fin, avec le crédit de la traduction"
+       "puce": "L'intro et la fin, images comprises (« PAF ! », « BOUM »), avec le crédit de la traduction"
       },
       {
        "puce": "L'écran titre et son menu (nouvelle partie, suite, choix du journal, cadeau, test son)"
@@ -2552,7 +2557,7 @@
        "puce": "Le sous-titre « La Tour Magique » sous le logo japonais, et le slogan de Compile"
       },
       {
-       "texte": "Une nouvelle police avec tous les accents affiche deux lettres par case : les phrases tiennent dans les petites fenêtres du jeu."
+       "texte": "Une police française à chasse variable, avec tous les accents : chaque lettre prend sa vraie largeur, les phrases tiennent dans les petites fenêtres du jeu."
       },
       {
        "texte": "La ROM démarre sur les Mega Drive japonaises, américaines et européennes. Elle fait 3 Mo et garde la sauvegarde sur pile."
@@ -2573,6 +2578,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "MMv09 (27/12/2026) : Nouvelle police à chasse variable : les lettres sont plus rapprochées et il y a beaucoup moins de pages ; Les textes qui défilent seuls restent affichés assez longtemps pour être lus (A, B ou C pour passer) ; Intro : « PAF ! » et « BOUM » dessinés en français, et plus de carré sombre sous la fenêtre"
+      },
       {
        "puce": "MMv08 (14/12/2026) : Écran titre : « PRESSE START » ondule maintenant lettre par lettre, comme l'original"
       },
@@ -2611,24 +2619,28 @@
      "legende": "Le menu du titre : nouvelle partie ou suite"
     },
     {
-     "src": "images/madou-monogatari-1/03_compile.png",
-     "legende": "Le logo Compile et son slogan traduit"
+     "src": "images/madou-monogatari-1/03_debut.png",
+     "legende": "Le rêve d'Arle, au début de l'aventure"
     },
     {
-     "src": "images/madou-monogatari-1/04_debut.png",
-     "legende": "Arle se réveille dans un endroit inconnu"
+     "src": "images/madou-monogatari-1/04_dialogue.png",
+     "legende": "Police à chasse variable : chaque lettre a sa vraie largeur"
     },
     {
-     "src": "images/madou-monogatari-1/05_dialogue.png",
-     "legende": "Une police française avec accents, 16 lettres par ligne"
-    },
-    {
-     "src": "images/madou-monogatari-1/06_sauvegarde.png",
+     "src": "images/madou-monogatari-1/05_sauvegarde.png",
      "legende": "Sauvegarde dans les journaux"
     },
     {
-     "src": "images/madou-monogatari-1/07_combat.png",
+     "src": "images/madou-monogatari-1/06_combat.png",
      "legende": "Les combats et les sorts d'Arle"
+    },
+    {
+     "src": "images/madou-monogatari-1/07_paf.png",
+     "legende": "L'intro : le directeur réveille Arle"
+    },
+    {
+     "src": "images/madou-monogatari-1/08_intro.png",
+     "legende": "Les textes de l'intro défilent à la vitesse de lecture"
     }
    ],
    "patch": {
@@ -2636,12 +2648,15 @@
     "format": "bps",
     "crc_source": "DD82C401",
     "taille_source": 2097152,
-    "crc_sortie": "30BA8528",
+    "crc_sortie": "DAEFB485",
     "taille_sortie": 3145728,
-    "taille_patch": 105371
+    "taille_patch": 166217,
+    "crc_anciens": [
+     "30BA8528"
+    ]
    },
-   "revision": 3,
-   "date_maj": "16/12/2026"
+   "revision": 4,
+   "date_maj": "27/12/2026"
   },
   {
    "ordre": 10,
@@ -3038,12 +3053,11 @@
    "rom_attendue": "Bishoujo Senshi Sailor Moon (Japan)",
    "nom_sortie": "Sailor Moon (FR).bin",
    "format": "bps",
-   "version": "SMv12",
-   "date_version": "19/12/2026",
+   "version": "SMv14",
+   "date_version": "27/12/2026",
    "nouveautes": [
-    "Mode 2 joueurs : les coups entre joueuses font maintenant les mêmes dégâts que contre les ennemis (la force de chaque coup de chaque guerrière), et les enchaînements peuvent se poursuivre sur l'autre joueuse.",
-    "Un ennemi lancé qui touche l'autre joueuse lui fait les mêmes dégâts qu'à un ennemi.",
-    "OPTIONS : la ligne s'appelle maintenant DÉGÂTS ALLIÉES (OUI par défaut)."
+    "Doublage français : les voix reprennent maintenant les formules du dessin animé en VF (« Pouvoir du prisme lunaire, transforme-moi ! », « Frisbee lunaire ! », « Paillettes d'argent ! », « Âme du feu ! », « Éclair suprême ! », « Croissants d'amour ! »...).",
+    "Les voix françaises sont plus aiguës et suivent de plus près l'intonation des voix japonaises. Ce sont toujours des voix de synthèse, à choisir dans OPTIONS > DOUBLAGE (japonais par défaut)."
    ],
    "id": "sailor-moon",
    "notes": [
@@ -3095,6 +3109,12 @@
       },
       {
        "puce": "Mode 2 joueurs : les joueuses peuvent se frapper, avec les mêmes dégâts que contre les ennemis, et un ennemi lancé peut renverser l'autre joueuse. Réglable dans OPTIONS (DÉGÂTS ALLIÉES : OUI / NON)."
+      },
+      {
+       "puce": "Doublage français au choix dans les options (voix de synthèse, japonais par défaut) : transformations, attaques à distance et répliques de Sailor Moon."
+      },
+      {
+       "puce": "Ligne SITE dans les options : QR code vers le site Player Time."
       }
      ]
     },
@@ -3121,6 +3141,12 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SMv14 (27/12/2026) : Doublage français : les voix reprennent maintenant les formules du dessin animé en VF (« Pouvoir du prisme lunaire, transforme-moi ! », « Frisbee lunaire ! », « Paillettes d'argent ! », « Âme du feu ! », « Éclair suprême ! », « Croissants d'amour ! »...) ; Les voix françaises sont plus aiguës et suivent de plus près l'intonation des voix japonaises. Ce sont toujours des voix de synthèse, à choisir dans OPTIONS > DOUBLAGE (japonais par défaut)"
+      },
+      {
+       "puce": "SMv13 (27/12/2026) : OPTIONS : nouvelle ligne DOUBLAGE, JAPONAIS (par défaut) ou FRANÇAIS. En français, 14 répliques sont doublées : les transformations, les attaques à distance, « Au nom de la Lune... je vais te punir ! » et « On a gagné ! ». Ce sont des voix de synthèse ; les cris restent ceux du jeu ; OPTIONS : nouvelle ligne SITE, qui affiche un QR code vers le site Player Time pour retrouver la dernière version ; OPTIONS > VOIX permet d'écouter les voix dans la langue choisie"
+      },
       {
        "puce": "SMv12 (19/12/2026) : Mode 2 joueurs : les coups entre joueuses font maintenant les mêmes dégâts que contre les ennemis (la force de chaque coup de chaque guerrière), et les enchaînements peuvent se poursuivre sur l'autre joueuse ; Un ennemi lancé qui touche l'autre joueuse lui fait les mêmes dégâts qu'à un ennemi ; OPTIONS : la ligne s'appelle maintenant DÉGÂTS ALLIÉES (OUI par défaut)"
       },
@@ -3175,20 +3201,20 @@
      "legende": "La joueuse 2 choisit sa guerrière avec la manette 2"
     },
     {
-     "src": "images/sailor-moon/04_carton.png",
+     "src": "images/sailor-moon/04_options.png",
+     "legende": "Les options : doublage japonais ou français, dégâts entre alliées, lien vers le site"
+    },
+    {
+     "src": "images/sailor-moon/05_carton.png",
      "legende": "Carton de début de niveau"
     },
     {
-     "src": "images/sailor-moon/05_dialogue.png",
+     "src": "images/sailor-moon/06_dialogue.png",
      "legende": "Dialogues en jeu avec une police accentuée"
     },
     {
-     "src": "images/sailor-moon/06_histoire.png",
+     "src": "images/sailor-moon/07_histoire.png",
      "legende": "L'histoire d'ouverture : le retour de la Reine Béryl"
-    },
-    {
-     "src": "images/sailor-moon/07_resultats.png",
-     "legende": "Les résultats de fin de niveau"
     },
     {
      "src": "images/sailor-moon/08_generique.png",
@@ -3200,15 +3226,16 @@
     "format": "bps",
     "crc_source": "5E246938",
     "taille_source": 2097152,
-    "crc_sortie": "2C0CE58F",
+    "crc_sortie": "C31A4875",
     "taille_sortie": 3145728,
-    "taille_patch": 361491,
+    "taille_patch": 455528,
     "crc_anciens": [
-     "B57B399D"
+     "B57B399D",
+     "2C0CE58F"
     ]
    },
-   "revision": 6,
-   "date_maj": "19/12/2026"
+   "revision": 7,
+   "date_maj": "27/12/2026"
   },
   {
    "ordre": 10,
@@ -4273,7 +4300,7 @@
    "sous_titre": "Traduction française",
    "plateforme": "Game Boy",
    "statut": "Version de test",
-   "resume": "L'appareil photo de la Game Boy enfin en français : prise de vue, trucages, album, dessin, montage, impression, jeux et même les écrans cachés. Première traduction Game Boy de Player Time.",
+   "resume": "L'appareil photo de la Game Boy enfin en français : prise de vue, trucages, album, dessin, montage, impression, jeux et même les écrans cachés. Prends de vraies photos avec l'émulateur en ligne (appareil photo du téléphone) ou l'Émulateur Player Time (webcam du PC). Première traduction Game Boy de Player Time.",
    "couleur": "#8bac0f",
    "rom_attendue": "Game Boy Camera (USA, Europe) (SGB Enhanced)",
    "nom_sortie": "Game Boy Camera (FR).gb",
@@ -4300,6 +4327,20 @@
      "blocs": [
       {
        "texte": "Dans ce jeu, presque tout le texte est dessiné : chaque mot a donc été redessiné dans le style de l'écran d'origine."
+      }
+     ]
+    },
+    {
+     "titre": "Prendre de vraies photos",
+     "blocs": [
+      {
+       "puce": "Sur téléphone : l'émulateur en ligne du site utilise l'appareil photo du téléphone."
+      },
+      {
+       "puce": "Sur PC : l'Émulateur Player Time (Windows) utilise la webcam, et propose aussi l'imprimante Game Boy."
+      },
+      {
+       "puce": "Dans les deux cas, autorise l'accès à la caméra si on te le demande."
       }
      ]
     },
@@ -4346,7 +4387,7 @@
        "puce": "Les photos et les sauvegardes de la version anglaise restent compatibles."
       },
       {
-       "puce": "Il faut un émulateur qui gère la Game Boy Camera. La vraie cartouche ne peut pas être réécrite : sur console, il faut une cartouche programmable compatible avec le capteur photo."
+       "puce": "Avec un autre émulateur, vérifie qu'il gère la Game Boy Camera. La vraie cartouche ne peut pas être réécrite : sur console, il faut une cartouche programmable compatible avec le capteur photo."
       },
       {
        "puce": "Version testée sur émulateur, avec une caméra et une imprimante simulées, pas encore sur une vraie Game Boy. Signale-nous les problèmes !"
