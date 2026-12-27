@@ -1460,10 +1460,16 @@
    "rom_attendue": "Dynamite Headdy (Japan)",
    "nom_sortie": "Dynamite Headdy (FR).bin",
    "format": "bps",
-   "version": "DHv24",
-   "date_version": "25/12/2026",
+   "version": "DHv29",
+   "date_version": "27/12/2026",
    "nouveautes": [
-    "Options > SITE : le QR code ouvre maintenant l'accueil du site Player Time."
+    "Voix françaises : 17 répliques doublées (voix de synthèse). À choisir dans Options > VOIX : ANGLAIS ou FRANÇAIS, le choix est gardé en mémoire",
+    "Les derniers panneaux sont traduits : TIRE, À LA LUNE, CUIRASSÉ, ne pas VOLER, ne pas TIRER, PANTIN HÉROS HEADDY, TOP JEU, la base de tir et les affiches",
+    "Salle VIP traduite : LE PANTIN INVITÉ, ENTRE, LE GRAND DUEL",
+    "La porte à code secret et la fin secrète sont entièrement en français",
+    "L'objet qui arrête le temps montre une horloge au lieu d'un symbole japonais",
+    "Introduction : le panneau BIENVENUE est nettoyé",
+    "Dialogues : plus de point d'exclamation tout seul en début de ligne"
    ],
    "id": "dynamite-headdy",
    "notes": [
@@ -1493,6 +1499,9 @@
       },
       {
        "puce": "Ajout : sauvegarde automatique (CONTINUER / REPARTIR)"
+      },
+      {
+       "puce": "Les voix : 17 répliques en français (voix de synthèse), à choisir dans Options > VOIX ; les voix d'origine restent disponibles"
       }
      ]
     },
@@ -1511,13 +1520,13 @@
      ]
     },
     {
-     "titre": "Encore en anglais",
+     "titre": "Gardé comme dans l'original",
      "blocs": [
       {
        "puce": "Quelques noms propres du défilé final (HEADDY, MARUYAMA, SHOGUN...)"
       },
       {
-       "puce": "Générique des développeurs (texte japonais dessiné dans un décor), icône kanji de la tête Bouddha"
+       "puce": "Les voix qui disent « Headdy! » et « Maruyama! », le rire et les cris"
       },
       {
        "texte": "La version japonaise est plus facile et contient toute l'histoire, retirée en Occident. Les noms japonais des personnages sont gardés (Maruyama, Fingy...)."
@@ -1527,6 +1536,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "DHv29 (27/12/2026) : Voix françaises : 17 répliques doublées (voix de synthèse). À choisir dans Options > VOIX : ANGLAIS ou FRANÇAIS, le choix est gardé en mémoire ; Les derniers panneaux sont traduits : TIRE, À LA LUNE, CUIRASSÉ, ne pas VOLER, ne pas TIRER, PANTIN HÉROS HEADDY, TOP JEU, la base de tir et les affiches ; Salle VIP traduite : LE PANTIN INVITÉ, ENTRE, LE GRAND DUEL ; La porte à code secret et la fin secrète sont entièrement en français ; L'objet qui arrête le temps montre une horloge au lieu d'un symbole japonais ; Introduction : le panneau BIENVENUE est nettoyé ; Dialogues : plus de point d'exclamation tout seul en début de ligne"
+      },
       {
        "puce": "DHv24 (25/12/2026) : Options > SITE : le QR code ouvre maintenant l'accueil du site Player Time"
       },
@@ -1625,39 +1637,55 @@
      "legende": "Les panneaux des niveaux en français"
     },
     {
-     "src": "images/dynamite-headdy/06_continues.png",
+     "src": "images/dynamite-headdy/06_options_voix.png",
+     "legende": "Nouveau : le choix des voix, ANGLAIS ou FRANÇAIS, dans les options"
+    },
+    {
+     "src": "images/dynamite-headdy/07_fusee.png",
+     "legende": "Scène 6-1 : même les fusées parlent français"
+    },
+    {
+     "src": "images/dynamite-headdy/08_cuirasse.png",
+     "legende": "Scène 6-1 : le cuirassé n° 6"
+    },
+    {
+     "src": "images/dynamite-headdy/09_base_de_tir.png",
+     "legende": "Scène 8-2 : SALUT ! BASE DE TIR"
+    },
+    {
+     "src": "images/dynamite-headdy/10_continues.png",
      "legende": "La salle des continues : ON REJOUE ! / ABANDON"
     },
     {
-     "src": "images/dynamite-headdy/07_bonus.png",
+     "src": "images/dynamite-headdy/11_bonus.png",
      "legende": "Le jeu bonus des paniers"
     },
     {
-     "src": "images/dynamite-headdy/08_debugmode.png",
+     "src": "images/dynamite-headdy/12_debugmode.png",
      "legende": "Mode debug : A + START sur l'écran de présentation"
     },
     {
-     "src": "images/dynamite-headdy/09_defile.png",
+     "src": "images/dynamite-headdy/13_defile.png",
      "legende": "Le défilé final des personnages, en français"
     },
     {
-     "src": "images/dynamite-headdy/10_generique.png",
+     "src": "images/dynamite-headdy/14_generique.png",
      "legende": "Le générique de fin, blagues de l'équipe comprises"
     },
     {
-     "src": "images/dynamite-headdy/11_generique_player_time.png",
+     "src": "images/dynamite-headdy/15_generique_player_time.png",
      "legende": "Le carton ajouté à la fin du générique"
     },
     {
-     "src": "images/dynamite-headdy/12_bilan.png",
+     "src": "images/dynamite-headdy/16_bilan.png",
      "legende": "Le bilan de fin de scène"
     },
     {
-     "src": "images/dynamite-headdy/13_continuer.png",
+     "src": "images/dynamite-headdy/17_continuer.png",
      "legende": "Nouveau : reprendre la partie sauvegardée"
     },
     {
-     "src": "images/dynamite-headdy/14_options_site_qr.png",
+     "src": "images/dynamite-headdy/18_options_site_qr.png",
      "legende": "Options > SITE : QR code vers le site Player Time"
     }
    ],
@@ -1666,17 +1694,18 @@
     "format": "bps",
     "crc_source": "D03CDB53",
     "taille_source": 2097152,
-    "crc_sortie": "84165323",
+    "crc_sortie": "16A9A2FB",
     "taille_sortie": 3145728,
-    "taille_patch": 322729,
+    "taille_patch": 462066,
     "crc_anciens": [
      "CF4AE14C",
      "34C06FC0",
-     "CFEA4F7B"
+     "CFEA4F7B",
+     "84165323"
     ]
    },
-   "revision": 8,
-   "date_maj": "25/12/2026"
+   "revision": 9,
+   "date_maj": "27/12/2026"
   },
   {
    "ordre": 10,
