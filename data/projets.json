@@ -1454,7 +1454,7 @@
    "titre": "Dynamite Headdy",
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
-   "statut": "Version de test",
+   "statut": "Terminée",
    "resume": "Traduction française de la version japonaise du jeu de plates-formes de Treasure, avec tous les dialogues supprimés dans la version occidentale : boss, alliés et vraie fin. ROM « world » qui démarre sur toutes les Mega Drive.",
    "couleur": "#f0a020",
    "rom_attendue": "Dynamite Headdy (Japan)",
@@ -1614,7 +1614,7 @@
      ]
     }
    ],
-   "avancement": 90,
+   "avancement": 100,
    "images": [
     {
      "src": "images/dynamite-headdy/01_titre.png",
@@ -2637,7 +2637,7 @@
      ]
     }
    ],
-   "avancement": 90,
+   "avancement": 92,
    "images": [
     {
      "src": "images/madou-monogatari-1/01_titre.png",
@@ -3076,7 +3076,7 @@
    "titre": "Sailor Moon",
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
-   "statut": "Version de test",
+   "statut": "Terminée",
    "resume": "Traduction française complète du beat'em up Sailor Moon sur Mega Drive, à partir de la version japonaise, avec les noms du dessin animé français. Nouveau : un mode 2 joueurs en même temps, comme sur Super Nintendo. ROM « world » qui démarre sur toutes les Mega Drive.",
    "couleur": "#e050b0",
    "rom_attendue": "Bishoujo Senshi Sailor Moon (Japan)",
@@ -3215,7 +3215,7 @@
      ]
     }
    ],
-   "avancement": 95,
+   "avancement": 100,
    "images": [
     {
      "src": "images/sailor-moon/01_titre.png",
@@ -4435,6 +4435,7 @@
      ]
     }
    ],
+   "avancement": 95,
    "images": [
     {
      "src": "images/game-boy-camera/01_accueil.png",
@@ -12406,14 +12407,14 @@
   {
    "nom": "Player Time",
    "traducteur": {
-    "niveau": 29,
-    "titre": "Gratteur de ROM IV",
-    "points": 98
+    "niveau": 30,
+    "titre": "Gratteur de ROM V",
+    "points": 102
    },
    "testeur": {
-    "niveau": 34,
-    "titre": "Briseur de sauvegardes IV",
-    "points": 126
+    "niveau": 35,
+    "titre": "Briseur de sauvegardes V",
+    "points": 130
    },
    "createur": {
     "niveau": 18,

@@ -1,5 +1,7 @@
 ﻿Journal du pack de patchs Player Time (le plus récent en haut)
 
+27/12/2026 : ajout de Sailor Moon (SMv14)
+27/12/2026 : ajout de Dynamite Headdy (DHv29)
 25/12/2026 : correctif pour Kid Chameleon (KCv134, remplace KCv133)
 25/12/2026 : correctif pour Alisia Dragoon (ADv07, remplace ADv06)
 25/12/2026 : correctif pour Alien Soldier (ASv29, remplace ASv28)
