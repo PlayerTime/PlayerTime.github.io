@@ -1,4 +1,4 @@
-/* Patcheur dans le navigateur : BPS (cartouches) et SFCDFR01 (Shining Force CD), avec les pistes audio
+/* Patcheur dans le navigateur : BPS (cartouches) et SFCDFR01 (Shining Force CD, Shining Force III Saturn), avec les pistes audio
    des voix françaises lues dans une archive .zip publiée à côté du patch.
    Tout se passe sur l'ordinateur du visiteur : la ROM n'est jamais envoyée. */
 'use strict';
@@ -220,10 +220,36 @@ const Patcheur = (() => {
   const msf = s => [Math.floor(s / 4500), Math.floor(s / 75) % 60, s % 75].map(x => String(x).padStart(2, '0')).join(':');
   const egal = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
 
-  async function patcherSFCD(fichiers, patchBrut, nomSortie, log, progres, voix) {
-    const bin = fichiers.find(f => /\.(bin|iso|img)$/i.test(f.name));
+  // piste de données d'une image en plusieurs fichiers : celle du 1er « FILE » du .cue, sinon « (Track 1) », sinon la 1re
+  async function choisirPiste(fichiers) {
+    const bins = fichiers.filter(f => /\.(bin|iso|img)$/i.test(f.name));
+    if (bins.length < 2) return bins[0];
+    for (const c of fichiers.filter(f => /\.cue$/i.test(f.name))) {
+      const m = /^\s*FILE\s+"([^"]+)"/im.exec(await c.text());
+      const b = m && bins.find(f => f.name === m[1]);
+      if (b) return b;
+    }
+    return bins.find(f => /\(Track 0?1\)/i.test(f.name)) || bins[0];
+  }
+
+  // numéro du disque inscrit dans le premier secteur (ex. Saturn « GS-9175 ») : renvoie l'indice du code trouvé, ou -1
+  async function reconnaitreDisque(fichiers, codes) {
+    for (const f of fichiers.filter(f => /\.(bin|iso|img)$/i.test(f.name))) {
+      const t = new Uint8Array(await f.slice(0, 2352).arrayBuffer());
+      if (t.length < 272) continue;
+      const brut = t[0] === 0 && t.subarray(1, 11).every(x => x === 0xFF) && t[11] === 0;
+      const entete = new TextDecoder('latin1').decode(t.subarray(brut ? 16 : 0, (brut ? 16 : 0) + 256));
+      const k = codes.findIndex(c => c && entete.includes(c));
+      if (k >= 0) return k;
+    }
+    return -1;
+  }
+
+  async function patcherSFCD(fichiers, patchBrut, nomSortie, log, progres, voix, opts) {
+    const jeu = (opts && opts.jeu) || 'Shining Force CD (USA)';
+    const bin = await choisirPiste(fichiers);
     const cue = fichiers.find(f => /\.cue$/i.test(f.name));
-    if (!bin) throw new ErreurPatch("Choisis l'image .bin (ou .iso) de Shining Force CD (USA).");
+    if (!bin) throw new ErreurPatch(`Choisis l'image .bin (ou .iso) de ${jeu}.`);
     const blob = await inflate(patchBrut);
     const dv = new DataView(blob.buffer);
     if (new TextDecoder().decode(blob.subarray(0, 8)) !== 'SFCDFR01') throw new ErreurPatch('Fichier de patch invalide.');
@@ -266,10 +292,10 @@ const Patcheur = (() => {
     for (const v of verifs) {
       const h = await sha1(await lireISO(bin, v.lba * 2048, v.sz));
       if (egal(h, v.fr)) deja++;
-      else if (!egal(h, v.us)) throw new ErreurPatch(`Cette image ne correspond pas à Shining Force CD (USA) d'origine (fichier au secteur ${v.lba} différent).`);
+      else if (!egal(h, v.us)) throw new ErreurPatch(`Cette image ne correspond pas à ${jeu} d'origine (fichier au secteur ${v.lba} différent).`);
     }
     if (deja === verifs.length) throw new ErreurPatch('Cette image est déjà patchée avec cette version.');
-    if (deja) throw new ErreurPatch("Image déjà patchée (autre version) : repars de l'image US d'origine.");
+    if (deja) throw new ErreurPatch(`Image déjà patchée (autre version) : repars de l'image d'origine de ${jeu}.`);
     progres(10);
 
     // secteurs touchés
@@ -364,7 +390,8 @@ const Patcheur = (() => {
       const txt = await cue.text();
       const lignes = txt.split(/\r?\n/).map(l => (/^\s*FILE\s/i.test(l) && l.includes(bin.name)) ? l.replace(bin.name, nomBin) : l);
       while (lignes.length && !lignes[lignes.length - 1].trim()) lignes.pop();
-      res.push({ blob: new Blob([lignes.concat(ajoutCue).join('\r\n') + '\r\n'], { type: 'text/plain' }), nom: baseNom + '.cue' });
+      // « Jeu (Track 1).bin » -> « Jeu.cue » (image en pistes séparées)
+      res.push({ blob: new Blob([lignes.concat(ajoutCue).join('\r\n') + '\r\n'], { type: 'text/plain' }), nom: baseNom.replace(/\s*\(Track 0?1\)$/i, '') + '.cue' });
       log('Fichier .cue créé' + (ajoutCue.length ? ` (avec les pistes des voix ${langue}) : ouvre ce .cue pour jouer.` : '.'));
     } else if (brut) {
       log(`Pense à copier ton .cue et à remplacer le nom du .bin par « ${nomBin} ».`);
@@ -378,5 +405,5 @@ const Patcheur = (() => {
     return res;
   }
 
-  return { crc32, appliquerBPS, appliquerIPS, patcherCartouche, patcherSFCD, ErreurPatch };
+  return { crc32, appliquerBPS, appliquerIPS, patcherCartouche, patcherSFCD, reconnaitreDisque, ErreurPatch };
 })();

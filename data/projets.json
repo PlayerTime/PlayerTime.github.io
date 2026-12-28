@@ -3082,11 +3082,11 @@
    "rom_attendue": "Bishoujo Senshi Sailor Moon (Japan)",
    "nom_sortie": "Sailor Moon (FR).bin",
    "format": "bps",
-   "version": "SMv14",
+   "version": "SMv16",
    "date_version": "27/12/2026",
    "nouveautes": [
-    "Doublage français : les voix reprennent maintenant les formules du dessin animé en VF (« Pouvoir du prisme lunaire, transforme-moi ! », « Frisbee lunaire ! », « Paillettes d'argent ! », « Âme du feu ! », « Éclair suprême ! », « Croissants d'amour ! »...).",
-    "Les voix françaises sont plus aiguës et suivent de plus près l'intonation des voix japonaises. Ce sont toujours des voix de synthèse, à choisir dans OPTIONS > DOUBLAGE (japonais par défaut)."
+    "Manette 6 boutons : X lance tout de suite l'attaque chargée, sans avoir à tenir A une seconde.",
+    "Manette 6 boutons, mode 1 joueur : Y passe à la guerrière suivante et Z à la précédente (à activer dans les options, ligne CHANGER Y ET Z)."
    ],
    "id": "sailor-moon",
    "notes": [
@@ -3171,6 +3171,12 @@
      "titre": "Historique des versions",
      "blocs": [
       {
+       "puce": "SMv16 (27/12/2026) : Manette 6 boutons : X lance tout de suite l'attaque chargée, sans avoir à tenir A une seconde ; Manette 6 boutons, mode 1 joueur : Y passe à la guerrière suivante et Z à la précédente (à activer dans les options, ligne CHANGER Y ET Z)"
+      },
+      {
+       "puce": "SMv15 (27/12/2026) : Le changement de guerrière avec le bouton Z (manette 6 boutons, mode 1 joueur) s'active maintenant dans les options : ligne CHANGER AVEC Z, sur NON par défaut ; Les dégâts entre alliées (mode 2 joueurs) sont eux aussi sur NON par défaut : à activer dans les options si vous voulez pouvoir vous frapper ; Écran des options réorganisé en quatre groupes"
+      },
+      {
        "puce": "SMv14 (27/12/2026) : Doublage français : les voix reprennent maintenant les formules du dessin animé en VF (« Pouvoir du prisme lunaire, transforme-moi ! », « Frisbee lunaire ! », « Paillettes d'argent ! », « Âme du feu ! », « Éclair suprême ! », « Croissants d'amour ! »...) ; Les voix françaises sont plus aiguës et suivent de plus près l'intonation des voix japonaises. Ce sont toujours des voix de synthèse, à choisir dans OPTIONS > DOUBLAGE (japonais par défaut)"
       },
       {
@@ -3231,7 +3237,7 @@
     },
     {
      "src": "images/sailor-moon/04_options.png",
-     "legende": "Les options : doublage japonais ou français, dégâts entre alliées, lien vers le site"
+     "legende": "Les options : doublage japonais ou français, dégâts entre alliées, changement de guerrière, lien vers le site"
     },
     {
      "src": "images/sailor-moon/05_carton.png",
@@ -3255,16 +3261,17 @@
     "format": "bps",
     "crc_source": "5E246938",
     "taille_source": 2097152,
-    "crc_sortie": "C31A4875",
+    "crc_sortie": "C783499C",
     "taille_sortie": 3145728,
-    "taille_patch": 455528,
+    "taille_patch": 455815,
     "crc_anciens": [
      "B57B399D",
-     "2C0CE58F"
+     "2C0CE58F",
+     "C31A4875"
     ]
    },
-   "revision": 7,
-   "date_maj": "27/12/2026"
+   "revision": 8,
+   "date_maj": "28/12/2026"
   },
   {
    "ordre": 10,
@@ -7650,6 +7657,160 @@
    },
    "revision": 5,
    "date_maj": "03/12/2026"
+  },
+  {
+   "ordre": 21,
+   "categorie": "Traductions et améliorations",
+   "titre": "Shining Force III",
+   "sous_titre": "Traduction française",
+   "plateforme": "Saturn",
+   "statut": "Version de test",
+   "resume": "Les trois scénarios de Shining Force III et le Premium Disc sur Saturn, traduits depuis les disques japonais. Première version alpha : tous les dialogues et les menus sont en français, il reste à jouer et à signaler ce qui cloche.",
+   "couleur": "#7a3fa0",
+   "rom_attendue": "Shining Force III (Japan), scénarios 1, 2, 3 ou Premium Disc - image redump .bin/.cue",
+   "nom_sortie": "Shining Force III (FR alpha 1) (Track 1).bin",
+   "format": "sfcd",
+   "version": "Alpha 1",
+   "date_version": "28/12/2026",
+   "nouveautes": [
+    "Première version publique : les trois scénarios et le Premium Disc en français.",
+    "Tous les dialogues traduits depuis le japonais, menus et écrans titres compris.",
+    "Version alpha : pas encore finie en entier ni essayée sur une vraie Saturn, vos retours sont les bienvenus."
+   ],
+   "id": "shining-force-3",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traduction faite depuis les disques japonais, avec les mêmes noms et le même vocabulaire dans les trois scénarios."
+      },
+      {
+       "texte": "C'est une alpha : le jeu n'a pas encore été fini en entier en français, ni essayé sur une vraie Saturn. Garde plusieurs sauvegardes et signale ce qui te paraît bizarre."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Tous les dialogues des trois scénarios, relus avec le japonais en face."
+      },
+      {
+       "puce": "Menus, objets, sorts, techniques, classes, ennemis et lieux."
+      },
+      {
+       "puce": "Écrans titres, cartons de chapitre et enseignes du décor, redessinés."
+      },
+      {
+       "puce": "Le Premium Disc : menus, combats spéciaux, galerie, musiques."
+      },
+      {
+       "puce": "Noms japonais des personnages conservés ; les noms des seigneurs qui ont un sens sont adaptés (Égal, Cruel, Brave...)."
+      }
+     ]
+    },
+    {
+     "titre": "Bon à savoir",
+     "blocs": [
+      {
+       "puce": "Il faut les disques japonais : la version américaine ou européenne du scénario 1 ne convient pas."
+      },
+      {
+       "puce": "Un patch par disque, à appliquer sur le fichier « (Track 1).bin ». La piste audio « (Track 2).bin » ne change pas : garde-la dans le même dossier."
+      },
+      {
+       "puce": "Le jeu reste au format japonais : règle l'émulateur sur la région Japon."
+      },
+      {
+       "puce": "Non traduits : les voix, les vidéos et les notes manuscrites des dessins du Premium Disc."
+      },
+      {
+       "puce": "Mode debug : à l'écran titre, tenir A puis appuyer sur START, puis START en ville pour ouvrir le menu."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "Alpha 1 (28/12/2026) : Première version publique : les trois scénarios et le Premium Disc en français ; Tous les dialogues traduits depuis le japonais, menus et écrans titres compris ; Version alpha : pas encore finie en entier ni essayée sur une vraie Saturn, vos retours sont les bienvenus"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/shining-force-3/01_titre_scenario_1.png",
+     "legende": "Écran titre du scénario 1 : Le Titan de la capitale"
+    },
+    {
+     "src": "images/shining-force-3/02_ishahakat.png",
+     "legende": "Akuyu et Maître Ishahakat, au début de chaque scénario"
+    },
+    {
+     "src": "images/shining-force-3/03_dialogue_scenario_2.png",
+     "legende": "Scénario 2 : la troupe de Medion arrive à Barrand"
+    },
+    {
+     "src": "images/shining-force-3/04_chapitre.png",
+     "legende": "Les cartons de chapitre, redessinés en français"
+    },
+    {
+     "src": "images/shining-force-3/05_dialogue_scenario_3.png",
+     "legende": "Scénario 3 : le conseil sur le Flagship"
+    },
+    {
+     "src": "images/shining-force-3/06_combat_carte.png",
+     "legende": "Un combat du scénario 3, menus et fiches en français"
+    },
+    {
+     "src": "images/shining-force-3/07_combat_attaque.png",
+     "legende": "Julian contre un moine masqué"
+    },
+    {
+     "src": "images/shining-force-3/08_premium_disc.png",
+     "legende": "Premium Disc : le choix du mode"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/shining-force-3.patch",
+    "format": "sfcd",
+    "taille_patch": 2029238,
+    "choix": "disque",
+    "variantes": [
+     {
+      "console": "Scénario 1 – Le Titan de la capitale (GS-9175)",
+      "fichier": "patchs/shining-force-3.patch",
+      "taille_patch": 2029238,
+      "nom_sortie": "Shining Force III - Scenario 1 (FR alpha 1) (Track 1).bin",
+      "code": "GS-9175"
+     },
+     {
+      "console": "Scénario 2 – L'Enfant sacré traqué (GS-9188)",
+      "fichier": "patchs/shining-force-3-2.patch",
+      "taille_patch": 2325906,
+      "nom_sortie": "Shining Force III - Scenario 2 (FR alpha 1) (Track 1).bin",
+      "code": "GS-9188"
+     },
+     {
+      "console": "Scénario 3 – Le Temple maudit des glaces (GS-9203)",
+      "fichier": "patchs/shining-force-3-3.patch",
+      "taille_patch": 2250645,
+      "nom_sortie": "Shining Force III - Scenario 3 (FR alpha 1) (Track 1).bin",
+      "code": "GS-9203"
+     },
+     {
+      "console": "Premium Disc (610-6979)",
+      "fichier": "patchs/shining-force-3-4.patch",
+      "taille_patch": 302205,
+      "nom_sortie": "Shining Force III - Premium Disc (FR alpha 1) (Track 1).bin",
+      "code": "6106979"
+     }
+    ]
+   },
+   "revision": 1,
+   "date_maj": "28/12/2026"
   },
   {
    "ordre": 22,
@@ -12409,12 +12570,12 @@
    "traducteur": {
     "niveau": 30,
     "titre": "Gratteur de ROM V",
-    "points": 102
+    "points": 103
    },
    "testeur": {
     "niveau": 35,
     "titre": "Briseur de sauvegardes V",
-    "points": 130
+    "points": 131
    },
    "createur": {
     "niveau": 18,

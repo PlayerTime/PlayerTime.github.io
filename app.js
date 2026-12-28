@@ -195,6 +195,7 @@ const ICONES = {
   'Mega Drive': '<svg viewBox="0 0 32 32" shape-rendering="crispEdges"><path fill="#2c2c38" d="M11 7h8v1H11zM11 8h1v1H11zM18 8h1v1H18zM11 9h1v1H11zM18 9h1v1H18zM11 10h1v1H11zM18 10h1v1H18zM12 11h7v1H12zM25 20h3v1H25zM4 22h24v1H4z"/><path fill="#55556a" d="M12 8h6v1H12zM12 9h1v1H12zM17 9h1v1H17zM12 10h1v1H12zM17 10h1v1H17zM11 13h8v1H11zM9 14h2v1H9zM19 14h2v1H19zM8 15h1v1H8zM21 15h1v1H21zM7 16h1v1H7zM22 16h1v1H22zM7 17h1v1H7zM22 17h1v1H22zM8 18h1v1H8zM21 18h1v1H21zM9 19h2v1H9zM19 19h2v1H19zM11 20h8v1H11z"/><path fill="#f2c94c" d="M13 9h4v1H13z"/><path fill="#d0312d" d="M13 10h4v1H13zM4 20h1v1H4z"/><path fill="#16161d" d="M6 11h6v1H6zM19 11h6v1H19zM4 12h23v1H4zM3 13h8v1H3zM19 13h9v1H19zM2 14h7v1H2zM11 14h8v1H11zM21 14h8v1H21zM2 15h6v1H2zM9 15h12v1H9zM22 15h7v1H22zM2 16h5v1H2zM8 16h14v1H8zM23 16h6v1H23zM2 17h5v1H2zM8 17h14v1H8zM23 17h6v1H23zM2 18h6v1H2zM9 18h12v1H9zM22 18h7v1H22zM2 19h7v1H2zM11 19h8v1H11zM21 19h8v1H21zM2 20h2v1H2zM5 20h6v1H5zM19 20h6v1H19zM28 20h1v1H28zM2 21h27v1H2zM3 22h1v1H3zM28 22h1v1H28zM4 23h24v1H4z"/></svg>',
   'Master System': '<svg viewBox="0 0 32 32" shape-rendering="crispEdges"><path fill="#2c2c38" d="M19 8h8v1H19zM19 9h1v1H19zM26 9h1v1H26zM20 10h6v1H20zM24 18h4v1H24zM24 19h4v1H24zM3 21h26v1H3z"/><path fill="#55556a" d="M20 9h6v1H20zM4 14h24v1H4zM4 16h24v1H4z"/><path fill="#16161d" d="M3 10h17v1H3zM26 10h3v1H26zM2 11h28v1H2zM2 12h2v1H2zM28 12h2v1H28zM2 13h28v1H2zM2 14h2v1H2zM28 14h2v1H28zM2 15h28v1H2zM2 16h2v1H2zM28 16h2v1H28zM2 17h28v1H2zM2 18h2v1H2zM6 18h2v1H6zM10 18h14v1H10zM28 18h2v1H28zM2 19h2v1H2zM6 19h2v1H6zM10 19h14v1H10zM28 19h2v1H28zM2 20h28v1H2zM2 21h1v1H2zM29 21h1v1H29zM3 22h26v1H3z"/><path fill="#d0312d" d="M4 12h24v1H4zM4 18h2v1H4zM8 18h2v1H8zM4 19h2v1H4zM8 19h2v1H8z"/></svg>',
   'Mega CD': '<svg viewBox="0 0 32 32" shape-rendering="crispEdges"><path fill="#2c2c38" d="M8 7h6v1H8zM8 8h1v1H8zM13 8h1v1H13zM9 9h4v1H9zM3 13h24v1H3z"/><path fill="#55556a" d="M9 8h1v1H9zM12 8h1v1H12zM11 11h8v1H11zM4 17h22v1H4zM4 18h1v1H4zM25 18h1v1H25zM4 19h22v1H4z"/><path fill="#f2c94c" d="M10 8h2v1H10z"/><path fill="#16161d" d="M3 9h6v1H3zM13 9h14v1H13zM2 10h26v1H2zM2 11h9v1H2zM19 11h9v1H19zM2 12h2v1H2zM5 12h23v1H5zM2 13h1v1H2zM27 13h1v1H27zM5 18h20v1H5z"/><path fill="#d0312d" d="M4 12h1v1H4z"/><path fill="#9a9aae" d="M2 14h27v1H2zM2 15h1v1H2zM28 15h1v1H28zM2 16h1v1H2zM28 16h1v1H28zM2 17h1v1H2zM28 17h1v1H28zM2 18h1v1H2zM28 18h1v1H28zM2 19h1v1H2zM28 19h1v1H28zM2 20h1v1H2zM28 20h1v1H28zM2 21h1v1H2zM28 21h1v1H28zM2 22h1v1H2zM28 22h1v1H28zM3 23h24v1H3z"/><path fill="#c9cfdc" d="M3 15h25v1H3zM3 16h25v1H3zM3 17h1v1H3zM26 17h2v1H26zM3 18h1v1H3zM26 18h2v1H26zM3 19h1v1H3zM26 19h2v1H26zM3 20h24v1H3zM3 21h25v1H3z"/><path fill="#3a7bd5" d="M27 20h1v1H27z"/><path fill="#b9b9c6" d="M3 22h25v1H3z"/></svg>',
+  'Saturn': '<svg viewBox="0 0 32 32" shape-rendering="crispEdges"><path fill="#16161d" d="M3 9h26v1H3zM3 10h1v1H3zM28 10h1v1H28zM3 11h1v1H3zM18 11h9v1H18zM28 11h1v1H28zM3 12h1v1H3zM28 12h1v1H28zM3 13h1v1H3zM28 13h1v1H28zM3 14h1v1H3zM28 14h1v1H28zM3 15h1v1H3zM28 15h1v1H28zM3 16h1v1H3zM28 16h1v1H28zM3 17h1v1H3zM28 17h1v1H28zM3 18h1v1H3zM28 18h1v1H28zM3 19h1v1H3zM28 19h1v1H28zM3 20h1v1H3zM28 20h1v1H28zM3 21h1v1H3zM28 21h1v1H28zM3 22h1v1H3zM28 22h1v1H28zM3 23h1v1H3zM28 23h1v1H28zM3 24h26v1H3z"/><path fill="#55556a" d="M4 10h6v1H4zM15 10h13v1H15zM4 11h4v1H4zM17 11h1v1H17zM27 11h1v1H27zM12 15h1v1H12zM24 15h2v1H24zM11 16h3v1H11zM24 16h2v1H24zM12 17h1v1H12z"/><path fill="#9a9aae" d="M10 10h5v1H10zM8 11h2v1H8zM15 11h2v1H15zM7 12h2v1H7zM16 12h2v1H16zM7 13h1v1H7zM17 13h1v1H17zM6 14h1v1H6zM18 14h1v1H18zM6 15h1v1H6zM18 15h1v1H18zM6 16h1v1H6zM18 16h1v1H18zM6 17h1v1H6zM18 17h1v1H18zM6 18h1v1H6zM18 18h1v1H18zM7 19h1v1H7zM17 19h1v1H17zM7 20h2v1H7zM16 20h2v1H16zM8 21h2v1H8zM15 21h2v1H15zM10 22h5v1H10z"/><path fill="#2c2c38" d="M10 11h5v1H10zM9 12h7v1H9zM8 13h9v1H8zM7 14h11v1H7zM7 15h5v1H7zM13 15h5v1H13zM7 16h4v1H7zM14 16h4v1H14zM7 17h5v1H7zM13 17h5v1H13zM7 18h11v1H7zM8 19h9v1H8zM9 20h7v1H9zM10 21h5v1H10z"/><path fill="#3a3a48" d="M4 12h3v1H4zM18 12h10v1H18zM4 13h3v1H4zM18 13h10v1H18zM4 14h2v1H4zM19 14h9v1H19zM4 15h2v1H4zM23 15h1v1H23zM26 15h2v1H26zM4 16h2v1H4zM23 16h1v1H23zM26 16h2v1H26zM4 17h2v1H4zM19 17h9v1H19zM4 18h2v1H4zM23 18h5v1H23zM4 19h3v1H4zM18 19h1v1H18zM23 19h5v1H23zM4 20h3v1H4zM18 20h10v1H18zM4 21h4v1H4zM17 21h6v1H17zM24 21h1v1H24zM26 21h2v1H26zM4 22h6v1H4zM15 22h13v1H15z"/><path fill="#c9cfdc" d="M19 15h4v1H19zM19 16h4v1H19zM19 18h4v1H19zM19 19h4v1H19z"/><path fill="#3a7bd5" d="M23 21h1v1H23z"/><path fill="#d0312d" d="M25 21h1v1H25z"/><path fill="#2a2a34" d="M4 23h24v1H4z"/></svg>',
   'PC Engine': '<svg viewBox="0 0 32 32" shape-rendering="crispEdges"><path fill="#b9b9c6" d="M8 8h14v1H8zM7 9h1v1H7zM22 9h1v1H22zM6 10h1v1H6zM23 10h1v1H23zM6 11h1v1H6zM24 11h1v1H24zM6 12h1v1H6zM24 12h1v1H24zM6 13h1v1H6zM24 13h1v1H24zM6 14h1v1H6zM24 14h1v1H24zM6 15h1v1H6zM24 15h1v1H24zM6 16h1v1H6zM24 16h1v1H24zM6 17h1v1H6zM24 17h1v1H24zM6 18h1v1H6zM24 18h1v1H24zM6 19h4v1H6zM22 19h3v1H22z"/><path fill="#ecedf3" d="M8 9h14v1H8zM7 10h16v1H7zM7 11h2v1H7zM22 11h2v1H22zM7 12h2v1H7zM23 12h1v1H23zM7 13h2v1H7zM22 13h2v1H22zM7 14h17v1H7zM7 15h17v1H7zM7 16h1v1H7zM11 16h13v1H11zM7 17h17v1H7zM7 18h4v1H7zM21 18h3v1H21z"/><path fill="#9a9aae" d="M9 11h13v1H9zM9 12h1v1H9zM22 12h1v1H22zM9 13h13v1H9z"/><path fill="#2c2c38" d="M10 12h12v1H10z"/><path fill="#55556a" d="M8 16h3v1H8z"/><path fill="#16161d" d="M11 18h10v1H11zM10 19h1v1H10zM21 19h1v1H21zM10 20h1v1H10zM21 20h2v1H21zM10 21h1v1H10zM21 21h1v1H21zM10 22h12v1H10z"/><path fill="#f2c94c" d="M11 19h10v1H11zM11 20h1v1H11zM20 20h1v1H20zM11 21h10v1H11z"/><path fill="#d0312d" d="M12 20h8v1H12z"/></svg>',
   'Game Gear': '<svg viewBox="0 0 32 32" shape-rendering="crispEdges"><path fill="#16161d" d="M5 9h22v1H5zM3 10h26v1H3zM2 11h9v1H2zM21 11h9v1H21zM1 12h9v1H1zM22 12h9v1H22zM1 13h4v1H1zM7 13h3v1H7zM22 13h9v1H22zM1 14h4v1H1zM7 14h3v1H7zM22 14h5v1H22zM29 14h2v1H29zM1 15h2v1H1zM9 15h1v1H9zM22 15h2v1H22zM26 15h1v1H26zM29 15h2v1H29zM1 16h2v1H1zM9 16h1v1H9zM22 16h2v1H22zM26 16h5v1H26zM1 17h4v1H1zM7 17h3v1H7zM22 17h9v1H22zM1 18h4v1H1zM7 18h3v1H7zM22 18h9v1H22zM1 19h9v1H1zM22 19h9v1H22zM2 20h28v1H2zM3 21h26v1H3zM5 22h22v1H5z"/><path fill="#2c2c38" d="M11 11h10v1H11zM10 12h1v1H10zM21 12h1v1H21zM10 13h1v1H10zM21 13h1v1H21zM10 14h1v1H10zM21 14h1v1H21zM10 15h1v1H10zM21 15h1v1H21zM10 16h1v1H10zM21 16h1v1H21zM10 17h1v1H10zM21 17h1v1H21zM10 18h1v1H10zM21 18h1v1H21zM10 19h12v1H10z"/><path fill="#6fd0e8" d="M11 12h10v1H11zM11 13h2v1H11zM19 13h2v1H19zM11 14h1v1H11zM20 14h1v1H20zM11 15h1v1H11zM20 15h1v1H20zM11 16h1v1H11zM20 16h1v1H20zM11 17h1v1H11zM20 17h1v1H20zM11 18h10v1H11z"/><path fill="#55556a" d="M5 13h2v1H5zM5 14h2v1H5zM3 15h6v1H3zM3 16h6v1H3zM5 17h2v1H5zM5 18h2v1H5z"/><path fill="#7fbf7f" d="M13 13h6v1H13zM12 14h8v1H12zM12 15h8v1H12zM12 16h8v1H12zM12 17h8v1H12z"/><path fill="#d0312d" d="M27 14h2v1H27zM24 15h2v1H24zM27 15h2v1H27zM24 16h2v1H24z"/></svg>',
   'Navigateur (Android, iPhone, PC)': '<svg viewBox="0 0 32 32" shape-rendering="crispEdges"><path fill="#16161d" d="M4 7h22v1H4zM4 8h1v1H4zM26 8h1v1H26zM4 9h1v1H4zM12 9h12v1H12zM26 9h1v1H26zM4 10h1v1H4zM26 10h1v1H26zM4 11h1v1H4zM26 11h1v1H26zM4 12h1v1H4zM26 12h1v1H26zM4 13h1v1H4zM26 13h1v1H26zM4 14h1v1H4zM26 14h1v1H26zM4 15h1v1H4zM18 15h8v1H18zM4 16h1v1H4zM18 16h1v1H18zM25 16h1v1H25zM4 17h1v1H4zM18 17h1v1H18zM25 17h1v1H25zM4 18h1v1H4zM24 18h1v1H24zM4 19h1v1H4zM18 19h1v1H18zM25 19h1v1H25zM4 20h15v1H4zM25 20h1v1H25zM18 21h1v1H18zM25 21h1v1H25zM18 22h1v1H18zM18 23h8v1H18z"/><path fill="#55556a" d="M5 8h21v1H5zM5 9h1v1H5zM7 9h1v1H7zM9 9h1v1H9zM11 9h1v1H11zM24 9h2v1H24zM5 10h21v1H5zM19 16h6v1H19zM19 17h1v1H19zM24 17h1v1H24zM18 18h1v1H18zM23 18h1v1H23zM19 19h1v1H19zM24 19h1v1H24zM19 20h1v1H19zM24 20h1v1H24zM19 21h1v1H19zM24 21h1v1H24zM19 22h2v1H19zM22 22h3v1H22z"/><path fill="#d0312d" d="M6 9h1v1H6zM21 22h1v1H21z"/><path fill="#f2c94c" d="M8 9h1v1H8zM8 14h5v1H8zM8 15h5v1H8z"/><path fill="#7fbf7f" d="M10 9h1v1H10z"/><path fill="#3a7bd5" d="M5 11h21v1H5zM5 12h1v1H5zM24 12h2v1H24zM5 13h1v1H5zM7 13h16v1H7zM24 13h2v1H24zM5 14h1v1H5zM7 14h1v1H7zM13 14h10v1H13zM24 14h2v1H24zM5 15h1v1H5zM7 15h1v1H7zM13 15h5v1H13zM5 16h1v1H5zM7 16h11v1H7zM5 17h1v1H5zM7 17h11v1H7zM20 17h4v1H20zM5 18h1v1H5zM19 18h1v1H19zM22 18h1v1H22zM5 19h13v1H5zM20 19h1v1H20zM23 19h1v1H23zM20 20h4v1H20zM20 21h4v1H20z"/><path fill="#6fd0e8" d="M6 12h18v1H6zM6 13h1v1H6zM23 13h1v1H23zM6 14h1v1H6zM23 14h1v1H23zM6 15h1v1H6zM6 16h1v1H6zM6 17h1v1H6zM6 18h12v1H6zM20 18h2v1H20zM21 19h2v1H21z"/></svg>',
@@ -398,15 +399,24 @@ function panneau(p) {
   if (info.format === 'lien') return panneauLien(p, box);
   if (info.format === 'kit') return panneauKit(p, box);
   const cd = info.format === 'sfcd';
-  // Mega CD : un patch par console (le jeu traduit est le même, seul le démarrage change)
+  // Mega CD : un patch par console (le jeu traduit est le même, seul le démarrage change) ;
+  // ou, avec « choix » = "disque", un patch par disque (Shining Force III : 3 scénarios + Premium Disc)
   const variantes = cd && Array.isArray(info.variantes) && info.variantes.length > 1 ? info.variantes : null;
+  const parDisque = cd && info.choix === 'disque';
+  const jeuSource = jeuDeLImage(p);
   let variante = variantes ? variantes[0] : null;
   const blocCD = cd ? blocBpsCD(p, info) : null;
+  const choisirVariante = k => {
+    variante = variantes[k];
+    const r = box.querySelector(`input[name="console-${p.id}"][value="${k}"]`);
+    if (r) r.checked = true;
+    if (blocCD) blocCD.choisir(k);
+  };
   const choixConsole = variantes ? el('fieldset', { class: 'choix-console' },
-    el('legend', { text: '1. Ta console' }),
+    el('legend', { text: parDisque ? '1. Ton disque' : '1. Ta console' }),
     ...variantes.map((v, k) => el('label', {},
       el('input', { type: 'radio', name: 'console-' + p.id, value: String(k), checked: k === 0 ? '' : null,
-        onchange: () => { variante = variantes[k]; if (blocCD) blocCD.choisir(k); } }),
+        onchange: () => choisirVariante(k) }),
       ' ' + v.console))) : null;
   const journal = el('ul', { class: 'journal', 'aria-live': 'polite' });
   const barre = el('div', { class: 'barre', hidden: true }, el('div'));
@@ -414,7 +424,8 @@ function panneau(p) {
   const input = el('input', { type: 'file', multiple: cd, accept: cd ? '.bin,.iso,.img,.cue' : '.bin,.md,.gen,.smd,.sms,.gg,.32x,.sg,.pce,.gb,.gbc,.zip' });
   const depot = el('label', { class: 'depot' },
     input,
-    el('strong', { text: cd ? (variantes ? '2. Choisir l’image du jeu (.bin et .cue)' : 'Choisir l’image du jeu (.bin et .cue)') : 'Choisir la ROM officielle' }),
+    el('strong', { text: cd ? (parDisque ? '2. Choisir l’image du disque (.cue et .bin)'
+      : (variantes ? '2. Choisir l’image du jeu (.bin et .cue)' : 'Choisir l’image du jeu (.bin et .cue)')) : 'Choisir la ROM officielle' }),
     el('span', { text: 'ou la glisser ici' }));
 
   const log = (t, cls) => journal.append(el('li', { class: cls || '', text: t }));
@@ -424,6 +435,14 @@ function panneau(p) {
     if (!fichiers.length) return;
     journal.replaceChildren(); sorties.replaceChildren(); barre.hidden = true;
     try {
+      if (parDisque && variantes) {
+        // le disque est reconnu à son numéro (premier secteur) : on prend son patch, quel que soit le bouton coché
+        const k = await Patcheur.reconnaitreDisque([...fichiers], variantes.map(v => v.code || ''));
+        if (k >= 0) {
+          if (variantes[k] !== variante) choisirVariante(k);
+          log('Disque reconnu : ' + variante.console);
+        }
+      }
       log('Téléchargement du patch…');
       const r = await fetch((variante ? variante.fichier : info.fichier) + '?r=' + p.revision, { cache: 'no-store' });
       if (variante) log('Patch pour : ' + variante.console);
@@ -433,8 +452,9 @@ function panneau(p) {
       if (cd) {
         // pistes audio (et donc .cue) du patch choisi : voix françaises ou voix japonaises (undub)
         const voix = (variante && variante.voix) || (variantes ? null : info.voix);
-        res = await Patcheur.patcherSFCD([...fichiers], patch, p.nom_sortie, log, progres,
-          voix ? { url: voix.fichier + '?r=' + p.revision, langue: voix.langue } : null);
+        res = await Patcheur.patcherSFCD([...fichiers], patch, (variante && variante.nom_sortie) || p.nom_sortie, log, progres,
+          voix ? { url: voix.fichier + '?r=' + p.revision, langue: voix.langue } : null,
+          { jeu: parDisque && variante ? `${p.titre} – ${variante.console}` : jeuSource });
       } else {
         res = await Patcheur.patcherCartouche(fichiers[0], patch, info, log);
         res[0].nom = p.nom_sortie;
@@ -462,8 +482,10 @@ function panneau(p) {
 
   box.append(
     el('p', { text: cd
-      ? 'Sélectionne ton image de Shining Force CD (USA). Le patch vérifie le jeu puis crée la version française, que tu télécharges.'
-        + (variantes ? ' Choisis d’abord ta console et la langue des voix : le jeu traduit est le même, seuls le démarrage du disque et les voix des scènes parlées changent.' : '')
+      ? `Sélectionne ton image de ${jeuSource}. Le patch vérifie le jeu puis crée la version française, que tu télécharges.`
+        + (variantes ? (parDisque
+          ? ' Il y a un patch par disque : un disque à la fois, avec son .cue et ses .bin. Le disque est reconnu tout seul ; sinon, coche-le d’abord.'
+          : ' Choisis d’abord ta console et la langue des voix : le jeu traduit est le même, seuls le démarrage du disque et les voix des scènes parlées changent.') : '')
       : 'Sélectionne ta ROM officielle. Le patch la vérifie puis crée la version française, que tu télécharges.' }),
     el('p', { class: 'attendue', text: `ROM attendue : ${p.rom_attendue}` + (info.crc_source ? ` (CRC32 ${info.crc_source}).` : '.') }),
     choixConsole, depot, barre, journal, sorties,
@@ -503,6 +525,9 @@ function blocBps(p, info) {
       } }));
 }
 
+/* jeu à patcher, d'après la ROM attendue (« Shining Force CD (USA) - image redump .bin/.cue » -> « Shining Force CD (USA) ») */
+const jeuDeLImage = p => (p.rom_attendue || p.titre || '').split(/\s+-\s+image\b/i)[0].trim() || p.titre;
+
 /* ---------- Mega CD : .bps à télécharger, pour la console choisie ---------- */
 function blocBpsCD(p, info) {
   const liste = Array.isArray(info.bps_megacd) ? info.bps_megacd.filter(b => b.bps_piste || b.bps_image) : [];
@@ -518,7 +543,7 @@ function blocBpsCD(p, info) {
   const bloc = el('div', { class: 'bloc-bps' },
     el('h3', { text: 'Ou télécharger le patch' }),
     el('p', { text: 'Pour patcher toi-même avec Floating IPS (Flips) ou Beat : ouvre le patch, puis choisis le fichier .bin '
-      + 'de ton image Shining Force CD (USA) redump. Le format BPS vérifie que ton image est la bonne.' }),
+      + `de ton image ${jeuDeLImage(p)} redump. Le format BPS vérifie que ton image est la bonne.` }),
     zone,
     el('p', { class: 'meta-patch', text: 'Garde ensuite ton .cue : renomme le .bin patché comme dans le .cue, '
       + 'ou change le nom du fichier dans la ligne FILE du .cue. Les pistes audio d’origine ne changent pas.' }),
