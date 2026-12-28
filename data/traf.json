@@ -1269,7 +1269,7 @@
    "pid": 1938,
    "console": "mcd",
    "titre": "Daihoushinden",
-   "equipe": "LG30",
+   "equipe": "Delta Island",
    "auteurs": "LG30",
    "version": "0.9",
    "progression": "100%",
@@ -1542,6 +1542,37 @@
    "cd": true,
    "mode": "patch",
    "utilisable": true
+  },
+  {
+   "id": "traf-1941",
+   "pid": 1941,
+   "console": "mcd",
+   "titre": "Gen ei Toshi: Illusion City",
+   "equipe": "Delta Island",
+   "auteurs": "LG30",
+   "version": "0.9",
+   "progression": "100%",
+   "date": "27/12/2026",
+   "genre": "RPG",
+   "annee": "1993",
+   "page": "https://traf.romhack.org/?p=patchs&pid=1941",
+   "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1941",
+   "archive": "zip",
+   "fichiers": [],
+   "roms": [
+    {
+     "nom": "Gen'ei Toshi - Illusion City (Japan)",
+     "crc": "28912BB9",
+     "taille": 18444384
+    }
+   ],
+   "sur": false,
+   "regions": [],
+   "notes": "Bien lire le Readme.",
+   "cd": true,
+   "mode": "page",
+   "utilisable": true,
+   "raison": "patcher à lancer soi-même : bouton vers la fiche TRAF"
   },
   {
    "id": "traf-1865",
@@ -2127,6 +2158,31 @@
    "utilisable": true
   },
   {
+   "id": "traf-1940",
+   "pid": 1940,
+   "console": "mcd",
+   "titre": "Ranma ½: Byakuran Aika",
+   "equipe": "Delta Island",
+   "auteurs": "LG30",
+   "version": "0.9",
+   "progression": "100%",
+   "date": "27/12/2026",
+   "genre": "Aventure",
+   "annee": "1993",
+   "page": "https://traf.romhack.org/?p=patchs&pid=1940",
+   "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1940",
+   "archive": "inconnu",
+   "fichiers": [],
+   "roms": [],
+   "sur": false,
+   "regions": [],
+   "notes": "Bien lire le Readme.",
+   "cd": true,
+   "mode": "page",
+   "utilisable": false,
+   "raison": "CD d'origine pas reconnu"
+  },
+  {
    "id": "traf-1248",
    "pid": 1248,
    "console": "mcd",
@@ -2668,6 +2724,43 @@
     "USA"
    ],
    "notes": "---- utilisation du patch\n- CRC32 de la rom à rechercher sur le web : D28D5C40\n- c'est la version américaine du jeu : Alisia Dragoon (USA).md\n- pour vérifier le CRC32 d'un fichier, installer 7-Zip et faire un clic droit sur le fichier\n- patch créé avec Lunar IPS téléchargeable sur https://traf.romhack.org/?p=outils&oid=151",
+   "utilisable": true
+  },
+  {
+   "id": "traf-1918",
+   "pid": 1918,
+   "console": "md",
+   "titre": "Alisia Dragoon",
+   "equipe": "PlayerTrad",
+   "auteurs": "Alucard73",
+   "version": "v04",
+   "progression": "100%",
+   "date": "20/12/2026",
+   "genre": "Plates-formes",
+   "annee": "1992",
+   "page": "https://traf.romhack.org/?p=patchs&pid=1918",
+   "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1918",
+   "archive": "rar",
+   "fichiers": [
+    {
+     "nom": "Alisia Dragoon (FR) ADv04/Alisia Dragoon (FR) ADv04.bps",
+     "chemin": "Alisia Dragoon (FR) ADv04/Alisia Dragoon (FR) ADv04.bps",
+     "format": "bps",
+     "crc_source": "4D476722",
+     "taille_source": 1048576,
+     "crc_cible": "931F659A"
+    }
+   ],
+   "roms": [
+    {
+     "nom": "Alisia Dragoon (Japan)",
+     "crc": "4D476722",
+     "taille": 1048576
+    }
+   ],
+   "sur": true,
+   "regions": [],
+   "notes": "Bien lire le LisezMoi",
    "utilisable": true
   },
   {
@@ -5248,7 +5341,7 @@
    "pid": 1936,
    "console": "md",
    "titre": "Mickey Ultimate Challenge",
-   "equipe": "Marcoz",
+   "equipe": "PlayerTrad",
    "auteurs": "Marcoz",
    "version": "1.0",
    "progression": "100%",
@@ -6117,7 +6210,7 @@
    "pid": 1924,
    "console": "md",
    "titre": "Road Rash",
-   "equipe": "Marcoz",
+   "equipe": "PlayerTrad",
    "auteurs": "Marcoz",
    "version": "1.0",
    "progression": "100%",
@@ -7547,7 +7640,7 @@
    "pid": 1925,
    "console": "md",
    "titre": "The Immortal",
-   "equipe": "Marcoz",
+   "equipe": "PlayerTrad",
    "auteurs": "Marcoz",
    "version": "1.0",
    "progression": "100%",
@@ -8154,6 +8247,80 @@
     "USA"
    ],
    "notes": "Ce patch est à utiliser avec la rom Twin Cobra (U) [!] au format .Bin",
+   "utilisable": true
+  },
+  {
+   "id": "traf-1926",
+   "pid": 1926,
+   "console": "md",
+   "titre": "Twinkle Tale",
+   "equipe": "PlayerTrad",
+   "auteurs": "Player Time",
+   "version": "V05",
+   "progression": "100%",
+   "date": "20/12/2026",
+   "genre": "Action",
+   "annee": "1992",
+   "page": "https://traf.romhack.org/?p=patchs&pid=1926",
+   "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1926",
+   "archive": "rar",
+   "fichiers": [
+    {
+     "nom": "Twinkle Tale (FR) TTv05/Twinkle Tale (FR) TTv05.bps",
+     "chemin": "Twinkle Tale (FR) TTv05/Twinkle Tale (FR) TTv05.bps",
+     "format": "bps",
+     "crc_source": "D757F924",
+     "taille_source": 1048576,
+     "crc_cible": "C0964591"
+    }
+   ],
+   "roms": [
+    {
+     "nom": "Twinkle Tale (Japan)",
+     "crc": "D757F924",
+     "taille": 1048576
+    }
+   ],
+   "sur": true,
+   "regions": [],
+   "notes": "Bien lire le LisezMoi.",
+   "utilisable": true
+  },
+  {
+   "id": "traf-1927",
+   "pid": 1927,
+   "console": "md",
+   "titre": "Undead Line",
+   "equipe": "PlayerTrad",
+   "auteurs": "Alucard73",
+   "version": "V01",
+   "progression": "100%",
+   "date": "20/12/2026",
+   "genre": "Shoot'em up",
+   "annee": "1991",
+   "page": "https://traf.romhack.org/?p=patchs&pid=1927",
+   "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1927",
+   "archive": "rar",
+   "fichiers": [
+    {
+     "nom": "Undead Line (FR) ULv01/Undead Line (FR) ULv01.bps",
+     "chemin": "Undead Line (FR) ULv01/Undead Line (FR) ULv01.bps",
+     "format": "bps",
+     "crc_source": "FB3CA1E6",
+     "taille_source": 1048576,
+     "crc_cible": "DEEE0B3C"
+    }
+   ],
+   "roms": [
+    {
+     "nom": "Undead Line (Japan)",
+     "crc": "FB3CA1E6",
+     "taille": 1048576
+    }
+   ],
+   "sur": true,
+   "regions": [],
+   "notes": "Bien lire le LisezMoi.",
    "utilisable": true
   },
   {
@@ -8911,9 +9078,9 @@
    "pid": 1929,
    "console": "pce",
    "titre": "Cadash",
-   "equipe": "Alucard73",
+   "equipe": "PlayerTrad",
    "auteurs": "Alucard73",
-   "version": "1.1",
+   "version": "1.2",
    "progression": "100%",
    "date": "25/12/2026",
    "genre": "Action",
@@ -8923,12 +9090,12 @@
    "archive": "zip",
    "fichiers": [
     {
-     "nom": "Cadash (Trad French) (v1.1).bps",
-     "chemin": "Cadash (Trad French) (v1.1).bps",
+     "nom": "Cadash (Trad French) (v1.2).bps",
+     "chemin": "Cadash (Trad French) (v1.2).bps",
      "format": "bps",
      "crc_source": "8DC0D85F",
      "taille_source": 393216,
-     "crc_cible": "99099480"
+     "crc_cible": "B8741E74"
     }
    ],
    "roms": [
@@ -9690,7 +9857,7 @@
    "pid": 1930,
    "console": "pce",
    "titre": "Neutopia",
-   "equipe": "Alucard73",
+   "equipe": "PlayerTrad",
    "auteurs": "Alucard73",
    "version": "1.0",
    "progression": "100%",
@@ -9792,6 +9959,42 @@
     "USA"
    ],
    "notes": "Ce patch est à utiliser avec la Rom NO-INTRO Ordyne (USA).pce",
+   "utilisable": true
+  },
+  {
+   "id": "traf-1956",
+   "pid": 1956,
+   "console": "pce",
+   "titre": "Parodius",
+   "equipe": "Terminus Traduction",
+   "auteurs": "FlashPV",
+   "version": "1.0",
+   "progression": "100%",
+   "date": "28/12/2026",
+   "genre": "Shoot'em up",
+   "annee": "1990",
+   "page": "https://traf.romhack.org/?p=patchs&pid=1956",
+   "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1956",
+   "archive": "zip",
+   "fichiers": [
+    {
+     "nom": "ParodiusPceFr.ips",
+     "chemin": "ParodiusPceFr.ips",
+     "format": "ips"
+    }
+   ],
+   "roms": [
+    {
+     "nom": "Parodius Da! - Shinwa kara Owarai e (Japan) (En)",
+     "crc": "647718F9",
+     "taille": 1048576
+    }
+   ],
+   "sur": true,
+   "regions": [
+    "Japan"
+   ],
+   "notes": "Pour utiliser cette traduction, il faut utiliser un PATCHEUR supportant le format IPS (patcheur Terminus exemple).\nCe patch est à utiliser avec la Rom NO-INTRO Parodius Da! - Shinwa kara Owarai e (Japan) (En).pce",
    "utilisable": true
   },
   {
@@ -10007,6 +10210,70 @@
    ],
    "notes": "Ce patch est à utiliser avec la rom Splatterhouse (U)",
    "utilisable": true
+  },
+  {
+   "id": "traf-1950",
+   "pid": 1950,
+   "console": "pce",
+   "titre": "Tengai Makyou Ziria",
+   "equipe": "nnnns75",
+   "auteurs": "nnnns75",
+   "version": "0.9",
+   "progression": "96%",
+   "date": "28/12/2026",
+   "genre": "RPG",
+   "annee": "1989",
+   "page": "https://traf.romhack.org/?p=patchs&pid=1950",
+   "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1950",
+   "archive": "zip",
+   "fichiers": [
+    {
+     "nom": "Tengai-Maky-Ziria-ZIRIA-Tengai-Maky-Jiraia-traduction-Fr-main/patch/Tengai_Ziria_FR_v0.9.xdelta",
+     "chemin": "Tengai-Maky-Ziria-ZIRIA-Tengai-Maky-Jiraia-traduction-Fr-main/patch/Tengai_Ziria_FR_v0.9.xdelta",
+     "format": "xdelta",
+     "rom_nom": "Tengai Makyo - Ziria (Japan).img",
+     "secondaire": 1
+    }
+   ],
+   "roms": [],
+   "sur": false,
+   "regions": [
+    "Japan"
+   ],
+   "notes": "Pour plus de détails, consultez cette page",
+   "utilisable": false,
+   "raison": "ROM d'origine pas reconnue"
+  },
+  {
+   "id": "traf-1951",
+   "pid": 1951,
+   "console": "pce",
+   "titre": "Tenshi no Uta II : Datenshi no Sentaku",
+   "equipe": "nnnns75",
+   "auteurs": "nnnns75",
+   "version": "1.0",
+   "progression": "100%",
+   "date": "27/12/2026",
+   "genre": "RPG",
+   "annee": "1993",
+   "page": "https://traf.romhack.org/?p=patchs&pid=1951",
+   "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1951",
+   "archive": "zip",
+   "fichiers": [],
+   "roms": [
+    {
+     "nom": "Tenshi no Uta II - Datenshi no Sentaku (Japan)",
+     "crc": "35B3F5DF",
+     "taille": 22466304
+    }
+   ],
+   "sur": false,
+   "regions": [],
+   "notes": "Pour plus de détails, consultez ce lien.",
+   "cd": true,
+   "mode": "page",
+   "utilisable": true,
+   "raison": "patcher à lancer soi-même : bouton vers la fiche TRAF"
   },
   {
    "id": "traf-589",
@@ -11446,6 +11713,37 @@
    "raison": "patcher à lancer soi-même : bouton vers la fiche TRAF"
   },
   {
+   "id": "traf-1953",
+   "pid": 1953,
+   "console": "saturn",
+   "titre": "Shinsetsu Samurai Spirits: Bushidō Retsuden",
+   "equipe": "nnnns75",
+   "auteurs": "NicoKlem",
+   "version": "0.9.3",
+   "progression": "90%",
+   "date": "27/12/2026",
+   "genre": "RPG",
+   "annee": "1997",
+   "page": "https://traf.romhack.org/?p=patchs&pid=1953",
+   "telechargement": "https://traf.romhack.org/get.php?dt=2&ob=1953",
+   "archive": "non lu (CD)",
+   "fichiers": [],
+   "roms": [
+    {
+     "nom": "Shinsetsu Samurai Spirits - Bushidou Retsuden (Japan)",
+     "crc": "EE483C2A",
+     "taille": 224564256
+    }
+   ],
+   "sur": false,
+   "regions": [],
+   "notes": "Bien lire le Readme.",
+   "cd": true,
+   "mode": "page",
+   "utilisable": true,
+   "raison": "patcher à lancer soi-même : bouton vers la fiche TRAF"
+  },
+  {
    "id": "traf-1461",
    "pid": 1461,
    "console": "saturn",
@@ -12009,11 +12307,11 @@
    "pid": 1917,
    "console": "sms",
    "titre": "Alex Kidd in Miracle World",
-   "equipe": "Marcoz",
+   "equipe": "PlayerTrad",
    "auteurs": "Marcoz",
    "version": "1.0",
    "progression": "100%",
-   "date": "19/12/2026",
+   "date": "20/12/2026",
    "genre": "Plates-formes",
    "annee": "1986",
    "page": "https://traf.romhack.org/?p=patchs&pid=1917",
@@ -13482,7 +13780,7 @@
    "pid": 1919,
    "console": "sms",
    "titre": "Mickey Mouse - Land of Illusion",
-   "equipe": "Marcoz",
+   "equipe": "PlayerTrad",
    "auteurs": "Marcoz",
    "version": "1.0",
    "progression": "100%",
@@ -13519,7 +13817,7 @@
    "pid": 1920,
    "console": "sms",
    "titre": "Mickey Mouse - Legend of Illusion",
-   "equipe": "Marcoz",
+   "equipe": "PlayerTrad",
    "auteurs": "Marcoz",
    "version": "1.0",
    "progression": "100%",
@@ -15312,5 +15610,5 @@
    "utilisable": true
   }
  ],
- "date": "27/12/2026"
+ "date": "28/12/2026"
 }

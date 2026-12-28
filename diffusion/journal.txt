@@ -1,5 +1,6 @@
 ﻿Journal du pack de patchs Player Time (le plus récent en haut)
 
+28/12/2026 : correctif pour Sailor Moon (SMv17, remplace SMv16)
 28/12/2026 : correctif pour Sailor Moon (SMv16, remplace SMv14)
 27/12/2026 : ajout de Sailor Moon (SMv14)
 27/12/2026 : ajout de Dynamite Headdy (DHv29)

@@ -3082,11 +3082,10 @@
    "rom_attendue": "Bishoujo Senshi Sailor Moon (Japan)",
    "nom_sortie": "Sailor Moon (FR).bin",
    "format": "bps",
-   "version": "SMv16",
-   "date_version": "27/12/2026",
+   "version": "SMv17",
+   "date_version": "28/12/2026",
    "nouveautes": [
-    "Manette 6 boutons : X lance tout de suite l'attaque chargée, sans avoir à tenir A une seconde.",
-    "Manette 6 boutons, mode 1 joueur : Y passe à la guerrière suivante et Z à la précédente (à activer dans les options, ligne CHANGER Y ET Z)."
+    "Corrigé : le changement de guerrière avec Y et Z (manette 6 boutons) ne marchait plus pendant les combats contre les boss."
    ],
    "id": "sailor-moon",
    "notes": [
@@ -3170,6 +3169,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SMv17 (28/12/2026) : Corrigé : le changement de guerrière avec Y et Z (manette 6 boutons) ne marchait plus pendant les combats contre les boss"
+      },
       {
        "puce": "SMv16 (27/12/2026) : Manette 6 boutons : X lance tout de suite l'attaque chargée, sans avoir à tenir A une seconde ; Manette 6 boutons, mode 1 joueur : Y passe à la guerrière suivante et Z à la précédente (à activer dans les options, ligne CHANGER Y ET Z)"
       },
@@ -3261,16 +3263,17 @@
     "format": "bps",
     "crc_source": "5E246938",
     "taille_source": 2097152,
-    "crc_sortie": "C783499C",
+    "crc_sortie": "2288B2BB",
     "taille_sortie": 3145728,
-    "taille_patch": 455815,
+    "taille_patch": 455813,
     "crc_anciens": [
      "B57B399D",
      "2C0CE58F",
-     "C31A4875"
+     "C31A4875",
+     "C783499C"
     ]
    },
-   "revision": 8,
+   "revision": 9,
    "date_maj": "28/12/2026"
   },
   {
