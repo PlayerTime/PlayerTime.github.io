@@ -116,7 +116,7 @@ async function charger() {
 
 function etiquettes(p) {
   return el('div', { class: 'etiquettes' },
-    el('span', { class: 'etiquette', text: p.plateforme }),
+    p.plateforme ? el('span', { class: 'etiquette etiquette-console' }, iconeConsole(p.plateforme), p.plateforme) : null,
     el('span', { class: 'etiquette statut-' + slug(p.statut || ''), text: p.statut }),
     p.credit ? el('span', { class: 'etiquette etiquette-credit', text: p.credit }) : null,
     p.teste_par ? el('span', { class: 'etiquette etiquette-credit', text: 'Testé par ' + p.teste_par }) : null,
@@ -147,10 +147,22 @@ function vignette(p) {
   const img = p.images && p.images[0];
   return el('div', { class: 'vignette' },
     img ? el('img', { src: img.src, alt: '', loading: 'lazy', width: 512, height: 448 })
-        : el('div', { class: 'vignette-vide', style: `--teinte:${p.couleur || ''}`, text: p.titre }));
+        : el('div', { class: 'vignette-vide', style: `--teinte:${p.couleur || ''}`, text: p.titre }),
+    // petite icône de la console dans le coin, pour ne pas confondre deux jeux du même nom
+    p.plateforme && p.plateforme !== 'Windows' ? el('span', { class: 'badge-console', title: p.plateforme }, iconeConsole(p.plateforme)) : null);
 }
 
+/* jeux en plusieurs versions (reglages_site.json, « groupes_versions ») : une carte, puis « Quelle version ? » */
+function groupeDe(id) {
+  return (DONNEES.groupes || []).find(g => g.versions.some(v => v.id === id)) || null;
+}
+const membresGroupe = g => g.versions.map(v => DONNEES.projets.find(p => p.id === v.id)).filter(Boolean);
+// projets montrés sur l'accueil : une seule carte par groupe (la première version)
+const projetsAccueil = () => DONNEES.projets.filter(p => { const g = groupeDe(p.id); return !g || g.versions[0].id === p.id; });
+
 function carte(p) {
+  const g = groupeDe(p.id);
+  if (g) return carteGroupe(p, g);
   return el('li', { 'data-plateforme': p.plateforme || '', 'data-lettre': lettreDe(p.titre), 'data-id': p.id, 'data-fini': estFini(p) ? '1' : '' },
     el('a', { class: 'fenetre carte-jeu', href: BASE + 'jeu/' + p.id + '/' },
       vignette(p),
@@ -161,12 +173,50 @@ function carte(p) {
         etiquettes(p))));
 }
 
+function carteGroupe(p, g) {
+  const membres = membresGroupe(g);
+  const titre = g.titre || p.titre;
+  const statuts = [...new Set(membres.map(m => m.statut).filter(Boolean))];
+  return el('li', { 'data-plateforme': p.plateforme || '', 'data-lettre': lettreDe(titre), 'data-id': p.id,
+                    'data-fini': membres.some(estFini) ? '1' : '' },
+    el('a', { class: 'fenetre carte-jeu carte-groupe', href: BASE + 'jeu/' + p.id + '/',
+              onclick: e => { e.preventDefault(); choisirVersion(g); } },
+      vignette(p),
+      el('div', { class: 'carte-corps' },
+        el('h3', { text: titre }),
+        el('p', { class: 'sous', text: `${membres.length} versions : ` + g.versions.map(v => v.libelle).join(' / ') }),
+        el('p', { class: 'resume', text: p.resume || '' }),
+        el('div', { class: 'etiquettes' },
+          p.plateforme ? el('span', { class: 'etiquette etiquette-console' }, iconeConsole(p.plateforme), p.plateforme) : null,
+          el('span', { class: 'etiquette etiquette-versions', text: membres.length + ' versions' }),
+          statuts.length === 1 ? el('span', { class: 'etiquette statut-' + slug(statuts[0]), text: statuts[0] }) : null,
+          barre(p)))));
+}
+
+function choisirVersion(g) {
+  const membres = membresGroupe(g);
+  const d = el('dialog', { class: 'fenetre fenetre-grades fenetre-versions', 'aria-label': 'Quelle version ?' },
+    el('div', { class: 'grades-tete' },
+      el('h3', { text: (g.titre || membres[0].titre) + ' – quelle version ?' }),
+      el('button', { type: 'button', class: 'bouton bouton-fermer', 'data-fermer': '', text: 'Fermer' })),
+    el('ul', { class: 'choix-versions' }, membres.map((m, k) =>
+      el('li', {},
+        el('a', { class: 'version-choix', href: BASE + 'jeu/' + m.id + '/' },
+          vignette(m),
+          el('span', { class: 'version-nom', text: g.versions[k].libelle || m.titre }),
+          el('span', { class: 'version-titre', text: m.titre }),
+          el('span', { class: 'version-etat', text: [m.statut, m.version ? 'version ' + m.version : ''].filter(Boolean).join(' · ') }))))));
+  d.addEventListener('close', () => d.remove());
+  document.body.append(d);
+  d.showModal();
+}
+
 function dessinerListe() {
   const zone = $('#listes');
   zone.replaceChildren();
   // un groupe par catégorie (« categorie » dans fiche.json), dans l'ordre d'apparition
   const groupes = new Map();
-  for (const p of DONNEES.projets) {
+  for (const p of projetsAccueil()) {
     const c = p.categorie || 'Traductions et améliorations';
     if (!groupes.has(c)) groupes.set(c, []);
     groupes.get(c).push(p);
@@ -233,7 +283,7 @@ function ongletsConsoles(zone) {
     el('button', { type: 'button', class: 'touche-tri', 'data-tri': 'recents', onclick: () => { choix.tri = 'recents'; appliquer(); } }, 'Ajouts et mises à jour récents'),
     el('button', { type: 'button', class: 'touche-tri', 'data-tri': 'categorie', onclick: () => { choix.tri = 'categorie'; appliquer(); } }, 'Par catégorie'));
   // filtre « terminés » : seulement les jeux dont la barre d'avancement est à 100 %
-  const nbFinis = DONNEES.projets.filter(estFini).length;
+  const nbFinis = projetsAccueil().filter(estFini).length;
   const toucheFini = nbFinis ? el('button', { type: 'button', class: 'touche-tri touche-fini',
     onclick: () => { choix.fini = !choix.fini; appliquer(); } }, `✔ Terminés à 100 % (${nbFinis})`) : null;
   if (toucheFini) tri.append(el('span', { class: 'tri-separateur', 'aria-hidden': 'true' }), toucheFini);
@@ -284,7 +334,7 @@ function ongletsConsoles(zone) {
   };
 
   for (const c of ['Toutes', ...consoles]) {
-    const nb = c === 'Toutes' ? DONNEES.projets.length : DONNEES.projets.filter(p => p.plateforme === c).length;
+    const nb = c === 'Toutes' ? projetsAccueil().length : projetsAccueil().filter(p => p.plateforme === c).length;
     tuiles.append(el('button', { type: 'button', class: 'tuile-console', 'data-console': c,
       onclick: () => { choix.console = c; choix.lettre = 'Tout'; appliquer(); } },
       iconeConsole(c),

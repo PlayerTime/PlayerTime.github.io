@@ -511,3 +511,25 @@ dialog.fenetre-jeux { width: min(640px, 94vw); }
 .champion-icone svg, .champion-icone img { width: 100%; height: 100%; }
 .champion-medaille { position: absolute; top: -10px; right: -8px; font-size: 1.4rem; }
 .champion-nom { font: 700 .72rem/1.1 var(--corps); color: var(--nuit); }
+
+/* icône de la console sur les cartes (coin de la vignette) et dans l'étiquette */
+.badge-console { position: absolute; top: 8px; left: 8px; display: grid; place-items: center;
+  width: 52px; height: 52px; padding: 3px; background: #eef1ffeb; border: 2px solid var(--cadre); border-radius: 6px;
+  box-shadow: 2px 2px 0 #000a; }
+.badge-console .icone-svg, .badge-console .icone-image { width: 44px; height: 44px; }
+.etiquette-console { display: inline-flex; align-items: center; gap: 5px; }
+.etiquette-console .icone-svg, .etiquette-console .icone-image { width: 16px; height: 16px; }
+.etiquette-versions { color: var(--cadre); }
+
+/* jeu en plusieurs versions : « Quelle version ? » */
+dialog.fenetre-versions { width: min(760px, 94vw); }
+.choix-versions { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr)); }
+.version-choix { display: flex; flex-direction: column; gap: 4px; height: 100%; text-decoration: none; color: inherit;
+  border: 2px solid var(--cadre); border-radius: 5px; overflow: hidden; background: #0d1233; padding-bottom: 10px; }
+.version-choix:hover, .version-choix:focus-visible { transform: translateY(-2px); outline: 3px solid var(--ok); outline-offset: 2px; }
+.version-choix .vignette { margin-bottom: 6px; }
+.version-choix .badge-console { display: none; }
+.version-nom { font: 600 1.2rem/1.15 var(--pixel); color: var(--cadre); padding: 0 12px; }
+.version-titre { font-size: .95rem; padding: 0 12px; }
+.version-etat { font-size: .85rem; color: var(--texte-doux); padding: 0 12px; }

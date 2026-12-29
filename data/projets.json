@@ -1460,16 +1460,10 @@
    "rom_attendue": "Dynamite Headdy (Japan)",
    "nom_sortie": "Dynamite Headdy (FR).bin",
    "format": "bps",
-   "version": "DHv29",
-   "date_version": "27/12/2026",
+   "version": "DHv30",
+   "date_version": "28/12/2026",
    "nouveautes": [
-    "Voix françaises : 17 répliques doublées (voix de synthèse). À choisir dans Options > VOIX : ANGLAIS ou FRANÇAIS, le choix est gardé en mémoire",
-    "Les derniers panneaux sont traduits : TIRE, À LA LUNE, CUIRASSÉ, ne pas VOLER, ne pas TIRER, PANTIN HÉROS HEADDY, TOP JEU, la base de tir et les affiches",
-    "Salle VIP traduite : LE PANTIN INVITÉ, ENTRE, LE GRAND DUEL",
-    "La porte à code secret et la fin secrète sont entièrement en français",
-    "L'objet qui arrête le temps montre une horloge au lieu d'un symbole japonais",
-    "Introduction : le panneau BIENVENUE est nettoyé",
-    "Dialogues : plus de point d'exclamation tout seul en début de ligne"
+    "Scènes 4-2 et 4-3 : le panneau des tuyaux dit bien HÉROS en SCÈNE (il manquait le S)"
    ],
    "id": "dynamite-headdy",
    "notes": [
@@ -1536,6 +1530,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "DHv30 (28/12/2026) : Scènes 4-2 et 4-3 : le panneau des tuyaux dit bien HÉROS en SCÈNE (il manquait le S)"
+      },
       {
        "puce": "DHv29 (27/12/2026) : Voix françaises : 17 répliques doublées (voix de synthèse). À choisir dans Options > VOIX : ANGLAIS ou FRANÇAIS, le choix est gardé en mémoire ; Les derniers panneaux sont traduits : TIRE, À LA LUNE, CUIRASSÉ, ne pas VOLER, ne pas TIRER, PANTIN HÉROS HEADDY, TOP JEU, la base de tir et les affiches ; Salle VIP traduite : LE PANTIN INVITÉ, ENTRE, LE GRAND DUEL ; La porte à code secret et la fin secrète sont entièrement en français ; L'objet qui arrête le temps montre une horloge au lieu d'un symbole japonais ; Introduction : le panneau BIENVENUE est nettoyé ; Dialogues : plus de point d'exclamation tout seul en début de ligne"
       },
@@ -1694,18 +1691,19 @@
     "format": "bps",
     "crc_source": "D03CDB53",
     "taille_source": 2097152,
-    "crc_sortie": "16A9A2FB",
+    "crc_sortie": "5D9BFFB0",
     "taille_sortie": 3145728,
-    "taille_patch": 462066,
+    "taille_patch": 462082,
     "crc_anciens": [
      "CF4AE14C",
      "34C06FC0",
      "CFEA4F7B",
-     "84165323"
+     "84165323",
+     "16A9A2FB"
     ]
    },
-   "revision": 9,
-   "date_maj": "27/12/2026"
+   "revision": 10,
+   "date_maj": "29/12/2026"
   },
   {
    "ordre": 10,
@@ -3082,10 +3080,10 @@
    "rom_attendue": "Bishoujo Senshi Sailor Moon (Japan)",
    "nom_sortie": "Sailor Moon (FR).bin",
    "format": "bps",
-   "version": "SMv17",
-   "date_version": "28/12/2026",
+   "version": "SMv18",
+   "date_version": "29/12/2026",
    "nouveautes": [
-    "Corrigé : le changement de guerrière avec Y et Z (manette 6 boutons) ne marchait plus pendant les combats contre les boss."
+    "Corrigé : avec le doublage français, le changement de guerrière (Y et Z) ou les dégâts entre alliées activés dans les options, la guerrière apparaissait toujours en tenue civile sur l'écran d'annonce du 5e niveau. Elle n'y apparaît plus que dans le cas prévu par le jeu d'origine."
    ],
    "id": "sailor-moon",
    "notes": [
@@ -3169,6 +3167,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "SMv18 (29/12/2026) : Corrigé : avec le doublage français, le changement de guerrière (Y et Z) ou les dégâts entre alliées activés dans les options, la guerrière apparaissait toujours en tenue civile sur l'écran d'annonce du 5e niveau. Elle n'y apparaît plus que dans le cas prévu par le jeu d'origine"
+      },
       {
        "puce": "SMv17 (28/12/2026) : Corrigé : le changement de guerrière avec Y et Z (manette 6 boutons) ne marchait plus pendant les combats contre les boss"
       },
@@ -3263,18 +3264,19 @@
     "format": "bps",
     "crc_source": "5E246938",
     "taille_source": 2097152,
-    "crc_sortie": "2288B2BB",
+    "crc_sortie": "58B8B7D3",
     "taille_sortie": 3145728,
-    "taille_patch": 455813,
+    "taille_patch": 455849,
     "crc_anciens": [
      "B57B399D",
      "2C0CE58F",
      "C31A4875",
-     "C783499C"
+     "C783499C",
+     "2288B2BB"
     ]
    },
-   "revision": 9,
-   "date_maj": "28/12/2026"
+   "revision": 10,
+   "date_maj": "29/12/2026"
   },
   {
    "ordre": 10,
@@ -3622,6 +3624,468 @@
    },
    "revision": 3,
    "date_maj": "07/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Streets of Rage",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française complète du beat them all de Sega : intro, fiches des héros, menus, grands mots en jeu, dialogues du chef et les deux fins. L'histoire et les dialogues sont traduits du japonais.",
+   "couleur": "#e0a020",
+   "rom_attendue": "Streets of Rage (World) (Rev A)",
+   "nom_sortie": "Streets of Rage (FR).bin",
+   "format": "bps",
+   "version": "SR1v02",
+   "date_version": "28/12/2026",
+   "nouveautes": [
+    "Logo au choix sur l'écran titre : Streets of Rage ou Bare Knuckle (GAUCHE / DROITE).",
+    "Manette 6 boutons : le coup arrière sur un seul bouton, Z.",
+    "Souther apparaît au niveau 6 dans des couleurs oubliées de la cartouche (à désactiver dans Options > BONUS).",
+    "Les noms secrets des développeurs fonctionnent enfin : MOM donne 90 vies !",
+    "Réglages et meilleurs scores gardés en sauvegarde.",
+    "Mode debug complété : invincibilité, temps figé, appels illimités, fin de niveau et scènes au choix.",
+    "Corrigé : le texte de la démonstration est traduit, et un « A » ne reste plus dans le bandeau après un CONTINUE."
+   ],
+   "id": "streets-of-rage",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "La cartouche d'origine contient à la fois le texte japonais et le texte anglais, qui ne racontent pas tout à fait la même chose. Cette version française suit le japonais pour l'histoire et les dialogues du chef."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Intro et fiches d'Adam, Axel et Blaze."
+      },
+      {
+       "puce": "Menus, options, choix du héros, meilleurs scores."
+      },
+      {
+       "puce": "En jeu : bandeau, NIVEAU 1 EN AVANT, TEMPS ÉPUISÉ, PARTIE FINIE, bonus de fin de niveau."
+      },
+      {
+       "puce": "Tous les dialogues du chef au niveau 8, la bonne fin et la mauvaise fin."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "Logo du titre au choix : GAUCHE ou DROITE sur l'écran titre pour passer de Streets of Rage à Bare Knuckle."
+      },
+      {
+       "puce": "Manette 6 boutons : Z fait le coup arrière avec un seul bouton. La manette 3 boutons marche comme avant."
+      },
+      {
+       "puce": "Souther porte au niveau 6 des couleurs oubliées dans la cartouche. À régler dans Options > BONUS : NON, NIVEAU 6, ou NIVEAUX 2 ET 6."
+      },
+      {
+       "puce": "Noms secrets des développeurs, remis en marche : tapez MOM, SUN, UDI, BO ou ORE à la saisie du nom, puis rejouez."
+      },
+      {
+       "puce": "Les réglages et les meilleurs scores sont gardés en sauvegarde."
+      },
+      {
+       "puce": "Mode debug : sur l'écran titre, tenir A et appuyer sur START. Vies, niveau de départ, invincibilité, temps figé, appels police illimités, scènes du chef et des fins. En pause, A termine le niveau."
+      },
+      {
+       "puce": "Options > SITE : un QR code pour retrouver la dernière version de la traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Laissé tel quel",
+     "blocs": [
+      {
+       "puce": "Le dessin des logos Streets of Rage et Bare Knuckle. Au départ, le jeu affiche celui de votre console."
+      },
+      {
+       "puce": "Les enseignes des rues : l'histoire se passe dans une ville américaine."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "SR1v02 (28/12/2026) : Logo au choix sur l'écran titre : Streets of Rage ou Bare Knuckle (GAUCHE / DROITE) ; Manette 6 boutons : le coup arrière sur un seul bouton, Z ; Souther apparaît au niveau 6 dans des couleurs oubliées de la cartouche (à désactiver dans Options > BONUS) ; Les noms secrets des développeurs fonctionnent enfin : MOM donne 90 vies ! ; Réglages et meilleurs scores gardés en sauvegarde ; Mode debug complété : invincibilité, temps figé, appels illimités, fin de niveau et scènes au choix ; Corrigé : le texte de la démonstration est traduit, et un « A » ne reste plus dans le bandeau après un CONTINUE"
+      },
+      {
+       "puce": "SR1v01 (28/12/2026) : Première version : tout le jeu en français, avec les accents ; Histoire et dialogues du chef traduits du japonais ; Le français s'affiche sur toutes les consoles : japonaise, américaine et européenne ; Mode debug (A + START sur l'écran titre) : choix du nombre de vies et du niveau de départ"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/streets-of-rage/01_titre.png",
+     "legende": "Écran titre"
+    },
+    {
+     "src": "images/streets-of-rage/02_intro.png",
+     "legende": "L'histoire, traduite du japonais"
+    },
+    {
+     "src": "images/streets-of-rage/03_choix_du_heros.png",
+     "legende": "Choix du héros"
+    },
+    {
+     "src": "images/streets-of-rage/04_jeu.png",
+     "legende": "En jeu : bandeau en français"
+    },
+    {
+     "src": "images/streets-of-rage/05_dialogue_du_chef.png",
+     "legende": "La proposition du chef du Syndicat"
+    },
+    {
+     "src": "images/streets-of-rage/06_souther_inedit.png",
+     "legende": "Souther dans ses couleurs jamais utilisées, au niveau 6"
+    },
+    {
+     "src": "images/streets-of-rage/07_logo_japonais.png",
+     "legende": "Le logo japonais, au choix sur toutes les consoles"
+    },
+    {
+     "src": "images/streets-of-rage/08_fin.png",
+     "legende": "La bonne fin"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/streets-of-rage.bps",
+    "format": "bps",
+    "crc_source": "4052E845",
+    "taille_source": 524288,
+    "crc_sortie": "1454C2A7",
+    "taille_sortie": 1048576,
+    "taille_patch": 20441
+   },
+   "revision": 1,
+   "date_maj": "29/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Streets of Rage 2",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française complète du deuxième Streets of Rage : l'histoire, les menus, le mode Duel, les annonces en jeu, les scores et le générique. L'histoire est traduite du japonais.",
+   "couleur": "#3060d0",
+   "rom_attendue": "Streets of Rage 2 / Bare Knuckle II (Japan, Europe)",
+   "nom_sortie": "Streets of Rage 2 (FR).bin",
+   "format": "bps",
+   "version": "SR2v02",
+   "date_version": "28/12/2026",
+   "nouveautes": [
+    "Le cigare de Mr. X, réservé à la version japonaise, est de retour (réglable dans Options > BONUS).",
+    "Musiques inédites : Options > BONUS permet de les entendre en jeu, aux niveaux 1 et 2.",
+    "Le test des musiques signale les morceaux inédits (01, 04 et 09)."
+   ],
+   "id": "streets-of-rage-2",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "La cartouche d'origine contient l'histoire en japonais et en anglais. Cette version française suit le japonais."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "L'histoire de l'introduction."
+      },
+      {
+       "puce": "Menus, options, choix du héros et mode Duel."
+      },
+      {
+       "puce": "En jeu : NIVEAU 1 GO !, TEMPS ÉPUISÉ, PARTIE FINIE, continue, saisie du nom, bonus de fin de niveau."
+      },
+      {
+       "puce": "Meilleurs scores et générique complet."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "Le jeu démarre sur toutes les consoles, américaines comprises (l'original y affichait un refus)."
+      },
+      {
+       "puce": "Logo du titre au choix : GAUCHE ou DROITE sur l'écran titre pour passer de Streets of Rage à Bare Knuckle II."
+      },
+      {
+       "puce": "Manette 6 boutons : Z fait le coup arrière avec un seul bouton."
+      },
+      {
+       "puce": "Mr. X fume le cigare sur son fauteuil, comme au Japon. Se coupe dans Options > BONUS."
+      },
+      {
+       "puce": "Trois musiques restées dans la cartouche mais jamais jouées dans le jeu : à écouter dans les options (MUSIQUES 01, 04 et 09), ou à entendre en pleine partie avec Options > BONUS > MUSIQUES INÉDITES."
+      },
+      {
+       "puce": "Options > BONUS : le même héros pour les deux joueurs, et les réglages cachés du jeu (deux difficultés de plus, 9 vies, choix du niveau)."
+      },
+      {
+       "puce": "En pause, A affiche le compteur d'ennemis battus, réservé à l'origine aux consoles japonaises."
+      },
+      {
+       "puce": "Les réglages et les meilleurs scores sont gardés en sauvegarde."
+      },
+      {
+       "puce": "Mode debug : sur l'écran titre, tenir A et appuyer sur START. Choix du niveau, invincibilité, temps figé, accès direct à la fin."
+      },
+      {
+       "puce": "Options > SITE : un QR code pour retrouver la dernière version de la traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Laissé tel quel",
+     "blocs": [
+      {
+       "puce": "Les logos, les enseignes et affiches des décors, les noms des ennemis et les repères 1P / 2P du choix du héros."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "SR2v02 (28/12/2026) : Le cigare de Mr. X, réservé à la version japonaise, est de retour (réglable dans Options > BONUS) ; Musiques inédites : Options > BONUS permet de les entendre en jeu, aux niveaux 1 et 2 ; Le test des musiques signale les morceaux inédits (01, 04 et 09)"
+      },
+      {
+       "puce": "SR2v01 (28/12/2026) : Première version : tout le jeu en français, avec les accents ; Histoire traduite du japonais ; Démarre sur toutes les consoles, américaines comprises ; Logo au choix, coup arrière sur Z avec la manette 6 boutons, sauvegarde des réglages et des scores ; Page BONUS dans les options et mode debug (A + START sur l'écran titre)"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/streets-of-rage-2/01_titre.png",
+     "legende": "Écran titre"
+    },
+    {
+     "src": "images/streets-of-rage-2/02_intro.png",
+     "legende": "L'histoire, traduite du japonais"
+    },
+    {
+     "src": "images/streets-of-rage-2/03_choix_du_heros.png",
+     "legende": "Choix du héros"
+    },
+    {
+     "src": "images/streets-of-rage-2/04_mr_x.png",
+     "legende": "Mr. X et son cigare, comme dans la version japonaise"
+    },
+    {
+     "src": "images/streets-of-rage-2/05_jeu.png",
+     "legende": "En jeu : bandeau et chronomètre en français"
+    },
+    {
+     "src": "images/streets-of-rage-2/06_duel.png",
+     "legende": "Le mode Duel"
+    },
+    {
+     "src": "images/streets-of-rage-2/07_logo_japonais.png",
+     "legende": "Le logo japonais, au choix sur toutes les consoles"
+    },
+    {
+     "src": "images/streets-of-rage-2/08_options_bonus.png",
+     "legende": "La page BONUS des options (ici avec le mode debug)"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/streets-of-rage-2.bps",
+    "format": "bps",
+    "crc_source": "42E3EFDC",
+    "taille_source": 2097152,
+    "crc_sortie": "6234F2BB",
+    "taille_sortie": 2097152,
+    "taille_patch": 10804
+   },
+   "revision": 1,
+   "date_maj": "29/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Streets of Rage 3",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française complète de Bare Knuckle III, la version japonaise d'origine : son histoire non réécrite, rien de coupé, et le retour des niveaux de moto retirés du jeu avant sa sortie.",
+   "couleur": "#c03020",
+   "rom_attendue": "Bare Knuckle III (Japan)",
+   "nom_sortie": "Streets of Rage 3 (FR).bin",
+   "format": "bps",
+   "version": "SR3v10",
+   "date_version": "29/12/2026",
+   "nouveautes": [
+    "Victy, Ash et Shiva ont leur place au choix du héros, avec leur fiche et leurs étoiles (Options > BONUS, PERSOS SECRETS)",
+    "Shiva a son grand portrait, au choix du héros, en fin de niveau et en Duel",
+    "Le résultat des duels avec Ash ou Shiva est corrigé, avec de nouvelles répliques",
+    "Les sauvegardes des versions précédentes restent valables"
+   ],
+   "id": "streets-of-rage-3",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Toute l'histoire depuis le japonais : intro, lettre de Blaze, dialogues, embranchements et fins"
+      },
+      {
+       "puce": "Les menus, les options, le choix du héros, le bandeau, les armes, les annonces, les scores et le générique"
+      },
+      {
+       "puce": "Les répliques des personnages en mode Duel"
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui revient",
+     "blocs": [
+      {
+       "puce": "La base est la version japonaise : histoire, difficulté et couleurs des héros d'origine, Ash présent"
+      },
+      {
+       "puce": "Les deux niveaux de moto retirés du jeu, au début du niveau 7 (réglable dans Options > BONUS)"
+      },
+      {
+       "puce": "Victy, Ash et Shiva jouables dès le départ (Options > BONUS, PERSOS SECRETS)"
+      },
+      {
+       "puce": "La difficulté Très facile et deux musiques absentes de la liste d'origine"
+      },
+      {
+       "puce": "Les super forces cachées de Sammy, Zan et Axel, sans manipulation (Options > BONUS)"
+      },
+      {
+       "puce": "Super Blaze, une création Player Time à partir de dessins du jeu jamais affichés (Options > BONUS)"
+      },
+      {
+       "puce": "Le dosage de la version américaine au choix (Facile US, Normal US, Difficile US) et sa fin supplémentaire"
+      },
+      {
+       "puce": "Le sous-sol du niveau 6 et ses zones fermées (Options > BONUS, SOUS-SOL NIV 6)"
+      }
+     ]
+    },
+    {
+     "titre": "Bon à savoir",
+     "blocs": [
+      {
+       "puce": "Coups à étoiles : avant, avant + B. Au choix, 0 à 3 étoiles garanties (Options > BONUS, COUPS SPÉCIAUX)"
+      },
+      {
+       "puce": "Avec son arme de prédilection, chaque héros a deux coups spéciaux : course + B et avant + A"
+      },
+      {
+       "puce": "Prévue pour toutes les Mega Drive : japonaise, européenne et américaine"
+      },
+      {
+       "puce": "Le jeu garde les réglages et les meilleurs scores"
+      },
+      {
+       "puce": "Mode debug : A + START sur l'écran titre"
+      },
+      {
+       "puce": "Les niveaux de moto avaient déjà été remis en marche par Red Crimson et Glisp (Bare Knuckle III DX, 2012) ; cette version a été refaite à part"
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "SR3v10 (29/12/2026) : Victy, Ash et Shiva ont leur place au choix du héros, avec leur fiche et leurs étoiles (Options > BONUS, PERSOS SECRETS) ; Shiva a son grand portrait, au choix du héros, en fin de niveau et en Duel ; Le résultat des duels avec Ash ou Shiva est corrigé, avec de nouvelles répliques ; Les sauvegardes des versions précédentes restent valables"
+      },
+      {
+       "puce": "SR3v09 (29/12/2026) : Au choix du héros, les qualités sont notées sur 6 étoiles au lieu de 3, vitesse et saut vérifiés dans le jeu ; La fiche de chaque héros indique son arme de prédilection : katana pour Axel, couteau et kunai pour Blaze, batte et tuyau pour Sammy, toutes pour Zan ; Les sauvegardes des versions précédentes restent valables"
+      },
+      {
+       "puce": "SR3v08 (29/12/2026) : Les derniers mots anglais des annonces sont traduits : NIVEAU 1 GO!, NIVEAU 1 FINI!, MANCHE 1 GO!, J1 et J2 ; La démo et la lettre de Blaze sont entièrement en français ; À deux joueurs, la ligne Bonus Duel de la fin de niveau s'affiche correctement ; Les sauvegardes des versions précédentes restent valables"
+      },
+      {
+       "puce": "SR3v07 (29/12/2026) : Le sous-sol du round 6, terminé mais fermé dans le jeu d'origine, s'ouvre dans Options > BONUS (SOUS-SOL RD 6) ; L'accès se fait par l'ascenseur de gauche, à l'étage des cellules : frappez la borne du fond ; On y trouve aussi les cellules 04 et 05 et la sortie EXIT ; Les sauvegardes des versions précédentes restent valables"
+      },
+      {
+       "puce": "SR3v06 (29/12/2026) : Nouvelle page Liste des coups dans les options : les commandes des coups à étoiles de chaque héros, à 3 ou 6 boutons ; Le choix du round indique 7A MOTO et 7B MOTO ; Les sauvegardes des versions précédentes restent valables"
+      },
+      {
+       "puce": "SR3v05 (29/12/2026) : Trois difficultés de plus : Facile US, Normal US et Difficile US, avec les ennemis, les dégâts et les boss de la version américaine ; En Facile US, la partie s'arrête après le round 5 avec la fin supplémentaire de la version occidentale, en français ; Les cinq difficultés japonaises et les sauvegardes ne changent pas"
+      },
+      {
+       "puce": "SR3v04 (29/12/2026) : Coups spéciaux (Options > BONUS) : commencez avec 1, 2 ou 3 étoiles et gardez-les même en perdant une vie ; 0 = jeu d'origine ; Les coups les plus forts deviennent accessibles avec une manette 3 boutons : avant, avant + B ; Les sauvegardes des versions précédentes restent valables"
+      },
+      {
+       "puce": "SR3v03 (29/12/2026) : Super Blaze (Options > BONUS) : saut + bas + B devient un super coup qui peut frapper trois fois ; Une création Player Time, faite avec trois dessins de Blaze présents dans la cartouche mais jamais affichés ; Les sauvegardes des versions précédentes restent valables"
+      },
+      {
+       "puce": "SR3v02 (29/12/2026) : Les super forces cachées du jeu d'origine s'activent dans Options > BONUS : Super Sammy, Super Zan, Super Axel (pieds ou poings) et sa super attaque spéciale ; Les manipulations secrètes d'origine sont toujours là ; Les réglages sont sauvegardés, et une sauvegarde de la version précédente reste valable"
+      },
+      {
+       "puce": "SR3v01 (29/12/2026) : Première version : toute l'histoire japonaise en français, menus, duels, fins et générique ; Les niveaux de moto retirés du jeu reviennent au début du round 7 ; Victy, Ash et Shiva jouables dès le départ, en option ; Difficulté Très facile, deux musiques cachées, mode debug et sauvegarde des réglages et des scores"
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/streets-of-rage-3/01_titre.png",
+     "legende": "Écran titre"
+    },
+    {
+     "src": "images/streets-of-rage-3/02_dialogue.png",
+     "legende": "Les dialogues entre les niveaux"
+    },
+    {
+     "src": "images/streets-of-rage-3/03_choix_du_heros.png",
+     "legende": "Choix du héros, avec les personnages secrets"
+    },
+    {
+     "src": "images/streets-of-rage-3/04_moto.png",
+     "legende": "La chasse en moto, retirée du jeu et remise à sa place"
+    },
+    {
+     "src": "images/streets-of-rage-3/05_bonus.png",
+     "legende": "La page BONUS des options"
+    },
+    {
+     "src": "images/streets-of-rage-3/06_super_blaze.png",
+     "legende": "Super Blaze, avec des dessins jamais affichés"
+    },
+    {
+     "src": "images/streets-of-rage-3/07_liste_des_coups.png",
+     "legende": "La liste des coups"
+    },
+    {
+     "src": "images/streets-of-rage-3/08_sous_sol.png",
+     "legende": "Le sous-sol du niveau 6, fermé dans le jeu d'origine"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/streets-of-rage-3.bps",
+    "format": "bps",
+    "crc_source": "5D09236F",
+    "taille_source": 3145728,
+    "crc_sortie": "C4D61F7C",
+    "taille_sortie": 3145728,
+    "taille_patch": 66652
+   },
+   "revision": 1,
+   "date_maj": "29/12/2026"
   },
   {
    "ordre": 10,
@@ -4333,6 +4797,449 @@
    "date_maj": "15/11/2026"
   },
   {
+   "ordre": 12,
+   "categorie": "Traductions et améliorations",
+   "titre": "Splatterhouse 2 (version US)",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Rick remet le masque maudit pour arracher Jennifer à la mort. Traduction française complète de la version américaine, avec sauvegarde, choix de l'histoire (japonaise ou US), difficultés des deux versions et sang rouge en option.",
+   "couleur": "#a02020",
+   "rom_attendue": "Splatterhouse 2 (USA)",
+   "nom_sortie": "Splatterhouse 2 (FR).bin",
+   "format": "bps",
+   "version": "SH2Uv06",
+   "date_version": "28/12/2026",
+   "traduit": [
+    "L'histoire de l'introduction et la fin, y compris les paroles du masque.",
+    "Écran titre, menus, options et barre d'état.",
+    "Le générique de fin."
+   ],
+   "bonus": [
+    "Choix de l'histoire au lancement : japonaise ou US.",
+    "Cinq niveaux de difficulté, de 5 à 1 cœurs, qui réunissent ceux des deux versions.",
+    "2 ou 3 vies au départ, 5 continues ou illimités.",
+    "Sauvegarde automatique à chaque niveau à partir du 2e : REPRENDRE dans le menu du titre.",
+    "Option SANG : ORIGINAL ou ROUGE. En rouge, le sang vert ou orange des monstres vire au rouge.",
+    "Les réglages sont gardés dès qu'on les change ; PAR DÉFAUT les remet comme dans le jeu d'origine.",
+    "Démarre sur toutes les Mega Drive, japonaises, américaines et européennes.",
+    "Mode debug : sur l'écran titre, tenir A et appuyer sur START. Choix du niveau, invincibilité, histoire japonaise ou US, accès direct à la fin.",
+    "Options > SITE : un QR code pour retrouver la dernière version de la traduction."
+   ],
+   "nouveautes": [
+    "Première version publique : tout le jeu en français, avec les accents.",
+    "Sauvegarde automatique de la partie et des réglages.",
+    "Choix de l'histoire au lancement (japonaise ou US), cinq difficultés, vies et continues réglables.",
+    "Option SANG : ORIGINAL ou ROUGE.",
+    "Mode debug : A + START sur l'écran titre."
+   ],
+   "id": "splatterhouse-2",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Il existe deux versions du jeu, américaine et japonaise, avec une histoire racontée différemment. Les deux sont traduites, chacune depuis sa propre ROM : celle-ci part de la ROM américaine."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "L'histoire de l'introduction et la fin, y compris les paroles du masque."
+      },
+      {
+       "puce": "Écran titre, menus, options et barre d'état."
+      },
+      {
+       "puce": "Le générique de fin."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "Choix de l'histoire au lancement : japonaise ou US."
+      },
+      {
+       "puce": "Cinq niveaux de difficulté, de 5 à 1 cœurs, qui réunissent ceux des deux versions."
+      },
+      {
+       "puce": "2 ou 3 vies au départ, 5 continues ou illimités."
+      },
+      {
+       "puce": "Sauvegarde automatique à chaque niveau à partir du 2e : REPRENDRE dans le menu du titre."
+      },
+      {
+       "puce": "Option SANG : ORIGINAL ou ROUGE. En rouge, le sang vert ou orange des monstres vire au rouge."
+      },
+      {
+       "puce": "Les réglages sont gardés dès qu'on les change ; PAR DÉFAUT les remet comme dans le jeu d'origine."
+      },
+      {
+       "puce": "Démarre sur toutes les Mega Drive, japonaises, américaines et européennes."
+      },
+      {
+       "puce": "Mode debug : sur l'écran titre, tenir A et appuyer sur START. Choix du niveau, invincibilité, histoire japonaise ou US, accès direct à la fin."
+      },
+      {
+       "puce": "Options > SITE : un QR code pour retrouver la dernière version de la traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "SH2Uv06 (28/12/2026) : Première version publique : tout le jeu en français, avec les accents ; Sauvegarde automatique de la partie et des réglages ; Choix de l'histoire au lancement (japonaise ou US), cinq difficultés, vies et continues réglables ; Option SANG : ORIGINAL ou ROUGE ; Mode debug : A + START sur l'écran titre"
+      }
+     ]
+    }
+   ],
+   "avancement": 90,
+   "images": [
+    {
+     "src": "images/splatterhouse-2/01_titre.png",
+     "legende": "Écran titre"
+    },
+    {
+     "src": "images/splatterhouse-2/02_histoire.png",
+     "legende": "Choix de l'histoire au lancement"
+    },
+    {
+     "src": "images/splatterhouse-2/03_intro.png",
+     "legende": "L'introduction"
+    },
+    {
+     "src": "images/splatterhouse-2/04_masque.png",
+     "legende": "Le masque parle à Rick"
+    },
+    {
+     "src": "images/splatterhouse-2/05_jeu.png",
+     "legende": "En jeu, avec l'option SANG : ROUGE"
+    },
+    {
+     "src": "images/splatterhouse-2/06_options.png",
+     "legende": "Les options"
+    },
+    {
+     "src": "images/splatterhouse-2/07_sang_rouge.png",
+     "legende": "Niveau 1, option SANG : ROUGE"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/splatterhouse-2.bps",
+    "format": "bps",
+    "crc_source": "2D1766E9",
+    "taille_source": 1048576,
+    "crc_sortie": "99F1CF08",
+    "taille_sortie": 2097152,
+    "taille_patch": 22947
+   },
+   "revision": 1,
+   "date_maj": "29/12/2026"
+  },
+  {
+   "ordre": 13,
+   "categorie": "Traductions et améliorations",
+   "titre": "Splatterhouse Part 2 (version japonaise)",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "La version japonaise de Splatterhouse 2, avec son histoire et ses réglages propres, traduite en français. Sauvegarde, choix de l'histoire (japonaise ou US), difficultés des deux versions et sang rouge en option.",
+   "couleur": "#a02020",
+   "rom_attendue": "Splatterhouse Part 2 (Japan)",
+   "nom_sortie": "Splatterhouse Part 2 (FR).bin",
+   "format": "bps",
+   "version": "SH2Jv06",
+   "date_version": "28/12/2026",
+   "traduit": [
+    "L'histoire de l'introduction et la fin, y compris les paroles du masque.",
+    "Écran titre, menus, options et barre d'état.",
+    "Le générique de fin."
+   ],
+   "bonus": [
+    "Choix de l'histoire au lancement : japonaise ou US.",
+    "Cinq niveaux de difficulté, de 5 à 1 cœurs, qui réunissent ceux des deux versions.",
+    "2 ou 3 vies au départ, 5 continues ou illimités.",
+    "Sauvegarde automatique à chaque niveau à partir du 2e : REPRENDRE dans le menu du titre.",
+    "Option SANG : ORIGINAL ou ROUGE. En rouge, le sang vert ou orange des monstres vire au rouge.",
+    "Les réglages sont gardés dès qu'on les change ; PAR DÉFAUT les remet comme dans le jeu d'origine.",
+    "Démarre sur toutes les Mega Drive, japonaises, américaines et européennes.",
+    "Mode debug : sur l'écran titre, tenir A et appuyer sur START. Choix du niveau, invincibilité, histoire japonaise ou US, accès direct à la fin.",
+    "Options > SITE : un QR code pour retrouver la dernière version de la traduction."
+   ],
+   "nouveautes": [
+    "Première version publique : tout le jeu en français, avec les accents.",
+    "Sauvegarde automatique de la partie et des réglages.",
+    "Choix de l'histoire au lancement (japonaise ou US), cinq difficultés, vies et continues réglables.",
+    "Option SANG : ORIGINAL ou ROUGE.",
+    "Mode debug : A + START sur l'écran titre."
+   ],
+   "id": "splatterhouse-part-2",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Il existe deux versions du jeu, américaine et japonaise, avec une histoire racontée différemment. Les deux sont traduites, chacune depuis sa propre ROM : celle-ci part de la ROM japonaise."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "L'histoire de l'introduction et la fin, y compris les paroles du masque."
+      },
+      {
+       "puce": "Écran titre, menus, options et barre d'état."
+      },
+      {
+       "puce": "Le générique de fin."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "Choix de l'histoire au lancement : japonaise ou US."
+      },
+      {
+       "puce": "Cinq niveaux de difficulté, de 5 à 1 cœurs, qui réunissent ceux des deux versions."
+      },
+      {
+       "puce": "2 ou 3 vies au départ, 5 continues ou illimités."
+      },
+      {
+       "puce": "Sauvegarde automatique à chaque niveau à partir du 2e : REPRENDRE dans le menu du titre."
+      },
+      {
+       "puce": "Option SANG : ORIGINAL ou ROUGE. En rouge, le sang vert ou orange des monstres vire au rouge."
+      },
+      {
+       "puce": "Les réglages sont gardés dès qu'on les change ; PAR DÉFAUT les remet comme dans le jeu d'origine."
+      },
+      {
+       "puce": "Démarre sur toutes les Mega Drive, japonaises, américaines et européennes."
+      },
+      {
+       "puce": "Mode debug : sur l'écran titre, tenir A et appuyer sur START. Choix du niveau, invincibilité, histoire japonaise ou US, accès direct à la fin."
+      },
+      {
+       "puce": "Options > SITE : un QR code pour retrouver la dernière version de la traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "SH2Jv06 (28/12/2026) : Première version publique : tout le jeu en français, avec les accents ; Sauvegarde automatique de la partie et des réglages ; Choix de l'histoire au lancement (japonaise ou US), cinq difficultés, vies et continues réglables ; Option SANG : ORIGINAL ou ROUGE ; Mode debug : A + START sur l'écran titre"
+      }
+     ]
+    }
+   ],
+   "avancement": 90,
+   "images": [
+    {
+     "src": "images/splatterhouse-part-2/01_titre.png",
+     "legende": "Écran titre"
+    },
+    {
+     "src": "images/splatterhouse-part-2/02_histoire.png",
+     "legende": "Choix de l'histoire au lancement"
+    },
+    {
+     "src": "images/splatterhouse-part-2/03_intro.png",
+     "legende": "L'introduction"
+    },
+    {
+     "src": "images/splatterhouse-part-2/04_masque.png",
+     "legende": "Le masque parle à Rick"
+    },
+    {
+     "src": "images/splatterhouse-part-2/05_jeu.png",
+     "legende": "En jeu, avec l'option SANG : ROUGE"
+    },
+    {
+     "src": "images/splatterhouse-part-2/06_options.png",
+     "legende": "Les options"
+    },
+    {
+     "src": "images/splatterhouse-part-2/07_sang_rouge.png",
+     "legende": "Niveau 1, option SANG : ROUGE"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/splatterhouse-part-2.bps",
+    "format": "bps",
+    "crc_source": "9FB70301",
+    "taille_source": 1048576,
+    "crc_sortie": "B6C63E5E",
+    "taille_sortie": 2097152,
+    "taille_patch": 19933
+   },
+   "revision": 1,
+   "date_maj": "29/12/2026"
+  },
+  {
+   "ordre": 14,
+   "categorie": "Traductions et améliorations",
+   "titre": "Splatterhouse 3 (version US)",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Le Malin s'en prend à Jennifer et David : Rick reprend le masque et court contre la montre. Traduction française complète, refaite de zéro, avec sauvegarde, temps et coups US ou japonais au choix.",
+   "couleur": "#8b1a1a",
+   "rom_attendue": "Splatterhouse 3 (USA)",
+   "nom_sortie": "Splatterhouse 3 (FR).bin",
+   "format": "bps",
+   "version": "SH3Uv05",
+   "date_version": "29/12/2026",
+   "traduit": [
+    "Toutes les scènes de l'histoire et les quatre fins, avec les accents.",
+    "Menus, options, mot de passe, noms des étages et barre d'état (TEMPS, FORCE, VIE).",
+    "Générique et félicitations de fin."
+   ],
+   "bonus": [
+    "Sauvegarde automatique à chaque niveau à partir du 2e : REPRENDRE dans le menu du titre. Les mots de passe marchent toujours.",
+    "Option TEMPS : le chrono américain (6:00 au départ) ou le japonais, plus généreux (8:00).",
+    "Option COUPS : le coup spécial de Rick à l'américaine (arrière, avant, attaque) ou à la japonaise (tenir attaque et appuyer sur saut).",
+    "Option CONSEILS : les conseils du Masque avant le premier niveau.",
+    "Option SANG : la bave verte des monstres devient du sang rouge, pour une version bien gore.",
+    "Les réglages sont gardés dès qu'on les change ; PAR DÉFAUT les remet comme dans le jeu d'origine.",
+    "Démarre sur toutes les Mega Drive, japonaises, américaines et européennes.",
+    "Mode debug : quand « APPUYEZ SUR START » est affiché, tenir A et appuyer sur START. Tous les niveaux et les 128 salles au choix, chrono bloqué pour découvrir les raccourcis secrets, invincibilité, et accès direct à chacune des quatre fins.",
+    "Options > SITE : un QR code pour retrouver la dernière version de la traduction."
+   ],
+   "nouveautes": [
+    "Première version publique : tout le jeu en français, avec les accents.",
+    "Sauvegarde automatique de la partie et des réglages.",
+    "Au choix dans les options : temps US ou japonais, coups US ou japonais, conseils du Masque.",
+    "Option SANG : ROUGE, pour remplacer la bave verte des monstres par du sang.",
+    "Mode debug : A + START sur l'écran titre, avec les 128 salles au choix et un chrono qu'on peut bloquer pour prendre les raccourcis secrets."
+   ],
+   "id": "splatterhouse-3-vf",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Il existe deux versions du jeu, américaine et japonaise, avec un temps, des coups et quelques répliques qui changent. Les deux sont traduites, chacune depuis sa propre ROM : celle-ci part de la ROM américaine."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Toutes les scènes de l'histoire et les quatre fins, avec les accents."
+      },
+      {
+       "puce": "Menus, options, mot de passe, noms des étages et barre d'état (TEMPS, FORCE, VIE)."
+      },
+      {
+       "puce": "Générique et félicitations de fin."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "Sauvegarde automatique à chaque niveau à partir du 2e : REPRENDRE dans le menu du titre. Les mots de passe marchent toujours."
+      },
+      {
+       "puce": "Option TEMPS : le chrono américain (6:00 au départ) ou le japonais, plus généreux (8:00)."
+      },
+      {
+       "puce": "Option COUPS : le coup spécial de Rick à l'américaine (arrière, avant, attaque) ou à la japonaise (tenir attaque et appuyer sur saut)."
+      },
+      {
+       "puce": "Option CONSEILS : les conseils du Masque avant le premier niveau."
+      },
+      {
+       "puce": "Option SANG : la bave verte des monstres devient du sang rouge, pour une version bien gore."
+      },
+      {
+       "puce": "Les réglages sont gardés dès qu'on les change ; PAR DÉFAUT les remet comme dans le jeu d'origine."
+      },
+      {
+       "puce": "Démarre sur toutes les Mega Drive, japonaises, américaines et européennes."
+      },
+      {
+       "puce": "Mode debug : quand « APPUYEZ SUR START » est affiché, tenir A et appuyer sur START. Tous les niveaux et les 128 salles au choix, chrono bloqué pour découvrir les raccourcis secrets, invincibilité, et accès direct à chacune des quatre fins."
+      },
+      {
+       "puce": "Options > SITE : un QR code pour retrouver la dernière version de la traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Une astuce",
+     "blocs": [
+      {
+       "texte": "Pour sauver Jennifer et David, ne laisse pas le chrono arriver à zéro aux niveaux 1, 2 et 4."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "SH3Uv05 (29/12/2026) : Première version publique : tout le jeu en français, avec les accents ; Sauvegarde automatique de la partie et des réglages ; Au choix dans les options : temps US ou japonais, coups US ou japonais, conseils du Masque ; Option SANG : ROUGE, pour remplacer la bave verte des monstres par du sang ; Mode debug : A + START sur l'écran titre, avec les 128 salles au choix et un chrono qu'on peut bloquer pour prendre les raccourcis secrets"
+      }
+     ]
+    }
+   ],
+   "avancement": 95,
+   "images": [
+    {
+     "src": "images/splatterhouse-3-vf/01_titre.png",
+     "legende": "Écran titre et menu"
+    },
+    {
+     "src": "images/splatterhouse-3-vf/02_etage.png",
+     "legende": "Le titre du premier niveau"
+    },
+    {
+     "src": "images/splatterhouse-3-vf/03_jeu.png",
+     "legende": "En jeu : la barre d'état en français"
+    },
+    {
+     "src": "images/splatterhouse-3-vf/04_histoire.png",
+     "legende": "Une scène de l'histoire"
+    },
+    {
+     "src": "images/splatterhouse-3-vf/05_options_v05.png",
+     "legende": "Les options"
+    },
+    {
+     "src": "images/splatterhouse-3-vf/06_conseils.png",
+     "legende": "Les conseils du Masque"
+    },
+    {
+     "src": "images/splatterhouse-3-vf/07_sang_rouge.png",
+     "legende": "Option SANG : ROUGE"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/splatterhouse-3-vf.bps",
+    "format": "bps",
+    "crc_source": "00F05D07",
+    "taille_source": 2097152,
+    "crc_sortie": "BC0F3106",
+    "taille_sortie": 2097152,
+    "taille_patch": 171481
+   },
+   "revision": 1,
+   "date_maj": "29/12/2026"
+  },
+  {
    "ordre": 15,
    "categorie": "Traductions et améliorations",
    "titre": "Game Boy Camera",
@@ -4659,6 +5566,155 @@
    },
    "revision": 2,
    "date_maj": "25/11/2026"
+  },
+  {
+   "ordre": 15,
+   "categorie": "Traductions et améliorations",
+   "titre": "Splatterhouse Part 3 (version japonaise)",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "La version japonaise de Splatterhouse 3, au chrono plus généreux et au coup spécial plus simple, entièrement en français. Sauvegarde, temps et coups US ou japonais au choix.",
+   "couleur": "#8b1a1a",
+   "rom_attendue": "Splatterhouse Part 3 (Japan)",
+   "nom_sortie": "Splatterhouse Part 3 (FR).bin",
+   "format": "bps",
+   "version": "SH3Jv05",
+   "date_version": "29/12/2026",
+   "traduit": [
+    "Toutes les scènes de l'histoire et les quatre fins, avec les accents.",
+    "Menus, options, mot de passe, noms des étages et barre d'état (TEMPS, FORCE, VIE).",
+    "Générique et félicitations de fin."
+   ],
+   "bonus": [
+    "Sauvegarde automatique à chaque niveau à partir du 2e : REPRENDRE dans le menu du titre. Les mots de passe marchent toujours.",
+    "Option TEMPS : le chrono américain (6:00 au départ) ou le japonais, plus généreux (8:00).",
+    "Option COUPS : le coup spécial de Rick à l'américaine (arrière, avant, attaque) ou à la japonaise (tenir attaque et appuyer sur saut).",
+    "Option CONSEILS : les conseils du Masque avant le premier niveau, absents du jeu japonais d'origine.",
+    "Option SANG : la bave verte des monstres devient du sang rouge, pour une version bien gore.",
+    "Les réglages sont gardés dès qu'on les change ; PAR DÉFAUT les remet comme dans le jeu d'origine.",
+    "Démarre sur toutes les Mega Drive, japonaises, américaines et européennes.",
+    "Mode debug : quand « APPUYEZ SUR START » est affiché, tenir A et appuyer sur START. Tous les niveaux et les 128 salles au choix, chrono bloqué pour découvrir les raccourcis secrets, invincibilité, et accès direct à chacune des quatre fins.",
+    "Options > SITE : un QR code pour retrouver la dernière version de la traduction."
+   ],
+   "nouveautes": [
+    "Première version publique : tout le jeu en français, avec les accents.",
+    "Sauvegarde automatique de la partie et des réglages.",
+    "Au choix dans les options : temps US ou japonais, coups US ou japonais, conseils du Masque.",
+    "Option SANG : ROUGE, pour remplacer la bave verte des monstres par du sang.",
+    "Mode debug : A + START sur l'écran titre, avec les 128 salles au choix et un chrono qu'on peut bloquer pour prendre les raccourcis secrets."
+   ],
+   "id": "splatterhouse-part-3",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Il existe deux versions du jeu, américaine et japonaise, avec un temps, des coups et quelques répliques qui changent. Les deux sont traduites, chacune depuis sa propre ROM : celle-ci part de la ROM japonaise (Part 3), dont les textes d'origine sont en anglais."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Toutes les scènes de l'histoire et les quatre fins, avec les accents."
+      },
+      {
+       "puce": "Menus, options, mot de passe, noms des étages et barre d'état (TEMPS, FORCE, VIE)."
+      },
+      {
+       "puce": "Générique et félicitations de fin."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "Sauvegarde automatique à chaque niveau à partir du 2e : REPRENDRE dans le menu du titre. Les mots de passe marchent toujours."
+      },
+      {
+       "puce": "Option TEMPS : le chrono américain (6:00 au départ) ou le japonais, plus généreux (8:00)."
+      },
+      {
+       "puce": "Option COUPS : le coup spécial de Rick à l'américaine (arrière, avant, attaque) ou à la japonaise (tenir attaque et appuyer sur saut)."
+      },
+      {
+       "puce": "Option CONSEILS : les conseils du Masque avant le premier niveau, absents du jeu japonais d'origine."
+      },
+      {
+       "puce": "Option SANG : la bave verte des monstres devient du sang rouge, pour une version bien gore."
+      },
+      {
+       "puce": "Les réglages sont gardés dès qu'on les change ; PAR DÉFAUT les remet comme dans le jeu d'origine."
+      },
+      {
+       "puce": "Démarre sur toutes les Mega Drive, japonaises, américaines et européennes."
+      },
+      {
+       "puce": "Mode debug : quand « APPUYEZ SUR START » est affiché, tenir A et appuyer sur START. Tous les niveaux et les 128 salles au choix, chrono bloqué pour découvrir les raccourcis secrets, invincibilité, et accès direct à chacune des quatre fins."
+      },
+      {
+       "puce": "Options > SITE : un QR code pour retrouver la dernière version de la traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Une astuce",
+     "blocs": [
+      {
+       "texte": "Pour sauver Jennifer et David, ne laisse pas le chrono arriver à zéro aux niveaux 1, 2 et 4."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "SH3Jv05 (29/12/2026) : Première version publique : tout le jeu en français, avec les accents ; Sauvegarde automatique de la partie et des réglages ; Au choix dans les options : temps US ou japonais, coups US ou japonais, conseils du Masque ; Option SANG : ROUGE, pour remplacer la bave verte des monstres par du sang ; Mode debug : A + START sur l'écran titre, avec les 128 salles au choix et un chrono qu'on peut bloquer pour prendre les raccourcis secrets"
+      }
+     ]
+    }
+   ],
+   "avancement": 95,
+   "images": [
+    {
+     "src": "images/splatterhouse-part-3/01_titre.png",
+     "legende": "Écran titre et menu"
+    },
+    {
+     "src": "images/splatterhouse-part-3/02_etage.png",
+     "legende": "Le titre du premier niveau"
+    },
+    {
+     "src": "images/splatterhouse-part-3/03_jeu.png",
+     "legende": "En jeu : la barre d'état en français"
+    },
+    {
+     "src": "images/splatterhouse-part-3/04_histoire.png",
+     "legende": "Une scène de l'histoire"
+    },
+    {
+     "src": "images/splatterhouse-part-3/05_options_v05.png",
+     "legende": "Les options"
+    },
+    {
+     "src": "images/splatterhouse-part-3/06_sang_rouge.png",
+     "legende": "Option SANG : ROUGE"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/splatterhouse-part-3.bps",
+    "format": "bps",
+    "crc_source": "31B83D22",
+    "taille_source": 2097152,
+    "crc_sortie": "C851912E",
+    "taille_sortie": 2097152,
+    "taille_patch": 171073
+   },
+   "revision": 1,
+   "date_maj": "29/12/2026"
   },
   {
    "ordre": 20,
@@ -11764,190 +12820,11 @@
   },
   {
    "ordre": 250,
-   "categorie": "Traductions et améliorations",
-   "titre": "Splatterhouse 3",
-   "sous_titre": "Traduction française par Player Time",
-   "plateforme": "Mega Drive",
-   "statut": "Version de test",
-   "resume": "Splatterhouse 3 est un beat'em all sur Megadrive. Une entité maléfique nommée \"The Evil One\" a kidnappé la femme et le fils de Rick et ce dernier n'a donc plus le choix : il doit à nouveau porter le masque du démon qui le…",
-   "couleur": "#5aa0d8",
-   "credit": "Traduction : Player Time",
-   "rom_attendue": "Splatterhouse 3 (USA).md",
-   "nom_sortie": "Splatterhouse 3 (FR).md",
-   "format": "ips",
-   "version": "v0.95",
-   "date_version": "17 Août 2020",
-   "avancement": 95,
-   "id": "splatterhouse-3",
-   "notes": [
-    {
-     "titre": "",
-     "blocs": [
-      {
-       "texte": "Traduction française de Player Time, v0.95 du 17 Août 2020."
-      },
-      {
-       "texte": "Équipe : Player Time : Hack et Traduction RGAlucania : Traduction et correction."
-      }
-     ]
-    },
-    {
-     "titre": "Le jeu",
-     "blocs": [
-      {
-       "texte": "Splatterhouse 3 est un beat'em all sur Megadrive. Une entité maléfique nommée \"The Evil One\" a kidnappé la femme et le fils de Rick et ce dernier n'a donc plus le choix : il doit à nouveau porter le masque du démon qui le transforme en tueur sanguinaire. Le joueur devra se débarrasser de nombreux ennemis à travers les six niveaux que compte le jeu. Il est possible de ramasser des bonus ainsi que des armes en cours de route afin d'affronter les redoutables boss."
-      }
-     ]
-    },
-    {
-     "titre": "Notes du traducteur",
-     "blocs": [
-      {
-       "texte": "Normalement, l'archive ZIP doit contenir : [MD] SplatterHouse 3 (v0.95).ips - Le patch IPS de Désert Strike LisezMoi.txt - Le fichier que vous êtes en train de lire Pour utiliser cette traduction, il faut utiliser un le Patcheur Lunar IPS Ce patch est à utiliser avec la rom Splatterhouse 3 (USA).md Size:1048576 CRC32:00F05D07 -------------------------------------- Script : 95 % Graphismes: 0 % -------------------------------------- Reste à faire : - Les accents (non trouvé) - Certains mots (LEVEL, Retry, Password) que j'ai pas trouve le pointeur"
-      }
-     ]
-    },
-    {
-     "titre": "Le patch",
-     "blocs": [
-      {
-       "puce": "À appliquer sur Splatterhouse 3 (USA).md (1024 Ko, CRC32 00F05D07)."
-      },
-      {
-       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1292"
-      },
-      {
-       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
-      }
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "images/splatterhouse-3/01.png",
-     "legende": ""
-    },
-    {
-     "src": "images/splatterhouse-3/02.png",
-     "legende": ""
-    },
-    {
-     "src": "images/splatterhouse-3/03.png",
-     "legende": ""
-    },
-    {
-     "src": "images/splatterhouse-3/04.png",
-     "legende": ""
-    }
-   ],
-   "patch": {
-    "fichier": "patchs/splatterhouse-3.ips",
-    "format": "ips",
-    "crc_source": "00F05D07",
-    "taille_source": 1048576,
-    "taille_patch": 8659
-   },
-   "revision": 1,
-   "date_maj": "23/12/2026"
-  },
-  {
-   "ordre": 250,
-   "categorie": "Traductions d'Alucard73",
-   "titre": "Splatterhouse Part 2",
-   "sous_titre": "Traduction française par Alucard73",
-   "plateforme": "Mega Drive",
-   "statut": "Terminée",
-   "resume": "Splatterhouse Part 2 (ou Splatterhouse 2 en occident, ndk) est un beat'em all sur Megadrive. Le joueur contrôle Rick qui est prêt à tout pour sauver sa copine Jennifer, même à mettre un masque maudit qui le transforme en tueur…",
-   "couleur": "#5aa0d8",
-   "credit": "Traduction : Alucard73",
-   "rom_attendue": "Splatterhouse Part 2 (Japan).md",
-   "nom_sortie": "Splatterhouse Part 2 (FR).md",
-   "format": "ips",
-   "version": "v1.0",
-   "date_version": "11 Novembre 2023",
-   "teste_par": "Munch",
-   "id": "alucard73-splatterhouse-part-2",
-   "notes": [
-    {
-     "titre": "",
-     "blocs": [
-      {
-       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
-      },
-      {
-       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 du 11 Novembre 2023."
-      },
-      {
-       "texte": "Équipe : Alucard73 : Romhacking, traduction Munch : Test et relecture."
-      }
-     ]
-    },
-    {
-     "titre": "Le jeu",
-     "blocs": [
-      {
-       "texte": "Splatterhouse Part 2 (ou Splatterhouse 2 en occident, ndk) est un beat'em all sur Megadrive. Le joueur contrôle Rick qui est prêt à tout pour sauver sa copine Jennifer, même à mettre un masque maudit qui le transforme en tueur assoiffé de sang. En plus de ses poings et de ses pieds, Rick peut espérer se défendre en ramassant différentes armes (bombes, fusil à pompe, tronçonneuse...) au cours des huit niveaux que compte le jeu. (source : description de l'auteur du patch)."
-      }
-     ]
-    },
-    {
-     "titre": "Notes du traducteur",
-     "blocs": [
-      {
-       "texte": "Vous pouvez utiliser LunarIPS ou Floating IPS. ROM utilisée: Splatterhouse Part 2 (Japan).md CRC32: 9FB70301 Size: 1048576 Tout a été traduit à 100 %."
-      }
-     ]
-    },
-    {
-     "titre": "Le patch",
-     "blocs": [
-      {
-       "puce": "À appliquer sur Splatterhouse Part 2 (Japan).md (1024 Ko, CRC32 9FB70301)."
-      },
-      {
-       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1496"
-      },
-      {
-       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
-      }
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "images/alucard73-splatterhouse-part-2/01.png",
-     "legende": ""
-    },
-    {
-     "src": "images/alucard73-splatterhouse-part-2/02.png",
-     "legende": ""
-    },
-    {
-     "src": "images/alucard73-splatterhouse-part-2/03.png",
-     "legende": ""
-    },
-    {
-     "src": "images/alucard73-splatterhouse-part-2/04.png",
-     "legende": ""
-    }
-   ],
-   "patch": {
-    "fichier": "patchs/alucard73-splatterhouse-part-2.ips",
-    "format": "ips",
-    "crc_source": "9FB70301",
-    "taille_source": 1048576,
-    "taille_patch": 23774
-   },
-   "revision": 1,
-   "date_maj": "23/12/2026"
-  },
-  {
-   "ordre": 250,
    "categorie": "Traductions d'Alucard73",
    "titre": "Streets of Rage 3 (Bare Knuckle III)",
    "sous_titre": "Traduction française par Alucard73",
    "plateforme": "Mega Drive",
-   "statut": "Terminée",
+   "statut": "Version de test",
    "resume": "Le terrible Mr. X et son syndicat sont de retour dans Streets of Rage 3 sur Megadrive. Celui-ci a conçu des robots plus vrais que nature afin de remplacer les fonctionnaires municipaux et faire main basse sur la ville. Axel,…",
    "couleur": "#5aa0d8",
    "credit": "Traduction : Alucard73",
@@ -12004,6 +12881,7 @@
      ]
     }
    ],
+   "avancement": 94,
    "images": [
     {
      "src": "images/alucard73-streets-of-rage-3/01.png",
@@ -12566,20 +13444,61 @@
    "date_maj": "23/12/2026"
   }
  ],
+ "groupes": [
+  {
+   "titre": "Ristar",
+   "versions": [
+    {
+     "id": "ristar",
+     "libelle": "Europe / USA"
+    },
+    {
+     "id": "ristar-japon",
+     "libelle": "Japon"
+    }
+   ]
+  },
+  {
+   "titre": "Splatterhouse 2",
+   "versions": [
+    {
+     "id": "splatterhouse-2",
+     "libelle": "USA"
+    },
+    {
+     "id": "splatterhouse-part-2",
+     "libelle": "Japon (Part 2)"
+    }
+   ]
+  },
+  {
+   "titre": "Splatterhouse 3",
+   "versions": [
+    {
+     "id": "splatterhouse-3-vf",
+     "libelle": "USA"
+    },
+    {
+     "id": "splatterhouse-part-3",
+     "libelle": "Japon (Part 3)"
+    }
+   ]
+  }
+ ],
  "images_consoles": {},
  "titre_page": "Player Time – Homebrew Mega Drive et traductions françaises (Mega Drive, Master System, Mega CD)",
  "equipe": [
   {
    "nom": "Player Time",
    "traducteur": {
-    "niveau": 30,
-    "titre": "Gratteur de ROM V",
-    "points": 103
+    "niveau": 31,
+    "titre": "Dompteur d'hexadécimal I",
+    "points": 109
    },
    "testeur": {
-    "niveau": 35,
-    "titre": "Briseur de sauvegardes V",
-    "points": 131
+    "niveau": 36,
+    "titre": "Fouineur de donjons I",
+    "points": 137
    },
    "createur": {
     "niveau": 18,
@@ -12590,9 +13509,9 @@
   {
    "nom": "Alucard73",
    "traducteur": {
-    "niveau": 24,
-    "titre": "Apprenti traducteur IV",
-    "points": 69
+    "niveau": 23,
+    "titre": "Apprenti traducteur III",
+    "points": 64
    },
    "testeur": {
     "niveau": 26,
@@ -12649,9 +13568,9 @@
     "points": 0
    },
    "testeur": {
-    "niveau": 7,
-    "titre": "Testeur du dimanche II",
-    "points": 9
+    "niveau": 4,
+    "titre": "Joueur curieux IV",
+    "points": 4
    },
    "createur": {
     "niveau": 1,
@@ -12667,9 +13586,9 @@
     "points": 0
    },
    "testeur": {
-    "niveau": 4,
-    "titre": "Joueur curieux IV",
-    "points": 3
+    "niveau": 2,
+    "titre": "Joueur curieux II",
+    "points": 1
    },
    "createur": {
     "niveau": 1,
@@ -12685,9 +13604,9 @@
     "points": 0
    },
    "testeur": {
-    "niveau": 4,
-    "titre": "Joueur curieux IV",
-    "points": 3
+    "niveau": 2,
+    "titre": "Joueur curieux II",
+    "points": 1
    },
    "createur": {
     "niveau": 1,
