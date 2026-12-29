@@ -3724,6 +3724,7 @@
      ]
     }
    ],
+   "avancement": 90,
    "images": [
     {
      "src": "images/streets-of-rage/01_titre.png",
@@ -3871,6 +3872,7 @@
      ]
     }
    ],
+   "avancement": 90,
    "images": [
     {
      "src": "images/streets-of-rage-2/01_titre.png",
@@ -4041,6 +4043,7 @@
      ]
     }
    ],
+   "avancement": 95,
    "images": [
     {
      "src": "images/streets-of-rage-3/01_titre.png",
@@ -12821,98 +12824,6 @@
   {
    "ordre": 250,
    "categorie": "Traductions d'Alucard73",
-   "titre": "Streets of Rage 3 (Bare Knuckle III)",
-   "sous_titre": "Traduction française par Alucard73",
-   "plateforme": "Mega Drive",
-   "statut": "Version de test",
-   "resume": "Le terrible Mr. X et son syndicat sont de retour dans Streets of Rage 3 sur Megadrive. Celui-ci a conçu des robots plus vrais que nature afin de remplacer les fonctionnaires municipaux et faire main basse sur la ville. Axel,…",
-   "couleur": "#5aa0d8",
-   "credit": "Traduction : Alucard73",
-   "rom_attendue": "Bare Knuckle III (Japan).md",
-   "nom_sortie": "Streets of Rage 3 (Bare Knuckle III) (FR).md",
-   "format": "ips",
-   "version": "v1.0",
-   "date_version": "26 Septembre 2024",
-   "teste_par": "Kayser, Munch, Thorbjorn",
-   "id": "alucard73-streets-of-rage-3",
-   "notes": [
-    {
-     "titre": "",
-     "blocs": [
-      {
-       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
-      },
-      {
-       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 du 26 Septembre 2024."
-      },
-      {
-       "texte": "Équipe : Alucard73 : Traducteur, hacker Kayser : Test et relecture Munch : Test et relecture Thorbjorn : Test et relecture."
-      }
-     ]
-    },
-    {
-     "titre": "Le jeu",
-     "blocs": [
-      {
-       "texte": "Le terrible Mr. X et son syndicat sont de retour dans Streets of Rage 3 sur Megadrive. Celui-ci a conçu des robots plus vrais que nature afin de remplacer les fonctionnaires municipaux et faire main basse sur la ville. Axel, Skate et Blaze reprennent du service dans ce beat'em all avec de nouvelles armes et techniques de combat. Le jeu propose aussi des personnages secrets et plusieurs fins possibles."
-      }
-     ]
-    },
-    {
-     "titre": "Notes du traducteur",
-     "blocs": [
-      {
-       "texte": "Vous pouvez utiliser LunarIPS ou Floating IPS. ROM utilisée: Bare Knuckle III (Japan).md CRC32: 5D09236F Size: 3145728 Traduction : Script : 100 % Graphismes: 50 %"
-      }
-     ]
-    },
-    {
-     "titre": "Le patch",
-     "blocs": [
-      {
-       "puce": "À appliquer sur Bare Knuckle III (Japan).md (3072 Ko, CRC32 5D09236F)."
-      },
-      {
-       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1572"
-      },
-      {
-       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
-      }
-     ]
-    }
-   ],
-   "avancement": 94,
-   "images": [
-    {
-     "src": "images/alucard73-streets-of-rage-3/01.png",
-     "legende": ""
-    },
-    {
-     "src": "images/alucard73-streets-of-rage-3/02.png",
-     "legende": ""
-    },
-    {
-     "src": "images/alucard73-streets-of-rage-3/03.png",
-     "legende": ""
-    },
-    {
-     "src": "images/alucard73-streets-of-rage-3/04.png",
-     "legende": ""
-    }
-   ],
-   "patch": {
-    "fichier": "patchs/alucard73-streets-of-rage-3.ips",
-    "format": "ips",
-    "crc_source": "5D09236F",
-    "taille_source": 3145728,
-    "taille_patch": 41913
-   },
-   "revision": 1,
-   "date_maj": "23/12/2026"
-  },
-  {
-   "ordre": 250,
-   "categorie": "Traductions d'Alucard73",
    "titre": "The Legend of Galahad",
    "sous_titre": "Traduction française par Alucard73",
    "plateforme": "Mega Drive",
@@ -13511,7 +13422,7 @@
    "traducteur": {
     "niveau": 23,
     "titre": "Apprenti traducteur III",
-    "points": 64
+    "points": 63
    },
    "testeur": {
     "niveau": 26,
@@ -13570,43 +13481,7 @@
    "testeur": {
     "niveau": 4,
     "titre": "Joueur curieux IV",
-    "points": 4
-   },
-   "createur": {
-    "niveau": 1,
-    "titre": "Gribouilleur de sprites I",
-    "points": 0
-   }
-  },
-  {
-   "nom": "Kayser",
-   "traducteur": {
-    "niveau": 1,
-    "titre": "Souffleur de cartouche I",
-    "points": 0
-   },
-   "testeur": {
-    "niveau": 2,
-    "titre": "Joueur curieux II",
-    "points": 1
-   },
-   "createur": {
-    "niveau": 1,
-    "titre": "Gribouilleur de sprites I",
-    "points": 0
-   }
-  },
-  {
-   "nom": "Thorbjorn",
-   "traducteur": {
-    "niveau": 1,
-    "titre": "Souffleur de cartouche I",
-    "points": 0
-   },
-   "testeur": {
-    "niveau": 2,
-    "titre": "Joueur curieux II",
-    "points": 1
+    "points": 3
    },
    "createur": {
     "niveau": 1,
