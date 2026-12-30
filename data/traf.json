@@ -10534,7 +10534,7 @@
    "fichiers": [],
    "roms": [
     {
-     "nom": "Astal (USA) (3S)",
+     "nom": "Astal (USA)",
      "crc": "BDBD50F7",
      "taille": 615464304
     }
@@ -10982,7 +10982,7 @@
    ],
    "roms": [
     {
-     "nom": "Layer Section (Japan) (Rev A) (11M)",
+     "nom": "Layer Section (Japan) (Rev A)",
      "crc": "C93873C3",
      "taille": 16776816
     }
@@ -11171,12 +11171,12 @@
      "taille": 255192000
     },
     {
-     "nom": "Panzer Dragoon (Japan) (5A)",
+     "nom": "Panzer Dragoon (Japan)",
      "crc": "BDC4CFF8",
      "taille": 256278624
     },
     {
-     "nom": "Panzer Dragoon (USA) (5S)",
+     "nom": "Panzer Dragoon (USA)",
      "crc": "8480CE97",
      "taille": 254982672
     }
@@ -11282,7 +11282,7 @@
      "taille": 406872480
     },
     {
-     "nom": "Phantasm (Japan) (Disc 3) (2M)",
+     "nom": "Phantasm (Japan) (Disc 3)",
      "crc": "EEA22C90",
      "taille": 492720480
     },
@@ -11297,7 +11297,7 @@
      "taille": 395540544
     },
     {
-     "nom": "Phantasm (Japan) (Disc 6) (5M)",
+     "nom": "Phantasm (Japan) (Disc 6)",
      "crc": "8C2363FD",
      "taille": 545624016
     },
@@ -11866,12 +11866,12 @@
    "fichiers": [],
    "roms": [
     {
-     "nom": "Tomb Raider (USA) (4S)",
+     "nom": "Tomb Raider (USA)",
      "crc": "97C37B06",
      "taille": 207171216
     }
    ],
-   "sur": false,
+   "sur": true,
    "regions": [
     "USA"
    ],
@@ -15610,5 +15610,5 @@
    "utilisable": true
   }
  ],
- "date": "28/12/2026"
+ "date": "30/12/2026"
 }

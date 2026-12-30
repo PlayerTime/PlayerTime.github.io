@@ -1078,6 +1078,142 @@
   {
    "ordre": 10,
    "categorie": "Traductions et améliorations",
+   "titre": "Battle Mania",
+   "sous_titre": "Traduction française (Trouble Shooter)",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française du shoot them up loufoque de Vic Tokai, faite depuis la version japonaise. Mania et Maria, dépanneuses de choc, volent au secours d'un prince kidnappé. L'humour et les noms d'origine sont conservés, là où la version américaine Trouble Shooter les avait changés.",
+   "couleur": "#e0b020",
+   "rom_attendue": "Battle Mania (Japan)",
+   "nom_sortie": "Battle Mania (FR).bin",
+   "format": "bps",
+   "version": "BMv03",
+   "date_version": "29/12/2026",
+   "traduit": [
+    "Tous les textes du jeu, avec les accents",
+    "Menus, bilans, générique et bulles dessinées"
+   ],
+   "bonus": [
+    "Sauvegarde de la progression, du meilleur score et des options",
+    "Mode debug : invincibilité, arme toujours chargée et choix du niveau",
+    "QR code vers le site dans les options"
+   ],
+   "nouveautes": [
+    "Sauvegarde sur la cartouche : progression, meilleur score et réglages des options sont gardés quand on éteint la console.",
+    "Nouvelle ligne REPRENDRE sur l'écran titre pour repartir du dernier niveau atteint."
+   ],
+   "id": "battle-mania",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traduction faite depuis la version japonaise. Les héroïnes gardent leurs noms, Mania Ohtorii et Maria Haneda (Madison et Crystal dans la version américaine)."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Toutes les scènes de dialogue, y compris les deux répliques du dernier boss en plein combat."
+      },
+      {
+       "puce": "Choix de l'arme, options, bilan de niveau, écran CONTINUER, PERDU !!, générique de fin et message secret."
+      },
+      {
+       "puce": "Les bulles dessinées : AÏE !, ARME !!, EN CHARGE."
+      },
+      {
+       "puce": "Nouvelle police avec minuscules et accents : deux fois plus de texte dans le même cadre."
+      }
+     ]
+    },
+    {
+     "titre": "Améliorations",
+     "blocs": [
+      {
+       "puce": "Le jeu démarre sur toutes les Mega Drive."
+      },
+      {
+       "puce": "Sauvegarde (SRAM) : progression avec REPRENDRE sur l'écran titre, meilleur score et réglages."
+      },
+      {
+       "puce": "Le texte s'affiche plus vite, et il n'est plus caché par le balcon dans la scène de fin."
+      },
+      {
+       "puce": "Mode debug : A + START sur l'écran titre affiche DEBUGMODE ON. Les tirs et les ennemis ne retirent plus de vie, l'arme spéciale est toujours chargée et C change le niveau de départ."
+      },
+      {
+       "puce": "Ligne SITE dans les options : QR code vers le site Player Time."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "BMv03 (29/12/2026) : Sauvegarde sur la cartouche : progression, meilleur score et réglages des options sont gardés quand on éteint la console ; Nouvelle ligne REPRENDRE sur l'écran titre pour repartir du dernier niveau atteint"
+      },
+      {
+       "puce": "BMv02 (29/12/2026) : Mode debug (A + START sur l'écran titre) : l'arme spéciale est toujours chargée et les héroïnes ne meurent plus écrasées par le décor ; Écran SITE (QR code) rendu plus sûr sur vraie console"
+      },
+      {
+       "puce": "BMv01 (29/12/2026) : Première version : tout le jeu est en français, traduit depuis la version japonaise (et non depuis Trouble Shooter, la version américaine, qui a changé les noms et l'histoire) ; Dialogues, choix des armes, options, bilan de niveau, écran CONTINUER, génériques et bulles dessinées (« AÏE ! », « EN CHARGE ») ; Démarre sur toutes les Mega Drive, sans verrou de région ; Mode debug (A + START sur l'écran titre) et ligne SITE dans les options"
+      }
+     ]
+    }
+   ],
+   "avancement": 85,
+   "images": [
+    {
+     "src": "images/battle-mania/01_titre.png",
+     "legende": "L'écran titre"
+    },
+    {
+     "src": "images/battle-mania/02_briefing.png",
+     "legende": "Le briefing : Mania n'a pas lu le mode d'emploi"
+    },
+    {
+     "src": "images/battle-mania/03_choix_arme.png",
+     "legende": "Maria présente les armes à monter sur la voiture"
+    },
+    {
+     "src": "images/battle-mania/04_marchand.png",
+     "legende": "Le Marchand de mort tient à sa poule aux œufs d'or"
+    },
+    {
+     "src": "images/battle-mania/05_gigaflops.png",
+     "legende": "Le « Gigaflops », base volante de l'ennemi"
+    },
+    {
+     "src": "images/battle-mania/06_en_charge.png",
+     "legende": "Les bulles dessinées sont traduites aussi"
+    },
+    {
+     "src": "images/battle-mania/07_continuer.png",
+     "legende": "L'écran Continuer, avec sa caisse à offrandes"
+    },
+    {
+     "src": "images/battle-mania/08_options.png",
+     "legende": "Les options, avec la ligne SITE"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/battle-mania.bps",
+    "format": "bps",
+    "crc_source": "A76C4A29",
+    "taille_source": 524288,
+    "crc_sortie": "73DAC6EF",
+    "taille_sortie": 1048576,
+    "taille_patch": 16185
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
    "titre": "Buck Rogers : Countdown to Doomsday",
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
@@ -1212,6 +1348,280 @@
    },
    "revision": 1,
    "date_maj": "20/11/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Comix Zone",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Nouvelle traduction française de Comix Zone, avec les accents : bulles, intro, fins, menus et écran titre. ROM « world », qui démarre sur toutes les Mega Drive.",
+   "couleur": "#e02020",
+   "rom_attendue": "Comix Zone (USA)",
+   "nom_sortie": "Comix Zone (FR).bin",
+   "format": "bps",
+   "version": "CZv01",
+   "date_version": "30/12/2026",
+   "nouveautes": [
+    "Première version : tout le jeu en français, avec les accents.",
+    "Écran titre, titres d'épisodes et menus redessinés en français.",
+    "Version world : le jeu démarre sur toutes les Mega Drive.",
+    "QR code vers le site dans les options, menu de test avec A + START sur l'écran titre."
+   ],
+   "id": "comix-zone",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "La cartouche européenne avait déjà un choix de langue avec du français, mais sans accents et traduit au mot à mot. Cette version repart de la cartouche américaine et retraduit tout le jeu depuis l'anglais, dans un ton de bande dessinée."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "500 bulles, encadrés et sous-titres : intro, dialogues, provocations, les deux fins et l'écran de défaite."
+      },
+      {
+       "puce": "Menus des options et des commandes, bilan de fin d'épisode, pause, épilogue et générique."
+      },
+      {
+       "puce": "Lettrages redessinés : JOUER, Présente, Une production, ÉPISODE, COMMANDES, Tous droits réservés."
+      },
+      {
+       "puce": "Lettres accentuées ajoutées à la police du jeu, sans rétrécir les lettres."
+      }
+     ]
+    },
+    {
+     "titre": "En plus",
+     "blocs": [
+      {
+       "puce": "Version world : le verrou de région est retiré."
+      },
+      {
+       "puce": "Options, SITE : un QR code ouvre le site pour trouver la dernière version."
+      },
+      {
+       "puce": "A + START sur l'écran titre : menu de test avec choix du niveau et invincibilité."
+      }
+     ]
+    },
+    {
+     "titre": "Laissé tel quel",
+     "blocs": [
+      {
+       "puce": "Les voix digitalisées et le logo Comix Zone."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "CZv01 (30/12/2026) : Première version : tout le jeu en français, avec les accents ; Écran titre, titres d'épisodes et menus redessinés en français ; Version world : le jeu démarre sur toutes les Mega Drive ; QR code vers le site dans les options, menu de test avec A + START sur l'écran titre"
+      }
+     ]
+    }
+   ],
+   "avancement": 88,
+   "images": [
+    {
+     "src": "images/comix-zone/01_titre.png",
+     "legende": "Écran titre redessiné en français"
+    },
+    {
+     "src": "images/comix-zone/02_intro.png",
+     "legende": "L'intro : Mortus sort de la planche à dessin"
+    },
+    {
+     "src": "images/comix-zone/03_alissa.png",
+     "legende": "Rencontre avec le général Alissa Cyan"
+    },
+    {
+     "src": "images/comix-zone/04_porte.png",
+     "legende": "Alissa guide Sketch depuis sa radio"
+    },
+    {
+     "src": "images/comix-zone/05_himalaya.png",
+     "legende": "Sketch découvre l'Himalaya"
+    },
+    {
+     "src": "images/comix-zone/06_cour.png",
+     "legende": "Mortus dessine un ennemi dans la cour du temple"
+    },
+    {
+     "src": "images/comix-zone/07_score.png",
+     "legende": "Le bilan et sa jauge de super-héros"
+    },
+    {
+     "src": "images/comix-zone/08_commandes.png",
+     "legende": "Le menu des commandes"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/comix-zone.bps",
+    "format": "bps",
+    "crc_source": "17DA0354",
+    "taille_source": 2097152,
+    "crc_sortie": "010A30F8",
+    "taille_sortie": 2621440,
+    "taille_patch": 29573
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Desert Strike",
+   "sous_titre": "Retour dans le Golfe – Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française complète du jeu d'hélicoptère d'Electronic Arts : intro, briefings, fiches de mission, carte, bilans et fin. Tout est en français, y compris les mots dessinés dans les images.",
+   "couleur": "#d8701c",
+   "rom_attendue": "Desert Strike - Return to the Gulf (USA, Europe)",
+   "nom_sortie": "Desert Strike (FR).bin",
+   "format": "bps",
+   "version": "DS1v04b",
+   "date_version": "30/12/2026",
+   "traduit": [
+    "Tous les textes du jeu, en minuscules et avec les accents",
+    "Sous-titre, boutons et images redessinés en français"
+   ],
+   "bonus": [
+    "Mode debug (A + START sur l'écran titre) : invincible, tout illimité, choix de la campagne",
+    "Écran SITE avec QR code dans les options"
+   ],
+   "nouveautes": [
+    "Correction, campagne 3 : le nombre de missiles Hellfire s'affiche de nouveau correctement au tableau de bord.",
+    "Correction, campagne 3 : détruire l'ambassadeur ennemi fait de nouveau rater la mission, comme dans le jeu d'origine."
+   ],
+   "id": "desert-strike",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Intro, scènes du bunker et reportage en direct."
+      },
+      {
+       "puce": "Menus, options, choix du copilote."
+      },
+      {
+       "puce": "Briefings des quatre campagnes et toutes les fiches : missions, ennemis, objets."
+      },
+      {
+       "puce": "Carte, écran de statut, messages en vol et bilan de campagne."
+      },
+      {
+       "puce": "Tous les messages du général quand une mission est ratée."
+      },
+      {
+       "puce": "La fin et les génériques."
+      },
+      {
+       "puce": "Les images : sous-titre du titre, bandeau de la journaliste, boutons, camions."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "Mode debug : sur l'écran titre, tenir A et appuyer sur START. Invincible, carburant et munitions illimités, choix de la campagne avec GAUCHE et DROITE au menu principal."
+      },
+      {
+       "puce": "Options > SITE : un QR code pour retrouver la dernière version de la traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Laissé tel quel",
+     "blocs": [
+      {
+       "puce": "Le logo Desert Strike, les noms des personnages et ceux des armes."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "DS1v04b (30/12/2026) : Correction, campagne 3 : le nombre de missiles Hellfire s'affiche de nouveau correctement au tableau de bord ; Correction, campagne 3 : détruire l'ambassadeur ennemi fait de nouveau rater la mission, comme dans le jeu d'origine"
+      },
+      {
+       "puce": "DS1v04 (29/12/2026) : Campagne 4 : le palais présidentiel retrouve son vrai nom, écrit en entier sur l'écran de statut"
+      },
+      {
+       "puce": "DS1v03 (29/12/2026) : Les mots abrégés sont maintenant écrits en entier : écran de statut, bilan, carte et fiches des copilotes ; Une vingtaine de textes complétés pour garder tous les détails de l'original (briefings, fiches, copilotes) ; Bilan de campagne : meilleurs accords et formulations plus naturelles"
+      },
+      {
+       "puce": "DS1v02 (29/12/2026) : Textes en minuscules, bien plus faciles à lire : briefings, fiches, carte, statut, messages et bilans ; Correction : quelques lettres accentuées pouvaient s'abîmer dans les scènes très chargées"
+      },
+      {
+       "puce": "DS1v01 (29/12/2026) : Première version : tout le jeu en français, avec les accents ; Intro, briefings, fiches, carte, bilans, missions ratées et fin traduits ; Mots dessinés dans les images refaits en français ; Mode debug (A + START sur l'écran titre) : invincible, munitions illimitées, choix de la campagne"
+      }
+     ]
+    }
+   ],
+   "avancement": 90,
+   "images": [
+    {
+     "src": "images/desert-strike/01_titre.png",
+     "legende": "Écran titre"
+    },
+    {
+     "src": "images/desert-strike/02_intro_journaliste.png",
+     "legende": "Intro : la journaliste en direct"
+    },
+    {
+     "src": "images/desert-strike/03_intro_bunker.png",
+     "legende": "Intro : le bunker secret du Fou"
+    },
+    {
+     "src": "images/desert-strike/04_menu.png",
+     "legende": "Menu principal"
+    },
+    {
+     "src": "images/desert-strike/05_copilote.png",
+     "legende": "Choix du copilote"
+    },
+    {
+     "src": "images/desert-strike/06_briefing.png",
+     "legende": "Le briefing de la première campagne"
+    },
+    {
+     "src": "images/desert-strike/07_carte.png",
+     "legende": "La carte"
+    },
+    {
+     "src": "images/desert-strike/08_fiche_mission.png",
+     "legende": "Une fiche de mission"
+    },
+    {
+     "src": "images/desert-strike/09_statut.png",
+     "legende": "L'écran de statut"
+    },
+    {
+     "src": "images/desert-strike/10_en_vol.png",
+     "legende": "En vol"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/desert-strike.bps",
+    "format": "bps",
+    "crc_source": "67A9860B",
+    "taille_source": 1048576,
+    "crc_sortie": "06E389C4",
+    "taille_sortie": 2097152,
+    "taille_patch": 73665
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
   },
   {
    "ordre": 10,
@@ -1704,6 +2114,548 @@
    },
    "revision": 10,
    "date_maj": "29/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Ecco - The Tides of Time",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française du deuxième Ecco, faite à partir du texte japonais. La Reine Vortex a suivi Ecco jusqu'à la Terre, et le temps s'est séparé en deux futurs.",
+   "couleur": "#5a3fc0",
+   "rom_attendue": "Ecco - The Tides of Time (Japan)",
+   "nom_sortie": "Ecco The Tides of Time (FR).bin",
+   "format": "bps",
+   "version": "EC2v02",
+   "date_version": "30/12/2026",
+   "traduit": [
+    "Tous les dialogues, depuis le japonais, en minuscules et avec les accents",
+    "Noms des niveaux, fin et générique"
+   ],
+   "bonus": [
+    "Sauvegarde automatique",
+    "Mode debug (A + START sur l'écran titre) : choix du niveau, vie infinie",
+    "Écran SITE avec QR code (C sur l'écran titre)"
+   ],
+   "nouveautes": [
+    "Sauvegarde automatique : plus besoin de noter les mots de passe. Au départ, choisis REPRENDRE ou NOUVELLE PARTIE. La difficulté est gardée elle aussi.",
+    "Le mode debug reste actif dans tous les niveaux."
+   ],
+   "id": "ecco-the-tides-of-time",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Tous les dialogues, traduits du japonais, en minuscules avec les accents."
+      },
+      {
+       "puce": "Les noms des niveaux et l'écran CONTINUER / RECOMMENCER."
+      },
+      {
+       "puce": "La fin, le générique et l'écran du mot de passe secret."
+      }
+     ]
+    },
+    {
+     "titre": "Les passages secrets du menu",
+     "blocs": [
+      {
+       "texte": "Le menu sous l'eau cache deux portes : fonce dans les deux coquillages du haut puis monte pour jouer en difficile, ou monte entre les rochers un peu plus à droite pour jouer en facile. La sortie de droite lance la partie normale, dont la difficulté s'adapte au joueur."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "Sauvegarde automatique à chaque mot de passe affiché (les mots de passe marchent toujours)."
+      },
+      {
+       "puce": "Écran titre, bouton C : un QR code pour retrouver la dernière version de la traduction."
+      },
+      {
+       "puce": "Mode debug : sur l'écran titre, tenir A et appuyer sur START. En jeu, pause puis A ouvre le menu de debug du jeu, traduit : choix du niveau, vie infinie, messages."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "EC2v02 (30/12/2026) : Sauvegarde automatique : plus besoin de noter les mots de passe. Au départ, choisis REPRENDRE ou NOUVELLE PARTIE. La difficulté est gardée elle aussi ; Le mode debug reste actif dans tous les niveaux"
+      },
+      {
+       "puce": "EC2v01 (30/12/2026) : Première version : tout le jeu en français, traduit du japonais, avec les accents ; Fonctionne sur toutes les Mega Drive ; Mode debug (A + START sur l'écran titre) : choix du niveau, vie infinie, messages"
+      }
+     ]
+    }
+   ],
+   "avancement": 90,
+   "images": [
+    {
+     "src": "images/ecco-the-tides-of-time/01_titre.png",
+     "legende": "Écran titre"
+    },
+    {
+     "src": "images/ecco-the-tides-of-time/02_sauvegarde.png",
+     "legende": "Reprendre sa partie"
+    },
+    {
+     "src": "images/ecco-the-tides-of-time/03_trellia.png",
+     "legende": "Trellia, venue du futur"
+    },
+    {
+     "src": "images/ecco-the-tides-of-time/04_asterite.png",
+     "legende": "L'Astérite raconte"
+    },
+    {
+     "src": "images/ecco-the-tides-of-time/05_blackfin.png",
+     "legende": "Le capitaine Blackfin"
+    },
+    {
+     "src": "images/ecco-the-tides-of-time/06_nom_de_niveau.png",
+     "legende": "Nom de niveau et mot de passe"
+    },
+    {
+     "src": "images/ecco-the-tides-of-time/07_de_la_nageoire_a_la_plume.png",
+     "legende": "De la nageoire à la plume"
+    },
+    {
+     "src": "images/ecco-the-tides-of-time/08_cite_des_poissons.png",
+     "legende": "La Cité des poissons"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/ecco-the-tides-of-time.bps",
+    "format": "bps",
+    "crc_source": "062D439C",
+    "taille_source": 2097152,
+    "crc_sortie": "8536C77D",
+    "taille_sortie": 2097152,
+    "taille_patch": 34691
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Ecco Jr.",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Le troisième Ecco, pensé pour les enfants : des amis à retrouver, des chansons et des trésors. Tout est en français, avec des fiches sur les dauphins à lire en famille.",
+   "couleur": "#2f7fd0",
+   "rom_attendue": "Ecco Jr. (USA) (Rev 1)",
+   "nom_sortie": "Ecco Jr (FR).bin",
+   "format": "bps",
+   "version": "ECJv01",
+   "date_version": "30/12/2026",
+   "traduit": [
+    "Intro, 28 niveaux et consignes, générique",
+    "Menu des parents et 20 fiches sur les dauphins"
+   ],
+   "bonus": [
+    "Sauvegarde automatique",
+    "Niveau caché : la Baie du Volcan (mot de passe S J O)",
+    "Mode debug (A + START sur l'écran titre)",
+    "Écran SITE avec QR code (menu des parents)"
+   ],
+   "nouveautes": [
+    "Première version : tout le jeu en français, avec les accents.",
+    "Sauvegarde automatique : au départ, choisis Continuer ou Nouvelle partie.",
+    "La Baie du Volcan, un niveau abandonné, s'ouvre avec le mot de passe S J O.",
+    "Fonctionne sur toutes les Mega Drive."
+   ],
+   "id": "ecco-jr",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "L'intro, les 28 niveaux et leurs consignes, le générique."
+      },
+      {
+       "puce": "Le menu des parents et les 20 fiches sur les dauphins."
+      },
+      {
+       "puce": "Textes en minuscules avec les accents, mesures en mètres et en kilos."
+      }
+     ]
+    },
+    {
+     "titre": "Pour les parents",
+     "blocs": [
+      {
+       "texte": "Sur l'écran titre, appuie sur A, B et C ensemble : le menu des parents règle la difficulté, la musique et le sonar automatique, permet de choisir le niveau et ouvre les fiches sur les dauphins."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "Sauvegarde automatique à partir du deuxième niveau."
+      },
+      {
+       "puce": "Baie du Volcan, un niveau abandonné par les développeurs : mot de passe S J O (nage vers la gauche dans l'écran du choix du dauphin)."
+      },
+      {
+       "puce": "Mode debug : sur l'écran titre, tenir A et appuyer sur START. En jeu, A+B+C ouvre le menu."
+      },
+      {
+       "puce": "Un QR code dans le menu des parents pour retrouver la dernière version."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "ECJv01 (30/12/2026) : Première version : tout le jeu en français, avec les accents ; Sauvegarde automatique : au départ, choisis Continuer ou Nouvelle partie ; La Baie du Volcan, un niveau abandonné, s'ouvre avec le mot de passe S J O ; Fonctionne sur toutes les Mega Drive"
+      }
+     ]
+    }
+   ],
+   "avancement": 88,
+   "images": [
+    {
+     "src": "images/ecco-jr/01_titre.png",
+     "legende": "Écran titre"
+    },
+    {
+     "src": "images/ecco-jr/02_intro.png",
+     "legende": "L'histoire"
+    },
+    {
+     "src": "images/ecco-jr/03_nom_de_niveau.png",
+     "legende": "La Mer enchantée"
+    },
+    {
+     "src": "images/ecco-jr/04_bernard_l_ermite.png",
+     "legende": "La maison du bernard-l'ermite"
+    },
+    {
+     "src": "images/ecco-jr/05_mer_de_la_musique.png",
+     "legende": "La Mer de la musique"
+    },
+    {
+     "src": "images/ecco-jr/06_menu_des_parents.png",
+     "legende": "Le menu des parents"
+    },
+    {
+     "src": "images/ecco-jr/07_fiches_dauphins.png",
+     "legende": "Une fiche sur les dauphins"
+    },
+    {
+     "src": "images/ecco-jr/08_sauvegarde.png",
+     "legende": "Reprendre sa partie"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/ecco-jr.bps",
+    "format": "bps",
+    "crc_source": "3C517975",
+    "taille_source": 1048576,
+    "crc_sortie": "9A863174",
+    "taille_sortie": 1048576,
+    "taille_patch": 17503
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Ecco the Dolphin",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française du premier Ecco, faite à partir du texte japonais, très différent de la version américaine. Le voyage d'Ecco à la recherche des siens, avec ses vrais dialogues.",
+   "couleur": "#2a5cd8",
+   "rom_attendue": "Ecco the Dolphin (Japan)",
+   "nom_sortie": "Ecco the Dolphin (FR).bin",
+   "format": "bps",
+   "version": "EC1v06",
+   "date_version": "30/12/2026",
+   "traduit": [
+    "Tous les dialogues, depuis le japonais, en minuscules et avec les accents",
+    "Noms des niveaux, panneaux du menu, fin et générique"
+   ],
+   "bonus": [
+    "Sauvegarde automatique à chaque niveau",
+    "Trois modes : NORMAL, FACILE ou HISTOIRE COURTE (7 niveaux, caché et cassé dans l'original, réparé)",
+    "Mode debug (A + START sur l'écran titre) : choix du niveau, vie infinie",
+    "Écran SITE avec QR code (C sur l'écran titre)"
+   ],
+   "nouveautes": [
+    "Trois modes au choix après NOUVEAU JEU : NORMAL, FACILE et HISTOIRE COURTE.",
+    "Nouveau mode FACILE : les 26 niveaux, mais les coups font deux fois moins mal, l'air dure deux fois plus longtemps et la Reine est moins résistante.",
+    "HISTOIRE COURTE (7 niveaux) profite des mêmes réglages doux."
+   ],
+   "id": "ecco-the-dolphin",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Tous les dialogues, traduits du japonais."
+      },
+      {
+       "puce": "Les noms des niveaux et l'écran CONTINUER / RECOMMENCER."
+      },
+      {
+       "puce": "Les panneaux du menu, redessinés."
+      },
+      {
+       "puce": "La fin et le générique."
+      }
+     ]
+    },
+    {
+     "titre": "Pourquoi la version japonaise ?",
+     "blocs": [
+      {
+       "texte": "Le texte japonais a été réécrit pour le Japon : les personnages y ont chacun leur façon de parler et l'histoire y est racontée autrement. Cette version contient aussi deux niveaux absents de la cartouche occidentale, un second Plein océan et L'Estomac."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "Sauvegarde automatique à l'entrée de chaque niveau (les mots de passe marchent toujours)."
+      },
+      {
+       "puce": "Trois modes au départ : NORMAL (26 niveaux), FACILE (les mêmes, avec des coups moins forts, deux fois plus d'air et une Reine moins résistante) ou HISTOIRE COURTE (7 niveaux jusqu'à la vraie fin, un mode caché et cassé dans le jeu japonais, réparé et adouci)."
+      },
+      {
+       "puce": "Écran titre, bouton C : un QR code pour retrouver la dernière version de la traduction."
+      },
+      {
+       "puce": "Mode debug : sur l'écran titre, tenir A et appuyer sur START. En jeu, pause puis A ouvre le menu de debug caché : choix du niveau, vie infinie, messages."
+      }
+     ]
+    },
+    {
+     "titre": "Laissé tel quel",
+     "blocs": [
+      {
+       "puce": "Le logo Ecco et le mot « PAUSE », déjà bon en français."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "EC1v06 (30/12/2026) : Trois modes au choix après NOUVEAU JEU : NORMAL, FACILE et HISTOIRE COURTE ; Nouveau mode FACILE : les 26 niveaux, mais les coups font deux fois moins mal, l'air dure deux fois plus longtemps et la Reine est moins résistante ; HISTOIRE COURTE (7 niveaux) profite des mêmes réglages doux"
+      },
+      {
+       "puce": "EC1v05 (29/12/2026) : Après NOUVEAU JEU, tu choisis maintenant NORMAL (26 niveaux) ou FACILE (histoire courte en 7 niveaux), avec une explication à l'écran. Plus besoin de connaître le mot de passe caché"
+      },
+      {
+       "puce": "EC1v04 (29/12/2026) : Sauvegarde automatique à chaque niveau : plus besoin de noter les mots de passe. Au départ, choisis REPRENDRE ou NOUVELLE PARTIE ; Le mode facile est sauvegardé lui aussi"
+      },
+      {
+       "puce": "EC1v03 (29/12/2026) : Le mode facile caché de la version japonaise est réparé : avec le mot de passe EASY, une aventure courte de 7 niveaux jusqu'à la vraie fin (avant, il tournait sans fin dans le même niveau)"
+      },
+      {
+       "puce": "EC1v02 (29/12/2026) : Dialogues en minuscules, bien plus faciles à lire, avec un alphabet dessiné dans le style de la police du jeu"
+      },
+      {
+       "puce": "EC1v01 (29/12/2026) : Première version : tout le jeu en français, traduit du japonais, avec les accents ; Panneaux du menu redessinés en français ; Fonctionne sur toutes les Mega Drive ; Mode debug (A + START sur l'écran titre) : choix du niveau, vie infinie, messages"
+      }
+     ]
+    }
+   ],
+   "avancement": 93,
+   "images": [
+    {
+     "src": "images/ecco-the-dolphin/01_titre.png",
+     "legende": "Écran titre"
+    },
+    {
+     "src": "images/ecco-the-dolphin/02_menu_nouveau_jeu.png",
+     "legende": "Le menu sous l'eau : NOUVEAU JEU"
+    },
+    {
+     "src": "images/ecco-the-dolphin/03_choix_du_mode.png",
+     "legende": "Choix du mode : normal, facile ou histoire courte"
+    },
+    {
+     "src": "images/ecco-the-dolphin/04_sauvegarde.png",
+     "legende": "Reprendre sa partie"
+    },
+    {
+     "src": "images/ecco-the-dolphin/05_nom_de_niveau.png",
+     "legende": "Un nom de niveau"
+    },
+    {
+     "src": "images/ecco-the-dolphin/06_dauphin.png",
+     "legende": "Un dauphin parle à Ecco"
+    },
+    {
+     "src": "images/ecco-the-dolphin/07_grand_bleu.png",
+     "legende": "Le Grand Bleu"
+    },
+    {
+     "src": "images/ecco-the-dolphin/08_asterite.png",
+     "legende": "L'Astérite"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/ecco-the-dolphin.bps",
+    "format": "bps",
+    "crc_source": "6520304D",
+    "taille_source": 1048576,
+    "crc_sortie": "1C2B6F8B",
+    "taille_sortie": 2097152,
+    "taille_patch": 28454
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Jungle Strike",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française complète de la suite de Desert Strike : intro, neuf campagnes, fiches de mission, carte, bilans et fin. Tout est en français, y compris les mots dessinés dans les images.",
+   "couleur": "#2f8f3a",
+   "rom_attendue": "Jungle Strike (USA, Europe)",
+   "nom_sortie": "Jungle Strike (FR).bin",
+   "format": "bps",
+   "version": "JS1v01",
+   "date_version": "29/12/2026",
+   "traduit": [
+    "Tous les textes du jeu, en minuscules et avec les accents",
+    "Fiches, tableau de bord et boutons redessinés en français"
+   ],
+   "bonus": [
+    "Mode debug (A + START sur l'écran titre) : invincible, tout illimité, choix de la campagne",
+    "Écran SITE avec QR code dans les options"
+   ],
+   "nouveautes": [
+    "Première version : tout le jeu en français, avec les accents.",
+    "Intro, neuf campagnes, fiches, carte, statut, bilans, missions ratées et fin traduits.",
+    "Mots dessinés dans les images refaits en français.",
+    "Mode debug (A + START sur l'écran titre) : invincible, munitions illimitées, choix de la campagne."
+   ],
+   "id": "jungle-strike",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Intro, flashs de la journaliste et scènes entre les campagnes."
+      },
+      {
+       "puce": "Menus, options, choix du copilote."
+      },
+      {
+       "puce": "Briefings des neuf campagnes et toutes les fiches : missions, ennemis, objets."
+      },
+      {
+       "puce": "Carte, écran de statut, messages en vol et bilan de campagne."
+      },
+      {
+       "puce": "Tous les messages du commandant quand une mission est ratée."
+      },
+      {
+       "puce": "La fin et les génériques."
+      },
+      {
+       "puce": "Les images : fiches des copilotes, tableau de bord, écran des missions, bilan."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "Mode debug : sur l'écran titre, tenir A et appuyer sur START. Invincible, carburant et munitions illimités, choix de la campagne avec GAUCHE et DROITE au menu principal."
+      },
+      {
+       "puce": "Options > SITE : un QR code pour retrouver la dernière version de la traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Laissé tel quel",
+     "blocs": [
+      {
+       "puce": "Le logo Jungle Strike, les noms des personnages et ceux des armes."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "JS1v01 (29/12/2026) : Première version : tout le jeu en français, avec les accents ; Intro, neuf campagnes, fiches, carte, statut, bilans, missions ratées et fin traduits ; Mots dessinés dans les images refaits en français ; Mode debug (A + START sur l'écran titre) : invincible, munitions illimitées, choix de la campagne"
+      }
+     ]
+    }
+   ],
+   "avancement": 88,
+   "images": [
+    {
+     "src": "images/jungle-strike/01_titre.png",
+     "legende": "Écran titre"
+    },
+    {
+     "src": "images/jungle-strike/02_intro.png",
+     "legende": "Intro : le Fou et le Baron préparent leur coup"
+    },
+    {
+     "src": "images/jungle-strike/03_journaliste.png",
+     "legende": "Intro : le flash spécial"
+    },
+    {
+     "src": "images/jungle-strike/04_menu.png",
+     "legende": "Menu principal"
+    },
+    {
+     "src": "images/jungle-strike/05_copilote.png",
+     "legende": "Choix du copilote"
+    },
+    {
+     "src": "images/jungle-strike/06_briefing.png",
+     "legende": "Le briefing à la Maison-Blanche"
+    },
+    {
+     "src": "images/jungle-strike/07_en_vol.png",
+     "legende": "En vol"
+    },
+    {
+     "src": "images/jungle-strike/08_carte.png",
+     "legende": "La carte"
+    },
+    {
+     "src": "images/jungle-strike/09_fiche.png",
+     "legende": "Une fiche de mission"
+    },
+    {
+     "src": "images/jungle-strike/10_statut.png",
+     "legende": "L'écran de statut"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/jungle-strike.bps",
+    "format": "bps",
+    "crc_source": "A5D29735",
+    "taille_source": 2097152,
+    "crc_sortie": "983950DD",
+    "taille_sortie": 4194304,
+    "taille_patch": 132828
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
   },
   {
    "ordre": 10,
@@ -2374,6 +3326,279 @@
   {
    "ordre": 10,
    "categorie": "Traductions et améliorations",
+   "titre": "Les Mésaventures de Flink",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Nouvelle traduction française de The Misadventures of Flink, refaite depuis l'anglais avec tous les accents : bulles, sorts, ingrédients, menus, générique et images. Le français est choisi dès le démarrage, sur toutes les Mega Drive.",
+   "couleur": "#b8621b",
+   "rom_attendue": "The Misadventures of Flink (Europe)",
+   "nom_sortie": "Les Mesaventures de Flink (FR).bin",
+   "format": "bps",
+   "version": "FLv01",
+   "date_version": "30/12/2026",
+   "nouveautes": [
+    "Première version : tout le jeu en français, avec les accents",
+    "Écran titre et panneaux redessinés en français",
+    "Français par défaut, sur toutes les Mega Drive",
+    "Lien vers le site dans les options et mode debug (A + START sur l'écran titre)"
+   ],
+   "id": "flink",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Toutes les bulles : conseils, chefs libérés, parchemins et fin du jeu"
+      },
+      {
+       "puce": "Les sorts, les ingrédients et les menus"
+      },
+      {
+       "puce": "Le générique"
+      },
+      {
+       "puce": "Les images : titre, logo d'introduction, panneaux de la carte, écran Continue, fiole de magie"
+      }
+     ]
+    },
+    {
+     "titre": "En plus",
+     "blocs": [
+      {
+       "puce": "Français par défaut, anglais et allemand toujours au choix dans les options"
+      },
+      {
+       "puce": "Options > SITE : QR code vers le site Player Time"
+      },
+      {
+       "puce": "A + START sur l'écran titre : mode debug avec tous les sorts et 50 de chaque ingrédient"
+      }
+     ]
+    },
+    {
+     "titre": "Bon à savoir",
+     "blocs": [
+      {
+       "texte": "La cartouche européenne avait déjà un français de 1994, sans accents et avec des fautes. Cette version est une nouvelle traduction, elle ne le reprend pas."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "FLv01 (30/12/2026) : Première version : tout le jeu en français, avec les accents ; Écran titre et panneaux redessinés en français ; Français par défaut, sur toutes les Mega Drive ; Lien vers le site dans les options et mode debug (A + START sur l'écran titre)"
+      }
+     ]
+    }
+   ],
+   "avancement": 88,
+   "images": [
+    {
+     "src": "images/flink/01_titre.png",
+     "legende": "L'écran titre redessiné"
+    },
+    {
+     "src": "images/flink/02_options.png",
+     "legende": "Les options, avec le lien vers le site"
+    },
+    {
+     "src": "images/flink/03_carte.png",
+     "legende": "La carte et son panneau DÉPART"
+    },
+    {
+     "src": "images/flink/04_menu.png",
+     "legende": "Le menu de pause"
+    },
+    {
+     "src": "images/flink/05_dialogue.png",
+     "legende": "Un chef libéré donne ses conseils"
+    },
+    {
+     "src": "images/flink/06_sorts.png",
+     "legende": "Le choix des sorts"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/flink.bps",
+    "format": "bps",
+    "crc_source": "BEF9A4F4",
+    "taille_source": 1048576,
+    "crc_sortie": "09EDACAD",
+    "taille_sortie": 1310720,
+    "taille_patch": 73635
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Light Crusader",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Nouvelle traduction française du jeu d'action-aventure de Treasure, refaite à partir du texte japonais. David Lander enquête sur les disparus de Green Rod.",
+   "couleur": "#c8501e",
+   "rom_attendue": "Light Crusader (Japan)",
+   "nom_sortie": "Light Crusader (FR).bin",
+   "format": "bps",
+   "version": "LCv08",
+   "date_version": "30/12/2026",
+   "traduit": [
+    "Tous les textes, depuis le japonais, avec les accents",
+    "Menus, étiquettes dessinées, introduction, fin et génériques"
+   ],
+   "bonus": [
+    "Mode debug (A + START sur l'écran titre) : invincibilité, parties des développeurs, choix de la salle",
+    "Écran SITE avec QR code dans le menu du titre"
+   ],
+   "nouveautes": [
+    "Décor de la salle secrète terminé : plus d'ouvertures qui ne mènent nulle part."
+   ],
+   "id": "light-crusader",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Tous les dialogues, objets et magies, traduits du japonais."
+      },
+      {
+       "puce": "Les menus, la sauvegarde, la carte et le bandeau du haut de l'écran."
+      },
+      {
+       "puce": "Les étiquettes dessinées : OUI, NON, SORTIE, CHÂTEAU."
+      },
+      {
+       "puce": "L'introduction, la fin et les deux génériques."
+      },
+      {
+       "puce": "Les lettres gravées dans le décor de trois énigmes."
+      },
+      {
+       "puce": "Les phrases parlées, avec des voix de synthèse. Le ninja garde sa voix japonaise."
+      }
+     ]
+    },
+    {
+     "titre": "Pourquoi repartir du japonais ?",
+     "blocs": [
+      {
+       "texte": "La version européenne avait déjà un texte français. Cette traduction est nouvelle : elle suit le japonais, avec le ton de chaque personnage et ses vrais noms, comme Hastur et Lamia."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "Menu du titre, ligne SITE : un QR code pour retrouver la dernière version."
+      },
+      {
+       "puce": "Mode debug : sur l'écran titre, tenir A et appuyer sur START. Invincibilité, 13 parties toutes prêtes laissées par les développeurs, et téléportation vers toutes les salles."
+      },
+      {
+       "puce": "Option « PLUS D'OBJETS RARES » dans le menu OPTIONS du jeu : Saturne, Chobham, Shûgetsu, Kote… tombent bien plus souvent."
+      },
+      {
+       "puce": "Une salle secrète, présente dans la cartouche mais inaccessible dans le jeu d'origine, a été réparée et rouverte."
+      }
+     ]
+    },
+    {
+     "titre": "Laissé tel quel",
+     "blocs": [
+      {
+       "puce": "Le logo Light Crusader et la ligne de copyright de l'écran titre."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "LCv08 (30/12/2026) : Décor de la salle secrète terminé : plus d'ouvertures qui ne mènent nulle part"
+      },
+      {
+       "puce": "LCv07 (30/12/2026) : Une salle secrète abandonnée par les développeurs est réparée et enfin accessible, quelque part au niveau 1. À vous de la trouver !"
+      },
+      {
+       "puce": "LCv06 (30/12/2026) : Nouvelle option « PLUS D'OBJETS RARES » : les armures et gants que les ennemis ne lâchent presque jamais deviennent bien plus fréquents. Éteinte par défaut"
+      },
+      {
+       "puce": "LCv05 (30/12/2026) : Les voix du jeu parlent français (voix de synthèse) : « Résous l'énigme ! », « Bats-les tous ! », « Félicitations ! »… ; La voix du ninja reste en japonais"
+      },
+      {
+       "puce": "LCv04 (30/12/2026) : L'énigme de la grille de fer s'écrit maintenant « PORTAIL FORGÉ », avec douze dalles au lieu de huit"
+      },
+      {
+       "puce": "LCv03 (30/12/2026) : Les lettres gravées dans le décor sont en français : dalles de couleur, rose des vents et énigme de la grille de fer ; Les indices des énigmes correspondent aux lettres françaises"
+      },
+      {
+       "puce": "LCv02 (30/12/2026) : Police à largeur variable dans les dialogues, les messages et la boutique : texte plus naturel et lignes plus longues ; Une réplique de Bloodroke corrigée"
+      },
+      {
+       "puce": "LCv01 (30/12/2026) : Première version : tout le jeu en français, traduit du japonais, avec les accents ; Bandeau, carte et boutons redessinés en français ; Fonctionne sur toutes les Mega Drive ; Mode debug (A + START sur l'écran titre) : invincibilité et choix de la salle"
+      }
+     ]
+    }
+   ],
+   "avancement": 88,
+   "images": [
+    {
+     "src": "images/light-crusader/01_titre.png",
+     "legende": "Écran titre"
+    },
+    {
+     "src": "images/light-crusader/02_introduction.png",
+     "legende": "L'introduction"
+    },
+    {
+     "src": "images/light-crusader/03_roi_weden.png",
+     "legende": "Le roi Weden accueille David"
+    },
+    {
+     "src": "images/light-crusader/04_boutique.png",
+     "legende": "Un achat à la boutique d'armes"
+    },
+    {
+     "src": "images/light-crusader/05_equipement.png",
+     "legende": "L'équipement"
+    },
+    {
+     "src": "images/light-crusader/06_menu.png",
+     "legende": "Le menu"
+    },
+    {
+     "src": "images/light-crusader/07_mission.png",
+     "legende": "Le roi confie sa mission à David"
+    },
+    {
+     "src": "images/light-crusader/08_portail_forge.png",
+     "legende": "L'énigme du portail, elle aussi en français"
+    },
+    {
+     "src": "images/light-crusader/09_options.png",
+     "legende": "Le menu OPTIONS et la ligne « PLUS D'OBJETS RARES »."
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/light-crusader.bps",
+    "format": "bps",
+    "crc_source": "237076A4",
+    "taille_source": 2097152,
+    "crc_sortie": "0BAC6C1F",
+    "taille_sortie": 2097152,
+    "taille_patch": 79224
+   },
+   "revision": 2,
+   "date_maj": "30/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
    "titre": "Lunar - The Silver Star",
    "sous_titre": "Traduction française",
    "plateforme": "Mega CD",
@@ -2684,6 +3909,300 @@
    },
    "revision": 4,
    "date_maj": "27/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Micro Machines 2 - Tournoi Turbo",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Le jeu de course de Codemasters et ses voitures miniatures, entièrement en français : menus, 55 circuits, véhicules, ligue, tournois et messages de course. Le logo aussi est passé au « Tournoi Turbo ».",
+   "couleur": "#2424b4",
+   "rom_attendue": "Micro Machines 2 - Turbo Tournament (Europe) (J-Cart)",
+   "nom_sortie": "Micro Machines 2 (FR).bin",
+   "format": "bps",
+   "version": "MM2v04",
+   "date_version": "30/12/2026",
+   "nouveautes": [
+    "A + START au menu principal débloque toutes les courses (49 au lieu de 27) en course simple et en contre-la-montre, sans toucher à la sauvegarde."
+   ],
+   "id": "micro-machines-2",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Tous les menus, les statistiques, les résultats et les tournois"
+      },
+      {
+       "puce": "Les 55 circuits et les 17 types de véhicules, en gardant l'humour du jeu"
+      },
+      {
+       "puce": "Le logo, les messages de course, l'écran des manettes à 8 joueurs et le générique"
+      }
+     ]
+    },
+    {
+     "titre": "Bon à savoir",
+     "blocs": [
+      {
+       "puce": "La base est la version J-Cart, celle à 4 manettes"
+      },
+      {
+       "puce": "Au menu principal, le bouton C affiche un QR code vers le site"
+      },
+      {
+       "puce": "Les noms des pilotes et « Game Over! » sont gardés"
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "MM2v04 (30/12/2026) : A + START au menu principal débloque toutes les courses (49 au lieu de 27) en course simple et en contre-la-montre, sans toucher à la sauvegarde"
+      },
+      {
+       "puce": "MM2v03 (29/12/2026) : Correction d'un blocage rare du jeu d'origine (écran noir pendant un chargement)"
+      },
+      {
+       "puce": "MM2v02 (29/12/2026) : Mode debug caché : A + START au menu principal, puis A + START en course pour gagner tout de suite ; En Défi et en Duel, gauche ou droite sur le bandeau d'avant-course change de circuit"
+      },
+      {
+       "puce": "MM2v01 (29/12/2026) : Première version : tout le jeu est en français, images comprises ; 55 circuits et 17 types de véhicules traduits ; Bouton C au menu principal : QR code vers le site"
+      }
+     ]
+    }
+   ],
+   "avancement": 87,
+   "images": [
+    {
+     "src": "images/micro-machines-2/01_titre.png",
+     "legende": "Le menu principal et le logo « Tournoi Turbo »"
+    },
+    {
+     "src": "images/micro-machines-2/02_modes.png",
+     "legende": "Les modes à un joueur"
+    },
+    {
+     "src": "images/micro-machines-2/03_course_de_defi.png",
+     "legende": "Le bandeau d'avant-course"
+    },
+    {
+     "src": "images/micro-machines-2/04_contre_la_montre.png",
+     "legende": "Le contre-la-montre"
+    },
+    {
+     "src": "images/micro-machines-2/05_course.png",
+     "legende": "En course"
+    },
+    {
+     "src": "images/micro-machines-2/06_pause.png",
+     "legende": "La pause"
+    },
+    {
+     "src": "images/micro-machines-2/07_super_ligue.png",
+     "legende": "Le tableau de la Super Ligue"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/micro-machines-2.bps",
+    "format": "bps",
+    "crc_source": "42BFB7EB",
+    "taille_source": 1048576,
+    "crc_sortie": "9DC1DB4E",
+    "taille_sortie": 1572864,
+    "taille_patch": 136704
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Mr. Nutz",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française complète de Mr. Nutz, avec les accents : menus, noms des mondes, bilans, fin et générique. En bonus : trois sauvegardes, le choix du niveau sur la carte, et l'écran large caché du jeu. ROM « world », qui démarre sur toutes les Mega Drive.",
+   "couleur": "#d8261c",
+   "rom_attendue": "Mr. Nutz (Europe)",
+   "nom_sortie": "Mr. Nutz (FR).bin",
+   "format": "bps",
+   "version": "MNv07",
+   "date_version": "30/12/2026",
+   "nouveautes": [
+    "Quand tous les niveaux sont finis à 100 %, un écran de félicitations apparaît après le générique de fin.",
+    "Le total de pièces de l'écran de fin compte maintenant toute la partie sauvegardée."
+   ],
+   "id": "mr-nutz",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "La cartouche européenne contient un début de traduction française, trois phrases sans accents, que le menu ne permettait pas de choisir. Cette version traduit tout le jeu."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Menus, options, saisie et messages des mots de passe."
+      },
+      {
+       "puce": "Les noms de tous les mondes et niveaux."
+      },
+      {
+       "puce": "Bilans de fin de monde, texte de fin et générique."
+      },
+      {
+       "puce": "Deux images redessinées : NIVEAU TERMINÉ et FIN DU JEU."
+      }
+     ]
+    },
+    {
+     "titre": "En plus",
+     "blocs": [
+      {
+       "puce": "Trois sauvegardes et le choix du niveau sur la carte : on peut retourner dans tout niveau déjà atteint. Les pièces prises restent prises, et la carte montre ce qu'il reste à trouver parmi les 1729 pièces du jeu."
+      },
+      {
+       "puce": "Options, ÉCRAN : NORMAL ou LARGE. Le mode 320 pixels existait dans le jeu, inachevé et derrière un mot de passe impossible à taper. Les arènes de boss qui débordaient ont été réparées. Les bilans, la fin de partie et le générique restent en écran normal."
+      },
+      {
+       "puce": "Les trois dialogues de la version Super Nintendo, absents de la Mega Drive : M. Araignée, la clé d'or et l'igloo."
+      },
+      {
+       "puce": "Options, SITE : un QR code ouvre le site pour trouver la dernière version."
+      },
+      {
+       "puce": "A + START sur l'écran titre : mode debug. L'énergie reste pleine, et BAS + GAUCHE + A + B + C passe au niveau suivant."
+      },
+      {
+       "puce": "Version world : le jeu démarre sur toutes les Mega Drive."
+      }
+     ]
+    },
+    {
+     "titre": "Laissé tel quel",
+     "blocs": [
+      {
+       "puce": "Le logo du jeu et les mots de passe : ceux de l'époque marchent toujours."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "MNv07 (30/12/2026) : Quand tous les niveaux sont finis à 100 %, un écran de félicitations apparaît après le générique de fin ; Le total de pièces de l'écran de fin compte maintenant toute la partie sauvegardée"
+      },
+      {
+       "puce": "MNv06 (30/12/2026) : Trois sauvegardes automatiques : la partie est gardée quand on éteint la console ; Nouveau : choisissez votre niveau directement sur la carte du jeu, parmi ceux déjà atteints ; Les pièces prises restent prises. La carte affiche les pièces trouvées par niveau et par monde, avec une pièce dorée quand tout est ramassé ; Pause, puis A : retour à la carte sans perdre ses pièces ; Un message de félicitations attend ceux qui finissent le jeu à 100 % (1729 pièces) ; Les mots de passe d'origine marchent toujours"
+      },
+      {
+       "puce": "MNv05 (30/12/2026) : Dialogues ramenés aux phrases exactes de la version française Super Nintendo, accents en plus. L'indication « HAUT » ajoutée en MNv03 est retirée"
+      },
+      {
+       "puce": "MNv04 (30/12/2026) : Les dialogues s'affichent maintenant dans une bulle à bord rouge, comme sur Super Nintendo : elle glisse en place et assombrit le décor derrière le texte ; M. Araignée sort entièrement de sa cachette avant de prendre la parole"
+      },
+      {
+       "puce": "MNv03 (30/12/2026) : Les trois dialogues de la version Super Nintendo arrivent sur Mega Drive : M. Araignée vous nargue avant le combat, et le jeu vous met sur la piste de la clé d'or et de l'igloo ; Ces indices précisent aussi la touche pour entrer : HAUT ; A, B, C ou START pour passer. Chaque dialogue ne s'affiche qu'une fois par partie, même après une vie perdue"
+      },
+      {
+       "puce": "MNv02 (30/12/2026) : Écran large réparé : la caméra ne sort plus du décor contre l'araignée et le yéti ; Les arènes de la sorcière et du clown, et l'entrée des nuages, sont centrées et leur décor prolongé des deux côtés ; Combat de la pieuvre centré lui aussi ; Écran des options propre en écran large ; Les combats ne changent pas : mêmes zones, mêmes boss qu'en écran normal"
+      },
+      {
+       "puce": "MNv01 (30/12/2026) : Première version : tout le jeu en français, avec les accents ; « NIVEAU TERMINÉ » et « FIN DU JEU » redessinés dans le style du jeu ; Noms des mondes, bilans, mots de passe, texte de fin et générique traduits ; Nouvelle option ÉCRAN LARGE : un mode 320 pixels caché dans le jeu depuis 1994, enfin accessible ; Version world : le jeu démarre sur toutes les Mega Drive ; QR code vers le site dans les options, mode debug avec A + START sur l'écran titre"
+      }
+     ]
+    }
+   ],
+   "avancement": 93,
+   "images": [
+    {
+     "src": "images/mr-nutz/01_titre.png",
+     "legende": "L'écran titre"
+    },
+    {
+     "src": "images/mr-nutz/02_carte.png",
+     "legende": "Le choix du niveau sur la carte, avec les pièces trouvées"
+    },
+    {
+     "src": "images/mr-nutz/03_parties.png",
+     "legende": "Trois sauvegardes"
+    },
+    {
+     "src": "images/mr-nutz/04_pause.png",
+     "legende": "Retour à la carte depuis la pause"
+    },
+    {
+     "src": "images/mr-nutz/05_options.png",
+     "legende": "Les options, avec l'écran large et le lien vers le site"
+    },
+    {
+     "src": "images/mr-nutz/06_araignee.png",
+     "legende": "L'annonce de M. Araignée"
+    },
+    {
+     "src": "images/mr-nutz/07_ecran_large.png",
+     "legende": "Le mode écran large, caché dans le jeu d'origine"
+    },
+    {
+     "src": "images/mr-nutz/08_dialogue_araignee.png",
+     "legende": "M. Araignée parle, comme sur Super Nintendo"
+    },
+    {
+     "src": "images/mr-nutz/09_dialogue_cle.png",
+     "legende": "L'indice pour la clé d'or"
+    },
+    {
+     "src": "images/mr-nutz/10_dialogue_igloo.png",
+     "legende": "L'indice pour l'igloo"
+    },
+    {
+     "src": "images/mr-nutz/11_araignee_large.png",
+     "legende": "M. Araignée en écran large"
+    },
+    {
+     "src": "images/mr-nutz/12_sorciere_large.png",
+     "legende": "La sorcière, décor prolongé en écran large"
+    },
+    {
+     "src": "images/mr-nutz/13_clown_large.png",
+     "legende": "Le clown en écran large"
+    },
+    {
+     "src": "images/mr-nutz/14_bilan.png",
+     "legende": "Le bilan de fin de monde, redessiné"
+    },
+    {
+     "src": "images/mr-nutz/15_fin_du_jeu.png",
+     "legende": "La grosse noix gravée « FIN DU JEU »"
+    },
+    {
+     "src": "images/mr-nutz/16_fin.png",
+     "legende": "Le texte de fin"
+    },
+    {
+     "src": "images/mr-nutz/17_cent_pour_cent.png",
+     "legende": "Le message réservé aux parties à 100 %"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/mr-nutz.bps",
+    "format": "bps",
+    "crc_source": "0786EA0B",
+    "taille_source": 1048576,
+    "crc_sortie": "672CB45B",
+    "taille_sortie": 1572864,
+    "taille_patch": 50943
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
   },
   {
    "ordre": 10,
@@ -4445,6 +5964,218 @@
   {
    "ordre": 10,
    "categorie": "Traductions et améliorations",
+   "titre": "Uncharted Waters",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Lisbonne, 1502 : à la tête d'un vieux navire, relevez l'honneur de votre famille par le commerce, l'exploration et les batailles navales. Le classique de Koei, traduit en français d'après la version japonaise.",
+   "couleur": "#1c6fb5",
+   "rom_attendue": "Uncharted Waters (USA)",
+   "nom_sortie": "Uncharted Waters (FR).bin",
+   "format": "bps",
+   "version": "UWv02",
+   "date_version": "30/12/2026",
+   "nouveautes": [
+    "Nouveau logo français sur l'écran titre : « L'Âge des grandes découvertes »",
+    "Dans la fin du jeu, la couverture du livre est traduite elle aussi"
+   ],
+   "id": "uncharted-waters",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Tous les textes, d'après la version japonaise"
+      },
+      {
+       "puce": "Le logo de l'écran titre : « L'Âge des grandes découvertes »"
+      },
+      {
+       "puce": "L'intro sur parchemin et les dessins des panneaux"
+      },
+      {
+       "puce": "Les noms d'origine des personnages, les ports et les marchandises en français"
+      },
+      {
+       "puce": "Lettres accentuées et dates à la française"
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "UWv02 (30/12/2026) : Nouveau logo français sur l'écran titre : « L'Âge des grandes découvertes » ; Dans la fin du jeu, la couverture du livre est traduite elle aussi"
+      },
+      {
+       "puce": "UWv01 (30/12/2026) : Première version française complète, à tester ; Compatible avec toutes les Mega Drive ; Entrée « Site » dans le menu de départ, avec un QR code pour trouver la dernière version"
+      }
+     ]
+    }
+   ],
+   "avancement": 90,
+   "images": [
+    {
+     "src": "images/uncharted-waters/01_titre.png",
+     "legende": "Écran titre"
+    },
+    {
+     "src": "images/uncharted-waters/02_parchemin.png",
+     "legende": "L'intro sur parchemin"
+    },
+    {
+     "src": "images/uncharted-waters/03_port.png",
+     "legende": "Dans le port de Lisbonne"
+    },
+    {
+     "src": "images/uncharted-waters/04_taverne.png",
+     "legende": "À la taverne"
+    },
+    {
+     "src": "images/uncharted-waters/05_comptoir.png",
+     "legende": "Au comptoir"
+    },
+    {
+     "src": "images/uncharted-waters/06_mer.png",
+     "legende": "En mer"
+    },
+    {
+     "src": "images/uncharted-waters/07_defi.png",
+     "legende": "Avant la bataille"
+    },
+    {
+     "src": "images/uncharted-waters/08_bataille.png",
+     "legende": "Bataille navale"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/uncharted-waters.bps",
+    "format": "bps",
+    "crc_source": "4EDAEC59",
+    "taille_source": 1048576,
+    "crc_sortie": "D44C6E67",
+    "taille_sortie": 2097152,
+    "taille_patch": 69078
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Uncharted Waters: New Horizons",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "1522 : six héros, six histoires. Commerce, exploration, piraterie et batailles navales tout autour du monde. La suite d'Uncharted Waters, traduite en français d'après la version japonaise.",
+   "couleur": "#8a3fb0",
+   "rom_attendue": "Uncharted Waters - New Horizons (USA)",
+   "nom_sortie": "Uncharted Waters - New Horizons (FR).bin",
+   "format": "bps",
+   "version": "NHv01",
+   "date_version": "30/12/2026",
+   "nouveautes": [
+    "Première version française : les six histoires, les menus et tous les ports.",
+    "Logos, présentation des héros et boutons de bataille en français.",
+    "Accents disponibles pour choisir le nom de son héros."
+   ],
+   "id": "uncharted-waters-new-horizons",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Les six histoires, les menus, les ports, les marchandises, les objets et les découvertes."
+      },
+      {
+       "puce": "Les logos, la présentation des héros, le clavier du nom (avec accents) et les boutons de bataille."
+      },
+      {
+       "puce": "Les heures sur 24 h et les dates dans l'ordre français."
+      }
+     ]
+    },
+    {
+     "titre": "L'histoire",
+     "blocs": [
+      {
+       "texte": "L'histoire et les noms suivent la version japonaise d'origine : la version américaine avait changé une partie du scénario (l'Atlantide à la place du royaume du Prêtre Jean)."
+      }
+     ]
+    },
+    {
+     "titre": "À savoir",
+     "blocs": [
+      {
+       "puce": "Version de test : les six débuts ont été vérifiés, pas les six fins."
+      },
+      {
+       "puce": "Commencez une nouvelle partie."
+      },
+      {
+       "puce": "Le jeu démarre sur les Mega Drive japonaises, américaines et européennes."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "NHv01 (30/12/2026) : Première version française : les six histoires, les menus et tous les ports ; Logos, présentation des héros et boutons de bataille en français ; Accents disponibles pour choisir le nom de son héros"
+      }
+     ]
+    }
+   ],
+   "avancement": 87,
+   "images": [
+    {
+     "src": "images/uncharted-waters-new-horizons/01_titre.png",
+     "legende": "Écran titre"
+    },
+    {
+     "src": "images/uncharted-waters-new-horizons/02_logo.png",
+     "legende": "L'intro"
+    },
+    {
+     "src": "images/uncharted-waters-new-horizons/03_presentation.png",
+     "legende": "La présentation de João"
+    },
+    {
+     "src": "images/uncharted-waters-new-horizons/04_heros.png",
+     "legende": "Six héros au choix"
+    },
+    {
+     "src": "images/uncharted-waters-new-horizons/05_duc.png",
+     "legende": "Chez le duc Franco"
+    },
+    {
+     "src": "images/uncharted-waters-new-horizons/06_comptoir.png",
+     "legende": "Au comptoir"
+    },
+    {
+     "src": "images/uncharted-waters-new-horizons/07_mer.png",
+     "legende": "En mer, près de Lisbonne"
+    },
+    {
+     "src": "images/uncharted-waters-new-horizons/08_bataille.png",
+     "legende": "Bataille navale"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/uncharted-waters-new-horizons.bps",
+    "format": "bps",
+    "crc_source": "EAD69824",
+    "taille_source": 2097152,
+    "crc_sortie": "DDC670FF",
+    "taille_sortie": 2097152,
+    "taille_patch": 487419
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
    "titre": "Undead Line",
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
@@ -4556,6 +6287,140 @@
    },
    "revision": 1,
    "date_maj": "13/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Urban Strike",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française complète du troisième Strike : intro, dix campagnes en hélicoptère et à pied, fiches de mission, carte, bilans et fin. Tout est en français, y compris les mots dessinés dans les images.",
+   "couleur": "#4a6fb5",
+   "rom_attendue": "Urban Strike (USA, Europe)",
+   "nom_sortie": "Urban Strike (FR).bin",
+   "format": "bps",
+   "version": "US1v01",
+   "date_version": "29/12/2026",
+   "traduit": [
+    "Tous les textes du jeu, en minuscules et avec les accents",
+    "Montre, panneaux des cartes et logos redessinés en français"
+   ],
+   "bonus": [
+    "Mode debug (A + START sur l'écran titre) : invincible, tout illimité, choix de la campagne",
+    "Écran SITE avec QR code dans les options"
+   ],
+   "nouveautes": [
+    "Première version : tout le jeu en français, avec les accents.",
+    "Intro, dix campagnes, fiches, carte, statut, bilans, missions ratées et fin traduits.",
+    "Mots dessinés dans les images refaits en français.",
+    "Mode debug (A + START sur l'écran titre) : invincible, munitions illimitées, choix de la campagne."
+   ],
+   "id": "urban-strike",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Intro et scènes entre les campagnes."
+      },
+      {
+       "puce": "Menus, options, choix du copilote."
+      },
+      {
+       "puce": "Briefings et toutes les fiches : missions, ennemis, objets."
+      },
+      {
+       "puce": "Carte, écran de statut, messages en vol et bilan de campagne."
+      },
+      {
+       "puce": "Tous les messages du commandant quand une mission est ratée."
+      },
+      {
+       "puce": "La fin et les génériques."
+      },
+      {
+       "puce": "Les images : montre, panneaux des cartes, logos du début, bilan."
+      }
+     ]
+    },
+    {
+     "titre": "Bonus",
+     "blocs": [
+      {
+       "puce": "Mode debug : sur l'écran titre, tenir A et appuyer sur START. Invincible, carburant et munitions illimités, choix de la campagne avec GAUCHE et DROITE au menu principal."
+      },
+      {
+       "puce": "Options > SITE : un QR code pour retrouver la dernière version de la traduction."
+      }
+     ]
+    },
+    {
+     "titre": "Laissé tel quel",
+     "blocs": [
+      {
+       "puce": "Le logo Urban Strike, les noms des personnages et ceux des armes."
+      },
+      {
+       "puce": "Un panneau du décor, TO CASINO, dans la dernière campagne."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "US1v01 (29/12/2026) : Première version : tout le jeu en français, avec les accents ; Intro, dix campagnes, fiches, carte, statut, bilans, missions ratées et fin traduits ; Mots dessinés dans les images refaits en français ; Mode debug (A + START sur l'écran titre) : invincible, munitions illimitées, choix de la campagne"
+      }
+     ]
+    }
+   ],
+   "avancement": 86,
+   "images": [
+    {
+     "src": "images/urban-strike/01_titre.png",
+     "legende": "Écran titre"
+    },
+    {
+     "src": "images/urban-strike/02_intro.png",
+     "legende": "Intro : le discours de Malone"
+    },
+    {
+     "src": "images/urban-strike/03_menu.png",
+     "legende": "Menu principal"
+    },
+    {
+     "src": "images/urban-strike/04_copilote.png",
+     "legende": "Choix du copilote"
+    },
+    {
+     "src": "images/urban-strike/05_briefing.png",
+     "legende": "Le briefing"
+    },
+    {
+     "src": "images/urban-strike/06_carte.png",
+     "legende": "La carte"
+    },
+    {
+     "src": "images/urban-strike/07_fiche.png",
+     "legende": "Une fiche de mission"
+    },
+    {
+     "src": "images/urban-strike/08_statut.png",
+     "legende": "L'écran de statut"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/urban-strike.bps",
+    "format": "bps",
+    "crc_source": "CF690A75",
+    "taille_source": 2097152,
+    "crc_sortie": "0C8FC31D",
+    "taille_sortie": 4194304,
+    "taille_patch": 97551
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
   },
   {
    "ordre": 10,
@@ -4692,6 +6557,255 @@
   {
    "ordre": 11,
    "categorie": "Traductions et améliorations",
+   "titre": "Battle Mania Dai Gin Jou",
+   "sous_titre": "Traduction française (Battle Mania Grand Cru)",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française de la suite de Battle Mania, sortie seulement au Japon. Mania et Maria affrontent la secte Kikoku et son char géant, dans un shoot them up encore plus fou que le premier, plein de clins d'œil et de répliques absurdes.",
+   "couleur": "#d02020",
+   "rom_attendue": "Battle Mania - Dai Gin Jou (Japan)",
+   "nom_sortie": "Battle Mania Dai Gin Jou (FR).bin",
+   "format": "bps",
+   "version": "BM2v03",
+   "date_version": "29/12/2026",
+   "traduit": [
+    "Tous les textes du jeu, avec les accents",
+    "Titre, intro, panneaux, bulles et générique"
+   ],
+   "bonus": [
+    "Sauvegarde de la progression, du meilleur score et des options",
+    "Mode debug : invincibilité, arme toujours chargée et choix du niveau",
+    "QR code vers le site dans les options"
+   ],
+   "nouveautes": [
+    "Sauvegarde sur la cartouche : progression, meilleur score et réglages des options sont gardés quand on éteint la console.",
+    "Nouvelle ligne REPRENDRE sur l'écran titre pour repartir du dernier niveau atteint."
+   ],
+   "id": "battle-mania-dai-gin-jou",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traduction faite depuis la version japonaise. « Dai Gin Jou » est une qualité de saké, la meilleure : le titre devient donc « Battle Mania Grand Cru »."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Toutes les scènes, les briefings, la présentation des armes, les dialogues du dernier boss et la fin."
+      },
+      {
+       "puce": "Le titre, le texte géant de l'intro, le logo entre les niveaux et tous les mots dessinés (C'EST CUIT, TROP TARD, AÏE !, ARME !!...)."
+      },
+      {
+       "puce": "Les options, le bilan de mission, la course au score."
+      },
+      {
+       "puce": "Le générique complet, avec les petits mots de l'équipe à ses fans."
+      }
+     ]
+    },
+    {
+     "titre": "Améliorations",
+     "blocs": [
+      {
+       "puce": "Le jeu démarre sur toutes les Mega Drive."
+      },
+      {
+       "puce": "Sauvegarde (SRAM) : progression avec REPRENDRE sur l'écran titre, meilleur score et réglages."
+      },
+      {
+       "puce": "Police avec minuscules, accents et ombre, plus lisible sur les décors."
+      },
+      {
+       "puce": "Mode debug : A + START sur l'écran titre affiche DEBUGMODE ON. Les coups ne retirent plus de vie, l'arme spéciale est toujours chargée et on choisit son niveau."
+      },
+      {
+       "puce": "Ligne SITE dans les options : QR code vers le site Player Time."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "BM2v03 (29/12/2026) : Sauvegarde sur la cartouche : progression, meilleur score et réglages des options sont gardés quand on éteint la console ; Nouvelle ligne REPRENDRE sur l'écran titre pour repartir du dernier niveau atteint"
+      },
+      {
+       "puce": "BM2v02 (29/12/2026) : Mode debug (A + START sur l'écran titre) : l'arme spéciale est toujours chargée et les héroïnes ne meurent plus écrasées par le décor"
+      },
+      {
+       "puce": "BM2v01 (29/12/2026) : Première version : tout le jeu est en français, traduit depuis le japonais ; Écran titre, intro et panneaux redessinés : « Battle Mania Grand Cru » ; Générique entièrement traduit, avec les blagues de l'équipe ; Démarre sur toutes les Mega Drive, mode debug et ligne SITE dans les options"
+      }
+     ]
+    }
+   ],
+   "avancement": 85,
+   "images": [
+    {
+     "src": "images/battle-mania-dai-gin-jou/01_titre.png",
+     "legende": "L'écran titre, redessiné en français"
+    },
+    {
+     "src": "images/battle-mania-dai-gin-jou/02_gouter.png",
+     "legende": "Le départ en mission, version sortie scolaire"
+    },
+    {
+     "src": "images/battle-mania-dai-gin-jou/03_temple.png",
+     "legende": "Le temple de la secte Kikoku"
+    },
+    {
+     "src": "images/battle-mania-dai-gin-jou/04_arme.png",
+     "legende": "L'arsenal : chaque arme a son slogan"
+    },
+    {
+     "src": "images/battle-mania-dai-gin-jou/05_arme_speciale.png",
+     "legende": "Les bulles dessinées sont traduites aussi"
+    },
+    {
+     "src": "images/battle-mania-dai-gin-jou/06_kikokusai.png",
+     "legende": "Kikokusai et son char géant"
+    },
+    {
+     "src": "images/battle-mania-dai-gin-jou/07_colonel.png",
+     "legende": "Mania et le Colonel sur les toits"
+    },
+    {
+     "src": "images/battle-mania-dai-gin-jou/08_options.png",
+     "legende": "Les options, avec la ligne SITE"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/battle-mania-dai-gin-jou.bps",
+    "format": "bps",
+    "crc_source": "312FA0F2",
+    "taille_source": 1048576,
+    "crc_sortie": "B43048D9",
+    "taille_sortie": 1572864,
+    "taille_patch": 49067
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
+  },
+  {
+   "ordre": 11,
+   "categorie": "Traductions et améliorations",
+   "titre": "Micro Machines Military",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Les petits véhicules de Codemasters passent à l'armée : chars, blindés, jets et arènes de combat, entièrement en français, du menu aux 67 circuits et arènes. Même le sous-titre a changé : « Ça va sauter ! ».",
+   "couleur": "#0a5a0a",
+   "rom_attendue": "Micro Machines Military - It's a Blast! (Europe) (J-Cart)",
+   "nom_sortie": "Micro Machines Military (FR).bin",
+   "format": "bps",
+   "version": "MMMv03",
+   "date_version": "30/12/2026",
+   "nouveautes": [
+    "A + START au menu principal débloque 30 courses (au lieu de 20), 30 arènes (au lieu de 10) et le tournoi spécial, sans toucher à la sauvegarde.",
+    "Le titre du choix du tournoi s'affichait par-dessus un autre : corrigé."
+   ],
+   "id": "micro-machines-military",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Tous les menus, les statistiques, les résultats et le générique"
+      },
+      {
+       "puce": "Les 67 circuits et arènes, les véhicules et les grades"
+      },
+      {
+       "puce": "Le sous-titre, les messages de course, le chronomètre et l'écran des manettes à 8 joueurs"
+      }
+     ]
+    },
+    {
+     "titre": "Bon à savoir",
+     "blocs": [
+      {
+       "puce": "La base est la version J-Cart, celle à 4 manettes"
+      },
+      {
+       "puce": "Au menu principal, le bouton C affiche un QR code vers le site"
+      },
+      {
+       "puce": "Un blocage rare du jeu d'origine (écran noir pendant un chargement) est corrigé"
+      },
+      {
+       "puce": "Les noms des pilotes et « Game Over! » sont gardés"
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "MMMv03 (30/12/2026) : A + START au menu principal débloque 30 courses (au lieu de 20), 30 arènes (au lieu de 10) et le tournoi spécial, sans toucher à la sauvegarde ; Le titre du choix du tournoi s'affichait par-dessus un autre : corrigé"
+      },
+      {
+       "puce": "MMMv02 (29/12/2026) : À plusieurs joueurs, un « Oui » restait affiché à l'écran du choix du pilote : corrigé"
+      },
+      {
+       "puce": "MMMv01 (29/12/2026) : Première version : tout le jeu est en français, images comprises ; 67 circuits et arènes, 14 véhicules et les grades traduits ; Un blocage rare du jeu d'origine est corrigé"
+      }
+     ]
+    }
+   ],
+   "avancement": 87,
+   "images": [
+    {
+     "src": "images/micro-machines-military/01_titre.png",
+     "legende": "L'écran titre : « Ça va sauter ! »"
+    },
+    {
+     "src": "images/micro-machines-military/02_menu.png",
+     "legende": "Le menu principal"
+    },
+    {
+     "src": "images/micro-machines-military/03_modes.png",
+     "legende": "Les modes à un joueur"
+    },
+    {
+     "src": "images/micro-machines-military/04_avant_course.png",
+     "legende": "Le bandeau d'avant-course"
+    },
+    {
+     "src": "images/micro-machines-military/05_course.png",
+     "legende": "En course"
+    },
+    {
+     "src": "images/micro-machines-military/06_defi_chrono.png",
+     "legende": "Le défi chrono"
+    },
+    {
+     "src": "images/micro-machines-military/07_arene.png",
+     "legende": "Une arène"
+    },
+    {
+     "src": "images/micro-machines-military/08_classement.png",
+     "legende": "Le classement"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/micro-machines-military.bps",
+    "format": "bps",
+    "crc_source": "B3ABB15E",
+    "taille_source": 1048576,
+    "crc_sortie": "F5377997",
+    "taille_sortie": 1572864,
+    "taille_patch": 111681
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
+  },
+  {
+   "ordre": 11,
+   "categorie": "Traductions et améliorations",
    "titre": "Ristar - The Shooting Star (version japonaise)",
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
@@ -4798,6 +6912,118 @@
    },
    "revision": 2,
    "date_maj": "15/11/2026"
+  },
+  {
+   "ordre": 12,
+   "categorie": "Traductions et améliorations",
+   "titre": "Micro Machines Turbo Tournament '96",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Le Micro Machines où l'on construit ses propres circuits. Tout est en français : menus, ligue, 67 circuits et l'atelier au complet, des blocs aux messages d'erreur.",
+   "couleur": "#4a0a5a",
+   "rom_attendue": "Micro Machines - Turbo Tournament '96 (Europe) (V1.1) (J-Cart)",
+   "nom_sortie": "Micro Machines Turbo Tournament 96 (FR).bin",
+   "format": "bps",
+   "version": "TT96v02",
+   "date_version": "30/12/2026",
+   "nouveautes": [
+    "A + START au menu principal débloque 56 courses (au lieu de 27) et le tournoi spécial, sans toucher à la sauvegarde."
+   ],
+   "id": "micro-machines-turbo-tournament-96",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Tous les menus, la ligue, les statistiques, les résultats et le générique"
+      },
+      {
+       "puce": "L'atelier de circuits : blocs, réglages, sauvegarde, codes, messages d'erreur"
+      },
+      {
+       "puce": "Les 67 circuits, les 19 véhicules et les parties bonus"
+      },
+      {
+       "puce": "Le logo, le chronomètre, les messages de course et l'écran des manettes à 8 joueurs"
+      }
+     ]
+    },
+    {
+     "titre": "Bon à savoir",
+     "blocs": [
+      {
+       "puce": "La base est la version 1.1 J-Cart, celle à 4 manettes"
+      },
+      {
+       "puce": "Au menu principal, le bouton C affiche un QR code vers le site"
+      },
+      {
+       "puce": "Un blocage rare du jeu d'origine (écran noir pendant un chargement) est corrigé"
+      },
+      {
+       "puce": "Les noms des pilotes, « Game Over! » et l'enseigne « Construction Kit » sont gardés"
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "TT96v02 (30/12/2026) : A + START au menu principal débloque 56 courses (au lieu de 27) et le tournoi spécial, sans toucher à la sauvegarde"
+      },
+      {
+       "puce": "TT96v01 (29/12/2026) : Première version : tout le jeu est en français, atelier de circuits et images compris ; 67 circuits et 19 véhicules traduits ; Un blocage rare du jeu d'origine est corrigé"
+      }
+     ]
+    }
+   ],
+   "avancement": 87,
+   "images": [
+    {
+     "src": "images/micro-machines-turbo-tournament-96/01_menu.png",
+     "legende": "Le menu principal, avec le logo « Tournoi turbo »"
+    },
+    {
+     "src": "images/micro-machines-turbo-tournament-96/02_modes.png",
+     "legende": "Les neuf modes à un joueur"
+    },
+    {
+     "src": "images/micro-machines-turbo-tournament-96/03_avant_course.png",
+     "legende": "Le bandeau d'avant-course"
+    },
+    {
+     "src": "images/micro-machines-turbo-tournament-96/04_course.png",
+     "legende": "En course"
+    },
+    {
+     "src": "images/micro-machines-turbo-tournament-96/05_defi_chrono.png",
+     "legende": "Le défi chrono"
+    },
+    {
+     "src": "images/micro-machines-turbo-tournament-96/06_ligue.png",
+     "legende": "La ligue et ses divisions"
+    },
+    {
+     "src": "images/micro-machines-turbo-tournament-96/07_editeur.png",
+     "legende": "On pose les blocs de son circuit"
+    },
+    {
+     "src": "images/micro-machines-turbo-tournament-96/08_classement.png",
+     "legende": "Le classement"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/micro-machines-turbo-tournament-96.bps",
+    "format": "bps",
+    "crc_source": "23319D0D",
+    "taille_source": 1048576,
+    "crc_sortie": "24FD235E",
+    "taille_sortie": 1572864,
+    "taille_patch": 140927
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
   },
   {
    "ordre": 12,
@@ -4943,6 +7169,105 @@
    },
    "revision": 1,
    "date_maj": "29/12/2026"
+  },
+  {
+   "ordre": 13,
+   "categorie": "Traductions et améliorations",
+   "titre": "Micro Machines",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Le tout premier Micro Machines : des petites voitures lancées sur la table du petit déjeuner, le bureau ou la baignoire. Tout est en français, des menus aux 24 courses.",
+   "couleur": "#1f1f9a",
+   "rom_attendue": "Micro Machines (USA, Europe)",
+   "nom_sortie": "Micro Machines (FR).bin",
+   "format": "bps",
+   "version": "MM1v02",
+   "date_version": "30/12/2026",
+   "nouveautes": [
+    "À 2 joueurs, en « Course seule », A + START au premier menu permet de choisir n'importe quelle course (24 + la finale + la qualification)."
+   ],
+   "id": "micro-machines",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Tous les menus, le défi, le duel, le tournoi, les résultats et le générique"
+      },
+      {
+       "puce": "Les 24 courses, les véhicules et les surnoms des pilotes"
+      },
+      {
+       "puce": "Les messages pendant la course et le panneau des pilotes éliminés"
+      }
+     ]
+    },
+    {
+     "titre": "Bon à savoir",
+     "blocs": [
+      {
+       "puce": "Au premier menu, BAS affiche un QR code vers le site"
+      },
+      {
+       "puce": "Les noms des pilotes et le logo du jeu sont gardés"
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "MM1v02 (30/12/2026) : À 2 joueurs, en « Course seule », A + START au premier menu permet de choisir n'importe quelle course (24 + la finale + la qualification)"
+      },
+      {
+       "puce": "MM1v01 (30/12/2026) : Première version : tout le jeu est en français, images comprises ; Les 24 courses, les véhicules et les surnoms des pilotes sont traduits"
+      }
+     ]
+    }
+   ],
+   "avancement": 87,
+   "images": [
+    {
+     "src": "images/micro-machines/01_menu.png",
+     "legende": "Le premier menu"
+    },
+    {
+     "src": "images/micro-machines/02_pilotes.png",
+     "legende": "Le choix du pilote"
+    },
+    {
+     "src": "images/micro-machines/03_avant_course.png",
+     "legende": "Avant la course"
+    },
+    {
+     "src": "images/micro-machines/04_course.png",
+     "legende": "En course sur la table"
+    },
+    {
+     "src": "images/micro-machines/05_resultats.png",
+     "legende": "Les résultats"
+    },
+    {
+     "src": "images/micro-machines/06_champion.png",
+     "legende": "La coupe du défi"
+    },
+    {
+     "src": "images/micro-machines/07_generique.png",
+     "legende": "Le générique"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/micro-machines.bps",
+    "format": "bps",
+    "crc_source": "7FFBD1AD",
+    "taille_source": 524288,
+    "crc_sortie": "46A0B31B",
+    "taille_sortie": 1048576,
+    "taille_patch": 69908
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
   },
   {
    "ordre": 13,
@@ -10771,6 +13096,121 @@
    "date_maj": "23/12/2026"
   },
   {
+   "ordre": 60,
+   "categorie": "Traductions et améliorations",
+   "titre": "La Légende de Thor",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Une nouvelle traduction de The Story of Thor, faite depuis la version japonaise. On y retrouve Luo, l'histoire des deux bracelets et l'épilogue d'origine, simplifiés dans la version française de 1995.",
+   "couleur": "#c8962e",
+   "rom_attendue": "The Story of Thor (Japan)",
+   "nom_sortie": "La Legende de Thor (FR).bin",
+   "format": "bps",
+   "version": "LTv02",
+   "date_version": "30/12/2026",
+   "nouveautes": [
+    "Écran titre retouché : le titre français est plus grand et doré, dans le style du logo",
+    "L'accès au site (bouton C) est plus discret, en haut à droite"
+   ],
+   "id": "legende-de-thor",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Tous les dialogues, l'introduction et l'épilogue, depuis le japonais"
+      },
+      {
+       "puce": "Les menus, les armes, les objets et les écrans de sauvegarde"
+      },
+      {
+       "puce": "L'écran titre, le générique, les résultats et les classements"
+      }
+     ]
+    },
+    {
+     "titre": "Différences avec la version française de 1995",
+     "blocs": [
+      {
+       "puce": "Les noms japonais : Luo au lieu d'Ali, Ifrit, Bau, Lehar, Gwinia"
+      },
+      {
+       "puce": "Les techniques secrètes gardent leur mystère, comme dans la version japonaise"
+      },
+      {
+       "puce": "Une police plus lisible, avec tous les accents"
+      }
+     ]
+    },
+    {
+     "titre": "Bon à savoir",
+     "blocs": [
+      {
+       "texte": "Le jeu démarre sur toutes les Mega Drive. Sur l'écran titre, le bouton C ouvre la page du site avec un QR code."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "LTv02 (30/12/2026) : Écran titre retouché : le titre français est plus grand et doré, dans le style du logo ; L'accès au site (bouton C) est plus discret, en haut à droite"
+      },
+      {
+       "puce": "LTv01 (30/12/2026) : Première version : le jeu entièrement en français, traduit du japonais ; Introduction, épilogue et générique en français ; Jouable sur toutes les Mega Drive"
+      }
+     ]
+    }
+   ],
+   "avancement": 88,
+   "images": [
+    {
+     "src": "images/legende-de-thor/01_titre.png",
+     "legende": "L'écran titre et son sous-titre français"
+    },
+    {
+     "src": "images/legende-de-thor/02_intro.png",
+     "legende": "Luo découvre le Bracelet d'or"
+    },
+    {
+     "src": "images/legende-de-thor/03_bracelet.png",
+     "legende": "La voix du Bracelet d'or"
+    },
+    {
+     "src": "images/legende-de-thor/04_village.png",
+     "legende": "Un habitant inquiet"
+    },
+    {
+     "src": "images/legende-de-thor/05_armes.png",
+     "legende": "Le menu des armes"
+    },
+    {
+     "src": "images/legende-de-thor/06_etat.png",
+     "legende": "L'état de Luo"
+    },
+    {
+     "src": "images/legende-de-thor/07_sauvegardes.png",
+     "legende": "Les livres de sauvegarde"
+    },
+    {
+     "src": "images/legende-de-thor/08_epilogue.png",
+     "legende": "L'épilogue japonais, enfin traduit"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/legende-de-thor.bps",
+    "format": "bps",
+    "crc_source": "4F39783C",
+    "taille_source": 3145728,
+    "crc_sortie": "E7AA268D",
+    "taille_sortie": 3145728,
+    "taille_patch": 44035
+   },
+   "revision": 1,
+   "date_maj": "30/12/2026"
+  },
+  {
    "ordre": 201,
    "categorie": "Traductions de Marcoz",
    "titre": "Alex Kidd in Miracle World – Extended Edition",
@@ -11638,97 +14078,6 @@
   {
    "ordre": 250,
    "categorie": "Traductions d'Alucard73",
-   "titre": "Desert Strike : Return to the Gulf",
-   "sous_titre": "Traduction française par Alucard73",
-   "plateforme": "Mega Drive",
-   "statut": "Terminée",
-   "resume": "Desert Strike : Return to the Gulf sur Super NES est le premier jeu de la série Strike. L'histoire prend place un an après la guerre du Golf alors qu'un général tyrannique menace le Moyen-Orient et les Etats-Unis. Le président…",
-   "couleur": "#5aa0d8",
-   "credit": "Traduction : Alucard73",
-   "rom_attendue": "Desert Strike - Return to the Gulf (USA, Europe).md",
-   "nom_sortie": "Desert Strike - Return to the Gulf (FR).md",
-   "format": "ips",
-   "version": "v1.2",
-   "date_version": "17 Août 2020",
-   "teste_par": "Alucard73, Player Time",
-   "id": "alucard73-desert-strike",
-   "notes": [
-    {
-     "titre": "",
-     "blocs": [
-      {
-       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
-      },
-      {
-       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.2 du 17 Août 2020."
-      },
-      {
-       "texte": "Équipe : Player Time : Aide pour les pointeurs, détection d’erreurs RGAlucania : Romhack, traduction, beta test."
-      }
-     ]
-    },
-    {
-     "titre": "Le jeu",
-     "blocs": [
-      {
-       "texte": "Desert Strike : Return to the Gulf sur Super NES est le premier jeu de la série Strike. L'histoire prend place un an après la guerre du Golf alors qu'un général tyrannique menace le Moyen-Orient et les Etats-Unis. Le président vous charge d'abattre le général Kilbaba et ses terroristes, avant qu'ils n'engagent un conflit nucléaire mondial. Vous pilotez un hélicoptère Apache et vos objectifs sont divers : porter secours, détruire des objectifs, détourner des missiles..."
-      }
-     ]
-    },
-    {
-     "titre": "Notes du traducteur",
-     "blocs": [
-      {
-       "texte": "Normalement, l'archive ZIP doit contenir : [MD]DesertStrikeFR_1.2.ips - Le patch IPS de Désert Strike LisezMoi.txt - Le fichier que vous êtes en train de lire Pour utiliser cette traduction, il faut utiliser un le Patcheur Lunar IPS Ce patch est à utiliser avec la rom Desert Strike - Return to the Gulf (USA, Europe).md Size:1048576 CRC32:67A9860B ---------------------------------- Script : 99 % Graphismes: 0 % ---------------------------------- Reste à faire : - Les accents (non trouvé) - Ecran de fin de niveau"
-      }
-     ]
-    },
-    {
-     "titre": "Le patch",
-     "blocs": [
-      {
-       "puce": "À appliquer sur Desert Strike - Return to the Gulf (USA, Europe).md (1024 Ko, CRC32 67A9860B)."
-      },
-      {
-       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1291"
-      },
-      {
-       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
-      }
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "images/alucard73-desert-strike/01.jpg",
-     "legende": ""
-    },
-    {
-     "src": "images/alucard73-desert-strike/02.jpg",
-     "legende": ""
-    },
-    {
-     "src": "images/alucard73-desert-strike/03.jpg",
-     "legende": ""
-    },
-    {
-     "src": "images/alucard73-desert-strike/04.jpg",
-     "legende": ""
-    }
-   ],
-   "patch": {
-    "fichier": "patchs/alucard73-desert-strike.ips",
-    "format": "ips",
-    "crc_source": "67A9860B",
-    "taille_source": 1048576,
-    "taille_patch": 28605
-   },
-   "revision": 1,
-   "date_maj": "23/12/2026"
-  },
-  {
-   "ordre": 250,
-   "categorie": "Traductions d'Alucard73",
    "titre": "Devilish : The Next Possession",
    "sous_titre": "Traduction française par Alucard73",
    "plateforme": "Mega Drive",
@@ -12160,96 +14509,6 @@
   {
    "ordre": 250,
    "categorie": "Traductions d'Alucard73",
-   "titre": "Jungle Strike",
-   "sous_titre": "Traduction française par Alucard73",
-   "plateforme": "Mega Drive",
-   "statut": "Version de test",
-   "resume": "Jungle Strike est la suite de Desert Strike sorti en 1993. Kalbaba veut venger son père, tué par les Américains dans le précédent épisode, et s'allie au Sud-Américain Carlos Ortega pour attaquer les Etats-Unis. Vous contrôlez…",
-   "couleur": "#5aa0d8",
-   "credit": "Traduction : Alucard73",
-   "rom_attendue": "Jungle Strike (USA, Europe).md",
-   "nom_sortie": "Jungle Strike (FR).md",
-   "format": "ips",
-   "version": "v1.0 bêta",
-   "date_version": "4 Octobre 2020",
-   "id": "alucard73-jungle-strike",
-   "notes": [
-    {
-     "titre": "",
-     "blocs": [
-      {
-       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
-      },
-      {
-       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 bêta du 4 Octobre 2020."
-      },
-      {
-       "texte": "Équipe : Alucard73 : Hacking, traduction."
-      }
-     ]
-    },
-    {
-     "titre": "Le jeu",
-     "blocs": [
-      {
-       "texte": "Jungle Strike est la suite de Desert Strike sorti en 1993. Kalbaba veut venger son père, tué par les Américains dans le précédent épisode, et s'allie au Sud-Américain Carlos Ortega pour attaquer les Etats-Unis. Vous contrôlez plusieurs types d'engins de guerre pour parcourir la jungle en Amérique du Sud afin de déjouer leurs plans."
-      }
-     ]
-    },
-    {
-     "titre": "Notes du traducteur",
-     "blocs": [
-      {
-       "texte": "Ce patch est à utiliser avec la rom Jungle Strike (USA, Europe).md Size:2097152 CRC32:A5D29735"
-      }
-     ]
-    },
-    {
-     "titre": "Le patch",
-     "blocs": [
-      {
-       "puce": "À appliquer sur Jungle Strike (USA, Europe).md (2048 Ko, CRC32 A5D29735)."
-      },
-      {
-       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1300"
-      },
-      {
-       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
-      }
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "images/alucard73-jungle-strike/01.png",
-     "legende": ""
-    },
-    {
-     "src": "images/alucard73-jungle-strike/02.png",
-     "legende": ""
-    },
-    {
-     "src": "images/alucard73-jungle-strike/03.png",
-     "legende": ""
-    },
-    {
-     "src": "images/alucard73-jungle-strike/04.png",
-     "legende": ""
-    }
-   ],
-   "patch": {
-    "fichier": "patchs/alucard73-jungle-strike.ips",
-    "format": "ips",
-    "crc_source": "A5D29735",
-    "taille_source": 2097152,
-    "taille_patch": 59529
-   },
-   "revision": 1,
-   "date_maj": "23/12/2026"
-  },
-  {
-   "ordre": 250,
-   "categorie": "Traductions d'Alucard73",
    "titre": "Last Action Hero",
    "sous_titre": "Traduction française par Alucard73",
    "plateforme": "Mega Drive",
@@ -12329,77 +14588,6 @@
     "crc_source": "15357DDE",
     "taille_source": 1048576,
     "taille_patch": 2853
-   },
-   "revision": 1,
-   "date_maj": "23/12/2026"
-  },
-  {
-   "ordre": 250,
-   "categorie": "Traductions et améliorations",
-   "titre": "Light Crusader",
-   "sous_titre": "Traduction française par Player Time",
-   "plateforme": "Mega Drive",
-   "statut": "Terminée",
-   "resume": "Le roi Fréderick fait appel à un chevalier de talent, David, afin de découvrir qui est à l'origine de la malédiction lancée sur Green Rod. D'abord envoyé dans le hameau chercher des réponses, ses pérégrinations le mèneront…",
-   "couleur": "#5aa0d8",
-   "credit": "Traduction : Player Time",
-   "rom_attendue": "Light Crusader (USA).md",
-   "nom_sortie": "Light Crusader (FR).md",
-   "format": "ips",
-   "version": "v1.0",
-   "date_version": "7 Mars 2022",
-   "id": "light-crusader",
-   "notes": [
-    {
-     "titre": "",
-     "blocs": [
-      {
-       "texte": "Traduction française de Player Time, v1.0 du 7 Mars 2022."
-      },
-      {
-       "texte": "Équipe : PlayerTime : Hacking, Traduction."
-      }
-     ]
-    },
-    {
-     "titre": "Le jeu",
-     "blocs": [
-      {
-       "texte": "Le roi Fréderick fait appel à un chevalier de talent, David, afin de découvrir qui est à l'origine de la malédiction lancée sur Green Rod. D'abord envoyé dans le hameau chercher des réponses, ses pérégrinations le mèneront jusqu'à un cimetière, dont l'une des tombes se trouve être un passage secret vers un immense mausolée situé sous la ville. Petit à petit, David va apprendre que ce mausolée est présent depuis des lustres pour garder une entité démoniaque prisonnière sous terre, et que ceux qui se cachent derrière cette malédiction cherchent à le libérer, afin de se venger du Roi. David devra affronter une multitude de monstres et de créatures sinistres afin de sauver les habitants enlevés et offerts en sacrifice au démon, fera d'étonnantes rencontres et sera soumis à des énigmes complexes afin de progresser dans le mausolée et de sauver à la fois Green Rod, mais aussi le monde entier... (source : Wikipédia)"
-      }
-     ]
-    },
-    {
-     "titre": "Notes du traducteur",
-     "blocs": [
-      {
-       "texte": "Le patch [MD] Light Crusader_FR_1.0.ips est à utiliser avec la rom de Light Crusader (USA).md Size:2097152 CRC32:BEB715DC"
-      }
-     ]
-    },
-    {
-     "titre": "Le patch",
-     "blocs": [
-      {
-       "puce": "À appliquer sur Light Crusader (USA).md (2048 Ko, CRC32 BEB715DC)."
-      },
-      {
-       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1405"
-      },
-      {
-       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
-      }
-     ]
-    }
-   ],
-   "avancement": 100,
-   "images": [],
-   "patch": {
-    "fichier": "patchs/light-crusader.ips",
-    "format": "ips",
-    "crc_source": "BEB715DC",
-    "taille_source": 2097152,
-    "taille_patch": 827
    },
    "revision": 1,
    "date_maj": "23/12/2026"
@@ -13402,14 +15590,14 @@
   {
    "nom": "Player Time",
    "traducteur": {
-    "niveau": 31,
-    "titre": "Dompteur d'hexadécimal I",
-    "points": 109
+    "niveau": 34,
+    "titre": "Dompteur d'hexadécimal IV",
+    "points": 125
    },
    "testeur": {
-    "niveau": 36,
-    "titre": "Fouineur de donjons I",
-    "points": 137
+    "niveau": 37,
+    "titre": "Fouineur de donjons II",
+    "points": 150
    },
    "createur": {
     "niveau": 18,
@@ -13420,14 +15608,14 @@
   {
    "nom": "Alucard73",
    "traducteur": {
-    "niveau": 23,
-    "titre": "Apprenti traducteur III",
-    "points": 63
+    "niveau": 22,
+    "titre": "Apprenti traducteur II",
+    "points": 59
    },
    "testeur": {
     "niveau": 26,
     "titre": "Explorateur de menus I",
-    "points": 81
+    "points": 77
    },
    "createur": {
     "niveau": 1,
