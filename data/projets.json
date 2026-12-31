@@ -575,8 +575,8 @@
    "sous_titre": "Mega Drive, Master System, Game Gear, Game Boy, PC Engine, Super Nintendo… sur téléphone, sans rien installer",
    "plateforme": "Navigateur (Android, iPhone, PC)",
    "statut": "Version de test",
-   "version": "2.5.0",
-   "date_version": "25/12/2026",
+   "version": "2.5.1",
+   "date_version": "30/12/2026",
    "resume": "Un émulateur rétro qui tourne directement dans le navigateur du téléphone, avec manette tactile : Mega Drive, 32X, Master System, Game Gear, Game Boy (et Game Boy Camera avec l'appareil photo du téléphone), PC Engine et Super Nintendo. Il reconnaît tout seul les jeux traduits et lance la version française, et on peut jouer à deux en ligne avec un simple code.",
    "format": "lien",
    "lien": "emulateur/",
@@ -763,8 +763,8 @@
     "format": "lien",
     "lien": "emulateur/"
    },
-   "revision": 11,
-   "date_maj": "25/12/2026"
+   "revision": 12,
+   "date_maj": "30/12/2026"
   },
   {
    "ordre": 10,
@@ -1622,6 +1622,122 @@
    },
    "revision": 1,
    "date_maj": "30/12/2026"
+  },
+  {
+   "ordre": 10,
+   "categorie": "Traductions et améliorations",
+   "titre": "Dragon Slayer : The Legend of Heroes",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française complète de ce jeu de rôle de Falcom, resté au Japon sur Mega Drive. Suivez le prince Selios, privé de son trône par le régent Akdam. Tout est traduit depuis le japonais, avec les accents. ROM « world », qui démarre sur toutes les Mega Drive.",
+   "couleur": "#2f6fd0",
+   "rom_attendue": "Dragon Slayer - The Legend of Heroes (Japan)",
+   "nom_sortie": "Dragon Slayer - The Legend of Heroes (FR).bin",
+   "format": "bps",
+   "version": "DSv03",
+   "date_version": "31/12/2026",
+   "nouveautes": [
+    "Relecture complète des dialogues : titres, noms et tournures sont maintenant les mêmes d'un bout à l'autre du jeu, et accordés avec Dragon Slayer II.",
+    "Quelques fautes corrigées."
+   ],
+   "id": "dragon-slayer",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Tous les dialogues, depuis le japonais (près de 2 000 répliques)"
+      },
+      {
+       "puce": "Les combats, les menus, les objets, les sorts, les monstres et les lieux"
+      },
+      {
+       "puce": "L'introduction, les titres de chapitres, la fin et le générique"
+      },
+      {
+       "puce": "Les états affichés en combat (poison, sommeil, garde…)"
+      }
+     ]
+    },
+    {
+     "titre": "Bon à savoir",
+     "blocs": [
+      {
+       "puce": "Le logo du titre est celui d'origine."
+      },
+      {
+       "puce": "Au menu de l'écran titre, le bouton B affiche un QR code vers ce site."
+      },
+      {
+       "puce": "Mode debug des développeurs, caché dans le jeu d'origine : au menu titre, A tenu + START. Ensuite, C tenu + direction pour marcher vite à travers les murs, et A tenu + bas pour le menu rapide avec « EXP + », qui fait gagner un niveau."
+      },
+      {
+       "puce": "Version de test : le début, les combats, la boutique, les sauvegardes et la fin ont été essayés dans l'émulateur, mais pas encore l'aventure entière ni une vraie console."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "DSv03 (31/12/2026) : Relecture complète des dialogues : titres, noms et tournures sont maintenant les mêmes d'un bout à l'autre du jeu, et accordés avec Dragon Slayer II ; Quelques fautes corrigées"
+      },
+      {
+       "puce": "DSv02 (31/12/2026) : Le mode debug des développeurs, caché dans le jeu d'origine, est rouvert : A tenu + START au menu titre ; Les textes de la fin ne sont plus rognés en bas des lettres ; Le QR code vers le site s'ouvre maintenant avec le bouton B au menu titre"
+      },
+      {
+       "puce": "DSv01 (31/12/2026) : Première version : tout le jeu est en français, avec les accents : dialogues, combats, menus, objets, sorts, lieux et générique ; La ROM démarre sur toutes les Mega Drive (japonaise, américaine, européenne) ; Au menu de l'écran titre, le bouton A affiche un QR code vers le site ; Les textes s'affichent plus vite qu'en japonais, car les phrases françaises sont plus longues"
+      }
+     ]
+    }
+   ],
+   "avancement": 91,
+   "images": [
+    {
+     "src": "images/dragon-slayer/01_titre.png",
+     "legende": "Le menu de l'écran titre"
+    },
+    {
+     "src": "images/dragon-slayer/02_intro.png",
+     "legende": "L'introduction du jeu"
+    },
+    {
+     "src": "images/dragon-slayer/03_dialogue.png",
+     "legende": "Lias fait la leçon au prince Selios"
+    },
+    {
+     "src": "images/dragon-slayer/04_combat.png",
+     "legende": "Un combat contre une Limace"
+    },
+    {
+     "src": "images/dragon-slayer/05_equipement.png",
+     "legende": "L'équipement et les caractéristiques"
+    },
+    {
+     "src": "images/dragon-slayer/06_menu.png",
+     "legende": "Le menu, avec les sauvegardes et les options"
+    },
+    {
+     "src": "images/dragon-slayer/07_generique.png",
+     "legende": "Le crédit dans le générique de fin"
+    },
+    {
+     "src": "images/dragon-slayer/08_site.png",
+     "legende": "Bouton B au menu titre : le lien vers le site"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/dragon-slayer.bps",
+    "format": "bps",
+    "crc_source": "01BC1604",
+    "taille_source": 2097152,
+    "crc_sortie": "661AC3D1",
+    "taille_sortie": 2097152,
+    "taille_patch": 503187
+   },
+   "revision": 1,
+   "date_maj": "31/12/2026"
   },
   {
    "ordre": 10,
@@ -5148,30 +5264,32 @@
    "ordre": 10,
    "categorie": "Traductions et améliorations",
    "titre": "Streets of Rage",
-   "sous_titre": "Traduction française",
+   "sous_titre": "Traduction française et ennemis jouables",
    "plateforme": "Mega Drive",
    "statut": "Version de test",
-   "resume": "Traduction française complète du beat them all de Sega : intro, fiches des héros, menus, grands mots en jeu, dialogues du chef et les deux fins. L'histoire et les dialogues sont traduits du japonais.",
+   "resume": "Le beat them all de Sega entièrement en français, avec l'histoire et les dialogues traduits du japonais. En plus : 29 ennemis à débloquer et à jouer, de GALSIA à MR.X, chacun avec ses coups, ses sons et sa propre fin.",
    "couleur": "#e0a020",
    "rom_attendue": "Streets of Rage (World) (Rev A)",
    "nom_sortie": "Streets of Rage (FR).bin",
-   "format": "bps",
-   "version": "SR1v02",
-   "date_version": "28/12/2026",
+   "format": "recette",
+   "version": "SR1v04",
+   "date_version": "30/12/2026",
    "nouveautes": [
-    "Logo au choix sur l'écran titre : Streets of Rage ou Bare Knuckle (GAUCHE / DROITE).",
-    "Manette 6 boutons : le coup arrière sur un seul bouton, Z.",
-    "Souther apparaît au niveau 6 dans des couleurs oubliées de la cartouche (à désactiver dans Options > BONUS).",
-    "Les noms secrets des développeurs fonctionnent enfin : MOM donne 90 vies !",
-    "Réglages et meilleurs scores gardés en sauvegarde.",
-    "Mode debug complété : invincibilité, temps figé, appels illimités, fin de niveau et scènes au choix.",
-    "Corrigé : le texte de la démonstration est traduit, et un « A » ne reste plus dans le bandeau après un CONTINUE."
+    "Version de test : 29 ennemis jouables, de GALSIA à MR.X, avec leurs coups, leurs couleurs et leurs sons.",
+    "Bats un ennemi pour le débloquer, difficulté par difficulté.",
+    "Une fin différente pour chaque ennemi, et MR.X a une réplique pour chacun.",
+    "Bestiaire : une fiche par ennemi battu.",
+    "Reprends ta partie où tu l'as laissée : une sauvegarde par difficulté.",
+    "Les lettres accentuées sont à la même hauteur que les autres."
    ],
    "id": "streets-of-rage",
    "notes": [
     {
-     "titre": "",
+     "titre": "Version de test",
      "blocs": [
+      {
+       "texte": "Cette version a été testée sur émulateur, pas encore jusqu'au bout sur une vraie console. Si tu vois un problème, dis-le sur le Discord Player Time."
+      },
       {
        "texte": "La cartouche d'origine contient à la fois le texte japonais et le texte anglais, qui ne racontent pas tout à fait la même chose. Cette version française suit le japonais pour l'histoire et les dialogues du chef."
       }
@@ -5195,10 +5313,30 @@
      ]
     },
     {
+     "titre": "Ennemis jouables",
+     "blocs": [
+      {
+       "puce": "29 ennemis à jouer, avec leurs vrais coups, leurs couleurs et leurs sons. Au choix du personnage : HAUT ou BAS."
+      },
+      {
+       "puce": "Pour jouer un ennemi, il faut l'avoir battu dans la même difficulté."
+      },
+      {
+       "puce": "Une fin à lui pour chaque ennemi qui bat MR.X, et des dialogues écrits pour lui."
+      },
+      {
+       "puce": "Bestiaire : une fiche par ennemi battu, avec santé, force, vitesse et niveaux."
+      }
+     ]
+    },
+    {
      "titre": "Bonus",
      "blocs": [
       {
        "puce": "Logo du titre au choix : GAUCHE ou DROITE sur l'écran titre pour passer de Streets of Rage à Bare Knuckle."
+      },
+      {
+       "puce": "Les réglages, les meilleurs scores et les ennemis débloqués sont gardés en sauvegarde."
       },
       {
        "puce": "Manette 6 boutons : Z fait le coup arrière avec un seul bouton. La manette 3 boutons marche comme avant."
@@ -5210,7 +5348,7 @@
        "puce": "Noms secrets des développeurs, remis en marche : tapez MOM, SUN, UDI, BO ou ORE à la saisie du nom, puis rejouez."
       },
       {
-       "puce": "Les réglages et les meilleurs scores sont gardés en sauvegarde."
+       "puce": "Reprise de partie : une sauvegarde par difficulté, avec la difficulté choisie au début de la partie."
       },
       {
        "puce": "Mode debug : sur l'écran titre, tenir A et appuyer sur START. Vies, niveau de départ, invincibilité, temps figé, appels police illimités, scènes du chef et des fins. En pause, A termine le niveau."
@@ -5235,6 +5373,9 @@
      "titre": "Historique des versions",
      "blocs": [
       {
+       "puce": "SR1v04 (30/12/2026) : Version de test : 29 ennemis jouables, de GALSIA à MR.X, avec leurs coups, leurs couleurs et leurs sons ; Bats un ennemi pour le débloquer, difficulté par difficulté ; Une fin différente pour chaque ennemi, et MR.X a une réplique pour chacun ; Bestiaire : une fiche par ennemi battu ; Reprends ta partie où tu l'as laissée : une sauvegarde par difficulté ; Les lettres accentuées sont à la même hauteur que les autres"
+      },
+      {
        "puce": "SR1v02 (28/12/2026) : Logo au choix sur l'écran titre : Streets of Rage ou Bare Knuckle (GAUCHE / DROITE) ; Manette 6 boutons : le coup arrière sur un seul bouton, Z ; Souther apparaît au niveau 6 dans des couleurs oubliées de la cartouche (à désactiver dans Options > BONUS) ; Les noms secrets des développeurs fonctionnent enfin : MOM donne 90 vies ! ; Réglages et meilleurs scores gardés en sauvegarde ; Mode debug complété : invincibilité, temps figé, appels illimités, fin de niveau et scènes au choix ; Corrigé : le texte de la démonstration est traduit, et un « A » ne reste plus dans le bandeau après un CONTINUE"
       },
       {
@@ -5243,52 +5384,71 @@
      ]
     }
    ],
-   "avancement": 90,
+   "avancement": 95,
    "images": [
     {
      "src": "images/streets-of-rage/01_titre.png",
      "legende": "Écran titre"
     },
     {
-     "src": "images/streets-of-rage/02_intro.png",
+     "src": "images/streets-of-rage/02_bongo_jouable.png",
+     "legende": "BONGO, joué par le joueur 1"
+    },
+    {
+     "src": "images/streets-of-rage/03_choix_ennemi.png",
+     "legende": "Les ennemis battus rejoignent le choix du personnage"
+    },
+    {
+     "src": "images/streets-of-rage/04_mrx_jouable.png",
+     "legende": "MR.X et sa mitraillette, jouables aussi"
+    },
+    {
+     "src": "images/streets-of-rage/05_bestiaire.png",
+     "legende": "Le bestiaire : une fiche par ennemi battu"
+    },
+    {
+     "src": "images/streets-of-rage/06_mrx_jack.png",
+     "legende": "MR.X reçoit JACK dans son bureau"
+    },
+    {
+     "src": "images/streets-of-rage/07_fin_bongo.png",
+     "legende": "La fin de BONGO"
+    },
+    {
+     "src": "images/streets-of-rage/08_intro.png",
      "legende": "L'histoire, traduite du japonais"
     },
     {
-     "src": "images/streets-of-rage/03_choix_du_heros.png",
-     "legende": "Choix du héros"
-    },
-    {
-     "src": "images/streets-of-rage/04_jeu.png",
-     "legende": "En jeu : bandeau en français"
-    },
-    {
-     "src": "images/streets-of-rage/05_dialogue_du_chef.png",
+     "src": "images/streets-of-rage/09_dialogue_du_chef.png",
      "legende": "La proposition du chef du Syndicat"
     },
     {
-     "src": "images/streets-of-rage/06_souther_inedit.png",
+     "src": "images/streets-of-rage/10_souther_inedit.png",
      "legende": "Souther dans ses couleurs jamais utilisées, au niveau 6"
     },
     {
-     "src": "images/streets-of-rage/07_logo_japonais.png",
+     "src": "images/streets-of-rage/11_logo_japonais.png",
      "legende": "Le logo japonais, au choix sur toutes les consoles"
     },
     {
-     "src": "images/streets-of-rage/08_fin.png",
+     "src": "images/streets-of-rage/12_fin.png",
      "legende": "La bonne fin"
     }
    ],
    "patch": {
-    "fichier": "patchs/streets-of-rage.bps",
-    "format": "bps",
+    "fichier": "patchs/streets-of-rage.recette",
+    "format": "recette",
     "crc_source": "4052E845",
     "taille_source": 524288,
-    "crc_sortie": "1454C2A7",
-    "taille_sortie": 1048576,
-    "taille_patch": 20441
+    "crc_sortie": "6B683E38",
+    "taille_sortie": 2097152,
+    "taille_patch": 80711,
+    "crc_anciens": [
+     "1454C2A7"
+    ]
    },
-   "revision": 1,
-   "date_maj": "29/12/2026"
+   "revision": 2,
+   "date_maj": "31/12/2026"
   },
   {
    "ordre": 10,
@@ -6689,6 +6849,117 @@
    },
    "revision": 1,
    "date_maj": "30/12/2026"
+  },
+  {
+   "ordre": 11,
+   "categorie": "Traductions et améliorations",
+   "titre": "Dragon Slayer II : The Legend of Heroes",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega Drive",
+   "statut": "Version de test",
+   "resume": "Traduction française complète de la suite de Dragon Slayer, restée au Japon sur Mega Drive. Vingt ans après, le prince Atlas, fils de Selios, part découvrir le monde. Tout est traduit depuis le japonais, avec les accents. ROM « world », qui démarre sur toutes les Mega Drive.",
+   "couleur": "#c9a227",
+   "rom_attendue": "Dragon Slayer II - The Legend of Heroes (Japan)",
+   "nom_sortie": "Dragon Slayer II - The Legend of Heroes (FR).bin",
+   "format": "bps",
+   "version": "DS2v02",
+   "date_version": "31/12/2026",
+   "nouveautes": [
+    "Relecture complète des dialogues : les personnages gardent le même ton, le même tutoiement et les mêmes titres d'une scène à l'autre.",
+    "L'« amulette de malheur » devient « amulette anti-malheur » : elle protège des catastrophes.",
+    "Une réplique de Landor au début du jeu, qui prêtait à confusion, est corrigée.",
+    "Les noms et les titres sont accordés avec le premier Dragon Slayer (le duché de Wonlik, par exemple)."
+   ],
+   "id": "dragon-slayer-2",
+   "notes": [
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Tous les dialogues, depuis le japonais (près de 2 200 répliques), avec les mêmes noms que dans la VF du premier jeu"
+      },
+      {
+       "puce": "Les combats, les menus, les objets, les sorts, les monstres et les lieux"
+      },
+      {
+       "puce": "L'introduction, les titres de chapitres, la fin et le générique"
+      },
+      {
+       "puce": "Les états affichés en combat (poison, sommeil, garde…)"
+      }
+     ]
+    },
+    {
+     "titre": "Bon à savoir",
+     "blocs": [
+      {
+       "puce": "Le logo du titre est celui d'origine."
+      },
+      {
+       "puce": "Au menu de l'écran titre, le bouton B affiche un QR code vers ce site."
+      },
+      {
+       "puce": "Mode debug des développeurs, caché dans le jeu d'origine : au menu titre, A tenu + START. Ensuite, C tenu + direction pour marcher vite à travers les murs, et A tenu + bas pour le menu rapide avec « EXP + », qui fait gagner un niveau."
+      },
+      {
+       "puce": "Version de test : le prologue, les combats, la boutique, les sauvegardes et la fin ont été essayés dans l'émulateur, mais pas encore l'aventure entière ni une vraie console."
+      }
+     ]
+    },
+    {
+     "titre": "Historique des versions",
+     "blocs": [
+      {
+       "puce": "DS2v02 (31/12/2026) : Relecture complète des dialogues : les personnages gardent le même ton, le même tutoiement et les mêmes titres d'une scène à l'autre ; L'« amulette de malheur » devient « amulette anti-malheur » : elle protège des catastrophes ; Une réplique de Landor au début du jeu, qui prêtait à confusion, est corrigée ; Les noms et les titres sont accordés avec le premier Dragon Slayer (le duché de Wonlik, par exemple)"
+      },
+      {
+       "puce": "DS2v01 (31/12/2026) : Première version : tout le jeu est en français, avec les accents : dialogues, combats, menus, objets, sorts, lieux et générique ; La ROM démarre sur toutes les Mega Drive (japonaise, américaine, européenne) ; Au menu de l'écran titre, le bouton B affiche un QR code vers le site ; Le mode debug des développeurs, caché dans le jeu d'origine, est rouvert : A tenu + START au menu titre"
+      }
+     ]
+    }
+   ],
+   "avancement": 90,
+   "images": [
+    {
+     "src": "images/dragon-slayer-2/01_titre.png",
+     "legende": "Le menu de l'écran titre"
+    },
+    {
+     "src": "images/dragon-slayer-2/02_intro.png",
+     "legende": "L'introduction du jeu"
+    },
+    {
+     "src": "images/dragon-slayer-2/03_dialogue.png",
+     "legende": "Le roi Selios et son fils Atlas"
+    },
+    {
+     "src": "images/dragon-slayer-2/04_combat.png",
+     "legende": "Un combat contre une limace"
+    },
+    {
+     "src": "images/dragon-slayer-2/05_equipement.png",
+     "legende": "L'équipement et les caractéristiques"
+    },
+    {
+     "src": "images/dragon-slayer-2/06_generique.png",
+     "legende": "Le crédit dans le générique de fin"
+    },
+    {
+     "src": "images/dragon-slayer-2/07_site.png",
+     "legende": "Bouton B au menu titre : le lien vers le site"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/dragon-slayer-2.bps",
+    "format": "bps",
+    "crc_source": "46924DC3",
+    "taille_source": 2097152,
+    "crc_sortie": "FD1DD1F8",
+    "taille_sortie": 2097152,
+    "taille_patch": 512259
+   },
+   "revision": 1,
+   "date_maj": "31/12/2026"
   },
   {
    "ordre": 11,
@@ -13285,8 +13556,8 @@
    "rom_attendue": "Cadash (Japan).pce (No-Intro), CRC32 8DC0D85F",
    "nom_sortie": "Cadash (FR).pce",
    "format": "bps",
-   "version": "v1.1",
-   "date_version": "23/12/2026",
+   "version": "v1.2",
+   "date_version": "26/12/2026",
    "traduit": [
     "Tous les textes du jeu (100 %)",
     "Tous les graphismes (100 %) : écran de choix des classes, menus"
@@ -13300,7 +13571,7 @@
        "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
       },
       {
-       "texte": "Traduction française d'Alucard73 (RG Alucania), version 1.1 du 23/12/2026."
+       "texte": "Traduction française d'Alucard73 (RG Alucania), version 1.2 du 26/12/2026."
       }
      ]
     },
@@ -13338,7 +13609,10 @@
      "titre": "Historique",
      "blocs": [
       {
-       "puce": "v1.1 (23/12/2026) : traduction faite à partir de la version japonaise du jeu."
+       "puce": "v1.2 (26/12/2026) : dialogues des boutiques et deux autres dialogues remis dans leur cadre ; correction dans les crédits du jeu."
+      },
+      {
+       "puce": "v1.1 (23/12/2026) : traduction faite à partir de la version japonaise du jeu ; correction des dialogues qui ne s'affichaient pas."
       },
       {
        "puce": "v1.0 (19/12/2026) : traduction initiale (version américaine)."
@@ -13377,15 +13651,16 @@
     "format": "bps",
     "crc_source": "8DC0D85F",
     "taille_source": 393216,
-    "crc_sortie": "99099480",
+    "crc_sortie": "B8741E74",
     "taille_sortie": 524288,
-    "taille_patch": 142720,
+    "taille_patch": 143040,
     "crc_anciens": [
-     "F528D8B2"
+     "F528D8B2",
+     "99099480"
     ]
    },
-   "revision": 2,
-   "date_maj": "23/12/2026"
+   "revision": 3,
+   "date_maj": "31/12/2026"
   },
   {
    "ordre": 202,
@@ -13553,6 +13828,111 @@
    },
    "revision": 1,
    "date_maj": "23/12/2026"
+  },
+  {
+   "ordre": 203,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Ninja Spirit",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "PC Engine",
+   "statut": "Terminée",
+   "resume": "Le jeu d'action et de ninjas d'Irem, entièrement en français sur PC Engine : textes et graphismes traduits par Alucard73.",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Ninja Spirit (USA).pce (No-Intro), CRC32 DE8AF1C1",
+   "nom_sortie": "Ninja Spirit (FR).pce",
+   "format": "bps",
+   "version": "v1.0",
+   "date_version": "30/12/2026",
+   "traduit": [
+    "Tous les textes du jeu (100 %)",
+    "Tous les graphismes (100 %) : écran titre, menus, chapitres"
+   ],
+   "id": "alucard73-ninja-spirit",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), version 1.0 du 30/12/2026."
+      }
+     ]
+    },
+    {
+     "titre": "L'histoire",
+     "blocs": [
+      {
+       "texte": "Votre père a été tué par un esprit ninja qui s'est échappé en prenant l'apparence d'un loup. Votre soif de vengeance vous plonge dans un monde maléfique et surnaturel. Affrontez Hanzo le démon et l'Ogre aux deux haches, avec l'aide de vos Alter Egos, des incarnations de l'ombre de votre propre esprit vengeur qui combattent à vos côtés."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Script : 100 %."
+      },
+      {
+       "puce": "Graphismes : 100 %."
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "À appliquer sur Ninja Spirit (USA).pce (No-Intro), 512 Ko, CRC32 DE8AF1C1."
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    },
+    {
+     "titre": "Historique",
+     "blocs": [
+      {
+       "puce": "v1.0 (30/12/2026) : traduction initiale."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-ninja-spirit/01_titre.png",
+     "legende": "L'écran titre en français"
+    },
+    {
+     "src": "images/alucard73-ninja-spirit/02_menu.png",
+     "legende": "Le menu de départ"
+    },
+    {
+     "src": "images/alucard73-ninja-spirit/03_chapitre.png",
+     "legende": "Chapitre 1 : Asura"
+    },
+    {
+     "src": "images/alucard73-ninja-spirit/04_scores.png",
+     "legende": "Avant la partie"
+    },
+    {
+     "src": "images/alucard73-ninja-spirit/05_jeu.png",
+     "legende": "En jeu"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-ninja-spirit.bps",
+    "format": "bps",
+    "crc_source": "DE8AF1C1",
+    "taille_source": 524288,
+    "crc_sortie": "254B4BA9",
+    "taille_sortie": 557056,
+    "taille_patch": 56238
+   },
+   "revision": 1,
+   "date_maj": "31/12/2026"
   },
   {
    "ordre": 203,
@@ -15102,93 +15482,6 @@
   {
    "ordre": 250,
    "categorie": "Traductions d'Alucard73",
-   "titre": "Trouble Shooter",
-   "sous_titre": "Traduction française par Alucard73",
-   "plateforme": "Mega Drive",
-   "statut": "Terminée",
-   "resume": "Trouble Shooter (Battle Mania au Japon) est un jeu vidéo de type shoot them up sorti en 1991 sur Mega Drive. Le jeu a été développé et édité par Vic Tokai. (source : Wikipédia)",
-   "couleur": "#5aa0d8",
-   "credit": "Traduction : Alucard73",
-   "rom_attendue": "Trouble Shooter (USA).md",
-   "nom_sortie": "Trouble Shooter (FR).md",
-   "format": "ips",
-   "version": "v1.0",
-   "date_version": "11 Novembre 2023",
-   "teste_par": "Munch",
-   "id": "alucard73-trouble-shooter",
-   "notes": [
-    {
-     "titre": "",
-     "blocs": [
-      {
-       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
-      },
-      {
-       "texte": "Traduction française d'Alucard73 (RG Alucania), v1.0 du 11 Novembre 2023."
-      },
-      {
-       "texte": "Équipe : Alucard73 : Hacking, traduction Munch : Test et relecture."
-      }
-     ]
-    },
-    {
-     "titre": "Le jeu",
-     "blocs": [
-      {
-       "texte": "Trouble Shooter (Battle Mania au Japon) est un jeu vidéo de type shoot them up sorti en 1991 sur Mega Drive. Le jeu a été développé et édité par Vic Tokai. (source : Wikipédia)"
-      }
-     ]
-    },
-    {
-     "titre": "Notes du traducteur",
-     "blocs": [
-      {
-       "texte": "Vous pouvez utiliser LunarIPS ou Floating IPS. ROM utilisée: Trouble Shooter (USA).md CRC32:BECFC39B Size: 524288 Ce qui a été fait : Script : 100 % Graphismes: 0 % Ce qui n'a pas été fait : Les Options (problème avec le nombre de caractères)"
-      }
-     ]
-    },
-    {
-     "titre": "Le patch",
-     "blocs": [
-      {
-       "puce": "À appliquer sur Trouble Shooter (USA).md (512 Ko, CRC32 BECFC39B)."
-      },
-      {
-       "puce": "Fiche d'origine sur la TRAF : https://traf.romhack.org/?p=patchs&pid=1495"
-      },
-      {
-       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
-      }
-     ]
-    }
-   ],
-   "images": [
-    {
-     "src": "images/alucard73-trouble-shooter/01.png",
-     "legende": ""
-    },
-    {
-     "src": "images/alucard73-trouble-shooter/02.png",
-     "legende": ""
-    },
-    {
-     "src": "images/alucard73-trouble-shooter/03.png",
-     "legende": ""
-    }
-   ],
-   "patch": {
-    "fichier": "patchs/alucard73-trouble-shooter.ips",
-    "format": "ips",
-    "crc_source": "BECFC39B",
-    "taille_source": 524288,
-    "taille_patch": 25421
-   },
-   "revision": 1,
-   "date_maj": "23/12/2026"
-  },
-  {
-   "ordre": 250,
-   "categorie": "Traductions d'Alucard73",
    "titre": "Valkyrie no Densetsu",
    "sous_titre": "Traduction française par Alucard73",
    "plateforme": "PC Engine",
@@ -15592,12 +15885,12 @@
    "traducteur": {
     "niveau": 34,
     "titre": "Dompteur d'hexadécimal IV",
-    "points": 125
+    "points": 127
    },
    "testeur": {
-    "niveau": 37,
-    "titre": "Fouineur de donjons II",
-    "points": 150
+    "niveau": 38,
+    "titre": "Fouineur de donjons III",
+    "points": 152
    },
    "createur": {
     "niveau": 18,
@@ -15615,7 +15908,7 @@
    "testeur": {
     "niveau": 26,
     "titre": "Explorateur de menus I",
-    "points": 77
+    "points": 80
    },
    "createur": {
     "niveau": 1,
@@ -15652,24 +15945,6 @@
     "niveau": 11,
     "titre": "Chasseur de bugs I",
     "points": 18
-   },
-   "createur": {
-    "niveau": 1,
-    "titre": "Gribouilleur de sprites I",
-    "points": 0
-   }
-  },
-  {
-   "nom": "Munch",
-   "traducteur": {
-    "niveau": 1,
-    "titre": "Souffleur de cartouche I",
-    "points": 0
-   },
-   "testeur": {
-    "niveau": 4,
-    "titre": "Joueur curieux IV",
-    "points": 3
    },
    "createur": {
     "niveau": 1,

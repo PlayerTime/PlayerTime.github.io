@@ -12,8 +12,8 @@ import { dessinerTicket, bruitImprimante, PAPIERS } from './retro/imprimante.js'
 const $ = (s) => document.querySelector(s);
 const VERSION_COEUR = 'blastem-1.0.0+22';
 // Version de l'appli : à changer à chaque mise à jour, en même temps que VERSION dans sw.js
-export const VERSION_APPLI = '2.5.0';
-const DATE_APPLI = '25/12/2026';
+export const VERSION_APPLI = '2.5.1';
+const DATE_APPLI = '30/12/2026';
 const OWNER = 'menu';
 
 // ------------------------------------------------------------------ réglages
@@ -647,7 +647,7 @@ async function chargerCatalogue() {
     const r = await fetch('../data/projets.json', { cache: 'no-cache' });
     if (!r.ok) throw new Error();
     const d = await r.json();
-    catalogue = (d.projets || []).filter((p) => p.patch && ['bps', 'ips'].includes(p.patch.format)
+    catalogue = (d.projets || []).filter((p) => p.patch && ['bps', 'ips', 'recette'].includes(p.patch.format)
       && extDe(p.plateforme) && p.patch.crc_source);
   } catch {
     catalogue = []; // hors ligne et jamais chargé : on joue sans proposer de traduction
@@ -744,7 +744,7 @@ async function patcher(p, source) {
   const r = await fetch('../' + p.patch.fichier + (p.revision ? '?r=' + p.revision : ''), { cache: 'no-cache' });
   if (!r.ok) throw new Error('patch introuvable sur le site (connexion internet ?)');
   const brut = new Uint8Array(await r.arrayBuffer());
-  const out = p.patch.format === 'ips' ? appliquerIPS(source, brut) : appliquerBPS(source, brut);
+  const out = p.patch.format === 'recette' ? await Recette.appliquer(source, brut) : p.patch.format === 'ips' ? appliquerIPS(source, brut) : appliquerBPS(source, brut);
   if (p.patch.crc_sortie && crc32(out) !== p.patch.crc_sortie) throw new Error('la vérification après le patch a échoué');
   return out;
 }

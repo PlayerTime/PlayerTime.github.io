@@ -134,6 +134,13 @@ const Patcheur = (() => {
         'Choisis la ROM officielle sans modification.');
     }
     log('ROM reconnue. Application du patch…');
+    if (info.format === 'recette') {        // dessins refaits à partir de la ROM du joueur (recette.js)
+      let faite;
+      try { faite = await Recette.appliquer(data, patch); }
+      catch (e) { throw e instanceof Recette.ErreurRecette ? new ErreurPatch(e.message) : e; }
+      log('Patch appliqué et vérifié.');
+      return [{ blob: new Blob([faite], { type: 'application/octet-stream' }) }];
+    }
     if (info.format === 'ips') {
       const out = appliquerIPS(data, patch);
       log('Patch appliqué.');

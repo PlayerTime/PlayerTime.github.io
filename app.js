@@ -540,7 +540,7 @@ function panneau(p) {
     el('p', { class: 'attendue', text: `ROM attendue : ${p.rom_attendue}` + (info.crc_source ? ` (CRC32 ${info.crc_source}).` : '.') }),
     choixConsole, depot, barre, journal, sorties,
     // Consoles de l'émulateur en ligne : on peut aussi jouer tout de suite en français
-    (!cd && ['bps', 'ips'].includes(info.format) && info.crc_source
+    (!cd && ['bps', 'ips', 'recette'].includes(info.format) && info.crc_source
       && /mega ?drive|genesis|master ?system|game ?gear|game ?boy|pc ?engine|turbografx|super ?nintendo|super ?famicom|32x/i.test(p.plateforme || ''))
       ? el('div', { class: 'telechargements' }, el('a', { class: 'bouton', href: BASE + 'emulateur/?patch=' + encodeURIComponent(p.id),
           text: '▶ Jouer en français dans l’émulateur (téléphone ou PC)',
