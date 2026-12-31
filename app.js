@@ -66,6 +66,8 @@ const Stats = (() => {
   };
 })();
 const estJeu = p => p.patch && p.patch.format === 'jeu';
+// fiche « vitrine » : jeu publié sur le site d'un partenaire (la carte mène directement là-bas)
+const estExterne = p => !!(p.patch && p.patch.format === 'externe' && p.patch.lien);
 const cheminCompteur = p => (estJeu(p) ? 'telechargement-' : 'patch-') + p.id;
 const nbFois = (n, jeu) => `${jeu ? 'Téléchargé' : 'Patché'} ${n.toLocaleString('fr-FR')} fois`;
 async function remplirCompteur(span, p) {
@@ -114,9 +116,14 @@ async function charger() {
   }
 }
 
-function etiquettes(p) {
+function etiquettes(p, surFiche = false) {
   return el('div', { class: 'etiquettes' },
     p.plateforme ? el('span', { class: 'etiquette etiquette-console' }, iconeConsole(p.plateforme), p.plateforme) : null,
+    // « Édition Player Time » (reglages_site.json, « editions_player_time ») : sur la fiche, un clic explique le badge
+    p.edition ? (surFiche
+      ? el('button', { type: 'button', class: 'etiquette etiquette-edition', title: 'À quoi sert ce badge ?', onclick: ouvrirEdition }, '★ Édition Player Time')
+      : survolEdition(el('span', { class: 'etiquette etiquette-edition', tabindex: '0' }, '★ Édition Player Time'), p)) : null,
+    estExterne(p) ? el('span', { class: 'etiquette etiquette-externe', text: '↗ Sur le site ' + (p.patch.site || 'partenaire') }) : null,
     el('span', { class: 'etiquette statut-' + slug(p.statut || ''), text: p.statut }),
     p.credit ? el('span', { class: 'etiquette etiquette-credit', text: p.credit }) : null,
     p.teste_par ? el('span', { class: 'etiquette etiquette-credit', text: 'Testé par ' + p.teste_par }) : null,
@@ -137,7 +144,7 @@ function barre(p) {
     el('span', { class: 'avancement-piste' }, el('span', { class: 'avancement-plein', style: 'width:' + a + '%' })));
 }
 function compteur(p) {
-  if (!Stats.actif() || !p.patch || p.patch.format === 'lien') return null;
+  if (!Stats.actif() || !p.patch || p.patch.format === 'lien' || estExterne(p)) return null;
   const span = el('span', { class: 'etiquette etiquette-compteur', 'data-id': p.id, hidden: true });
   remplirCompteur(span, p);
   return span;
@@ -149,7 +156,76 @@ function vignette(p) {
     img ? el('img', { src: img.src, alt: '', loading: 'lazy', width: 512, height: 448 })
         : el('div', { class: 'vignette-vide', style: `--teinte:${p.couleur || ''}`, text: p.titre }),
     // petite icône de la console dans le coin, pour ne pas confondre deux jeux du même nom
-    p.plateforme && p.plateforme !== 'Windows' ? el('span', { class: 'badge-console', title: p.plateforme }, iconeConsole(p.plateforme)) : null);
+    p.plateforme && p.plateforme !== 'Windows' ? el('span', { class: 'badge-console', title: p.plateforme }, iconeConsole(p.plateforme)) : null,
+    p.edition ? survolEdition(el('span', { class: 'ruban-edition', tabindex: '0', 'aria-label': 'Édition Player Time' }, '★'), p) : null);
+}
+
+/* ---------- Édition Player Time : jeux qui vont plus loin qu'une traduction ---------- */
+// Sur les cartes : survoler l'étoile ou l'étiquette affiche la fiche « Édition Player Time » (la liste des ajouts).
+// Au doigt (pas de survol) : un premier appui l'affiche au lieu d'ouvrir le jeu, un appui ailleurs la ferme.
+let bulleEdition = null, bulleCible = null;
+function fermerBulleEdition() {
+  if (bulleEdition) bulleEdition.remove();
+  if (bulleCible) delete bulleCible.dataset.appui;
+  bulleEdition = bulleCible = null;
+}
+function montrerBulleEdition(cible, p) {
+  if (bulleCible === cible) return;
+  fermerBulleEdition();
+  bulleCible = cible;
+  bulleEdition = el('div', { class: 'fenetre bulle-edition', role: 'tooltip' },
+    el('h3', {}, el('span', { class: 'etoile-edition', 'aria-hidden': 'true', text: '★ ' }), 'Édition Player Time'),
+    el('p', { text: p.titre + ' : plus qu’une traduction, cette version ajoute au jeu d’origine' }),
+    el('ul', {}, p.edition.map(t => el('li', { text: t }))));
+  document.body.append(bulleEdition);
+  const r = cible.getBoundingClientRect(), b = bulleEdition.getBoundingClientRect();
+  const marge = 8, large = document.documentElement.clientWidth, haut = document.documentElement.clientHeight;
+  let x = Math.min(Math.max(marge, r.left + r.width / 2 - b.width / 2), large - b.width - marge);
+  let y = r.bottom + 8;
+  if (y + b.height > haut - marge && r.top - b.height - 8 > marge) y = r.top - b.height - 8;
+  bulleEdition.style.left = (x + window.scrollX) + 'px';
+  bulleEdition.style.top = (y + window.scrollY) + 'px';
+}
+function survolEdition(cible, p) {
+  const souris = () => matchMedia('(hover: hover)').matches;    // au doigt, le navigateur imite des survols : on les ignore
+  cible.addEventListener('mouseenter', () => { if (souris()) montrerBulleEdition(cible, p); });
+  cible.addEventListener('mouseleave', () => { if (souris()) fermerBulleEdition(); });
+  cible.addEventListener('focus', () => montrerBulleEdition(cible, p));
+  cible.addEventListener('blur', fermerBulleEdition);
+  cible.addEventListener('click', (e) => {
+    if (matchMedia('(hover: hover)').matches) return;          // à la souris, le clic ouvre le jeu comme avant
+    if (bulleCible === cible && cible.dataset.appui) return;    // 2e appui : on laisse ouvrir le jeu
+    e.preventDefault(); e.stopPropagation(); montrerBulleEdition(cible, p);
+    cible.dataset.appui = '1';
+  });
+  return cible;
+}
+document.addEventListener('pointerdown', (e) => { if (bulleCible && !bulleCible.contains(e.target)) fermerBulleEdition(); }, true);
+window.addEventListener('scroll', () => { if (!matchMedia('(hover: hover)').matches) return; fermerBulleEdition(); }, { passive: true });
+function encartEdition(p) {
+  if (!p.edition) return null;
+  return el('section', { class: 'fenetre encart-edition' },
+    el('h2', {}, el('span', { class: 'etoile-edition', 'aria-hidden': 'true', text: '★ ' }), 'Édition Player Time'),
+    el('p', { text: 'Plus qu’une traduction : cette version ajoute au jeu d’origine' }),
+    el('ul', {}, p.edition.map(t => el('li', { text: t }))),
+    el('button', { type: 'button', class: 'bouton bouton-secondaire', onclick: ouvrirEdition, text: 'À quoi sert ce badge ?' }));
+}
+function ouvrirEdition() {
+  const jeux = (DONNEES.projets || []).filter(x => x.edition);
+  const d = el('dialog', { class: 'fenetre fenetre-grades fenetre-edition', 'aria-label': 'Édition Player Time' },
+    el('div', { class: 'grades-tete' },
+      el('h3', { text: '★ Édition Player Time' }),
+      el('button', { type: 'button', class: 'bouton bouton-fermer', 'data-fermer': '', text: 'Fermer' })),
+    el('p', { text: 'Ce badge est réservé aux jeux qui ont reçu un vrai travail d’amélioration, en plus de la traduction : '
+      + 'nouveaux modes, aides pour jouer, succès à décrocher, contenu ajouté ou rétabli…' }),
+    el('p', { text: 'Une traduction, même très soignée, ne le reçoit pas à elle seule. Les petits bonus présents dans beaucoup de jeux '
+      + '(mode debug, écran SITE avec QR code) ne suffisent pas non plus.' }),
+    el('p', { text: 'C’est Player Time qui choisit les jeux, un par un. Chaque fiche explique ce que l’édition ajoute.' }),
+    el('h4', { text: jeux.length > 1 ? `Les ${jeux.length} jeux en Édition Player Time` : 'Le jeu en Édition Player Time' }),
+    el('ul', { class: 'liste-edition' }, jeux.map(x => el('li', {}, el('a', { href: BASE + 'jeu/' + x.id + '/', text: x.titre + (x.plateforme ? ' (' + x.plateforme + ')' : '') })))));
+  d.addEventListener('close', () => d.remove());
+  document.body.append(d);
+  d.showModal();
 }
 
 /* jeux en plusieurs versions (reglages_site.json, « groupes_versions ») : une carte, puis « Quelle version ? » */
@@ -164,7 +240,8 @@ function carte(p) {
   const g = groupeDe(p.id);
   if (g) return carteGroupe(p, g);
   return el('li', { 'data-plateforme': p.plateforme || '', 'data-lettre': lettreDe(p.titre), 'data-id': p.id, 'data-fini': estFini(p) ? '1' : '' },
-    el('a', { class: 'fenetre carte-jeu', href: BASE + 'jeu/' + p.id + '/' },
+    el('a', estExterne(p) ? { class: 'fenetre carte-jeu', href: p.patch.lien, target: '_blank', rel: 'noopener' }
+                          : { class: 'fenetre carte-jeu', href: BASE + 'jeu/' + p.id + '/' },
       vignette(p),
       el('div', { class: 'carte-corps' },
         el('h3', { text: p.titre }),
@@ -741,8 +818,9 @@ function dessinerJeu(p) {
     el('div', { class: 'jeu-tete' },
       el('h2', { class: 'jeu-titre', text: p.titre }),
       p.sous_titre ? el('p', { class: 'jeu-sous', text: p.sous_titre }) : null,
-      etiquettes(p)),
+      etiquettes(p, true)),
     video(p),
+    encartEdition(p),
     el('div', { class: 'jeu-grille' }, galerie(p), panneau(p)),
     notes(p),
     encartDiscord(p));

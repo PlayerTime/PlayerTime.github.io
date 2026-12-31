@@ -533,3 +533,39 @@ dialog.fenetre-versions { width: min(760px, 94vw); }
 .version-nom { font: 600 1.2rem/1.15 var(--pixel); color: var(--cadre); padding: 0 12px; }
 .version-titre { font-size: .95rem; padding: 0 12px; }
 .version-etat { font-size: .85rem; color: var(--texte-doux); padding: 0 12px; }
+
+/* ---------- Édition Player Time (reglages_site.json, « editions_player_time ») ---------- */
+.etiquette-edition { color: #2b1d00; background: linear-gradient(180deg, #ffe9a3, #e8c46a 55%, #c99a3a); border-color: #8a6a24;
+  box-shadow: 1px 1px 0 #000a; }
+button.etiquette-edition { cursor: pointer; }
+button.etiquette-edition:hover, button.etiquette-edition:focus-visible { filter: brightness(1.08); outline: 2px solid var(--texte); outline-offset: 2px; }
+.ruban-edition { position: absolute; top: 10px; right: 10px; width: 46px; height: 46px; display: grid; place-items: center;
+  font: 700 1.7rem/1 var(--pixel); color: #2b1d00; cursor: help;
+  background: linear-gradient(180deg, #ffe9a3, #e8c46a 55%, #c99a3a); border: 2px solid #8a6a24; border-radius: 6px;
+  box-shadow: 2px 2px 0 #000a; }
+.ruban-edition:hover, .ruban-edition:focus-visible, span.etiquette-edition:hover, span.etiquette-edition:focus-visible {
+  filter: brightness(1.1); outline: 2px solid var(--texte); outline-offset: 2px; }
+span.etiquette-edition { cursor: help; }
+.bulle-edition { position: absolute; z-index: 50; width: min(380px, calc(100vw - 16px)); padding: 12px 15px 10px;
+  border-color: var(--cadre); box-shadow: 0 8px 24px #000c; pointer-events: none;
+  background: linear-gradient(180deg, #3a2f0e88, transparent 70%), linear-gradient(var(--fenetre-haut), var(--fenetre-bas)); }
+.bulle-edition h3 { margin: 0 0 6px; font: 600 1.15rem/1.2 var(--pixel); color: var(--cadre); }
+.bulle-edition .etoile-edition { color: #ffe9a3; }
+.bulle-edition p { margin: 0 0 6px; font-size: .92rem; }
+.bulle-edition ul { margin: 0; padding-left: 1.1em; font-size: .92rem; }
+.bulle-edition li { margin: 3px 0; }
+.version-choix .ruban-edition { display: none; }
+.encart-edition { margin: 18px 0; padding: 14px 18px 16px; border-color: var(--cadre);
+  background: linear-gradient(180deg, #3a2f0e66, transparent 70%), linear-gradient(var(--fenetre-haut), var(--fenetre-bas)); }
+.encart-edition h2 { margin: 0 0 6px; font: 600 1.35rem/1.2 var(--pixel); color: var(--cadre); }
+.encart-edition .etoile-edition { color: #ffe9a3; }
+.encart-edition p { margin: 0 0 6px; }
+.encart-edition ul { margin: 0 0 12px; padding-left: 1.2em; }
+.encart-edition li { margin: 3px 0; }
+dialog.fenetre-edition { width: min(620px, 94vw); }
+dialog.fenetre-edition p { margin: 10px 0; }
+dialog.fenetre-edition h4 { margin: 16px 0 6px; font: 600 1.1rem/1.2 var(--pixel); color: var(--cadre); }
+.liste-edition { margin: 0; padding-left: 1.2em; }
+
+/* ---------- fiche « vitrine » vers le site d'un partenaire (format « externe ») ---------- */
+.etiquette-externe { color: #d8f4ff; border-color: #5fb6dc; background: #123a5299; }

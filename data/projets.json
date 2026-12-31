@@ -2780,7 +2780,7 @@
    "sous_titre": "Traduction française",
    "plateforme": "Mega Drive",
    "statut": "Terminée",
-   "resume": "Traduction française du jeu de plates-formes de Sega Technical Institute : introduction, menus, pause, écran des bonus, noms des 74 niveaux et fin du jeu, avec les accents. Le mode debug caché des développeurs est en prime accessible.",
+   "resume": "Traduction française du jeu de plates-formes de Sega Technical Institute, avec les accents : introduction, menus, noms des 74 niveaux et fin du jeu. En plus : un mode Time Attack avec médailles et duel à deux, les PIN'S Player Time, un bestiaire, une carte du monde et la sauvegarde automatique.",
    "couleur": "#d83020",
    "rom_attendue": "Kid Chameleon (USA, Europe)",
    "nom_sortie": "Kid Chameleon (FR).bin",
@@ -2792,6 +2792,14 @@
    ],
    "id": "kid-chameleon",
    "video": "ilgfE9KxCE8",
+   "edition": [
+    "Un mode TIME ATTACK : chronomètre au centième, médailles or, argent et bronze, et un duel à deux joueurs.",
+    "PIN'S PLAYER TIME : 35 succès à décrocher, avec 2 niveaux secrets à la clé.",
+    "Un BESTIAIRE de 72 fiches : chaque ennemi à sa vraie taille, ses coups et ses mondes.",
+    "Une CARTE du monde dans le menu de pause, qui se dessine au fil de la partie.",
+    "Une sauvegarde automatique au début de chaque niveau.",
+    "Un mode FACILE, et la manette 6 boutons pour lancer les pouvoirs des diamants."
+   ],
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -2823,6 +2831,12 @@
        "puce": "Sauvegarde automatique au début de chaque niveau (une pour 1 joueur, une pour 2 joueurs) : après le choix du nombre de joueurs, REPRENDRE ou RECOMMENCER."
       },
       {
+       "puce": "TIME ATTACK (après 1 JOUEUR) : choisis sur la carte un niveau déjà visité et bats ton record au chronomètre, au centième. Médailles OR, ARGENT et BRONZE calculées sur les temps prévus par Sega, records gardés dans la sauvegarde, et pour chaque niveau le masque qu'on a normalement en y arrivant."
+      },
+      {
+       "puce": "TIME ATTACK À DEUX (après 2 JOUEURS) : un duel monde par monde. Chaque niveau est joué par les deux joueurs l'un après l'autre, 1 point par niveau gagné, et le temps total départage les égalités. Avec l'option DEUX MANETTES, chacun joue avec sa manette."
+      },
+      {
        "puce": "Menu de pause : nouvelle option CARTE, le schéma du monde en cours (4 mondes) avec le nom complet du niveau. Elle se construit au fil de la partie : seuls les niveaux visités et les chemins réellement pris (drapeau ou téléporteur) apparaissent, et c'est gardé dans la sauvegarde."
       },
       {
@@ -2842,6 +2856,9 @@
       },
       {
        "puce": "BESTIAIRE : une fiche par ennemi et par couleur (72), avec le nombre de coups pour le battre, les mondes où on le croise et ses couleurs, et l'ennemi lui-même à sa vraie taille."
+      },
+      {
+       "puce": "SON, dans les OPTIONS : le test des 120 sons et musiques du jeu."
       }
      ]
     },
@@ -9192,6 +9209,39 @@
    },
    "revision": 12,
    "date_maj": "06/12/2026"
+  },
+  {
+   "titre": "Popful Mail",
+   "sous_titre": "Traduction française",
+   "plateforme": "Mega CD",
+   "categorie": "Traductions et améliorations",
+   "statut": "Terminée",
+   "ordre": 20,
+   "resume": "L'action-RPG de Nihon Falcom et Sega en français, une traduction à quatre mains de LG30 et Player Time. Le patch se trouve sur le site de LG30 : cliquez pour y aller.",
+   "credit": "LG30 & Player Time",
+   "format": "externe",
+   "lien": "https://lg30-retrolab-sega.pages.dev/jeu/popful-mail",
+   "site_externe": "de LG30",
+   "id": "popful-mail",
+   "notes": [],
+   "avancement": 100,
+   "images": [
+    {
+     "src": "images/popful-mail/01_collaboration.png",
+     "legende": "Une collaboration entre LG30 et Player Time"
+    },
+    {
+     "src": "images/popful-mail/02_foret_des_elfes.png",
+     "legende": "La Forêt des Elfes"
+    }
+   ],
+   "patch": {
+    "format": "externe",
+    "lien": "https://lg30-retrolab-sega.pages.dev/jeu/popful-mail",
+    "site": "de LG30"
+   },
+   "revision": 1,
+   "date_maj": "31/12/2026"
   },
   {
    "ordre": 20,
@@ -15900,14 +15950,14 @@
   {
    "nom": "Player Time",
    "traducteur": {
-    "niveau": 34,
-    "titre": "Dompteur d'hexadécimal IV",
-    "points": 127
+    "niveau": 35,
+    "titre": "Dompteur d'hexadécimal V",
+    "points": 130
    },
    "testeur": {
     "niveau": 38,
     "titre": "Fouineur de donjons III",
-    "points": 152
+    "points": 155
    },
    "createur": {
     "niveau": 18,
