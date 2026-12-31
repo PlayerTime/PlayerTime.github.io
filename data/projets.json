@@ -11326,14 +11326,17 @@
    "resume": "Les trois scénarios de Shining Force III et le Premium Disc sur Saturn, traduits depuis les disques japonais. Première version alpha : tous les dialogues et les menus sont en français, il reste à jouer et à signaler ce qui cloche.",
    "couleur": "#7a3fa0",
    "rom_attendue": "Shining Force III (Japan), scénarios 1, 2, 3 ou Premium Disc - image redump .bin/.cue",
-   "nom_sortie": "Shining Force III (FR alpha 1) (Track 1).bin",
+   "nom_sortie": "Shining Force III (FR alpha 2) (Track 1).bin",
    "format": "sfcd",
-   "version": "Alpha 1",
-   "date_version": "28/12/2026",
+   "version": "Alpha 2",
+   "date_version": "31/12/2026",
    "nouveautes": [
-    "Première version publique : les trois scénarios et le Premium Disc en français.",
-    "Tous les dialogues traduits depuis le japonais, menus et écrans titres compris.",
-    "Version alpha : pas encore finie en entier ni essayée sur une vraie Saturn, vos retours sont les bienvenus."
+    "Une dizaine de bugs du jeu japonais d'origine sont corrigés.",
+    "Scénario 2 : plus de risque de rester bloqué à Sarabande sans la clé, et les tonneaux d'une des dernières batailles gardent leur butin après un rechargement.",
+    "Scénario 3 et Premium Disc : Garosh ne perd plus de points du niveau 20 au 29 après sa dernière promotion, Eileen gagne à nouveau l'expérience d'une soigneuse.",
+    "Scénario 3 : la récompense des ruines des sages est donnée même si le boss meurt pendant son propre tour.",
+    "Scénario 1 : tous les bonus d'affinité des armes et des accessoires comptent, et Hagane gagne bien ses PM du niveau 21 au 30.",
+    "Les sauvegardes de l'alpha 1 restent utilisables."
    ],
    "id": "shining-force-3",
    "notes": [
@@ -11369,6 +11372,17 @@
      ]
     },
     {
+     "titre": "Bugs du jeu corrigés",
+     "blocs": [
+      {
+       "texte": "Seulement de vrais défauts de la version japonaise. La difficulté, les prix et le contenu du jeu ne changent pas."
+      },
+      {
+       "texte": "Merci à l'équipe du Shining Force III Translation Project (Knight0fDragon, legalize freedom! et leurs amis), qui a trouvé la plupart de ces bugs et partagé ses corrections."
+      }
+     ]
+    },
+    {
      "titre": "Bon à savoir",
      "blocs": [
       {
@@ -11391,6 +11405,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "Alpha 2 (31/12/2026) : Une dizaine de bugs du jeu japonais d'origine sont corrigés ; Scénario 2 : plus de risque de rester bloqué à Sarabande sans la clé, et les tonneaux d'une des dernières batailles gardent leur butin après un rechargement ; Scénario 3 et Premium Disc : Garosh ne perd plus de points du niveau 20 au 29 après sa dernière promotion, Eileen gagne à nouveau l'expérience d'une soigneuse ; Scénario 3 : la récompense des ruines des sages est donnée même si le boss meurt pendant son propre tour ; Scénario 1 : tous les bonus d'affinité des armes et des accessoires comptent, et Hagane gagne bien ses PM du niveau 21 au 30 ; Les sauvegardes de l'alpha 1 restent utilisables"
+      },
       {
        "puce": "Alpha 1 (28/12/2026) : Première version publique : les trois scénarios et le Premium Disc en français ; Tous les dialogues traduits depuis le japonais, menus et écrans titres compris ; Version alpha : pas encore finie en entier ni essayée sur une vraie Saturn, vos retours sont les bienvenus"
       }
@@ -11435,41 +11452,41 @@
    "patch": {
     "fichier": "patchs/shining-force-3.patch",
     "format": "sfcd",
-    "taille_patch": 2029238,
+    "taille_patch": 2029681,
     "choix": "disque",
     "variantes": [
      {
       "console": "Scénario 1 – Le Titan de la capitale (GS-9175)",
       "fichier": "patchs/shining-force-3.patch",
-      "taille_patch": 2029238,
-      "nom_sortie": "Shining Force III - Scenario 1 (FR alpha 1) (Track 1).bin",
+      "taille_patch": 2029681,
+      "nom_sortie": "Shining Force III - Scenario 1 (FR alpha 2) (Track 1).bin",
       "code": "GS-9175"
      },
      {
       "console": "Scénario 2 – L'Enfant sacré traqué (GS-9188)",
       "fichier": "patchs/shining-force-3-2.patch",
-      "taille_patch": 2325906,
-      "nom_sortie": "Shining Force III - Scenario 2 (FR alpha 1) (Track 1).bin",
+      "taille_patch": 2326426,
+      "nom_sortie": "Shining Force III - Scenario 2 (FR alpha 2) (Track 1).bin",
       "code": "GS-9188"
      },
      {
       "console": "Scénario 3 – Le Temple maudit des glaces (GS-9203)",
       "fichier": "patchs/shining-force-3-3.patch",
-      "taille_patch": 2250645,
-      "nom_sortie": "Shining Force III - Scenario 3 (FR alpha 1) (Track 1).bin",
+      "taille_patch": 2251987,
+      "nom_sortie": "Shining Force III - Scenario 3 (FR alpha 2) (Track 1).bin",
       "code": "GS-9203"
      },
      {
       "console": "Premium Disc (610-6979)",
       "fichier": "patchs/shining-force-3-4.patch",
-      "taille_patch": 302205,
-      "nom_sortie": "Shining Force III - Premium Disc (FR alpha 1) (Track 1).bin",
+      "taille_patch": 302591,
+      "nom_sortie": "Shining Force III - Premium Disc (FR alpha 2) (Track 1).bin",
       "code": "6106979"
      }
     ]
    },
-   "revision": 1,
-   "date_maj": "28/12/2026"
+   "revision": 2,
+   "date_maj": "31/12/2026"
   },
   {
    "ordre": 22,
