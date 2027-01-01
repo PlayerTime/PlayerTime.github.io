@@ -1642,13 +1642,11 @@
    "rom_attendue": "Dragon Slayer - The Legend of Heroes (Japan)",
    "nom_sortie": "Dragon Slayer - The Legend of Heroes (FR).bin",
    "format": "bps",
-   "version": "DSv04",
+   "version": "DSv05",
    "date_version": "01/01/2027",
    "nouveautes": [
-    "Plus de texte japonais après « objet reçu ! ».",
-    "Les suites de « à à à » dans certains dialogues sont redevenues des points de suspension.",
-    "Les noms illisibles au début de certains combats sont corrigés (charognards, chevaliers tortues, mites de feu).",
-    "Plusieurs répliques coupées ou mal enchaînées sont réparées. Merci à rom pour ses retours !"
+    "Vente d'objets : plus de caractère japonais après le nom de l'objet.",
+    "Même correction dans les messages de dégâts du jeu des 100 points."
    ],
    "id": "dragon-slayer",
    "credit": "Traduction : Player Time",
@@ -1690,6 +1688,9 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "DSv05 (01/01/2027) : Vente d'objets : plus de caractère japonais après le nom de l'objet ; Même correction dans les messages de dégâts du jeu des 100 points"
+      },
       {
        "puce": "DSv04 (01/01/2027) : Plus de texte japonais après « objet reçu ! » ; Les suites de « à à à » dans certains dialogues sont redevenues des points de suspension ; Les noms illisibles au début de certains combats sont corrigés (charognards, chevaliers tortues, mites de feu) ; Plusieurs répliques coupées ou mal enchaînées sont réparées. Merci à rom pour ses retours !"
       },
@@ -1745,14 +1746,15 @@
     "format": "bps",
     "crc_source": "01BC1604",
     "taille_source": 2097152,
-    "crc_sortie": "99050665",
+    "crc_sortie": "83DCFA9F",
     "taille_sortie": 2097152,
-    "taille_patch": 503351,
+    "taille_patch": 503359,
     "crc_anciens": [
-     "661AC3D1"
+     "661AC3D1",
+     "99050665"
     ]
    },
-   "revision": 2,
+   "revision": 3,
    "date_maj": "01/01/2027"
   },
   {
@@ -14375,6 +14377,236 @@
    "date_maj": "01/11/2026"
   },
   {
+   "ordre": 220,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Brave Fencer Musashi",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "PlayStation",
+   "statut": "Terminée",
+   "resume": "Le jeu d'action et d'aventure en 3D de Square, entièrement en français sur PlayStation : textes et graphismes traduits par Alucard73.",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Brave Fencer Musashi (USA) (Track 1).bin (Redump), CRC32 C238191B",
+   "nom_sortie": "Brave Fencer Musashi (FR) (Track 1).bin",
+   "format": "telechargement",
+   "nom_telechargement": "Brave Fencer Musashi (USA) (Track 1) (v0.99).xdelta",
+   "outil": "Delta Patcher",
+   "lien_outil": "https://www.romhacking.net/utilities/704/",
+   "version": "v0.99",
+   "date_version": "01/01/2027",
+   "traduit": [
+    "Tous les textes du jeu (100 %)",
+    "Tous les graphismes (100 %)"
+   ],
+   "id": "alucard73-brave-fencer-musashi",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), version 0.99 du 01/01/2027."
+      }
+     ]
+    },
+    {
+     "titre": "L'histoire",
+     "blocs": [
+      {
+       "texte": "Brave Fencer Musashi est un jeu de rôle et d'action en 3D dans lequel vous incarnez Musashi, un jeune garçon appelé par la princesse Fillet pour sauver le royaume d'Allucaneet de l'invasion de l'Empire Thirstquencher. Musashi affronte en temps réel toutes sortes d'ennemis, dont les vambees, des vampires-zombies."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Script : 100 %."
+      },
+      {
+       "puce": "Graphismes : 100 %."
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "Patch .xdelta à appliquer avec Delta Patcher sur Brave Fencer Musashi (USA) (Track 1).bin (Redump), 364 846 944 octets, CRC32 C238191B."
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec le jeu."
+      }
+     ]
+    },
+    {
+     "titre": "Historique",
+     "blocs": [
+      {
+       "puce": "v0.99 (01/01/2027) : traduction initiale."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-brave-fencer-musashi/01_titre.png",
+     "legende": "L'écran titre en français"
+    },
+    {
+     "src": "images/alucard73-brave-fencer-musashi/02_valet.png",
+     "legende": "Le valet Livers"
+    },
+    {
+     "src": "images/alucard73-brave-fencer-musashi/03_princesse.png",
+     "legende": "La princesse Fillet"
+    },
+    {
+     "src": "images/alucard73-brave-fencer-musashi/04_alchimiste.png",
+     "legende": "L'alchimiste Leanman"
+    },
+    {
+     "src": "images/alucard73-brave-fencer-musashi/05_dialogue.png",
+     "legende": "Arrivée de Musashi"
+    },
+    {
+     "src": "images/alucard73-brave-fencer-musashi/06_lumina.png",
+     "legende": "L'épée Lumina"
+    },
+    {
+     "src": "images/alucard73-brave-fencer-musashi/07_jeu.png",
+     "legende": "En jeu"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-brave-fencer-musashi.xdelta",
+    "format": "telechargement",
+    "taille_patch": 20460406,
+    "nom": "Brave Fencer Musashi (USA) (Track 1) (v0.99).xdelta",
+    "outil": "Delta Patcher",
+    "lien_outil": "https://www.romhacking.net/utilities/704/"
+   },
+   "revision": 1,
+   "date_maj": "01/01/2027"
+  },
+  {
+   "ordre": 221,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Ogre Battle : Limited Edition",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "PlayStation",
+   "statut": "Terminée",
+   "resume": "Le jeu de stratégie d'Atlus, La Marche de la Reine noire, entièrement en français sur PlayStation : textes et graphismes traduits par Alucard73.",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Ogre Battle - Limited Edition (USA) (Track 1).bin (Redump), CRC32 DCFDF24B",
+   "nom_sortie": "Ogre Battle - Limited Edition (FR) (Track 1).bin",
+   "format": "telechargement",
+   "nom_telechargement": "Ogre Battle - Limited Edition (USA) (Track 1) (v0.99).xdelta",
+   "outil": "Delta Patcher",
+   "lien_outil": "https://www.romhacking.net/utilities/704/",
+   "version": "v0.99",
+   "date_version": "01/01/2027",
+   "traduit": [
+    "Tous les textes du jeu (100 %)",
+    "Tous les graphismes (100 %)"
+   ],
+   "id": "alucard73-ogre-battle-limited-edition",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), version 0.99 du 01/01/2027."
+      }
+     ]
+    },
+    {
+     "titre": "L'histoire",
+     "blocs": [
+      {
+       "texte": "Ogre Battle : The March of the Black Queen vous fait mener la rébellion sur PlayStation. L'Empire zénobien s'est emparé de toutes vos terres et vous devez conduire votre armée pour les reprendre. Au début du jeu, un magicien tire les cartes du tarot et vous pose des questions pour cerner votre personnalité : selon vos choix, vous deviendrez un tyran ou un chef honorable."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Script : 100 %."
+      },
+      {
+       "puce": "Graphismes : 100 %."
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "Patch .xdelta à appliquer avec Delta Patcher sur Ogre Battle - Limited Edition (USA) (Track 1).bin (Redump), 433 671 168 octets, CRC32 DCFDF24B."
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec le jeu."
+      }
+     ]
+    },
+    {
+     "titre": "Historique",
+     "blocs": [
+      {
+       "puce": "v0.99 (01/01/2027) : traduction initiale."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-ogre-battle-limited-edition/01_saga.png",
+     "legende": "Ogre Battle Saga, épisode cinq"
+    },
+    {
+     "src": "images/alucard73-ogre-battle-limited-edition/02_prologue.png",
+     "legende": "Le prologue"
+    },
+    {
+     "src": "images/alucard73-ogre-battle-limited-edition/03_titre.png",
+     "legende": "L'écran titre"
+    },
+    {
+     "src": "images/alucard73-ogre-battle-limited-edition/04_tarot.png",
+     "legende": "Le magicien et le tarot"
+    },
+    {
+     "src": "images/alucard73-ogre-battle-limited-edition/05_question.png",
+     "legende": "Les questions du tarot"
+    },
+    {
+     "src": "images/alucard73-ogre-battle-limited-edition/06_carte.png",
+     "legende": "La carte de Zétéginéa"
+    },
+    {
+     "src": "images/alucard73-ogre-battle-limited-edition/07_chapitre.png",
+     "legende": "Chapitre 1 : le début"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-ogre-battle-limited-edition.xdelta",
+    "format": "telechargement",
+    "taille_patch": 568297,
+    "nom": "Ogre Battle - Limited Edition (USA) (Track 1) (v0.99).xdelta",
+    "outil": "Delta Patcher",
+    "lien_outil": "https://www.romhacking.net/utilities/704/"
+   },
+   "revision": 1,
+   "date_maj": "01/01/2027"
+  },
+  {
    "ordre": 250,
    "categorie": "Traductions d'Alucard73",
    "titre": "Alien 3",
@@ -16069,21 +16301,21 @@
   {
    "nom": "Alucard73",
    "traducteur": {
-    "niveau": 22,
-    "titre": "Apprenti traducteur II",
-    "points": 59
+    "niveau": 23,
+    "titre": "Apprenti traducteur III",
+    "points": 65
    },
    "testeur": {
-    "niveau": 26,
-    "titre": "Explorateur de menus I",
-    "points": 80
+    "niveau": 27,
+    "titre": "Explorateur de menus II",
+    "points": 86
    },
    "createur": {
     "niveau": 1,
     "titre": "Gribouilleur de sprites I",
     "points": 0
    },
-   "fiche": "<div class=\"grade grade-traduction\"><p class=\"grade-sorte\">Traducteur <span class=\"medaille-equipe\" title=\"2e Traducteur de l'équipe\" aria-label=\"2e Traducteur de l'équipe\">🥈</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M11 1h3v1h-3zM10 2h1v1h-1zM14 2h1v1h-1zM9 3h1v1h-1zM14 3h1v1h-1zM8 4h1v1h-1zM13 4h1v1h-1zM7 5h1v1h-1zM12 5h1v1h-1zM6 6h1v1h-1zM11 6h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM4 8h1v1h-1zM9 8h1v1h-1zM4 9h1v1h-1zM8 9h1v1h-1zM3 10h1v1h-1zM6 10h2v1h-2zM3 11h1v1h-1zM5 11h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM2 13h2v1h-2zM1 14h1v1h-1zM6 14h1v1h-1z\"/><path fill=\"#ffffff\" d=\"M11 2h3v1h-3zM10 3h4v1h-4zM9 4h3v1h-3zM8 5h3v1h-3zM7 6h3v1h-3zM6 7h3v1h-3zM5 8h3v1h-3zM5 9h2v1h-2zM4 10h1v1h-1z\"/><path fill=\"#9aa0b8\" d=\"M12 4h1v1h-1zM11 5h1v1h-1zM10 6h1v1h-1zM9 7h1v1h-1zM8 8h1v1h-1zM7 9h1v1h-1zM5 10h1v1h-1z\"/><path fill=\"#8a6a24\" d=\"M4 11h1v1h-1zM3 12h1v1h-1z\"/><path fill=\"#3a6ad8\" d=\"M2 14h4v1h-4z\"/></svg><span><small>NIV.</small> 22</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Apprenti traducteur II</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"40\"><span class=\"avancement-texte\"><b>59 pts</b> · 3 pts avant le niveau 23</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:40%\"></span></span></div><p class=\"membre-detail\">19 traductions terminées · 2 versions de test</p></div></div></div><div class=\"grade grade-test\"><p class=\"grade-sorte\">Testeur <span class=\"medaille-equipe\" title=\"2e Testeur de l'équipe\" aria-label=\"2e Testeur de l'équipe\">🥈</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M5 1h5v1h-5zM3 2h2v1h-2zM10 2h2v1h-2zM2 3h1v1h-1zM7 3h1v1h-1zM12 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM12 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM13 5h1v1h-1zM1 6h1v1h-1zM5 6h1v1h-1zM9 6h1v1h-1zM13 6h1v1h-1zM1 7h1v1h-1zM6 7h1v1h-1zM8 7h1v1h-1zM13 7h1v1h-1zM1 8h1v1h-1zM5 8h1v1h-1zM9 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM6 9h1v1h-1zM8 9h1v1h-1zM12 9h1v1h-1zM2 10h1v1h-1zM7 10h1v1h-1zM12 10h1v1h-1zM3 11h2v1h-2zM10 11h2v1h-2zM5 12h5v1h-5z\"/><path fill=\"#9aa0b8\" d=\"M5 2h5v1h-5zM3 3h1v1h-1zM11 3h1v1h-1zM3 4h1v1h-1zM11 4h1v1h-1zM2 5h1v1h-1zM12 5h1v1h-1zM2 6h1v1h-1zM12 6h1v1h-1zM2 7h1v1h-1zM12 7h1v1h-1zM2 8h1v1h-1zM12 8h1v1h-1zM3 9h1v1h-1zM11 9h1v1h-1zM3 10h1v1h-1zM11 10h1v1h-1zM5 11h5v1h-5z\"/><path fill=\"#ffffff\" d=\"M4 3h3v1h-3zM8 3h3v1h-3zM4 4h2v1h-2zM9 4h2v1h-2zM3 5h3v1h-3zM9 5h3v1h-3zM3 6h2v1h-2zM10 6h2v1h-2zM3 7h3v1h-3zM9 7h3v1h-3zM3 8h2v1h-2zM10 8h2v1h-2zM4 9h2v1h-2zM9 9h2v1h-2zM4 10h3v1h-3zM8 10h3v1h-3z\"/><path fill=\"#d8402a\" d=\"M7 4h1v1h-1zM7 5h1v1h-1zM6 6h3v1h-3z\"/><path fill=\"#e8c46a\" d=\"M7 7h1v1h-1z\"/><path fill=\"#3a6ad8\" d=\"M6 8h3v1h-3zM7 9h1v1h-1z\"/></svg><span><small>NIV.</small> 26</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Explorateur de menus I</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"60\"><span class=\"avancement-texte\"><b>80 pts</b> · 2 pts avant le niveau 27</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:60%\"></span></span></div><p class=\"membre-detail\">21 jeux terminés testés · 2 versions de test</p><ul class=\"medailles\" aria-label=\"Médailles du tableau des scores\"><li class=\"medaille rang-1\" title=\"1er du tableau des scores : Émulateur Player Time\"><span aria-hidden=\"true\">🥇</span><span class=\"medaille-nom\">Émulateur Player Time</span><b>+15 pts</b></li></ul></div></div></div><div class=\"grade grade-specialiste\"><p class=\"grade-sorte\">Spécialiste <span class=\"medaille-equipe\" title=\"1er Spécialiste de l'équipe\" aria-label=\"1er Spécialiste de l'équipe\">🥇</span></p><ul class=\"champions-console\" aria-label=\"Meilleur spécialiste de l'équipe\"><li class=\"champion-console\" title=\"1er spécialiste Mega Drive de l'équipe : Vétéran Mega Drive\"><span class=\"champion-icone\" data-icone-console=\"Mega Drive\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">Mega Drive</span></li><li class=\"champion-console\" title=\"1er spécialiste PC Engine de l'équipe : Spécialiste PC Engine\"><span class=\"champion-icone\" data-icone-console=\"PC Engine\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">PC Engine</span></li><li class=\"champion-console\" title=\"1er spécialiste Game Boy de l'équipe : Curieux Game Boy\"><span class=\"champion-icone\" data-icone-console=\"Game Boy\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">Game Boy</span></li></ul><ul class=\"medailles specialites\" aria-label=\"Spécialités par console\"><li class=\"medaille specialite\" title=\"1er spécialiste Mega Drive de l'équipe · 24 sur Mega Drive : 11 traductions + 13 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"Mega Drive\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Vétéran Mega Drive</span><b>+9 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste PC Engine de l'équipe · 14 sur PC Engine : 7 traductions + 7 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"PC Engine\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Spécialiste PC Engine</span><b>+5 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste Game Boy de l'équipe · 2 sur Game Boy : 1 traduction + 1 test\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"Game Boy\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Curieux Game Boy</span><b>+1 pt</b></li></ul><p class=\"membre-detail\">+15 pts de spécialités, comptés dans le total de l'équipe</p></div>",
+   "fiche": "<div class=\"grade grade-traduction\"><p class=\"grade-sorte\">Traducteur <span class=\"medaille-equipe\" title=\"2e Traducteur de l'équipe\" aria-label=\"2e Traducteur de l'équipe\">🥈</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M11 1h3v1h-3zM10 2h1v1h-1zM14 2h1v1h-1zM9 3h1v1h-1zM14 3h1v1h-1zM8 4h1v1h-1zM13 4h1v1h-1zM7 5h1v1h-1zM12 5h1v1h-1zM6 6h1v1h-1zM11 6h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM4 8h1v1h-1zM9 8h1v1h-1zM4 9h1v1h-1zM8 9h1v1h-1zM3 10h1v1h-1zM6 10h2v1h-2zM3 11h1v1h-1zM5 11h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM2 13h2v1h-2zM1 14h1v1h-1zM6 14h1v1h-1z\"/><path fill=\"#ffffff\" d=\"M11 2h3v1h-3zM10 3h4v1h-4zM9 4h3v1h-3zM8 5h3v1h-3zM7 6h3v1h-3zM6 7h3v1h-3zM5 8h3v1h-3zM5 9h2v1h-2zM4 10h1v1h-1z\"/><path fill=\"#9aa0b8\" d=\"M12 4h1v1h-1zM11 5h1v1h-1zM10 6h1v1h-1zM9 7h1v1h-1zM8 8h1v1h-1zM7 9h1v1h-1zM5 10h1v1h-1z\"/><path fill=\"#8a6a24\" d=\"M4 11h1v1h-1zM3 12h1v1h-1z\"/><path fill=\"#3a6ad8\" d=\"M2 14h4v1h-4z\"/></svg><span><small>NIV.</small> 23</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Apprenti traducteur III</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"60\"><span class=\"avancement-texte\"><b>65 pts</b> · 2 pts avant le niveau 24</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:60%\"></span></span></div><p class=\"membre-detail\">21 traductions terminées · 2 versions de test</p></div></div></div><div class=\"grade grade-test\"><p class=\"grade-sorte\">Testeur <span class=\"medaille-equipe\" title=\"2e Testeur de l'équipe\" aria-label=\"2e Testeur de l'équipe\">🥈</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M5 1h5v1h-5zM3 2h2v1h-2zM10 2h2v1h-2zM2 3h1v1h-1zM7 3h1v1h-1zM12 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM12 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM13 5h1v1h-1zM1 6h1v1h-1zM5 6h1v1h-1zM9 6h1v1h-1zM13 6h1v1h-1zM1 7h1v1h-1zM6 7h1v1h-1zM8 7h1v1h-1zM13 7h1v1h-1zM1 8h1v1h-1zM5 8h1v1h-1zM9 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM6 9h1v1h-1zM8 9h1v1h-1zM12 9h1v1h-1zM2 10h1v1h-1zM7 10h1v1h-1zM12 10h1v1h-1zM3 11h2v1h-2zM10 11h2v1h-2zM5 12h5v1h-5z\"/><path fill=\"#9aa0b8\" d=\"M5 2h5v1h-5zM3 3h1v1h-1zM11 3h1v1h-1zM3 4h1v1h-1zM11 4h1v1h-1zM2 5h1v1h-1zM12 5h1v1h-1zM2 6h1v1h-1zM12 6h1v1h-1zM2 7h1v1h-1zM12 7h1v1h-1zM2 8h1v1h-1zM12 8h1v1h-1zM3 9h1v1h-1zM11 9h1v1h-1zM3 10h1v1h-1zM11 10h1v1h-1zM5 11h5v1h-5z\"/><path fill=\"#ffffff\" d=\"M4 3h3v1h-3zM8 3h3v1h-3zM4 4h2v1h-2zM9 4h2v1h-2zM3 5h3v1h-3zM9 5h3v1h-3zM3 6h2v1h-2zM10 6h2v1h-2zM3 7h3v1h-3zM9 7h3v1h-3zM3 8h2v1h-2zM10 8h2v1h-2zM4 9h2v1h-2zM9 9h2v1h-2zM4 10h3v1h-3zM8 10h3v1h-3z\"/><path fill=\"#d8402a\" d=\"M7 4h1v1h-1zM7 5h1v1h-1zM6 6h3v1h-3z\"/><path fill=\"#e8c46a\" d=\"M7 7h1v1h-1z\"/><path fill=\"#3a6ad8\" d=\"M6 8h3v1h-3zM7 9h1v1h-1z\"/></svg><span><small>NIV.</small> 27</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Explorateur de menus II</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"80\"><span class=\"avancement-texte\"><b>86 pts</b> · 1 pt avant le niveau 28</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:80%\"></span></span></div><p class=\"membre-detail\">23 jeux terminés testés · 2 versions de test</p><ul class=\"medailles\" aria-label=\"Médailles du tableau des scores\"><li class=\"medaille rang-1\" title=\"1er du tableau des scores : Émulateur Player Time\"><span aria-hidden=\"true\">🥇</span><span class=\"medaille-nom\">Émulateur Player Time</span><b>+15 pts</b></li></ul></div></div></div><div class=\"grade grade-specialiste\"><p class=\"grade-sorte\">Spécialiste <span class=\"medaille-equipe\" title=\"1er Spécialiste de l'équipe\" aria-label=\"1er Spécialiste de l'équipe\">🥇</span></p><ul class=\"champions-console\" aria-label=\"Meilleur spécialiste de l'équipe\"><li class=\"champion-console\" title=\"1er spécialiste Mega Drive de l'équipe : Vétéran Mega Drive\"><span class=\"champion-icone\" data-icone-console=\"Mega Drive\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">Mega Drive</span></li><li class=\"champion-console\" title=\"1er spécialiste PC Engine de l'équipe : Spécialiste PC Engine\"><span class=\"champion-icone\" data-icone-console=\"PC Engine\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">PC Engine</span></li><li class=\"champion-console\" title=\"1er spécialiste PlayStation de l'équipe : Habitué PlayStation\"><span class=\"champion-icone\" data-icone-console=\"PlayStation\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">PlayStation</span></li><li class=\"champion-console\" title=\"1er spécialiste Game Boy de l'équipe : Curieux Game Boy\"><span class=\"champion-icone\" data-icone-console=\"Game Boy\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">Game Boy</span></li></ul><ul class=\"medailles specialites\" aria-label=\"Spécialités par console\"><li class=\"medaille specialite\" title=\"1er spécialiste Mega Drive de l'équipe · 24 sur Mega Drive : 11 traductions + 13 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"Mega Drive\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Vétéran Mega Drive</span><b>+9 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste PC Engine de l'équipe · 14 sur PC Engine : 7 traductions + 7 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"PC Engine\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Spécialiste PC Engine</span><b>+5 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste PlayStation de l'équipe · 4 sur PlayStation : 2 traductions + 2 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"PlayStation\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Habitué PlayStation</span><b>+2 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste Game Boy de l'équipe · 2 sur Game Boy : 1 traduction + 1 test\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"Game Boy\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Curieux Game Boy</span><b>+1 pt</b></li></ul><p class=\"membre-detail\">+17 pts de spécialités, comptés dans le total de l'équipe</p></div>",
    "ancre": "membre-alucard73"
   },
   {
