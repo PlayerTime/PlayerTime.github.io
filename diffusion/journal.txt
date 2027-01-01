@@ -1,5 +1,12 @@
 ﻿Journal du pack de patchs Player Time (le plus récent en haut)
 
+01/01/2027 : ajout de World Court Tennis (v1.0)
+01/01/2027 : ajout de Vigilante (v1.0)
+01/01/2027 : ajout de Valkyrie no Densetsu (v1.01)
+01/01/2027 : ajout de Rastan Saga II (v1.0)
+01/01/2027 : ajout de Ninja Spirit (v1.1)
+01/01/2027 : ajout de Neutopia (v1.0)
+01/01/2027 : ajout de Cadash (v1.2)
 30/12/2026 : Light Crusader retiré du pack
 29/12/2026 : correctif pour Sailor Moon (SMv18, remplace SMv17)
 29/12/2026 : correctif pour Dynamite Headdy (DHv30, remplace DHv29)
