@@ -13998,11 +13998,11 @@
    "rom_attendue": "Ninja Spirit (USA).pce (No-Intro), CRC32 DE8AF1C1",
    "nom_sortie": "Ninja Spirit (FR).pce",
    "format": "bps",
-   "version": "v1.0",
-   "date_version": "30/12/2026",
+   "version": "v1.1",
+   "date_version": "01/01/2027",
    "traduit": [
     "Tous les textes du jeu (100 %)",
-    "Tous les graphismes (100 %) : écran titre, menus, chapitres"
+    "Tous les graphismes (100 %) : écran titre, menus, chapitres, bibliothèque BGM"
    ],
    "id": "alucard73-ninja-spirit",
    "notes": [
@@ -14013,7 +14013,7 @@
        "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
       },
       {
-       "texte": "Traduction française d'Alucard73 (RG Alucania), version 1.0 du 30/12/2026."
+       "texte": "Traduction française d'Alucard73 (RG Alucania), version 1.1 du 01/01/2027."
       }
      ]
     },
@@ -14052,6 +14052,9 @@
      "blocs": [
       {
        "puce": "v1.0 (30/12/2026) : traduction initiale."
+      },
+      {
+       "puce": "v1.1 (01/01/2027) : menus et écrans de partie finis en français (Mode de jeu, scores, « 1J prêt », vies) et bibliothèque BGM traduite."
       }
      ]
     }
@@ -14063,18 +14066,22 @@
     },
     {
      "src": "images/alucard73-ninja-spirit/02_menu.png",
-     "legende": "Le menu de départ"
+     "legende": "Le menu Mode de jeu"
     },
     {
-     "src": "images/alucard73-ninja-spirit/03_chapitre.png",
+     "src": "images/alucard73-ninja-spirit/03_sonore.png",
+     "legende": "La bibliothèque BGM"
+    },
+    {
+     "src": "images/alucard73-ninja-spirit/04_chapitre.png",
      "legende": "Chapitre 1 : Asura"
     },
     {
-     "src": "images/alucard73-ninja-spirit/04_scores.png",
+     "src": "images/alucard73-ninja-spirit/05_scores.png",
      "legende": "Avant la partie"
     },
     {
-     "src": "images/alucard73-ninja-spirit/05_jeu.png",
+     "src": "images/alucard73-ninja-spirit/06_jeu.png",
      "legende": "En jeu"
     }
    ],
@@ -14083,12 +14090,15 @@
     "format": "bps",
     "crc_source": "DE8AF1C1",
     "taille_source": 524288,
-    "crc_sortie": "254B4BA9",
+    "crc_sortie": "140D6D03",
     "taille_sortie": 557056,
-    "taille_patch": 56238
+    "taille_patch": 56238,
+    "crc_anciens": [
+     "254B4BA9"
+    ]
    },
-   "revision": 1,
-   "date_maj": "31/12/2026"
+   "revision": 2,
+   "date_maj": "01/01/2027"
   },
   {
    "ordre": 203,
