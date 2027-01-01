@@ -477,6 +477,7 @@
    "format": "bps",
    "couleur": "#c9871f",
    "id": "shining-force-fr",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Traduction",
@@ -784,6 +785,7 @@
     "Options > SITE : le QR code ouvre maintenant l'accueil du site Player Time."
    ],
    "id": "alien-soldier",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -975,6 +977,7 @@
     "Divot arrive maintenant en chantant une vraie petite phrase de héros vagabond, au lieu d'un simple « La la la »."
    ],
    "id": "battle-golfer-yui",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -1103,6 +1106,7 @@
     "Nouvelle ligne REPRENDRE sur l'écran titre pour repartir du dernier niveau atteint."
    ],
    "id": "battle-mania",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -1230,6 +1234,7 @@
     "Salle de debug : aller dans n'importe quelle zone, arène, trésors, expérience, sound test, visionneuses de graphismes"
    ],
    "id": "buck-rogers-countdown-to-doomsday",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -1370,6 +1375,7 @@
     "QR code vers le site dans les options, menu de test avec A + START sur l'écran titre."
    ],
    "id": "comix-zone",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -1501,6 +1507,7 @@
     "Correction, campagne 3 : détruire l'ambassadeur ennemi fait de nouveau rater la mission, comme dans le jeu d'origine."
    ],
    "id": "desert-strike",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -1642,6 +1649,7 @@
     "Quelques fautes corrigées."
    ],
    "id": "dragon-slayer",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -1757,6 +1765,7 @@
     "Écran « COMMENT JOUER » : les 5 dinosaures sont présentés avec leur portrait du jeu. L'aide passe à 7 pages."
    ],
    "id": "dyna-brothers",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -1878,6 +1887,7 @@
     "Options, cartes, Duel personnalisé et écrans de résultats en français."
    ],
    "id": "dyna-brothers-2",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -1992,6 +2002,7 @@
     "Scènes 4-2 et 4-3 : le panneau des tuyaux dit bien HÉROS en SCÈNE (il manquait le S)"
    ],
    "id": "dynamite-headdy",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -2259,6 +2270,7 @@
     "Le mode debug reste actif dans tous les niveaux."
    ],
    "id": "ecco-the-tides-of-time",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -2386,6 +2398,7 @@
     "Fonctionne sur toutes les Mega Drive."
    ],
    "id": "ecco-jr",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -2512,6 +2525,7 @@
     "HISTOIRE COURTE (7 niveaux) profite des mêmes réglages doux."
    ],
    "id": "ecco-the-dolphin",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -2663,6 +2677,7 @@
     "Mode debug (A + START sur l'écran titre) : invincible, munitions illimitées, choix de la campagne."
    ],
    "id": "jungle-strike",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -2800,6 +2815,7 @@
     "Une sauvegarde automatique au début de chaque niveau.",
     "Un mode FACILE, et la manette 6 boutons pour lancer les pouvoirs des diamants."
    ],
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -3360,6 +3376,7 @@
     "Lettre « q » redessinée, plus lisible"
    ],
    "id": "king-colossus",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -3477,6 +3494,7 @@
     "Lien vers le site dans les options et mode debug (A + START sur l'écran titre)"
    ],
    "id": "flink",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -3591,6 +3609,7 @@
     "Décor de la salle secrète terminé : plus d'ouvertures qui ne mènent nulle part."
    ],
    "id": "light-crusader",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -3752,6 +3771,7 @@
     "Lettres m et w plus lisibles dans les dialogues"
    ],
    "id": "lunar-the-silver-star",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -3919,6 +3939,7 @@
     "Intro : « PAF ! » et « BOUM » dessinés en français, et plus de carré sombre sous la fenêtre"
    ],
    "id": "madou-monogatari-1",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -4061,6 +4082,7 @@
     "A + START au menu principal débloque toutes les courses (49 au lieu de 27) en course simple et en contre-la-montre, sans toucher à la sauvegarde."
    ],
    "id": "micro-machines-2",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -4170,6 +4192,7 @@
     "Le total de pièces de l'écran de fin compte maintenant toute la partie sauvegardée."
    ],
    "id": "mr-nutz",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -4357,6 +4380,7 @@
     "Version world : le jeu démarre aussi sur les consoles 60 Hz (Mega Drive américaine et japonaise, Mega Drive Mini, Mega SG)."
    ],
    "id": "populous-ii",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -4627,6 +4651,7 @@
     "Vérification complète des textes restés en anglais."
    ],
    "id": "ristar",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "La traduction",
@@ -4738,6 +4763,7 @@
     "Corrigé : avec le doublage français, le changement de guerrière (Y et Z) ou les dégâts entre alliées activés dans les options, la guerrière apparaissait toujours en tenue civile sur l'écran d'annonce du 5e niveau. Elle n'y apparaît plus que dans le cas prévu par le jeu d'origine."
    ],
    "id": "sailor-moon",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -4948,6 +4974,7 @@
     "Dialogues : la dernière phrase de chaque réplique attend le bouton, on a le temps de tout lire"
    ],
    "id": "slam-dunk",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -5068,6 +5095,7 @@
     "Fonctionne sur toutes les Mega Drive."
    ],
    "id": "sorcerian",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -5169,6 +5197,7 @@
     "Fiche du personnel : la race et le type s'affichent correctement."
    ],
    "id": "starflight",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -5300,6 +5329,7 @@
     "Les lettres accentuées sont à la même hauteur que les autres."
    ],
    "id": "streets-of-rage",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Version de test",
@@ -5487,6 +5517,7 @@
     "Le test des musiques signale les morceaux inédits (01, 04 et 09)."
    ],
    "id": "streets-of-rage-2",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -5636,6 +5667,7 @@
     "Les sauvegardes des versions précédentes restent valables"
    ],
    "id": "streets-of-rage-3",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -5805,6 +5837,7 @@
     "Les milliers s'écrivent à la française : 1.500."
    ],
    "id": "super-hydlide",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -5993,6 +6026,7 @@
     "Correction : les longues répliques sur la carte n'abîment plus le décor (passage automatique à la page suivante)"
    ],
    "id": "hybrid-front",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -6157,6 +6191,7 @@
     "Dans la fin du jeu, la couverture du livre est traduite elle aussi"
    ],
    "id": "uncharted-waters",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -6257,6 +6292,7 @@
     "Accents disponibles pour choisir le nom de son héros."
    ],
    "id": "uncharted-waters-new-horizons",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -6372,6 +6408,7 @@
    ],
    "id": "undead-line",
    "teste_par": "Alucard73",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -6494,6 +6531,7 @@
     "Mode debug (A + START sur l'écran titre) : invincible, munitions illimitées, choix de la campagne."
    ],
    "id": "urban-strike",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -6617,6 +6655,7 @@
     "Nouveau code : B + START sur le menu du titre débloque le mode Handicap (1 contre 2, 1 contre 3)."
    ],
    "id": "yu-yu-hakusho",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -6759,6 +6798,7 @@
     "Nouvelle ligne REPRENDRE sur l'écran titre pour repartir du dernier niveau atteint."
    ],
    "id": "battle-mania-dai-gin-jou",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -6888,6 +6928,7 @@
     "Les noms et les titres sont accordés avec le premier Dragon Slayer (le duché de Wonlik, par exemple)."
    ],
    "id": "dragon-slayer-2",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -6997,6 +7038,7 @@
     "Le titre du choix du tournoi s'affichait par-dessus un autre : corrigé."
    ],
    "id": "micro-machines-military",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -7109,6 +7151,7 @@
     "Écran titre : « the shooting star » traduit en « l'étoile filante » dans le lettrage d'origine."
    ],
    "id": "ristar-japon",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "La traduction",
@@ -7219,6 +7262,7 @@
     "A + START au menu principal débloque 56 courses (au lieu de 27) et le tournoi spécial, sans toucher à la sauvegarde."
    ],
    "id": "micro-machines-turbo-tournament-96",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -7351,6 +7395,7 @@
     "Mode debug : A + START sur l'écran titre."
    ],
    "id": "splatterhouse-2",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -7476,6 +7521,7 @@
     "À 2 joueurs, en « Course seule », A + START au premier menu permet de choisir n'importe quelle course (24 + la finale + la qualification)."
    ],
    "id": "micro-machines",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -7595,6 +7641,7 @@
     "Mode debug : A + START sur l'écran titre."
    ],
    "id": "splatterhouse-part-2",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -7740,6 +7787,7 @@
     "Mode debug : A + START sur l'écran titre, avec les 128 salles au choix et un chrono qu'on peut bloquer pour prendre les raccourcis secrets."
    ],
    "id": "splatterhouse-3-vf",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -7883,6 +7931,7 @@
     "Dans le menu photo, le bouton SELECT affiche un QR code vers le site Player Time, pour retrouver la dernière version."
    ],
    "id": "game-boy-camera",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -8037,6 +8086,7 @@
     "Écran de bilan traduit, message de niveau supérieur corrigé"
    ],
    "id": "langrisser-2",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -8221,6 +8271,7 @@
     "Mode debug : A + START sur l'écran titre, avec les 128 salles au choix et un chrono qu'on peut bloquer pour prendre les raccourcis secrets."
    ],
    "id": "splatterhouse-part-3",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -8351,6 +8402,7 @@
     "Version de test : vos retours sont les bienvenus."
    ],
    "id": "bahamut-senki",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -8464,6 +8516,7 @@
     "La question de confirmation (Recommencer / Changer de Maison) n'est plus coupée : elle affiche « CONFIRMER ? »."
    ],
    "id": "dune",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -8604,6 +8657,7 @@
     "Écran de sauvegarde : « Vide » au lieu de « No data »"
    ],
    "id": "langrisser",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -8737,6 +8791,7 @@
     "Chaque ligne de ce texte s'efface proprement avant la suivante."
    ],
    "id": "nadia",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -8878,6 +8933,7 @@
     "Bonus « Défi des boss » ouvert par « Chapeau ! » : les cinq boss d'affilée, renforcés, et un pin's bonus."
    ],
    "id": "phantasy-star-2",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -9262,6 +9318,7 @@
     "Prix au magasin et client des missions mieux présentés."
    ],
    "id": "rent-a-hero",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -9425,6 +9482,7 @@
    "id": "shining-force-cd",
    "video": "0gDqPbj5V-c",
    "teste_par": "Player Time, hdx",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -9934,6 +9992,7 @@
     "Bestiaire : les images des monstres sont maintenant lues dans votre propre cartouche, le patch n'en contient plus aucune. Le Dragon-tortue, l'Archelon et la Bête-mur n'ont pas encore d'image."
    ],
    "id": "shining-in-the-darkness",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -10571,6 +10630,7 @@
     "Mode debug : START puis A permet aussi de passer le niveau du wagonnet."
    ],
    "id": "spot-goes-to-hollywood",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -10705,6 +10765,7 @@
     "Manette 6 boutons : nouvelle option « Visée fixe (XYZ) » dans les options, pour garder la direction de Saria avec X, Y ou Z"
    ],
    "id": "twinkle-tale",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -10840,6 +10901,7 @@
     "Les anciennes sauvegardes ne marchent plus : il faut recommencer une partie."
    ],
    "id": "wonder-boy-v-monster-world-iii",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -11048,6 +11110,7 @@
     "Nouveau mode debug : A+START à l'écran titre rend l'équipe invincible (« DEBUGMODE ON »)."
    ],
    "id": "blue-almanac",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -11190,6 +11253,7 @@
     "Plusieurs de ces correctifs viennent de la retraduction anglaise d'Excalibur_Z (licence MIT)."
    ],
    "id": "phantasy-star-3",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -11389,6 +11453,7 @@
     "Les sauvegardes de l'alpha 1 restent utilisables."
    ],
    "id": "shining-force-3",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -11558,6 +11623,7 @@
     "Mode 2 joueurs sur deux consoles : l'alerte d'unité en approche ne sonne plus sans raison (usure des bâtiments, manque d'énergie)."
    ],
    "id": "dunerazoropti",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -12115,6 +12181,7 @@
     "Écran du nom : SUIV / PRÉC / FIN, comme dans le manuel japonais (avancer / reculer le curseur)."
    ],
    "id": "phantasy-star",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -12237,6 +12304,7 @@
    ],
    "id": "alisia-dragoon",
    "teste_par": "Alucard73",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -12378,6 +12446,7 @@
     "Dans le menu de debug, START ramène au menu principal en gardant la vitesse TURBO choisie"
    ],
    "id": "dragon-ball-z-buyuu-retsuden",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -12581,6 +12650,7 @@
     "Le sort ATTACK retrouve son animation d'origine (une étincelle qui tourne autour de l'allié), restée inutilisée dans la version occidentale."
    ],
    "id": "shining-force-2",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -12756,6 +12826,7 @@
     "Sans ce code, le jeu reste identique"
    ],
    "id": "surging-aura",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -12867,6 +12938,7 @@
     "Lettres des icônes des menus traduites (ATT, MAG, OBJ, FIN…)."
    ],
    "id": "final-conflict-gg",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "",
@@ -13015,6 +13087,7 @@
     "Les sauvegardes de la version précédente restent bonnes."
    ],
    "id": "phantasy-star-2-aventures-textuelles",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -13218,6 +13291,7 @@
     "Noms complets pour toutes les unités, y compris les modèles allemands, soviétiques, italiens… (« Panzer Ⅰ Ausf. A », « Ju 87 B Stuka »)."
    ],
    "id": "advanced-daisenryaku",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -13363,6 +13437,7 @@
     "Prononciation revue (« six », « N'oublie pas que je t'aime ! »…)"
    ],
    "id": "barney-cache-cache",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
@@ -13452,6 +13527,7 @@
     "L'accès au site (bouton C) est plus discret, en haut à droite"
    ],
    "id": "legende-de-thor",
+   "credit": "Traduction : Player Time",
    "notes": [
     {
      "titre": "Ce qui est traduit",
