@@ -125,8 +125,8 @@ function etiquettes(p, surFiche = false) {
       : survolEdition(el('span', { class: 'etiquette etiquette-edition', tabindex: '0' }, '★ Édition Player Time'), p)) : null,
     estExterne(p) ? el('span', { class: 'etiquette etiquette-externe', text: '↗ Sur le site ' + (p.patch.site || 'partenaire') }) : null,
     el('span', { class: 'etiquette statut-' + slug(p.statut || ''), text: p.statut }),
-    p.credit ? el('span', { class: 'etiquette etiquette-credit', text: p.credit }) : null,
-    p.teste_par ? el('span', { class: 'etiquette etiquette-credit', text: 'Testé par ' + p.teste_par }) : null,
+    p.credit ? etiquetteMembre(p.credit, nomCredit(p.credit)) : null,
+    p.teste_par ? etiquetteMembre('Testé par ' + p.teste_par, p.teste_par) : null,
     p.version ? el('span', { class: 'etiquette etiquette-version', text: 'Version ' + p.version }) : null,
     p.date_maj ? el('span', { class: 'etiquette', text: 'Mis à jour le ' + p.date_maj }) : null,
     compteur(p),
@@ -170,13 +170,16 @@ function fermerBulleEdition() {
   bulleEdition = bulleCible = null;
 }
 function montrerBulleEdition(cible, p) {
+  montrerBulle(cible, () => el('div', { class: 'fenetre bulle-edition', role: 'tooltip' },
+    el('h3', {}, el('span', { class: 'etoile-edition', 'aria-hidden': 'true', text: '★ ' }), 'Édition Player Time'),
+    el('p', { text: p.titre + ' : plus qu’une traduction, cette version ajoute au jeu d’origine' }),
+    el('ul', {}, p.edition.map(t => el('li', { text: t })))));
+}
+function montrerBulle(cible, fabriquer) {
   if (bulleCible === cible) return;
   fermerBulleEdition();
   bulleCible = cible;
-  bulleEdition = el('div', { class: 'fenetre bulle-edition', role: 'tooltip' },
-    el('h3', {}, el('span', { class: 'etoile-edition', 'aria-hidden': 'true', text: '★ ' }), 'Édition Player Time'),
-    el('p', { text: p.titre + ' : plus qu’une traduction, cette version ajoute au jeu d’origine' }),
-    el('ul', {}, p.edition.map(t => el('li', { text: t }))));
+  bulleEdition = fabriquer();
   document.body.append(bulleEdition);
   const r = cible.getBoundingClientRect(), b = bulleEdition.getBoundingClientRect();
   const marge = 8, large = document.documentElement.clientWidth, haut = document.documentElement.clientHeight;
@@ -201,6 +204,37 @@ function survolEdition(cible, p) {
   return cible;
 }
 document.addEventListener('pointerdown', (e) => { if (bulleCible && !bulleCible.contains(e.target)) fermerBulleEdition(); }, true);
+
+/* ---------- « Traduction : Alucard73 », « Testé par … » : la fiche du membre de l'équipe ---------- */
+// au survol (ou au clavier) : sa fiche de grades dans une bulle ; au clic : sa fiche sur la page de l'équipe
+function nomCredit(c) { const m = /^\s*(?:Traduction|Traduit|Testé)[^:]*:\s*(.+)$/i.exec(c || ''); return m ? m[1].trim() : (c || '').trim(); }
+function membreDe(nom) {
+  const n = (nom || '').trim().toLowerCase();
+  return (DONNEES.equipe || []).find(m => (m.nom || '').toLowerCase() === n && m.fiche);
+}
+function etiquetteMembre(texte, nom) {
+  const m = membreDe(nom);
+  if (!m) return el('span', { class: 'etiquette etiquette-credit', text: texte });
+  const lien = BASE + 'equipe/#' + m.ancre;
+  const span = el('span', { class: 'etiquette etiquette-credit etiquette-membre', tabindex: '0', role: 'link',
+                            title: 'Voir la fiche de ' + m.nom, text: texte });
+  const montrer = () => montrerBulle(span, () => {
+    const b = el('div', { class: 'fenetre bulle-membre membre', role: 'tooltip' }, el('h3', { text: m.nom }));
+    const corps = el('div');
+    corps.innerHTML = m.fiche;                         // HTML fabriqué par publier.py (noms échappés)
+    b.append(corps, el('p', { class: 'bulle-membre-aide', text: 'Cliquez pour ouvrir sa fiche dans l’équipe' }));
+    return b;
+  });
+  const souris = () => matchMedia('(hover: hover)').matches;
+  span.addEventListener('mouseenter', () => { if (souris()) montrer(); });
+  span.addEventListener('mouseleave', () => { if (souris()) fermerBulleEdition(); });
+  span.addEventListener('focus', montrer);
+  span.addEventListener('blur', fermerBulleEdition);
+  const ouvrir = (e) => { e.preventDefault(); e.stopPropagation(); fermerBulleEdition(); location.href = lien; };
+  span.addEventListener('click', ouvrir);
+  span.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') ouvrir(e); });
+  return span;
+}
 window.addEventListener('scroll', () => { if (!matchMedia('(hover: hover)').matches) return; fermerBulleEdition(); }, { passive: true });
 function encartEdition(p) {
   if (!p.edition) return null;
@@ -239,7 +273,8 @@ const projetsAccueil = () => DONNEES.projets.filter(p => { const g = groupeDe(p.
 function carte(p) {
   const g = groupeDe(p.id);
   if (g) return carteGroupe(p, g);
-  return el('li', { 'data-plateforme': p.plateforme || '', 'data-lettre': lettreDe(p.titre), 'data-id': p.id, 'data-fini': estFini(p) ? '1' : '' },
+  return el('li', { 'data-plateforme': p.plateforme || '', 'data-lettre': lettreDe(p.titre), 'data-id': p.id, 'data-fini': estFini(p) ? '1' : '',
+                    'data-edition': p.edition ? '1' : '' },
     el('a', estExterne(p) ? { class: 'fenetre carte-jeu', href: p.patch.lien, target: '_blank', rel: 'noopener' }
                           : { class: 'fenetre carte-jeu', href: BASE + 'jeu/' + p.id + '/' },
       vignette(p),
@@ -255,7 +290,7 @@ function carteGroupe(p, g) {
   const titre = g.titre || p.titre;
   const statuts = [...new Set(membres.map(m => m.statut).filter(Boolean))];
   return el('li', { 'data-plateforme': p.plateforme || '', 'data-lettre': lettreDe(titre), 'data-id': p.id,
-                    'data-fini': membres.some(estFini) ? '1' : '' },
+                    'data-fini': membres.some(estFini) ? '1' : '', 'data-edition': membres.some(m => m.edition) ? '1' : '' },
     el('a', { class: 'fenetre carte-jeu carte-groupe', href: BASE + 'jeu/' + p.id + '/',
               onclick: e => { e.preventDefault(); choisirVersion(g); } },
       vignette(p),
@@ -348,7 +383,7 @@ function iconeConsole(nom) {
 
 function ongletsConsoles(zone) {
   const consoles = [...new Set(DONNEES.projets.map(p => p.plateforme).filter(Boolean))];
-  let choix = { console: 'Toutes', lettre: 'Tout', tri: 'recents', fini: false };   // par défaut : les nouveautés d'abord
+  let choix = { console: 'Toutes', lettre: 'Tout', tri: 'recents', fini: false, edition: false };   // par défaut : les nouveautés d'abord
   try { choix = Object.assign(choix, JSON.parse(sessionStorage.getItem('filtre') || '{}')); } catch (e) { /* rien */ }
   if (choix.console !== 'Toutes' && !consoles.includes(choix.console)) choix.console = 'Toutes';
 
@@ -364,6 +399,11 @@ function ongletsConsoles(zone) {
   const toucheFini = nbFinis ? el('button', { type: 'button', class: 'touche-tri touche-fini',
     onclick: () => { choix.fini = !choix.fini; appliquer(); } }, `✔ Terminés à 100 % (${nbFinis})`) : null;
   if (toucheFini) tri.append(el('span', { class: 'tri-separateur', 'aria-hidden': 'true' }), toucheFini);
+  // filtre « Édition Player Time » : seulement les jeux qui ont le badge (reglages_site.json, « editions_player_time »)
+  const nbEditions = projetsAccueil().filter(p => p.edition).length;
+  const toucheEdition = nbEditions ? el('button', { type: 'button', class: 'touche-tri touche-edition',
+    onclick: () => { choix.edition = !choix.edition; appliquer(); } }, `★ Édition Player Time (${nbEditions})`) : null;
+  if (toucheEdition) tri.append(toucheFini ? '' : el('span', { class: 'tri-separateur', 'aria-hidden': 'true' }), toucheEdition);
   const ranger = () => {
     // les cartes sont déplacées (pas recopiées) entre les listes par catégorie et la liste « récents »
     const toutes = [...zone.querySelectorAll('li[data-plateforme]')];
@@ -389,7 +429,10 @@ function ongletsConsoles(zone) {
     tuiles.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.console === choix.console ? 'true' : 'false'));
     if (choix.fini && !nbFinis) choix.fini = false;
     if (toucheFini) toucheFini.setAttribute('aria-pressed', choix.fini ? 'true' : 'false');
-    const dansConsole = p => (choix.console === 'Toutes' || p.plateforme === choix.console) && (!choix.fini || estFini(p));
+    if (choix.edition && !nbEditions) choix.edition = false;
+    if (toucheEdition) toucheEdition.setAttribute('aria-pressed', choix.edition ? 'true' : 'false');
+    const dansConsole = p => (choix.console === 'Toutes' || p.plateforme === choix.console) && (!choix.fini || estFini(p))
+      && (!choix.edition || !!p.edition);
     // lettres disponibles pour la console choisie
     const dispo = new Set(DONNEES.projets.filter(dansConsole).map(p => lettreDe(p.titre)));
     if (choix.lettre !== 'Tout' && !dispo.has(choix.lettre)) choix.lettre = 'Tout';
@@ -402,12 +445,13 @@ function ongletsConsoles(zone) {
     zone.querySelectorAll('li[data-plateforme]').forEach(li => {
       const ok = (choix.console === 'Toutes' || li.dataset.plateforme === choix.console) &&
                  (choix.lettre === 'Tout' || li.dataset.lettre === choix.lettre) &&
-                 (!choix.fini || li.dataset.fini === '1');
+                 (!choix.fini || li.dataset.fini === '1') &&
+                 (!choix.edition || li.dataset.edition === '1');
       li.hidden = !ok; if (ok) n++;
     });
     zone.querySelectorAll('section').forEach(sec => { sec.hidden = !sec.dataset.actif || !sec.querySelector('li[data-plateforme]:not([hidden])'); });
     const quoi = choix.console === 'Toutes' ? 'toutes consoles' : choix.console;
-    resultat.textContent = `${n} jeu${n > 1 ? 'x' : ''}${choix.fini ? ' terminé' + (n > 1 ? 's' : '') + ' à 100 %' : ''} (${quoi}${choix.lettre !== 'Tout' ? ', lettre ' + choix.lettre : ''})`;
+    resultat.textContent = `${n} jeu${n > 1 ? 'x' : ''}${choix.fini ? ' terminé' + (n > 1 ? 's' : '') + ' à 100 %' : ''}${choix.edition ? ' en Édition Player Time' : ''} (${quoi}${choix.lettre !== 'Tout' ? ', lettre ' + choix.lettre : ''})`;
   };
 
   for (const c of ['Toutes', ...consoles]) {

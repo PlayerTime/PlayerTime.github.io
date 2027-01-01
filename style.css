@@ -569,3 +569,18 @@ dialog.fenetre-edition h4 { margin: 16px 0 6px; font: 600 1.1rem/1.2 var(--pixel
 
 /* ---------- fiche « vitrine » vers le site d'un partenaire (format « externe ») ---------- */
 .etiquette-externe { color: #d8f4ff; border-color: #5fb6dc; background: #123a5299; }
+
+/* filtre « Édition Player Time » de l'accueil */
+
+.touche-edition[aria-pressed="true"] { color: #2b1d00; border-color: #8a6a24;
+  background: linear-gradient(180deg, #ffe9a3, #e8c46a 55%, #c99a3a); }
+
+/* « Traduction : … » : bulle avec la fiche du membre, clic vers la page de l'équipe */
+.etiquette-membre { cursor: pointer; }
+.etiquette-membre:hover, .etiquette-membre:focus-visible { filter: brightness(1.15); outline: 2px solid var(--texte); outline-offset: 2px; }
+.bulle-membre { position: absolute; z-index: 50; width: min(360px, calc(100vw - 16px)); padding: 12px 15px 10px;
+  box-shadow: 0 8px 24px #000c; pointer-events: none; }
+.bulle-membre h3 { margin: 0 0 8px; }
+.bulle-membre-aide { margin: 10px 0 0; font-size: .82rem; color: var(--texte-doux); text-align: center; }
+.membre:target { outline: 3px solid var(--cadre); outline-offset: 3px; box-shadow: 0 0 0 8px #e8c46a33; }
+.liste-equipe .membre { scroll-margin-top: 24px; }
