@@ -14501,7 +14501,8 @@
     "taille_patch": 20460406,
     "nom": "Brave Fencer Musashi (USA) (Track 1) (v0.99).xdelta",
     "outil": "Delta Patcher",
-    "lien_outil": "https://www.romhacking.net/utilities/704/"
+    "lien_outil": "https://www.romhacking.net/utilities/704/",
+    "etapes": []
    },
    "revision": 1,
    "date_maj": "01/01/2027"
@@ -14617,7 +14618,8 @@
     "taille_patch": 568297,
     "nom": "Ogre Battle - Limited Edition (USA) (Track 1) (v0.99).xdelta",
     "outil": "Delta Patcher",
-    "lien_outil": "https://www.romhacking.net/utilities/704/"
+    "lien_outil": "https://www.romhacking.net/utilities/704/",
+    "etapes": []
    },
    "revision": 1,
    "date_maj": "01/01/2027"
@@ -14738,6 +14740,255 @@
     "crc_source": "4390D719",
     "taille_source": 2621440,
     "taille_patch": 1581534
+   },
+   "revision": 1,
+   "date_maj": "02/01/2027"
+  },
+  {
+   "ordre": 240,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Far East of Eden : Tengai Makyô Ziria",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "PC Engine CD",
+   "statut": "Version de test",
+   "resume": "Le RPG culte de Hudson et Red sur CD-ROM², avec sa musique de Ryûichi Sakamoto, entièrement en français : textes, cinématiques et graphismes traduits par Alucard73.",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7), pistes 2 et 6 (Redump)",
+   "nom_sortie": "Far East of Eden - Tengai Makyô Ziria (FR).bin",
+   "format": "telechargement",
+   "nom_telechargement": "Tengai Makyou Ziria (Trad French) (v0.96).zip",
+   "outil": "Floating IPS",
+   "lien_outil": "https://www.romhacking.net/utilities/1040/",
+   "etapes": [
+    "Décompresse le zip téléchargé : il contient les deux patchs, un pour la piste 2 et un pour la piste 6.",
+    "Applique « (Track 2)(FR).bps » sur Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (Track 2).bin (Redump, CRC32 84472B6A).",
+    "Applique « (Track 6)(FR).bps » sur la piste (Track 6).bin du même disque (CRC32 1BB0E5CC).",
+    "Garde le même nom pour les .bin patchés, pour que ton fichier .cue les retrouve."
+   ],
+   "version": "v0.96",
+   "date_version": "01/01/2027",
+   "traduit": [
+    "Tous les textes du jeu (100 %)",
+    "Tous les graphismes (100 %) : écran titre TENGAI MAKYÔ, enseignes des boutiques, icônes d'objets",
+    "Sous-titres des cinématiques"
+   ],
+   "avancement": 96,
+   "id": "alucard73-tengai-makyou-ziria",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), version 0.96 du 01/01/2027."
+      }
+     ]
+    },
+    {
+     "titre": "L'histoire",
+     "blocs": [
+      {
+       "texte": "Far East of Eden : Ziria vous fait incarner Ziria, l'un des derniers descendants du légendaire Clan du Feu, envoyé au Jipang, un pays proche du Japon médiéval, pour sauver le monde du terrible Masakado. Le mal avait été scellé, mais il est sur le point d'être libéré à nouveau, et c'est à vous de l'arrêter !"
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Script : 100 %."
+      },
+      {
+       "puce": "Graphismes : 100 % : nom TENGAI MAKYÔ de l'écran titre, cadres des enseignes agrandis, icônes (sabre, armure, casque, arc…) pour laisser plus de place aux noms des objets."
+      }
+     ]
+    },
+    {
+     "titre": "Version de test",
+     "blocs": [
+      {
+       "puce": "Quelques Ninjutsu restent à vérifier et à traduire. Il peut rester un mot japonais ou un sous-titre oublié : n'hésitez pas à le signaler sur le Discord."
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "Deux patchs .bps (pistes 2 et 6 du CD) à appliquer avec Floating IPS ou beat sur Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (Redump)."
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec le jeu."
+      }
+     ]
+    },
+    {
+     "titre": "Historique",
+     "blocs": [
+      {
+       "puce": "v0.96 (01/01/2027) : « Fouiller » remplacé par « Examiner » ; corrections de plusieurs dialogues et des cinématiques ; l'icône du héros s'affiche enfin en entier dans la sauvegarde."
+      },
+      {
+       "puce": "v0.92 : traduction initiale."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-tengai-makyou-ziria/01_hudson.png",
+     "legende": "Production Hudson Soft et Red Company, musique de Ryûichi Sakamoto"
+    },
+    {
+     "src": "images/alucard73-tengai-makyou-ziria/02_titre.png",
+     "legende": "L'écran titre : TENGAI MAKYÔ"
+    },
+    {
+     "src": "images/alucard73-tengai-makyou-ziria/03_sauvegarde.png",
+     "legende": "Les fichiers de sauvegarde"
+    },
+    {
+     "src": "images/alucard73-tengai-makyou-ziria/04_intro.png",
+     "legende": "L'introduction : Jipang était beau et paisible"
+    },
+    {
+     "src": "images/alucard73-tengai-makyou-ziria/05_boutiques.png",
+     "legende": "Les enseignes des boutiques"
+    },
+    {
+     "src": "images/alucard73-tengai-makyou-ziria/06_combat.png",
+     "legende": "« Que fais-tu, Jiraiya ? »"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-tengai-makyou-ziria.zip",
+    "format": "telechargement",
+    "taille_patch": 3246806,
+    "nom": "Tengai Makyou Ziria (Trad French) (v0.96).zip",
+    "outil": "Floating IPS",
+    "lien_outil": "https://www.romhacking.net/utilities/1040/",
+    "etapes": [
+     "Décompresse le zip téléchargé : il contient les deux patchs, un pour la piste 2 et un pour la piste 6.",
+     "Applique « (Track 2)(FR).bps » sur Far East of Eden - Tengai Makyou - Ziria (Japan) (Rev 7) (Track 2).bin (Redump, CRC32 84472B6A).",
+     "Applique « (Track 6)(FR).bps » sur la piste (Track 6).bin du même disque (CRC32 1BB0E5CC).",
+     "Garde le même nom pour les .bin patchés, pour que ton fichier .cue les retrouve."
+    ]
+   },
+   "revision": 1,
+   "date_maj": "02/01/2027"
+  },
+  {
+   "ordre": 241,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Götzendiener",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "PC Engine CD",
+   "statut": "Terminée",
+   "resume": "L'aventure en 3D isométrique de Gainax sur Super CD-ROM², dans l'esprit de The Immortal, entièrement en français : textes et graphismes traduits par Alucard73.",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Goetzendiener (Japan) (Track 02).bin (Redump), CRC32 FBCD3B21",
+   "nom_sortie": "Goetzendiener (Japan) (Track 02).bin",
+   "format": "bps",
+   "version": "v1.0",
+   "date_version": "02/01/2027",
+   "traduit": [
+    "Tous les textes du jeu (100 %)",
+    "Tous les graphismes (100 %) : écran titre, menus"
+   ],
+   "avancement": 100,
+   "id": "alucard73-goetzendiener",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), version 1.0 du 02/01/2027."
+      }
+     ]
+    },
+    {
+     "titre": "L'histoire",
+     "blocs": [
+      {
+       "texte": "Götzendiener est une aventure en 3D isométrique qui rappelle The Immortal. Les décors sont clairs et nets, faits de formes géométriques simples, pour qu'on ne se perde pas dans cet environnement tout en perspective. On se déplace en diagonale plutôt que dans les quatre directions de la croix, ce qui demande un petit temps d'adaptation. Cette vue de 3/4, peu commune sur PC Engine, distingue Götzendiener des autres jeux de la console."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Script : 100 %."
+      },
+      {
+       "puce": "Graphismes : 100 %."
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "Patch .bps à appliquer sur la piste 2 du CD : Goetzendiener (Japan) (Track 02).bin (Redump), 19 253 472 octets, CRC32 FBCD3B21."
+      },
+      {
+       "puce": "Le fichier patché garde le même nom : remplace la piste d'origine dans le dossier du jeu, et ton fichier .cue la retrouvera."
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec le jeu."
+      }
+     ]
+    },
+    {
+     "titre": "Historique",
+     "blocs": [
+      {
+       "puce": "v1.0 (02/01/2027) : traduction initiale."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-goetzendiener/01_prologue.png",
+     "legende": "Le prologue : « Jadis, le mal existait »"
+    },
+    {
+     "src": "images/alucard73-goetzendiener/02_princesse.png",
+     "legende": "La princesse"
+    },
+    {
+     "src": "images/alucard73-goetzendiener/03_enlevement.png",
+     "legende": "L'enlèvement"
+    },
+    {
+     "src": "images/alucard73-goetzendiener/04_titre.png",
+     "legende": "L'écran titre : APPUYEZ SUR RUN !"
+    },
+    {
+     "src": "images/alucard73-goetzendiener/05_menu.png",
+     "legende": "Le menu : Depuis le début, Tour du mage…"
+    },
+    {
+     "src": "images/alucard73-goetzendiener/06_jeu.png",
+     "legende": "En jeu, en 3D isométrique"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-goetzendiener.bps",
+    "format": "bps",
+    "crc_source": "FBCD3B21",
+    "taille_source": 19253472,
+    "crc_sortie": "CF5DE19A",
+    "taille_sortie": 19253472,
+    "taille_patch": 299122
    },
    "revision": 1,
    "date_maj": "02/01/2027"
@@ -16443,19 +16694,19 @@
    "traducteur": {
     "niveau": 23,
     "titre": "Apprenti traducteur III",
-    "points": 62
+    "points": 66
    },
    "testeur": {
-    "niveau": 27,
-    "titre": "Explorateur de menus II",
-    "points": 83
+    "niveau": 28,
+    "titre": "Explorateur de menus III",
+    "points": 87
    },
    "createur": {
     "niveau": 1,
     "titre": "Gribouilleur de sprites I",
     "points": 0
    },
-   "fiche": "<div class=\"grade grade-traduction\"><p class=\"grade-sorte\">Traducteur <span class=\"medaille-equipe\" title=\"2e Traducteur de l'équipe\" aria-label=\"2e Traducteur de l'équipe\">🥈</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M11 1h3v1h-3zM10 2h1v1h-1zM14 2h1v1h-1zM9 3h1v1h-1zM14 3h1v1h-1zM8 4h1v1h-1zM13 4h1v1h-1zM7 5h1v1h-1zM12 5h1v1h-1zM6 6h1v1h-1zM11 6h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM4 8h1v1h-1zM9 8h1v1h-1zM4 9h1v1h-1zM8 9h1v1h-1zM3 10h1v1h-1zM6 10h2v1h-2zM3 11h1v1h-1zM5 11h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM2 13h2v1h-2zM1 14h1v1h-1zM6 14h1v1h-1z\"/><path fill=\"#ffffff\" d=\"M11 2h3v1h-3zM10 3h4v1h-4zM9 4h3v1h-3zM8 5h3v1h-3zM7 6h3v1h-3zM6 7h3v1h-3zM5 8h3v1h-3zM5 9h2v1h-2zM4 10h1v1h-1z\"/><path fill=\"#9aa0b8\" d=\"M12 4h1v1h-1zM11 5h1v1h-1zM10 6h1v1h-1zM9 7h1v1h-1zM8 8h1v1h-1zM7 9h1v1h-1zM5 10h1v1h-1z\"/><path fill=\"#8a6a24\" d=\"M4 11h1v1h-1zM3 12h1v1h-1z\"/><path fill=\"#3a6ad8\" d=\"M2 14h4v1h-4z\"/></svg><span><small>NIV.</small> 23</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Apprenti traducteur III</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><span class=\"avancement-texte\"><b>62 pts</b> · 5 pts avant le niveau 24</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:0%\"></span></span></div><p class=\"membre-detail\">19 traductions terminées · 5 versions de test</p></div></div></div><div class=\"grade grade-test\"><p class=\"grade-sorte\">Testeur <span class=\"medaille-equipe\" title=\"2e Testeur de l'équipe\" aria-label=\"2e Testeur de l'équipe\">🥈</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M5 1h5v1h-5zM3 2h2v1h-2zM10 2h2v1h-2zM2 3h1v1h-1zM7 3h1v1h-1zM12 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM12 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM13 5h1v1h-1zM1 6h1v1h-1zM5 6h1v1h-1zM9 6h1v1h-1zM13 6h1v1h-1zM1 7h1v1h-1zM6 7h1v1h-1zM8 7h1v1h-1zM13 7h1v1h-1zM1 8h1v1h-1zM5 8h1v1h-1zM9 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM6 9h1v1h-1zM8 9h1v1h-1zM12 9h1v1h-1zM2 10h1v1h-1zM7 10h1v1h-1zM12 10h1v1h-1zM3 11h2v1h-2zM10 11h2v1h-2zM5 12h5v1h-5z\"/><path fill=\"#9aa0b8\" d=\"M5 2h5v1h-5zM3 3h1v1h-1zM11 3h1v1h-1zM3 4h1v1h-1zM11 4h1v1h-1zM2 5h1v1h-1zM12 5h1v1h-1zM2 6h1v1h-1zM12 6h1v1h-1zM2 7h1v1h-1zM12 7h1v1h-1zM2 8h1v1h-1zM12 8h1v1h-1zM3 9h1v1h-1zM11 9h1v1h-1zM3 10h1v1h-1zM11 10h1v1h-1zM5 11h5v1h-5z\"/><path fill=\"#ffffff\" d=\"M4 3h3v1h-3zM8 3h3v1h-3zM4 4h2v1h-2zM9 4h2v1h-2zM3 5h3v1h-3zM9 5h3v1h-3zM3 6h2v1h-2zM10 6h2v1h-2zM3 7h3v1h-3zM9 7h3v1h-3zM3 8h2v1h-2zM10 8h2v1h-2zM4 9h2v1h-2zM9 9h2v1h-2zM4 10h3v1h-3zM8 10h3v1h-3z\"/><path fill=\"#d8402a\" d=\"M7 4h1v1h-1zM7 5h1v1h-1zM6 6h3v1h-3z\"/><path fill=\"#e8c46a\" d=\"M7 7h1v1h-1z\"/><path fill=\"#3a6ad8\" d=\"M6 8h3v1h-3zM7 9h1v1h-1z\"/></svg><span><small>NIV.</small> 27</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Explorateur de menus II</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"20\"><span class=\"avancement-texte\"><b>83 pts</b> · 4 pts avant le niveau 28</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:20%\"></span></span></div><p class=\"membre-detail\">21 jeux terminés testés · 5 versions de test</p><ul class=\"medailles\" aria-label=\"Médailles du tableau des scores\"><li class=\"medaille rang-1\" title=\"1er du tableau des scores : Émulateur Player Time\"><span aria-hidden=\"true\">🥇</span><span class=\"medaille-nom\">Émulateur Player Time</span><b>+15 pts</b></li></ul></div></div></div><div class=\"grade grade-specialiste\"><p class=\"grade-sorte\">Spécialiste <span class=\"medaille-equipe\" title=\"1er Spécialiste de l'équipe\" aria-label=\"1er Spécialiste de l'équipe\">🥇</span></p><ul class=\"champions-console\" aria-label=\"Meilleur spécialiste de l'équipe\"><li class=\"champion-console\" title=\"1er spécialiste Mega Drive de l'équipe : Vétéran Mega Drive\"><span class=\"champion-icone\" data-icone-console=\"Mega Drive\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">Mega Drive</span></li><li class=\"champion-console\" title=\"1er spécialiste PC Engine de l'équipe : Spécialiste PC Engine\"><span class=\"champion-icone\" data-icone-console=\"PC Engine\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">PC Engine</span></li><li class=\"champion-console\" title=\"1er spécialiste Game Boy de l'équipe : Curieux Game Boy\"><span class=\"champion-icone\" data-icone-console=\"Game Boy\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">Game Boy</span></li></ul><ul class=\"medailles specialites\" aria-label=\"Spécialités par console\"><li class=\"medaille specialite\" title=\"1er spécialiste Mega Drive de l'équipe · 24 sur Mega Drive : 11 traductions + 13 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"Mega Drive\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Vétéran Mega Drive</span><b>+9 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste PC Engine de l'équipe · 14 sur PC Engine : 7 traductions + 7 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"PC Engine\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Spécialiste PC Engine</span><b>+5 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste Game Boy de l'équipe · 2 sur Game Boy : 1 traduction + 1 test\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"Game Boy\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Curieux Game Boy</span><b>+1 pt</b></li></ul><p class=\"membre-detail\">+15 pts de spécialités, comptés dans le total de l'équipe</p></div>",
+   "fiche": "<div class=\"grade grade-traduction\"><p class=\"grade-sorte\">Traducteur <span class=\"medaille-equipe\" title=\"2e Traducteur de l'équipe\" aria-label=\"2e Traducteur de l'équipe\">🥈</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M11 1h3v1h-3zM10 2h1v1h-1zM14 2h1v1h-1zM9 3h1v1h-1zM14 3h1v1h-1zM8 4h1v1h-1zM13 4h1v1h-1zM7 5h1v1h-1zM12 5h1v1h-1zM6 6h1v1h-1zM11 6h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM4 8h1v1h-1zM9 8h1v1h-1zM4 9h1v1h-1zM8 9h1v1h-1zM3 10h1v1h-1zM6 10h2v1h-2zM3 11h1v1h-1zM5 11h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM2 13h2v1h-2zM1 14h1v1h-1zM6 14h1v1h-1z\"/><path fill=\"#ffffff\" d=\"M11 2h3v1h-3zM10 3h4v1h-4zM9 4h3v1h-3zM8 5h3v1h-3zM7 6h3v1h-3zM6 7h3v1h-3zM5 8h3v1h-3zM5 9h2v1h-2zM4 10h1v1h-1z\"/><path fill=\"#9aa0b8\" d=\"M12 4h1v1h-1zM11 5h1v1h-1zM10 6h1v1h-1zM9 7h1v1h-1zM8 8h1v1h-1zM7 9h1v1h-1zM5 10h1v1h-1z\"/><path fill=\"#8a6a24\" d=\"M4 11h1v1h-1zM3 12h1v1h-1z\"/><path fill=\"#3a6ad8\" d=\"M2 14h4v1h-4z\"/></svg><span><small>NIV.</small> 23</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Apprenti traducteur III</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"80\"><span class=\"avancement-texte\"><b>66 pts</b> · 1 pt avant le niveau 24</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:80%\"></span></span></div><p class=\"membre-detail\">20 traductions terminées · 6 versions de test</p></div></div></div><div class=\"grade grade-test\"><p class=\"grade-sorte\">Testeur <span class=\"medaille-equipe\" title=\"2e Testeur de l'équipe\" aria-label=\"2e Testeur de l'équipe\">🥈</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M5 1h5v1h-5zM3 2h2v1h-2zM10 2h2v1h-2zM2 3h1v1h-1zM7 3h1v1h-1zM12 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM12 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM13 5h1v1h-1zM1 6h1v1h-1zM5 6h1v1h-1zM9 6h1v1h-1zM13 6h1v1h-1zM1 7h1v1h-1zM6 7h1v1h-1zM8 7h1v1h-1zM13 7h1v1h-1zM1 8h1v1h-1zM5 8h1v1h-1zM9 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM6 9h1v1h-1zM8 9h1v1h-1zM12 9h1v1h-1zM2 10h1v1h-1zM7 10h1v1h-1zM12 10h1v1h-1zM3 11h2v1h-2zM10 11h2v1h-2zM5 12h5v1h-5z\"/><path fill=\"#9aa0b8\" d=\"M5 2h5v1h-5zM3 3h1v1h-1zM11 3h1v1h-1zM3 4h1v1h-1zM11 4h1v1h-1zM2 5h1v1h-1zM12 5h1v1h-1zM2 6h1v1h-1zM12 6h1v1h-1zM2 7h1v1h-1zM12 7h1v1h-1zM2 8h1v1h-1zM12 8h1v1h-1zM3 9h1v1h-1zM11 9h1v1h-1zM3 10h1v1h-1zM11 10h1v1h-1zM5 11h5v1h-5z\"/><path fill=\"#ffffff\" d=\"M4 3h3v1h-3zM8 3h3v1h-3zM4 4h2v1h-2zM9 4h2v1h-2zM3 5h3v1h-3zM9 5h3v1h-3zM3 6h2v1h-2zM10 6h2v1h-2zM3 7h3v1h-3zM9 7h3v1h-3zM3 8h2v1h-2zM10 8h2v1h-2zM4 9h2v1h-2zM9 9h2v1h-2zM4 10h3v1h-3zM8 10h3v1h-3z\"/><path fill=\"#d8402a\" d=\"M7 4h1v1h-1zM7 5h1v1h-1zM6 6h3v1h-3z\"/><path fill=\"#e8c46a\" d=\"M7 7h1v1h-1z\"/><path fill=\"#3a6ad8\" d=\"M6 8h3v1h-3zM7 9h1v1h-1z\"/></svg><span><small>NIV.</small> 28</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Explorateur de menus III</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><span class=\"avancement-texte\"><b>87 pts</b> · 6 pts avant le niveau 29</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:0%\"></span></span></div><p class=\"membre-detail\">22 jeux terminés testés · 6 versions de test</p><ul class=\"medailles\" aria-label=\"Médailles du tableau des scores\"><li class=\"medaille rang-1\" title=\"1er du tableau des scores : Émulateur Player Time\"><span aria-hidden=\"true\">🥇</span><span class=\"medaille-nom\">Émulateur Player Time</span><b>+15 pts</b></li></ul></div></div></div><div class=\"grade grade-specialiste\"><p class=\"grade-sorte\">Spécialiste <span class=\"medaille-equipe\" title=\"1er Spécialiste de l'équipe\" aria-label=\"1er Spécialiste de l'équipe\">🥇</span></p><ul class=\"champions-console\" aria-label=\"Meilleur spécialiste de l'équipe\"><li class=\"champion-console\" title=\"1er spécialiste Mega Drive de l'équipe : Vétéran Mega Drive\"><span class=\"champion-icone\" data-icone-console=\"Mega Drive\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">Mega Drive</span></li><li class=\"champion-console\" title=\"1er spécialiste PC Engine de l'équipe : Spécialiste PC Engine\"><span class=\"champion-icone\" data-icone-console=\"PC Engine\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">PC Engine</span></li><li class=\"champion-console\" title=\"1er spécialiste Game Boy de l'équipe : Curieux Game Boy\"><span class=\"champion-icone\" data-icone-console=\"Game Boy\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">Game Boy</span></li><li class=\"champion-console\" title=\"1er spécialiste PC Engine CD de l'équipe : Curieux PC Engine CD\"><span class=\"champion-icone\" data-icone-console=\"PC Engine CD\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">PC Engine CD</span></li></ul><ul class=\"medailles specialites\" aria-label=\"Spécialités par console\"><li class=\"medaille specialite\" title=\"1er spécialiste Mega Drive de l'équipe · 24 sur Mega Drive : 11 traductions + 13 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"Mega Drive\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Vétéran Mega Drive</span><b>+9 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste PC Engine de l'équipe · 14 sur PC Engine : 7 traductions + 7 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"PC Engine\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Spécialiste PC Engine</span><b>+5 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste Game Boy de l'équipe · 2 sur Game Boy : 1 traduction + 1 test\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"Game Boy\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Curieux Game Boy</span><b>+1 pt</b></li><li class=\"medaille specialite\" title=\"1er spécialiste PC Engine CD de l'équipe · 2 sur PC Engine CD : 1 traduction + 1 test\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"PC Engine CD\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Curieux PC Engine CD</span><b>+1 pt</b></li></ul><p class=\"membre-detail\">+16 pts de spécialités, comptés dans le total de l'équipe</p></div>",
    "ancre": "membre-alucard73"
   },
   {

@@ -1,5 +1,6 @@
 ﻿Journal du pack de patchs Player Time (le plus récent en haut)
 
+02/01/2027 : ajout de Götzendiener (v1.0)
 01/01/2027 : ajout de World Court Tennis (v1.0)
 01/01/2027 : ajout de Vigilante (v1.0)
 01/01/2027 : ajout de Valkyrie no Densetsu (v1.01)
