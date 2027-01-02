@@ -1642,11 +1642,11 @@
    "rom_attendue": "Dragon Slayer - The Legend of Heroes (Japan)",
    "nom_sortie": "Dragon Slayer - The Legend of Heroes (FR).bin",
    "format": "bps",
-   "version": "DSv06",
-   "date_version": "01/01/2027",
+   "version": "DSv08",
+   "date_version": "02/01/2027",
    "nouveautes": [
-    "Correction importante : au chapitre 2, ouvrir le menu pouvait bloquer le jeu sur la carte, ou afficher une ligne de pixels en ville. C'est réparé.",
-    "Les parties déjà commencées sont réparées toutes seules : inutile de recommencer."
+    "Jeu des 100 points, chez les pirates : le nom de l'adversaire restait en japonais. C'est maintenant « Pirate ».",
+    "Dialogues plus propres : plus de « ! » ou de « ? » tout seul en début de ligne."
    ],
    "id": "dragon-slayer",
    "credit": "Traduction : Player Time",
@@ -1688,6 +1688,12 @@
     {
      "titre": "Historique des versions",
      "blocs": [
+      {
+       "puce": "DSv08 (02/01/2027) : Jeu des 100 points, chez les pirates : le nom de l'adversaire restait en japonais. C'est maintenant « Pirate » ; Dialogues plus propres : plus de « ! » ou de « ? » tout seul en début de ligne"
+      },
+      {
+       "puce": "DSv07 (01/01/2027) : Reversi : une réplique du vieil homme restait en japonais, avec des caractères abîmés. Elle est traduite ; Combats : les messages de fuite avec Selios seul et d'attaque manquée sont maintenant en français ; Jeu des 100 points : « Coup critique !! » est traduit"
+      },
       {
        "puce": "DSv06 (01/01/2027) : Correction importante : au chapitre 2, ouvrir le menu pouvait bloquer le jeu sur la carte, ou afficher une ligne de pixels en ville. C'est réparé ; Les parties déjà commencées sont réparées toutes seules : inutile de recommencer"
       },
@@ -1749,17 +1755,18 @@
     "format": "bps",
     "crc_source": "01BC1604",
     "taille_source": 2097152,
-    "crc_sortie": "C1BA244B",
+    "crc_sortie": "EABF3B71",
     "taille_sortie": 2097152,
-    "taille_patch": 503427,
+    "taille_patch": 503530,
     "crc_anciens": [
      "661AC3D1",
      "99050665",
-     "83DCFA9F"
+     "83DCFA9F",
+     "C1BA244B"
     ]
    },
-   "revision": 4,
-   "date_maj": "01/01/2027"
+   "revision": 5,
+   "date_maj": "02/01/2027"
   },
   {
    "ordre": 10,
@@ -14616,6 +14623,126 @@
    "date_maj": "01/01/2027"
   },
   {
+   "ordre": 230,
+   "categorie": "Traductions d'Alucard73",
+   "titre": "Lady Stalker : Le Moteur de l'Apocalypse",
+   "sous_titre": "Traduction française par Alucard73",
+   "plateforme": "Super Nintendo",
+   "statut": "Version de test",
+   "resume": "Le RPG d'action en 3D isométrique de Climax, cousin de Landstalker, resté au Japon : entièrement en français sur Super Nintendo, textes et graphismes traduits par Alucard73.",
+   "couleur": "#5aa0d8",
+   "credit": "Traduction : Alucard73",
+   "rom_attendue": "Lady Stalker - Kako kara no Chousen (Japan).sfc (No-Intro), CRC32 4390D719",
+   "nom_sortie": "Lady Stalker - Kako kara no Chousen (FR).sfc",
+   "format": "ips",
+   "version": "v0.90",
+   "date_version": "01/01/2027",
+   "traduit": [
+    "Tous les textes du jeu (100 %)",
+    "Tous les graphismes (100 %) : écran titre, menus, écran des noms"
+   ],
+   "avancement": 90,
+   "id": "alucard73-lady-stalker",
+   "notes": [
+    {
+     "titre": "",
+     "blocs": [
+      {
+       "texte": "Traductions françaises réalisées par Alucard73 (RG Alucania)."
+      },
+      {
+       "texte": "Traduction française d'Alucard73 (RG Alucania), version 0.90 du 01/01/2027."
+      }
+     ]
+    },
+    {
+     "titre": "L'histoire",
+     "blocs": [
+      {
+       "texte": "Lady Stalker est un RPG d'action en 3D isométrique, proche cousin de Landstalker sur Mega Drive, sorti uniquement au Japon. Vous explorez des donjons et d'autres lieux remplis d'énigmes variées. Lady ne saute pas, mais elle peut sprinter pour franchir de petits fossés. Les combats se déclenchent au hasard et se jouent en temps réel ; plus tard, d'autres personnages rejoignent le groupe, dirigés par l'ordinateur, et vous pouvez mettre le combat en pause pour leur donner des ordres."
+      }
+     ]
+    },
+    {
+     "titre": "Ce qui est traduit",
+     "blocs": [
+      {
+       "puce": "Script : 100 %."
+      },
+      {
+       "puce": "Graphismes : 100 %."
+      }
+     ]
+    },
+    {
+     "titre": "Version de test",
+     "blocs": [
+      {
+       "puce": "Le jeu n'a pas encore été testé en entier : il peut rester des bugs ou des dialogues qui dépassent du cadre. N'hésitez pas à les signaler sur le Discord."
+      }
+     ]
+    },
+    {
+     "titre": "Le patch",
+     "blocs": [
+      {
+       "puce": "Patch .ips à appliquer sur Lady Stalker - Kako kara no Chousen (Japan).sfc (No-Intro), 2,5 Mo, CRC32 4390D719."
+      },
+      {
+       "puce": "Ce patch est gratuit : ne le vendez pas et ne le diffusez pas avec la ROM."
+      }
+     ]
+    },
+    {
+     "titre": "Historique",
+     "blocs": [
+      {
+       "puce": "v0.90 (01/01/2027) : traduction initiale."
+      }
+     ]
+    }
+   ],
+   "images": [
+    {
+     "src": "images/alucard73-lady-stalker/01_titre.png",
+     "legende": "L'écran titre : Le Moteur de l'Apocalypse"
+    },
+    {
+     "src": "images/alucard73-lady-stalker/02_journal.png",
+     "legende": "Le choix du journal de sauvegarde"
+    },
+    {
+     "src": "images/alucard73-lady-stalker/03_nom.png",
+     "legende": "L'écran des noms, avec les accents"
+    },
+    {
+     "src": "images/alucard73-lady-stalker/04_configuration.png",
+     "legende": "La configuration"
+    },
+    {
+     "src": "images/alucard73-lady-stalker/05_il_etait.png",
+     "legende": "Il était une fois…"
+    },
+    {
+     "src": "images/alucard73-lady-stalker/06_lady.png",
+     "legende": "Lady et ses calculs"
+    },
+    {
+     "src": "images/alucard73-lady-stalker/07_schnock.png",
+     "legende": "« Vieux schnock ! »"
+    }
+   ],
+   "patch": {
+    "fichier": "patchs/alucard73-lady-stalker.ips",
+    "format": "ips",
+    "crc_source": "4390D719",
+    "taille_source": 2621440,
+    "taille_patch": 1581534
+   },
+   "revision": 1,
+   "date_maj": "02/01/2027"
+  },
+  {
    "ordre": 250,
    "categorie": "Traductions d'Alucard73",
    "titre": "Alien 3",
@@ -16308,27 +16435,27 @@
     "titre": "Poseur de tuiles III",
     "points": 41
    },
-   "fiche": "<div class=\"grade grade-traduction\"><p class=\"grade-sorte\">Traducteur <span class=\"medaille-equipe\" title=\"1er Traducteur de l'équipe\" aria-label=\"1er Traducteur de l'équipe\">🥇</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M1 1h13v1h-13zM1 2h1v1h-1zM13 2h1v1h-1zM1 3h1v1h-1zM13 3h1v1h-1zM1 4h1v1h-1zM13 4h1v1h-1zM1 5h1v1h-1zM13 5h1v1h-1zM1 6h1v1h-1zM13 6h1v1h-1zM1 7h1v1h-1zM13 7h1v1h-1zM1 8h1v1h-1zM13 8h1v1h-1zM1 9h1v1h-1zM13 9h1v1h-1zM1 10h1v1h-1zM13 10h1v1h-1zM1 11h13v1h-13zM6 12h1v1h-1zM9 12h1v1h-1zM4 13h8v1h-8z\"/><path fill=\"#555c78\" d=\"M2 2h11v1h-11zM2 3h1v1h-1zM12 3h1v1h-1zM2 4h1v1h-1zM12 4h1v1h-1zM2 5h1v1h-1zM12 5h1v1h-1zM2 6h1v1h-1zM12 6h1v1h-1zM2 7h1v1h-1zM12 7h1v1h-1zM2 8h1v1h-1zM12 8h1v1h-1zM2 9h1v1h-1zM12 9h1v1h-1zM2 10h11v1h-11zM7 12h2v1h-2z\"/><path fill=\"#1d2f8f\" d=\"M3 3h9v1h-9zM3 4h1v1h-1zM6 4h1v1h-1zM9 4h3v1h-3zM3 5h1v1h-1zM5 5h2v1h-2zM8 5h4v1h-4zM3 6h1v1h-1zM6 6h1v1h-1zM9 6h3v1h-3zM3 7h1v1h-1zM5 7h2v1h-2zM8 7h4v1h-4zM3 8h1v1h-1zM5 8h2v1h-2zM8 8h4v1h-4zM3 9h9v1h-9z\"/><path fill=\"#4cc060\" d=\"M4 4h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM4 7h1v1h-1zM7 7h1v1h-1zM4 8h1v1h-1zM7 8h1v1h-1z\"/></svg><span><small>NIV.</small> 35</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Dompteur d&#x27;hexadécimal V</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><span class=\"avancement-texte\"><b>130 pts</b> · 7 pts avant le niveau 36</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:0%\"></span></span></div><p class=\"membre-detail\">13 traductions terminées · 62 versions de test</p><ul class=\"medailles\" aria-label=\"Médailles du tableau des scores\"><li class=\"medaille rang-1\" title=\"1er du tableau des scores : Shining Force CD\"><span aria-hidden=\"true\">🥇</span><span class=\"medaille-nom\">Shining Force CD</span><b>+15 pts</b></li><li class=\"medaille rang-2\" title=\"2e du tableau des scores : Dynamite Headdy\"><span aria-hidden=\"true\">🥈</span><span class=\"medaille-nom\">Dynamite Headdy</span><b>+9 pts</b></li><li class=\"medaille rang-3\" title=\"3e du tableau des scores : Shining in the Darkness\"><span aria-hidden=\"true\">🥉</span><span class=\"medaille-nom\">Shining in the Darkness</span><b>+5 pts</b></li></ul></div></div></div><div class=\"grade grade-creation\"><p class=\"grade-sorte\">Créateur <span class=\"medaille-equipe\" title=\"1er Créateur de l'équipe\" aria-label=\"1er Créateur de l'équipe\">🥇</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M1 2h13v1h-13zM1 3h1v1h-1zM5 3h1v1h-1zM10 3h1v1h-1zM13 3h1v1h-1zM1 4h1v1h-1zM5 4h1v1h-1zM10 4h1v1h-1zM13 4h1v1h-1zM1 5h13v1h-13zM1 6h1v1h-1zM3 6h1v1h-1zM8 6h1v1h-1zM13 6h1v1h-1zM1 7h1v1h-1zM3 7h1v1h-1zM8 7h1v1h-1zM13 7h1v1h-1zM1 8h13v1h-13zM1 9h1v1h-1zM5 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM1 10h1v1h-1zM5 10h1v1h-1zM10 10h1v1h-1zM13 10h1v1h-1zM1 11h13v1h-13z\"/><path fill=\"#f08a30\" d=\"M2 3h3v1h-3zM6 3h4v1h-4zM11 3h2v1h-2zM2 4h3v1h-3zM6 4h4v1h-4zM11 4h2v1h-2zM2 6h1v1h-1zM4 6h4v1h-4zM9 6h4v1h-4zM2 7h1v1h-1zM4 7h4v1h-4zM9 7h4v1h-4zM2 9h3v1h-3zM6 9h4v1h-4zM11 9h2v1h-2zM2 10h3v1h-3zM6 10h4v1h-4zM11 10h2v1h-2z\"/></svg><span><small>NIV.</small> 18</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Poseur de tuiles III</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><span class=\"avancement-texte\"><b>41 pts</b> · 4 pts avant le niveau 19</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:0%\"></span></span></div><p class=\"membre-detail\">4 en cours ou en test</p><ul class=\"medailles\" aria-label=\"Médailles du tableau des scores\"><li class=\"medaille rang-1\" title=\"1er du tableau des scores : Émulateur Player Time\"><span aria-hidden=\"true\">🥇</span><span class=\"medaille-nom\">Émulateur Player Time</span><b>+15 pts</b></li><li class=\"medaille rang-2\" title=\"2e du tableau des scores : Gem Assault\"><span aria-hidden=\"true\">🥈</span><span class=\"medaille-nom\">Gem Assault</span><b>+9 pts</b></li><li class=\"medaille rang-3\" title=\"3e du tableau des scores : Prismwing\"><span aria-hidden=\"true\">🥉</span><span class=\"medaille-nom\">Prismwing</span><b>+5 pts</b></li></ul></div></div></div><div class=\"grade grade-test\"><p class=\"grade-sorte\">Testeur <span class=\"medaille-equipe\" title=\"1er Testeur de l'équipe\" aria-label=\"1er Testeur de l'équipe\">🥇</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M6 0h1v1h-1zM5 1h1v1h-1zM7 1h1v1h-1zM4 2h1v1h-1zM8 2h1v1h-1zM4 3h1v1h-1zM9 3h1v1h-1zM3 4h1v1h-1zM9 4h1v1h-1zM3 5h1v1h-1zM9 5h1v1h-1zM4 6h1v1h-1zM8 6h1v1h-1zM4 7h5v1h-5zM5 8h1v1h-1zM7 8h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM5 10h1v1h-1zM7 10h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM5 12h1v1h-1zM7 12h1v1h-1zM5 13h3v1h-3z\"/><path fill=\"#f08a30\" d=\"M6 1h1v1h-1zM5 2h1v1h-1zM7 2h1v1h-1zM5 3h1v1h-1zM8 3h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM4 5h1v1h-1zM8 5h1v1h-1zM5 6h3v1h-3z\"/><path fill=\"#fff2a0\" d=\"M6 2h1v1h-1zM6 3h2v1h-2zM5 4h1v1h-1zM7 4h1v1h-1zM5 5h3v1h-3z\"/><path fill=\"#ffffff\" d=\"M6 4h1v1h-1z\"/><path fill=\"#8a5a30\" d=\"M6 8h1v1h-1zM6 9h1v1h-1zM6 10h1v1h-1zM6 11h1v1h-1zM6 12h1v1h-1z\"/></svg><span><small>NIV.</small> 38</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Fouineur de donjons III</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"57\"><span class=\"avancement-texte\"><b>155 pts</b> · 3 pts avant le niveau 39</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:57%\"></span></span></div><p class=\"membre-detail\">11 jeux terminés testés · 64 versions de test</p><ul class=\"medailles\" aria-label=\"Médailles du tableau des scores\"><li class=\"medaille rang-1\" title=\"1er du tableau des scores : Shining Force CD\"><span aria-hidden=\"true\">🥇</span><span class=\"medaille-nom\">Shining Force CD</span><b>+15 pts</b></li><li class=\"medaille rang-1\" title=\"1er du tableau des scores : Émulateur Player Time\"><span aria-hidden=\"true\">🥇</span><span class=\"medaille-nom\">Émulateur Player Time</span><b>+15 pts</b></li><li class=\"medaille rang-2\" title=\"2e du tableau des scores : Dynamite Headdy\"><span aria-hidden=\"true\">🥈</span><span class=\"medaille-nom\">Dynamite Headdy</span><b>+9 pts</b></li><li class=\"medaille rang-2\" title=\"2e du tableau des scores : Gem Assault\"><span aria-hidden=\"true\">🥈</span><span class=\"medaille-nom\">Gem Assault</span><b>+9 pts</b></li><li class=\"medaille rang-3\" title=\"3e du tableau des scores : Prismwing\"><span aria-hidden=\"true\">🥉</span><span class=\"medaille-nom\">Prismwing</span><b>+5 pts</b></li><li class=\"medaille rang-3\" title=\"3e du tableau des scores : Shining in the Darkness\"><span aria-hidden=\"true\">🥉</span><span class=\"medaille-nom\">Shining in the Darkness</span><b>+5 pts</b></li></ul></div></div></div><div class=\"grade grade-specialiste\"><p class=\"grade-sorte\">Spécialiste <span class=\"medaille-equipe\" title=\"2e Spécialiste de l'équipe\" aria-label=\"2e Spécialiste de l'équipe\">🥈</span></p><ul class=\"champions-console\" aria-label=\"Meilleur spécialiste de l'équipe\"><li class=\"champion-console\" title=\"1er spécialiste Mega CD de l'équipe : Habitué Mega CD\"><span class=\"champion-icone\" data-icone-console=\"Mega CD\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">Mega CD</span></li></ul><ul class=\"medailles specialites\" aria-label=\"Spécialités par console\"><li class=\"medaille specialite\" title=\"2e spécialiste Mega Drive de l'équipe · 20 sur Mega Drive : 11 traductions + 9 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥈</span><span class=\"icone-console\" data-icone-console=\"Mega Drive\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Vétéran Mega Drive</span><b>+9 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste Mega CD de l'équipe · 4 sur Mega CD : 2 traductions + 2 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"Mega CD\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Habitué Mega CD</span><b>+2 pts</b></li></ul><p class=\"membre-detail\">+11 pts de spécialités, comptés dans le total de l'équipe</p></div>",
+   "fiche": "<div class=\"grade grade-traduction\"><p class=\"grade-sorte\">Traducteur <span class=\"medaille-equipe\" title=\"1er Traducteur de l'équipe\" aria-label=\"1er Traducteur de l'équipe\">🥇</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M1 1h13v1h-13zM1 2h1v1h-1zM13 2h1v1h-1zM1 3h1v1h-1zM13 3h1v1h-1zM1 4h1v1h-1zM13 4h1v1h-1zM1 5h1v1h-1zM13 5h1v1h-1zM1 6h1v1h-1zM13 6h1v1h-1zM1 7h1v1h-1zM13 7h1v1h-1zM1 8h1v1h-1zM13 8h1v1h-1zM1 9h1v1h-1zM13 9h1v1h-1zM1 10h1v1h-1zM13 10h1v1h-1zM1 11h13v1h-13zM6 12h1v1h-1zM9 12h1v1h-1zM4 13h8v1h-8z\"/><path fill=\"#555c78\" d=\"M2 2h11v1h-11zM2 3h1v1h-1zM12 3h1v1h-1zM2 4h1v1h-1zM12 4h1v1h-1zM2 5h1v1h-1zM12 5h1v1h-1zM2 6h1v1h-1zM12 6h1v1h-1zM2 7h1v1h-1zM12 7h1v1h-1zM2 8h1v1h-1zM12 8h1v1h-1zM2 9h1v1h-1zM12 9h1v1h-1zM2 10h11v1h-11zM7 12h2v1h-2z\"/><path fill=\"#1d2f8f\" d=\"M3 3h9v1h-9zM3 4h1v1h-1zM6 4h1v1h-1zM9 4h3v1h-3zM3 5h1v1h-1zM5 5h2v1h-2zM8 5h4v1h-4zM3 6h1v1h-1zM6 6h1v1h-1zM9 6h3v1h-3zM3 7h1v1h-1zM5 7h2v1h-2zM8 7h4v1h-4zM3 8h1v1h-1zM5 8h2v1h-2zM8 8h4v1h-4zM3 9h9v1h-9z\"/><path fill=\"#4cc060\" d=\"M4 4h2v1h-2zM7 4h2v1h-2zM4 5h1v1h-1zM7 5h1v1h-1zM4 6h2v1h-2zM7 6h2v1h-2zM4 7h1v1h-1zM7 7h1v1h-1zM4 8h1v1h-1zM7 8h1v1h-1z\"/></svg><span><small>NIV.</small> 35</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Dompteur d&#x27;hexadécimal V</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><span class=\"avancement-texte\"><b>130 pts</b> · 7 pts avant le niveau 36</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:0%\"></span></span></div><p class=\"membre-detail\">13 traductions terminées · 62 versions de test</p><ul class=\"medailles\" aria-label=\"Médailles du tableau des scores\"><li class=\"medaille rang-1\" title=\"1er du tableau des scores : Shining Force CD\"><span aria-hidden=\"true\">🥇</span><span class=\"medaille-nom\">Shining Force CD</span><b>+15 pts</b></li><li class=\"medaille rang-2\" title=\"2e du tableau des scores : Dynamite Headdy\"><span aria-hidden=\"true\">🥈</span><span class=\"medaille-nom\">Dynamite Headdy</span><b>+9 pts</b></li><li class=\"medaille rang-3\" title=\"3e du tableau des scores : Sailor Moon\"><span aria-hidden=\"true\">🥉</span><span class=\"medaille-nom\">Sailor Moon</span><b>+5 pts</b></li></ul></div></div></div><div class=\"grade grade-creation\"><p class=\"grade-sorte\">Créateur <span class=\"medaille-equipe\" title=\"1er Créateur de l'équipe\" aria-label=\"1er Créateur de l'équipe\">🥇</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M1 2h13v1h-13zM1 3h1v1h-1zM5 3h1v1h-1zM10 3h1v1h-1zM13 3h1v1h-1zM1 4h1v1h-1zM5 4h1v1h-1zM10 4h1v1h-1zM13 4h1v1h-1zM1 5h13v1h-13zM1 6h1v1h-1zM3 6h1v1h-1zM8 6h1v1h-1zM13 6h1v1h-1zM1 7h1v1h-1zM3 7h1v1h-1zM8 7h1v1h-1zM13 7h1v1h-1zM1 8h13v1h-13zM1 9h1v1h-1zM5 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM1 10h1v1h-1zM5 10h1v1h-1zM10 10h1v1h-1zM13 10h1v1h-1zM1 11h13v1h-13z\"/><path fill=\"#f08a30\" d=\"M2 3h3v1h-3zM6 3h4v1h-4zM11 3h2v1h-2zM2 4h3v1h-3zM6 4h4v1h-4zM11 4h2v1h-2zM2 6h1v1h-1zM4 6h4v1h-4zM9 6h4v1h-4zM2 7h1v1h-1zM4 7h4v1h-4zM9 7h4v1h-4zM2 9h3v1h-3zM6 9h4v1h-4zM11 9h2v1h-2zM2 10h3v1h-3zM6 10h4v1h-4zM11 10h2v1h-2z\"/></svg><span><small>NIV.</small> 18</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Poseur de tuiles III</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><span class=\"avancement-texte\"><b>41 pts</b> · 4 pts avant le niveau 19</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:0%\"></span></span></div><p class=\"membre-detail\">4 en cours ou en test</p><ul class=\"medailles\" aria-label=\"Médailles du tableau des scores\"><li class=\"medaille rang-1\" title=\"1er du tableau des scores : Émulateur Player Time\"><span aria-hidden=\"true\">🥇</span><span class=\"medaille-nom\">Émulateur Player Time</span><b>+15 pts</b></li><li class=\"medaille rang-2\" title=\"2e du tableau des scores : Gem Assault\"><span aria-hidden=\"true\">🥈</span><span class=\"medaille-nom\">Gem Assault</span><b>+9 pts</b></li><li class=\"medaille rang-3\" title=\"3e du tableau des scores : Prismwing\"><span aria-hidden=\"true\">🥉</span><span class=\"medaille-nom\">Prismwing</span><b>+5 pts</b></li></ul></div></div></div><div class=\"grade grade-test\"><p class=\"grade-sorte\">Testeur <span class=\"medaille-equipe\" title=\"1er Testeur de l'équipe\" aria-label=\"1er Testeur de l'équipe\">🥇</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M6 0h1v1h-1zM5 1h1v1h-1zM7 1h1v1h-1zM4 2h1v1h-1zM8 2h1v1h-1zM4 3h1v1h-1zM9 3h1v1h-1zM3 4h1v1h-1zM9 4h1v1h-1zM3 5h1v1h-1zM9 5h1v1h-1zM4 6h1v1h-1zM8 6h1v1h-1zM4 7h5v1h-5zM5 8h1v1h-1zM7 8h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM5 10h1v1h-1zM7 10h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM5 12h1v1h-1zM7 12h1v1h-1zM5 13h3v1h-3z\"/><path fill=\"#f08a30\" d=\"M6 1h1v1h-1zM5 2h1v1h-1zM7 2h1v1h-1zM5 3h1v1h-1zM8 3h1v1h-1zM4 4h1v1h-1zM8 4h1v1h-1zM4 5h1v1h-1zM8 5h1v1h-1zM5 6h3v1h-3z\"/><path fill=\"#fff2a0\" d=\"M6 2h1v1h-1zM6 3h2v1h-2zM5 4h1v1h-1zM7 4h1v1h-1zM5 5h3v1h-3z\"/><path fill=\"#ffffff\" d=\"M6 4h1v1h-1z\"/><path fill=\"#8a5a30\" d=\"M6 8h1v1h-1zM6 9h1v1h-1zM6 10h1v1h-1zM6 11h1v1h-1zM6 12h1v1h-1z\"/></svg><span><small>NIV.</small> 38</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Fouineur de donjons III</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"57\"><span class=\"avancement-texte\"><b>155 pts</b> · 3 pts avant le niveau 39</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:57%\"></span></span></div><p class=\"membre-detail\">11 jeux terminés testés · 64 versions de test</p><ul class=\"medailles\" aria-label=\"Médailles du tableau des scores\"><li class=\"medaille rang-1\" title=\"1er du tableau des scores : Shining Force CD\"><span aria-hidden=\"true\">🥇</span><span class=\"medaille-nom\">Shining Force CD</span><b>+15 pts</b></li><li class=\"medaille rang-1\" title=\"1er du tableau des scores : Émulateur Player Time\"><span aria-hidden=\"true\">🥇</span><span class=\"medaille-nom\">Émulateur Player Time</span><b>+15 pts</b></li><li class=\"medaille rang-2\" title=\"2e du tableau des scores : Dynamite Headdy\"><span aria-hidden=\"true\">🥈</span><span class=\"medaille-nom\">Dynamite Headdy</span><b>+9 pts</b></li><li class=\"medaille rang-2\" title=\"2e du tableau des scores : Gem Assault\"><span aria-hidden=\"true\">🥈</span><span class=\"medaille-nom\">Gem Assault</span><b>+9 pts</b></li><li class=\"medaille rang-3\" title=\"3e du tableau des scores : Prismwing\"><span aria-hidden=\"true\">🥉</span><span class=\"medaille-nom\">Prismwing</span><b>+5 pts</b></li><li class=\"medaille rang-3\" title=\"3e du tableau des scores : Sailor Moon\"><span aria-hidden=\"true\">🥉</span><span class=\"medaille-nom\">Sailor Moon</span><b>+5 pts</b></li></ul></div></div></div><div class=\"grade grade-specialiste\"><p class=\"grade-sorte\">Spécialiste <span class=\"medaille-equipe\" title=\"2e Spécialiste de l'équipe\" aria-label=\"2e Spécialiste de l'équipe\">🥈</span></p><ul class=\"champions-console\" aria-label=\"Meilleur spécialiste de l'équipe\"><li class=\"champion-console\" title=\"1er spécialiste Mega CD de l'équipe : Habitué Mega CD\"><span class=\"champion-icone\" data-icone-console=\"Mega CD\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">Mega CD</span></li></ul><ul class=\"medailles specialites\" aria-label=\"Spécialités par console\"><li class=\"medaille specialite\" title=\"2e spécialiste Mega Drive de l'équipe · 20 sur Mega Drive : 11 traductions + 9 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥈</span><span class=\"icone-console\" data-icone-console=\"Mega Drive\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Vétéran Mega Drive</span><b>+9 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste Mega CD de l'équipe · 4 sur Mega CD : 2 traductions + 2 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"Mega CD\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Habitué Mega CD</span><b>+2 pts</b></li></ul><p class=\"membre-detail\">+11 pts de spécialités, comptés dans le total de l'équipe</p></div>",
    "ancre": "membre-player-time"
   },
   {
    "nom": "Alucard73",
    "traducteur": {
-    "niveau": 22,
-    "titre": "Apprenti traducteur II",
-    "points": 61
+    "niveau": 23,
+    "titre": "Apprenti traducteur III",
+    "points": 62
    },
    "testeur": {
     "niveau": 27,
     "titre": "Explorateur de menus II",
-    "points": 82
+    "points": 83
    },
    "createur": {
     "niveau": 1,
     "titre": "Gribouilleur de sprites I",
     "points": 0
    },
-   "fiche": "<div class=\"grade grade-traduction\"><p class=\"grade-sorte\">Traducteur <span class=\"medaille-equipe\" title=\"2e Traducteur de l'équipe\" aria-label=\"2e Traducteur de l'équipe\">🥈</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M11 1h3v1h-3zM10 2h1v1h-1zM14 2h1v1h-1zM9 3h1v1h-1zM14 3h1v1h-1zM8 4h1v1h-1zM13 4h1v1h-1zM7 5h1v1h-1zM12 5h1v1h-1zM6 6h1v1h-1zM11 6h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM4 8h1v1h-1zM9 8h1v1h-1zM4 9h1v1h-1zM8 9h1v1h-1zM3 10h1v1h-1zM6 10h2v1h-2zM3 11h1v1h-1zM5 11h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM2 13h2v1h-2zM1 14h1v1h-1zM6 14h1v1h-1z\"/><path fill=\"#ffffff\" d=\"M11 2h3v1h-3zM10 3h4v1h-4zM9 4h3v1h-3zM8 5h3v1h-3zM7 6h3v1h-3zM6 7h3v1h-3zM5 8h3v1h-3zM5 9h2v1h-2zM4 10h1v1h-1z\"/><path fill=\"#9aa0b8\" d=\"M12 4h1v1h-1zM11 5h1v1h-1zM10 6h1v1h-1zM9 7h1v1h-1zM8 8h1v1h-1zM7 9h1v1h-1zM5 10h1v1h-1z\"/><path fill=\"#8a6a24\" d=\"M4 11h1v1h-1zM3 12h1v1h-1z\"/><path fill=\"#3a6ad8\" d=\"M2 14h4v1h-4z\"/></svg><span><small>NIV.</small> 22</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Apprenti traducteur II</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"80\"><span class=\"avancement-texte\"><b>61 pts</b> · 1 pt avant le niveau 23</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:80%\"></span></span></div><p class=\"membre-detail\">19 traductions terminées · 4 versions de test</p></div></div></div><div class=\"grade grade-test\"><p class=\"grade-sorte\">Testeur <span class=\"medaille-equipe\" title=\"2e Testeur de l'équipe\" aria-label=\"2e Testeur de l'équipe\">🥈</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M5 1h5v1h-5zM3 2h2v1h-2zM10 2h2v1h-2zM2 3h1v1h-1zM7 3h1v1h-1zM12 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM12 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM13 5h1v1h-1zM1 6h1v1h-1zM5 6h1v1h-1zM9 6h1v1h-1zM13 6h1v1h-1zM1 7h1v1h-1zM6 7h1v1h-1zM8 7h1v1h-1zM13 7h1v1h-1zM1 8h1v1h-1zM5 8h1v1h-1zM9 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM6 9h1v1h-1zM8 9h1v1h-1zM12 9h1v1h-1zM2 10h1v1h-1zM7 10h1v1h-1zM12 10h1v1h-1zM3 11h2v1h-2zM10 11h2v1h-2zM5 12h5v1h-5z\"/><path fill=\"#9aa0b8\" d=\"M5 2h5v1h-5zM3 3h1v1h-1zM11 3h1v1h-1zM3 4h1v1h-1zM11 4h1v1h-1zM2 5h1v1h-1zM12 5h1v1h-1zM2 6h1v1h-1zM12 6h1v1h-1zM2 7h1v1h-1zM12 7h1v1h-1zM2 8h1v1h-1zM12 8h1v1h-1zM3 9h1v1h-1zM11 9h1v1h-1zM3 10h1v1h-1zM11 10h1v1h-1zM5 11h5v1h-5z\"/><path fill=\"#ffffff\" d=\"M4 3h3v1h-3zM8 3h3v1h-3zM4 4h2v1h-2zM9 4h2v1h-2zM3 5h3v1h-3zM9 5h3v1h-3zM3 6h2v1h-2zM10 6h2v1h-2zM3 7h3v1h-3zM9 7h3v1h-3zM3 8h2v1h-2zM10 8h2v1h-2zM4 9h2v1h-2zM9 9h2v1h-2zM4 10h3v1h-3zM8 10h3v1h-3z\"/><path fill=\"#d8402a\" d=\"M7 4h1v1h-1zM7 5h1v1h-1zM6 6h3v1h-3z\"/><path fill=\"#e8c46a\" d=\"M7 7h1v1h-1z\"/><path fill=\"#3a6ad8\" d=\"M6 8h3v1h-3zM7 9h1v1h-1z\"/></svg><span><small>NIV.</small> 27</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Explorateur de menus II</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><span class=\"avancement-texte\"><b>82 pts</b> · 5 pts avant le niveau 28</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:0%\"></span></span></div><p class=\"membre-detail\">21 jeux terminés testés · 4 versions de test</p><ul class=\"medailles\" aria-label=\"Médailles du tableau des scores\"><li class=\"medaille rang-1\" title=\"1er du tableau des scores : Émulateur Player Time\"><span aria-hidden=\"true\">🥇</span><span class=\"medaille-nom\">Émulateur Player Time</span><b>+15 pts</b></li></ul></div></div></div><div class=\"grade grade-specialiste\"><p class=\"grade-sorte\">Spécialiste <span class=\"medaille-equipe\" title=\"1er Spécialiste de l'équipe\" aria-label=\"1er Spécialiste de l'équipe\">🥇</span></p><ul class=\"champions-console\" aria-label=\"Meilleur spécialiste de l'équipe\"><li class=\"champion-console\" title=\"1er spécialiste Mega Drive de l'équipe : Vétéran Mega Drive\"><span class=\"champion-icone\" data-icone-console=\"Mega Drive\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">Mega Drive</span></li><li class=\"champion-console\" title=\"1er spécialiste PC Engine de l'équipe : Spécialiste PC Engine\"><span class=\"champion-icone\" data-icone-console=\"PC Engine\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">PC Engine</span></li><li class=\"champion-console\" title=\"1er spécialiste Game Boy de l'équipe : Curieux Game Boy\"><span class=\"champion-icone\" data-icone-console=\"Game Boy\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">Game Boy</span></li></ul><ul class=\"medailles specialites\" aria-label=\"Spécialités par console\"><li class=\"medaille specialite\" title=\"1er spécialiste Mega Drive de l'équipe · 24 sur Mega Drive : 11 traductions + 13 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"Mega Drive\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Vétéran Mega Drive</span><b>+9 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste PC Engine de l'équipe · 14 sur PC Engine : 7 traductions + 7 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"PC Engine\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Spécialiste PC Engine</span><b>+5 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste Game Boy de l'équipe · 2 sur Game Boy : 1 traduction + 1 test\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"Game Boy\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Curieux Game Boy</span><b>+1 pt</b></li></ul><p class=\"membre-detail\">+15 pts de spécialités, comptés dans le total de l'équipe</p></div>",
+   "fiche": "<div class=\"grade grade-traduction\"><p class=\"grade-sorte\">Traducteur <span class=\"medaille-equipe\" title=\"2e Traducteur de l'équipe\" aria-label=\"2e Traducteur de l'équipe\">🥈</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M11 1h3v1h-3zM10 2h1v1h-1zM14 2h1v1h-1zM9 3h1v1h-1zM14 3h1v1h-1zM8 4h1v1h-1zM13 4h1v1h-1zM7 5h1v1h-1zM12 5h1v1h-1zM6 6h1v1h-1zM11 6h1v1h-1zM5 7h1v1h-1zM10 7h1v1h-1zM4 8h1v1h-1zM9 8h1v1h-1zM4 9h1v1h-1zM8 9h1v1h-1zM3 10h1v1h-1zM6 10h2v1h-2zM3 11h1v1h-1zM5 11h1v1h-1zM2 12h1v1h-1zM4 12h1v1h-1zM2 13h2v1h-2zM1 14h1v1h-1zM6 14h1v1h-1z\"/><path fill=\"#ffffff\" d=\"M11 2h3v1h-3zM10 3h4v1h-4zM9 4h3v1h-3zM8 5h3v1h-3zM7 6h3v1h-3zM6 7h3v1h-3zM5 8h3v1h-3zM5 9h2v1h-2zM4 10h1v1h-1z\"/><path fill=\"#9aa0b8\" d=\"M12 4h1v1h-1zM11 5h1v1h-1zM10 6h1v1h-1zM9 7h1v1h-1zM8 8h1v1h-1zM7 9h1v1h-1zM5 10h1v1h-1z\"/><path fill=\"#8a6a24\" d=\"M4 11h1v1h-1zM3 12h1v1h-1z\"/><path fill=\"#3a6ad8\" d=\"M2 14h4v1h-4z\"/></svg><span><small>NIV.</small> 23</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Apprenti traducteur III</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"0\"><span class=\"avancement-texte\"><b>62 pts</b> · 5 pts avant le niveau 24</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:0%\"></span></span></div><p class=\"membre-detail\">19 traductions terminées · 5 versions de test</p></div></div></div><div class=\"grade grade-test\"><p class=\"grade-sorte\">Testeur <span class=\"medaille-equipe\" title=\"2e Testeur de l'équipe\" aria-label=\"2e Testeur de l'équipe\">🥈</span></p><div class=\"grade-ligne\"><div class=\"membre-niveau\"><svg class=\"grade-icone\" viewBox=\"0 0 16 16\" width=\"48\" height=\"48\" shape-rendering=\"crispEdges\" aria-hidden=\"true\"><path fill=\"#0d1233\" d=\"M5 1h5v1h-5zM3 2h2v1h-2zM10 2h2v1h-2zM2 3h1v1h-1zM7 3h1v1h-1zM12 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM12 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM13 5h1v1h-1zM1 6h1v1h-1zM5 6h1v1h-1zM9 6h1v1h-1zM13 6h1v1h-1zM1 7h1v1h-1zM6 7h1v1h-1zM8 7h1v1h-1zM13 7h1v1h-1zM1 8h1v1h-1zM5 8h1v1h-1zM9 8h1v1h-1zM13 8h1v1h-1zM2 9h1v1h-1zM6 9h1v1h-1zM8 9h1v1h-1zM12 9h1v1h-1zM2 10h1v1h-1zM7 10h1v1h-1zM12 10h1v1h-1zM3 11h2v1h-2zM10 11h2v1h-2zM5 12h5v1h-5z\"/><path fill=\"#9aa0b8\" d=\"M5 2h5v1h-5zM3 3h1v1h-1zM11 3h1v1h-1zM3 4h1v1h-1zM11 4h1v1h-1zM2 5h1v1h-1zM12 5h1v1h-1zM2 6h1v1h-1zM12 6h1v1h-1zM2 7h1v1h-1zM12 7h1v1h-1zM2 8h1v1h-1zM12 8h1v1h-1zM3 9h1v1h-1zM11 9h1v1h-1zM3 10h1v1h-1zM11 10h1v1h-1zM5 11h5v1h-5z\"/><path fill=\"#ffffff\" d=\"M4 3h3v1h-3zM8 3h3v1h-3zM4 4h2v1h-2zM9 4h2v1h-2zM3 5h3v1h-3zM9 5h3v1h-3zM3 6h2v1h-2zM10 6h2v1h-2zM3 7h3v1h-3zM9 7h3v1h-3zM3 8h2v1h-2zM10 8h2v1h-2zM4 9h2v1h-2zM9 9h2v1h-2zM4 10h3v1h-3zM8 10h3v1h-3z\"/><path fill=\"#d8402a\" d=\"M7 4h1v1h-1zM7 5h1v1h-1zM6 6h3v1h-3z\"/><path fill=\"#e8c46a\" d=\"M7 7h1v1h-1z\"/><path fill=\"#3a6ad8\" d=\"M6 8h3v1h-3zM7 9h1v1h-1z\"/></svg><span><small>NIV.</small> 27</span></div><div class=\"grade-corps\"><p class=\"membre-titre\">Explorateur de menus II</p><div class=\"avancement\" role=\"progressbar\" aria-label=\"Progression vers le niveau suivant\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"20\"><span class=\"avancement-texte\"><b>83 pts</b> · 4 pts avant le niveau 28</span><span class=\"avancement-piste\"><span class=\"avancement-plein\" style=\"width:20%\"></span></span></div><p class=\"membre-detail\">21 jeux terminés testés · 5 versions de test</p><ul class=\"medailles\" aria-label=\"Médailles du tableau des scores\"><li class=\"medaille rang-1\" title=\"1er du tableau des scores : Émulateur Player Time\"><span aria-hidden=\"true\">🥇</span><span class=\"medaille-nom\">Émulateur Player Time</span><b>+15 pts</b></li></ul></div></div></div><div class=\"grade grade-specialiste\"><p class=\"grade-sorte\">Spécialiste <span class=\"medaille-equipe\" title=\"1er Spécialiste de l'équipe\" aria-label=\"1er Spécialiste de l'équipe\">🥇</span></p><ul class=\"champions-console\" aria-label=\"Meilleur spécialiste de l'équipe\"><li class=\"champion-console\" title=\"1er spécialiste Mega Drive de l'équipe : Vétéran Mega Drive\"><span class=\"champion-icone\" data-icone-console=\"Mega Drive\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">Mega Drive</span></li><li class=\"champion-console\" title=\"1er spécialiste PC Engine de l'équipe : Spécialiste PC Engine\"><span class=\"champion-icone\" data-icone-console=\"PC Engine\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">PC Engine</span></li><li class=\"champion-console\" title=\"1er spécialiste Game Boy de l'équipe : Curieux Game Boy\"><span class=\"champion-icone\" data-icone-console=\"Game Boy\" aria-hidden=\"true\"></span><span class=\"champion-medaille\" aria-hidden=\"true\">🥇</span><span class=\"champion-nom\">Game Boy</span></li></ul><ul class=\"medailles specialites\" aria-label=\"Spécialités par console\"><li class=\"medaille specialite\" title=\"1er spécialiste Mega Drive de l'équipe · 24 sur Mega Drive : 11 traductions + 13 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"Mega Drive\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Vétéran Mega Drive</span><b>+9 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste PC Engine de l'équipe · 14 sur PC Engine : 7 traductions + 7 tests\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"PC Engine\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Spécialiste PC Engine</span><b>+5 pts</b></li><li class=\"medaille specialite\" title=\"1er spécialiste Game Boy de l'équipe · 2 sur Game Boy : 1 traduction + 1 test\"><span class=\"medaille-console\" aria-hidden=\"true\">🥇</span><span class=\"icone-console\" data-icone-console=\"Game Boy\" aria-hidden=\"true\"></span><span class=\"medaille-nom\">Curieux Game Boy</span><b>+1 pt</b></li></ul><p class=\"membre-detail\">+15 pts de spécialités, comptés dans le total de l'équipe</p></div>",
    "ancre": "membre-alucard73"
   },
   {
